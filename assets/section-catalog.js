@@ -53,6 +53,11 @@
       overviewText: "Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức.",
       items: [
         {
+          href: "opportunities/bachelor-programs.html",
+          title: "Chương trình Cử nhân",
+          summary: "Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ."
+        },
+        {
           href: "opportunities/graduate-programs.html",
           title: "Chương trình học thạc sĩ / tiến sĩ",
           summary: "Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian."

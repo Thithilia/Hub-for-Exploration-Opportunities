@@ -52,6 +52,7 @@ const pages = [
     checks: [[".resource-sidebar", 1], [".resource-link", 19], [".resource-detail", 1], [".resource-detail li", 5]]
   },
   { path: "/vi/opportunities.html", title: /Hub for Exploration Opportunities/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], ["#opportunity-overview .resource-overview-link", 3]] },
+  { path: "/vi/opportunities/bachelor-programs.html", title: /Hub for Exploration Opportunities/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 6], [".resource-detail", 1]] },
   { path: "/vi/opportunities/graduate-programs.html", title: /Hub for Exploration Opportunities/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
   { path: "/vi/opportunities/internships.html", title: /Hub for Exploration Opportunities/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
   { path: "/vi/opportunities/scholarships.html", title: /Hub for Exploration Opportunities/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1], [".scholarship-table", 1], [".scholarship-table thead th", 4], [".scholarship-table tbody tr", 17]] }
@@ -144,13 +145,13 @@ test.describe("site smoke checks", () => {
         path: "/en/index.html",
         lang: "en",
         heading: "Explore research across space and the Universe.",
-        field: "Particle physics",
+        field: "Astrophysics and cosmology",
       },
       {
         path: "/fr/index.html",
         lang: "fr",
         heading: "Explorez les domaines de recherche sur l’espace et l’Univers.",
-        field: "Physique des particules",
+        field: "Astrophysique et cosmologie",
       }
     ];
 

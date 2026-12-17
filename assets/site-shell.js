@@ -10,6 +10,7 @@
       "news.html",
       "research.html",
       "opportunities.html",
+      "opportunities/bachelor-programs.html",
       "opportunities/graduate-programs.html",
       "opportunities/internships.html",
       "opportunities/scholarships.html",
@@ -101,6 +102,7 @@
           label: "Cơ hội",
           href: "opportunities/graduate-programs.html",
           items: [
+            { label: "Chương trình Cử nhân", href: "opportunities/bachelor-programs.html" },
             { label: "Chương trình học thạc sĩ / tiến sĩ", href: "opportunities/graduate-programs.html" },
             { label: "Cơ hội internship", href: "opportunities/internships.html" },
             { label: "Các chương trình học bổng", href: "opportunities/scholarships.html" },
@@ -156,6 +158,7 @@
           label: "Opportunities",
           href: "opportunities.html",
           items: [
+            { label: "Bachelor’s programmes · Vietnamese", href: "opportunities/bachelor-programs.html", locale: "vi" },
             { label: "Graduate programmes · Vietnamese", href: "opportunities/graduate-programs.html", locale: "vi" },
             { label: "Internships · Vietnamese", href: "opportunities/internships.html", locale: "vi" },
             { label: "Scholarships · Vietnamese", href: "opportunities/scholarships.html", locale: "vi" },
@@ -212,6 +215,7 @@
           label: "Opportunités",
           href: "opportunities.html",
           items: [
+            { label: "Programmes de licence · en vietnamien", href: "opportunities/bachelor-programs.html", locale: "vi" },
             { label: "Études supérieures · en vietnamien", href: "opportunities/graduate-programs.html", locale: "vi" },
             { label: "Stages · en vietnamien", href: "opportunities/internships.html", locale: "vi" },
             { label: "Bourses · en vietnamien", href: "opportunities/scholarships.html", locale: "vi" },
@@ -312,42 +316,167 @@
 
   function renderFooter() {
     if (!footerRoot) return;
-    const researchHref = locale === "vi" ? localeHref(locale, "fields/astrophysics-&-cosmology.html") : localeHref(locale, "research.html");
-    const materialHref = locale === "vi" ? localeHref(locale, "resources.html") : localeHref(locale, "resources.html");
-    const contactHref = "mailto:contact.space-verse@gmail.com";
-    const labels = {
-      vi: { material: "Tài liệu", about: "Về chúng tôi", research: "Nghiên cứu", contact: "Liên hệ", mascotAlt: "HEO đeo kính râm" },
-      en: { material: "Resources", about: "About Us", research: "Research", contact: "Contact", mascotAlt: "HEO wearing sunglasses" },
-      fr: { material: "Ressources", about: "À propos", research: "Recherche", contact: "Contact", mascotAlt: "HEO avec des lunettes de soleil" }
-    }[locale] || { material: "Resources", about: "About Us", research: "Research", contact: "Contact", mascotAlt: "HEO wearing sunglasses" };
+    const researchHref = locale === "vi" ? localeHref("vi", "fields/astrophysics-&-cosmology.html") : localeHref(locale, "research.html");
+    const opportunitiesHref = locale === "vi" ? localeHref("vi", "opportunities/graduate-programs.html") : localeHref(locale, "opportunities.html");
+    const resourcesHref = localeHref(locale, "resources.html");
+    const githubHref = "https://github.com/Thithilia/Space-Verse";
+
+    const footerContent = {
+      vi: {
+        mascotAlt: "HEO đeo kính râm",
+        contact: "Liên hệ",
+        aboutHeading: "About HEO",
+        aboutItems: [
+          { label: "Về chúng tôi", href: localeHref("vi", "about.html") },
+          { label: "Tuyên bố miễn trừ trách nhiệm", href: localeHref("vi", "disclaimer.html") }
+        ],
+        researchHeading: "Nghiên cứu",
+        researchItems: [
+          { label: "Vật lý thiên văn và vũ trụ học", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Công nghệ vệ tinh", href: localeHref("vi", "fields/satellite-technology.html") },
+          { label: "Viễn thám", href: localeHref("vi", "fields/remote-sensing.html") },
+          { label: "Khoa học Trái Đất", href: localeHref("vi", "fields/earth-sciences.html") },
+          { label: "Vật lý không gian", href: localeHref("vi", "fields/space-physics.html") },
+          { label: "Vật lý hạt", href: localeHref("vi", "fields/particle-physics.html") }
+        ],
+        opportunitiesHeading: "Cơ hội",
+        opportunitiesItems: [
+          { label: "Chương trình Cử nhân", href: localeHref("vi", "opportunities/bachelor-programs.html") },
+          { label: "Chương trình Thạc sĩ / Tiến sĩ", href: localeHref("vi", "opportunities/graduate-programs.html") },
+          { label: "Cơ hội internship", href: localeHref("vi", "opportunities/internships.html") },
+          { label: "Các chương trình học bổng", href: localeHref("vi", "opportunities/scholarships.html") },
+          { label: "Trường hè / Hội thảo / Hội nghị", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
+          { label: "Các cuộc thi", href: localeHref("vi", "opportunities/competitions.html") }
+        ],
+        resourcesHeading: "Tài nguyên"
+      },
+      en: {
+        mascotAlt: "HEO wearing sunglasses",
+        contact: "Contact",
+        aboutHeading: "About HEO",
+        aboutItems: [
+          { label: "About Us", href: localeHref("en", "about.html") },
+          { label: "Disclaimer", href: localeHref("vi", "disclaimer.html") }
+        ],
+        researchHeading: "Research",
+        researchItems: [
+          { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Satellite technology", href: localeHref("vi", "fields/satellite-technology.html") },
+          { label: "Remote sensing", href: localeHref("vi", "fields/remote-sensing.html") },
+          { label: "Earth science", href: localeHref("vi", "fields/earth-sciences.html") },
+          { label: "Space physics", href: localeHref("vi", "fields/space-physics.html") },
+          { label: "Particle physics", href: localeHref("vi", "fields/particle-physics.html") }
+        ],
+        opportunitiesHeading: "Opportunities",
+        opportunitiesItems: [
+          { label: "Bachelor’s Programs", href: localeHref("vi", "opportunities/bachelor-programs.html") },
+          { label: "Graduate Programs", href: localeHref("vi", "opportunities/graduate-programs.html") },
+          { label: "Internships", href: localeHref("vi", "opportunities/internships.html") },
+          { label: "Scholarships", href: localeHref("vi", "opportunities/scholarships.html") },
+          { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
+          { label: "Competitions", href: localeHref("vi", "opportunities/competitions.html") }
+        ],
+        resourcesHeading: "Resources"
+      },
+      fr: {
+        mascotAlt: "HEO avec des lunettes de soleil",
+        contact: "Contact",
+        aboutHeading: "About HEO",
+        aboutItems: [
+          { label: "À propos", href: localeHref("fr", "about.html") },
+          { label: "Clause de non-responsabilité", href: localeHref("vi", "disclaimer.html") }
+        ],
+        researchHeading: "Recherche",
+        researchItems: [
+          { label: "Astrophysique et cosmologie", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Technologies satellitaires", href: localeHref("vi", "fields/satellite-technology.html") },
+          { label: "Télédétection", href: localeHref("vi", "fields/remote-sensing.html") },
+          { label: "Sciences de la Terre", href: localeHref("vi", "fields/earth-sciences.html") },
+          { label: "Physique spatiale", href: localeHref("vi", "fields/space-physics.html") },
+          { label: "Physique des particules", href: localeHref("vi", "fields/particle-physics.html") }
+        ],
+        opportunitiesHeading: "Opportunités",
+        opportunitiesItems: [
+          { label: "Programmes de licence", href: localeHref("vi", "opportunities/bachelor-programs.html") },
+          { label: "Études supérieures", href: localeHref("vi", "opportunities/graduate-programs.html") },
+          { label: "Stages", href: localeHref("vi", "opportunities/internships.html") },
+          { label: "Bourses", href: localeHref("vi", "opportunities/scholarships.html") },
+          { label: "Écoles d’été et conférences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
+          { label: "Concours", href: localeHref("vi", "opportunities/competitions.html") }
+        ],
+        resourcesHeading: "Ressources"
+      }
+    }[locale] || {
+      mascotAlt: "HEO wearing sunglasses",
+      contact: "Contact",
+      aboutHeading: "About HEO",
+      aboutItems: [
+        { label: "About Us", href: localeHref("en", "about.html") },
+        { label: "Disclaimer", href: localeHref("vi", "disclaimer.html") }
+      ],
+      researchHeading: "Research",
+      researchItems: [
+        { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+        { label: "Satellite technology", href: localeHref("vi", "fields/satellite-technology.html") },
+        { label: "Remote sensing", href: localeHref("vi", "fields/remote-sensing.html") },
+        { label: "Earth science", href: localeHref("vi", "fields/earth-sciences.html") },
+        { label: "Space physics", href: localeHref("vi", "fields/space-physics.html") },
+        { label: "Particle physics", href: localeHref("vi", "fields/particle-physics.html") }
+      ],
+      opportunitiesHeading: "Opportunities",
+      opportunitiesItems: [
+        { label: "Bachelor’s Programs", href: localeHref("vi", "opportunities/bachelor-programs.html") },
+        { label: "Graduate Programs", href: localeHref("vi", "opportunities/graduate-programs.html") },
+        { label: "Internships", href: localeHref("vi", "opportunities/internships.html") },
+        { label: "Scholarships", href: localeHref("vi", "opportunities/scholarships.html") },
+        { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
+        { label: "Competitions", href: localeHref("vi", "opportunities/competitions.html") }
+      ],
+      resourcesHeading: "Resources"
+    };
+
+    const renderList = (items) =>
+      items.map((item) => `<li><a href="${item.href}">${item.label}</a></li>`).join("");
+
+    const githubIcon = '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>';
+
     footerRoot.innerHTML = `
       <footer class="site-footer">
         <div class="site-footer__inner">
           <div class="site-footer__identity">
-          <a class="site-footer__brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
-            <span class="site-footer__mark" aria-hidden="true">
-              <img src="${root}assets/space-verse-logo.png" alt="" width="1254" height="1254">
-            </span>
-            <span>Hub for Exploration Opportunities</span>
-          </a>
-            <img class="site-footer__mascot" src="${root}image/coolheo.png" alt="${labels.mascotAlt}" width="1254" height="1254" loading="lazy">
-          </div>
-
-          <div class="site-footer__nav">
-            <div class="site-footer__primary-links" aria-label="Footer primary links">
-              <a href="${materialHref}">${labels.material}</a>
-            </div>
-            <div class="site-footer__secondary-links" aria-label="Footer secondary links">
-              <a href="${localeHref(locale, "about.html")}">${labels.about}</a>
-              <a href="${researchHref}">${labels.research}</a>
-              <a href="${contactHref}">${labels.contact}</a>
-              <a href="https://github.com/Thithilia/Space-Verse">GitHub</a>
+            <a class="site-footer__brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
+              <span class="site-footer__mark" aria-hidden="true">
+                <img src="${root}assets/space-verse-logo.png" alt="" width="1254" height="1254">
+              </span>
+              <span>Hub for Exploration Opportunities</span>
+            </a>
+            <img class="site-footer__mascot" src="${root}image/coolheo.png" alt="${footerContent.mascotAlt}" width="1254" height="1254" loading="lazy">
+            <div class="site-footer__utility" aria-label="GitHub repository and copyright">
+              <a class="site-footer__utility-link" href="${githubHref}" target="_blank" rel="noopener noreferrer">${githubIcon}<span>GitHub</span></a>
+              <div class="site-footer__copyright">© <span id="footer-year"></span> Hub for Exploration Opportunities.</div>
             </div>
           </div>
 
-          <div class="site-footer__copyright">
-            © <span id="footer-year"></span> Hub for Exploration Opportunities.<br>
-          </div>
+          <nav class="site-footer__sitemap" aria-label="Footer navigation">
+            <div class="site-footer__col">
+              <h2 class="site-footer__col-heading">${footerContent.aboutHeading}</h2>
+              <ul class="site-footer__list">${renderList(footerContent.aboutItems)}</ul>
+            </div>
+
+            <div class="site-footer__col">
+              <h2 class="site-footer__col-heading"><a href="${researchHref}">${footerContent.researchHeading}</a></h2>
+              <ul class="site-footer__list">${renderList(footerContent.researchItems)}</ul>
+            </div>
+
+            <div class="site-footer__col">
+              <h2 class="site-footer__col-heading"><a href="${opportunitiesHref}">${footerContent.opportunitiesHeading}</a></h2>
+              <ul class="site-footer__list">${renderList(footerContent.opportunitiesItems)}</ul>
+            </div>
+
+            <div class="site-footer__col">
+              <h2 class="site-footer__col-heading"><a href="${resourcesHref}">${footerContent.resourcesHeading}</a></h2>
+            </div>
+          </nav>
         </div>
       </footer>
     `;

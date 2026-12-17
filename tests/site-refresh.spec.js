@@ -2,7 +2,6 @@ import { expect, test } from "@playwright/test";
 
 test("mascots load on their intended pages", async ({ page }) => {
   for (const [path, selector, asset] of [
-    ["/vi/index.html", ".home-axiom-intro__mascot", "curiousheo.png"],
     ["/vi/news.html", ".news-sources__mascot", "lookingheo.png"],
     ["/vi/resources.html", ".resource-intro__mascot", "teachheo.png"]
   ]) {
@@ -39,24 +38,43 @@ test("compact sidebar opens on mobile and tablet", async ({ page }) => {
   }
 });
 
-test("six larger planets rotate without removed controls or legend", async ({ page }) => {
+test("home hero uses pill program CTAs and staggered circular research medallions", async ({ page }) => {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
-  await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("/vi/index.html");
-  const system = page.locator(".home-research__stack");
-  await system.scrollIntoViewIfNeeded();
-  await page.mouse.move(0, 0);
-  await expect(page.locator(".planetary-orbit")).toHaveCount(6);
-  await expect(page.locator(".planetary-motion-toggle, .planetary-legend")).toHaveCount(0);
-  const orbit = page.locator(".planetary-orbit").first();
-  const initial = await orbit.evaluate(el => getComputedStyle(el).transform);
-  await expect.poll(() => orbit.evaluate(el => getComputedStyle(el).transform)).not.toBe(initial);
-  const size = await page.locator(".home-circle-item").first().evaluate(el => el.getBoundingClientRect().width);
-  expect(size).toBeGreaterThan(90);
-  const diameters = await page.locator(".planetary-orbit").evaluateAll(elements =>
-    elements.map(el => parseFloat(el.style.getPropertyValue("--orbit"))));
-  expect(diameters).toEqual([12, 28, 44, 60, 76, 92]);
+
+  await expect(page.locator(".home-lead-hero")).toHaveCount(1);
+  await expect(page.locator(".home-lead-hero__media")).toHaveCount(0);
+  await expect(page.locator('.home-lead-hero__cue[href="./about.html"]')).toHaveCount(1);
+  await expect(page.locator('.home-lead-hero__cue[href="./about.html"]')).toHaveText("Về chúng tôi");
+  const leadBox = await page.locator(".home-lead-hero").boundingBox();
+  const programsBox = await page.locator("#home-programs").boundingBox();
+  expect(leadBox.y).toBeLessThan(programsBox.y);
+
+  await expect(page.locator(".home-program-pill")).toHaveCount(2);
+  await expect(page.locator('.home-program-pill[href*="opportunities/graduate-programs.html"]')).toHaveCount(1);
+  await expect(page.locator('.home-program-pill[href*="opportunities/bachelor-programs.html"]')).toHaveCount(1);
+  await expect(page.locator(".home-programs-hero__media")).toHaveCount(1);
+  await expect(page.locator(".home-programs-hero__media img")).toHaveCount(0);
+
+  await expect(page.locator(".planetary-orbit")).toHaveCount(0);
+  await expect(page.locator(".home-planetary")).toHaveCount(0);
+
+  const items = page.locator(".home-circle-item");
+  await expect(items).toHaveCount(6);
+  const boxes = await items.evaluateAll(elements =>
+    elements.map(el => {
+      const rect = el.getBoundingClientRect();
+      return { top: rect.top, left: rect.left, width: rect.width };
+    }));
+  expect(boxes[1].left).toBeGreaterThan(boxes[0].left);
+  expect(boxes[1].top - boxes[0].top).toBeGreaterThanOrEqual(60);
+  expect(boxes[2].top).toBeGreaterThan(boxes[0].top);
+  expect(Math.abs(boxes[2].left - boxes[0].left)).toBeLessThanOrEqual(2);
+
+  await items.first().hover();
+  const titleOpacity = await items.first().locator(".home-circle-item__title").evaluate(el => getComputedStyle(el).opacity);
+  expect(titleOpacity).toBe("1");
   expect(errors).toEqual([]);
 });

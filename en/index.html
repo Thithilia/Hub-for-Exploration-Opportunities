@@ -20,318 +20,81 @@
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"WebSite","name":"Hub for Exploration Opportunities","alternateName":"HEO","url":"https://thithilia.github.io/Space-Verse/"}
   </script>
-  <link rel="stylesheet" href="../assets/style.css?v=20260928-en-fr-standard">
-  <style>
-    body[data-page="index.html"] .home-circle-item::before {
-      content: none !important;
-    }
-
-    body[data-page="index.html"] .home-research {
-      position: relative;
-      min-height: 100vh;
-      overflow: hidden;
-      isolation: isolate;
-    }
-
-    body[data-page="index.html"] .home-research__overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 20;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      background-color: #0f2748;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-      transition: opacity 0.24s ease, visibility 0.24s ease;
-    }
-
-    body[data-page="index.html"] .home-research__overlay::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(12, 33, 65, 0.16), rgba(12, 33, 65, 0.22));
-    }
-
-    body[data-page="index.html"] .home-research__overlay.is-active {
-      opacity: 1;
-      visibility: visible;
-    }
-
-    body[data-page="index.html"] .home-research__grid {
-      position: relative;
-      z-index: 2;
-    }
-
-    body[data-page="index.html"] .home-research__meteors {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      overflow: hidden;
-    }
-
-    body[data-page="index.html"] .home-research__meteor {
-      position: absolute;
-      left: var(--meteor-left, 0%);
-      top: var(--meteor-top, 0%);
-      width: var(--meteor-length, 180px);
-      height: var(--meteor-width, 3px);
-      border-radius: 999px;
-      opacity: 0;
-      background: linear-gradient(
-        90deg,
-        rgba(9, 20, 36, 0) 0%,
-        rgba(9, 20, 36, 0.14) 40%,
-        rgba(9, 20, 36, 0.92) 100%
-      );
-      transform: translate3d(-18vw, -18vw, 0) rotate(45deg);
-      transform-origin: center;
-      animation: homeResearchMeteor var(--meteor-duration, 8s) linear infinite;
-      animation-delay: var(--meteor-delay, 0s);
-    }
-
-    body[data-page="index.html"] .home-research__ground-wind {
-      position: absolute;
-      inset: 44% -12% 0;
-      z-index: 1;
-      pointer-events: none;
-      overflow: hidden;
-      -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 88%, transparent 100%);
-      mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 88%, transparent 100%);
-    }
-
-    body[data-page="index.html"] .home-research__leaf {
-      --leaf-color: #6f8b4b;
-      position: absolute;
-      left: var(--leaf-left, 0%);
-      bottom: var(--leaf-bottom, 8%);
-      width: var(--leaf-size, 18px);
-      aspect-ratio: 1.8 / 1;
-      border-radius: 100% 0 100% 0;
-      opacity: 0;
-      background:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.28), transparent 42%),
-        var(--leaf-color);
-      box-shadow: 0 1px 2px rgba(16, 39, 70, 0.16);
-      transform: translate3d(-18vw, 0, 0) rotate(var(--leaf-rotate, 18deg));
-      transform-origin: 50% 70%;
-      animation: homeResearchLeafGust var(--leaf-duration, 10s) ease-in-out infinite;
-      animation-delay: var(--leaf-delay, 0s);
-    }
-
-    body[data-page="index.html"] .home-research__leaf::after {
-      content: "";
-      position: absolute;
-      left: 12%;
-      top: 50%;
-      width: 72%;
-      height: 1px;
-      background: rgba(59, 70, 38, 0.42);
-      transform: rotate(-22deg);
-      transform-origin: left center;
-    }
-
-    @keyframes homeResearchLeafGust {
-      0% {
-        opacity: 0;
-        transform: translate3d(-18vw, 22px, 0) rotate(var(--leaf-rotate, 18deg));
-      }
-
-      12% {
-        opacity: 0.78;
-      }
-
-      38% {
-        transform: translate3d(24vw, -18px, 0) rotate(calc(var(--leaf-rotate, 18deg) + 190deg));
-      }
-
-      68% {
-        opacity: 0.72;
-        transform: translate3d(58vw, 16px, 0) rotate(calc(var(--leaf-rotate, 18deg) + 360deg));
-      }
-
-      100% {
-        opacity: 0;
-        transform: translate3d(116vw, -10px, 0) rotate(calc(var(--leaf-rotate, 18deg) + 540deg));
-      }
-    }
-
-    @keyframes homeResearchMeteor {
-      0% {
-        opacity: 0;
-        transform: translate3d(-18vw, -18vw, 0) rotate(45deg);
-      }
-
-      10% {
-        opacity: 0.9;
-      }
-
-      75% {
-        opacity: 0.8;
-      }
-
-      100% {
-        opacity: 0;
-        transform: translate3d(24vw, 24vw, 0) rotate(45deg);
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      body[data-page="index.html"] .home-research__meteor,
-      body[data-page="index.html"] .home-research__leaf {
-        animation: none;
-        opacity: 0.34;
-      }
-    }
-
-    body[data-page="index.html"] .home-circle-item {
-      position: relative;
-    }
-
-    body[data-page="index.html"] .home-circle-item.is-overlay-source {
-      z-index: 30;
-    }
-
-    body[data-page="index.html"] .home-circle-item.is-overlay-source .home-circle-item__visual {
-      position: relative;
-      z-index: 31;
-      border-color: var(--home-accent);
-    }
-
-    body[data-page="index.html"] .home-circle-item.is-overlay-source .home-circle-item__title,
-    body[data-page="index.html"] .home-circle-item.is-overlay-source .home-circle-item__status {
-      opacity: 0;
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/style.css?v=20261217-about-cue">
 </head>
 <body data-locale="en" data-page="index.html" data-root="../">
   <div id="site-header"></div>
 
   <main class="site-main home-page">
-    <section class="home-axiom-intro home-axiom-intro--curious" aria-labelledby="home-axiom-title">
-      <img class="home-axiom-intro__mascot" src="../image/curiousheo.png?v=20260928-white-heo-frame" width="1254" height="1254" alt="" aria-hidden="true" decoding="async" draggable="false">
-      <div class="container home-axiom-intro__inner">
-        <h1 id="home-axiom-title">The starting point is reasoning.</h1>
+    <section class="home-lead-hero" aria-labelledby="home-lead-title">
+      <svg class="home-lead-hero__waves" viewBox="0 0 1440 620" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#5ca9e6" stroke-width="1.35" stroke-dasharray="4 6" stroke-opacity="0.45">
+          <path d="M-40 430 C 160 550, 320 620, 540 595 C 760 570, 910 295, 1145 145 C 1275 62, 1380 44, 1490 52" />
+          <path d="M-40 450 C 160 568, 325 636, 555 608 C 775 582, 925 312, 1160 162 C 1290 78, 1390 60, 1490 68" />
+          <path d="M-40 470 C 160 586, 330 652, 570 621 C 790 594, 940 329, 1175 179 C 1305 94, 1400 76, 1490 84" />
+          <path d="M-40 490 C 160 604, 335 668, 585 634 C 805 606, 955 346, 1190 196 C 1320 110, 1410 92, 1490 100" />
+          <path d="M-40 510 C 160 622, 340 684, 600 647 C 820 618, 970 363, 1205 213 C 1335 126, 1420 108, 1490 116" />
+          <path d="M-40 530 C 160 640, 345 700, 615 660 C 835 630, 985 380, 1220 230 C 1350 142, 1430 124, 1490 132" />
+          <path d="M-40 550 C 160 658, 350 716, 630 673 C 850 642, 1000 397, 1235 247 C 1365 158, 1440 140, 1490 148" />
+          <path d="M-40 570 C 160 676, 355 732, 645 686 C 865 654, 1015 414, 1250 264 C 1380 174, 1450 156, 1490 164" />
+          <path d="M-40 590 C 160 694, 360 748, 660 699 C 880 666, 1030 431, 1265 281 C 1395 190, 1460 172, 1490 180" />
+          <path d="M-40 610 C 160 712, 365 764, 675 712 C 895 678, 1045 448, 1280 298 C 1410 206, 1470 188, 1490 196" />
+        </g>
+      </svg>
+      <div class="container home-lead-hero__grid">
+        <div class="home-lead-hero__copy">
+          <h1 id="home-lead-title" class="home-lead-hero__title">The starting point<br>is reasoning.</h1>
+          <p class="home-lead-hero__lede">An open hub for academic pathways, study resources, and research opportunities in space science and technology.</p>
+          <a class="home-lead-hero__cue" href="./about.html">About us</a>
+        </div>
       </div>
     </section>
 
-    <section class="home-band home-band--light home-research home-grid-lines home-planetary">
-      <div class="home-research__overlay" aria-hidden="true"></div>
-      <div class="home-research__meteors" aria-hidden="true">
-        <span class="home-research__meteor" style="--meteor-left: 4%; --meteor-top: 8%; --meteor-length: 170px; --meteor-width: 3px; --meteor-duration: 4.8s; --meteor-delay: -0.9s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 14%; --meteor-top: 18%; --meteor-length: 210px; --meteor-width: 4px; --meteor-duration: 5.2s; --meteor-delay: -2.2s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 24%; --meteor-top: 9%; --meteor-length: 155px; --meteor-width: 2px; --meteor-duration: 4.4s; --meteor-delay: -1.5s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 34%; --meteor-top: 24%; --meteor-length: 190px; --meteor-width: 3px; --meteor-duration: 5.7s; --meteor-delay: -3.1s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 44%; --meteor-top: 12%; --meteor-length: 175px; --meteor-width: 3px; --meteor-duration: 4.6s; --meteor-delay: -2.8s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 53%; --meteor-top: 30%; --meteor-length: 220px; --meteor-width: 4px; --meteor-duration: 5.9s; --meteor-delay: -1.1s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 62%; --meteor-top: 14%; --meteor-length: 165px; --meteor-width: 2px; --meteor-duration: 4.3s; --meteor-delay: -3.7s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 72%; --meteor-top: 26%; --meteor-length: 205px; --meteor-width: 3px; --meteor-duration: 5.1s; --meteor-delay: -4.4s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 81%; --meteor-top: 11%; --meteor-length: 150px; --meteor-width: 2px; --meteor-duration: 4.1s; --meteor-delay: -2.6s;"></span>
-        <span class="home-research__meteor" style="--meteor-left: 88%; --meteor-top: 34%; --meteor-length: 185px; --meteor-width: 3px; --meteor-duration: 5.4s; --meteor-delay: -0.4s;"></span>
+    <section id="home-programs" class="home-programs-hero" aria-labelledby="home-programs-title">
+      <div class="container home-programs-hero__grid">
+        <div class="home-programs-hero__copy">
+          <h2 id="home-programs-title" class="home-programs-hero__title">Our Programs</h2>
+          <p class="home-programs-hero__lede">High school students and parents can start with Bachelor’s pathways, while undergraduates can explore Master’s and PhD programs alongside internships and scholarships in space science and technology.</p>
+          <div class="home-programs-hero__actions">
+            <a class="home-program-pill" href="../vi/opportunities/graduate-programs.html">
+              <span class="home-program-pill__label">Graduate Program</span>
+            </a>
+            <a class="home-program-pill" href="../vi/opportunities/bachelor-programs.html">
+              <span class="home-program-pill__label">Undergraduate Program</span>
+            </a>
+          </div>
+          <div class="home-programs-hero__sublinks">
+            <a href="../vi/opportunities/internships.html">Internships</a>
+            <a href="../vi/opportunities/scholarships.html">Scholarships</a>
+            <a href="../vi/resources.html">Study Resources</a>
+            <a href="../atlas/index.html?lang=en">Space-Verse Atlas</a>
+          </div>
+        </div>
+
+        <div class="home-programs-hero__media" aria-hidden="true"><!-- Empty circular media slot awaiting user-selected photo --></div>
       </div>
-      <div class="home-research__ground-wind" aria-hidden="true">
-        <span class="home-research__leaf" style="--leaf-left: -8%; --leaf-bottom: 8%; --leaf-size: 16px; --leaf-color: #7c9151; --leaf-rotate: 16deg; --leaf-duration: 9.8s; --leaf-delay: -1.4s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: -2%; --leaf-bottom: 26%; --leaf-size: 20px; --leaf-color: #b48643; --leaf-rotate: -18deg; --leaf-duration: 11.2s; --leaf-delay: -5.8s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 8%; --leaf-bottom: 14%; --leaf-size: 14px; --leaf-color: #5f7e45; --leaf-rotate: 28deg; --leaf-duration: 8.7s; --leaf-delay: -3.1s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 16%; --leaf-bottom: 38%; --leaf-size: 18px; --leaf-color: #9a6f35; --leaf-rotate: -8deg; --leaf-duration: 12.4s; --leaf-delay: -7.3s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 28%; --leaf-bottom: 22%; --leaf-size: 15px; --leaf-color: #6b8847; --leaf-rotate: 22deg; --leaf-duration: 9.4s; --leaf-delay: -4.6s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 39%; --leaf-bottom: 10%; --leaf-size: 21px; --leaf-color: #c18a3f; --leaf-rotate: -24deg; --leaf-duration: 13.1s; --leaf-delay: -9.2s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 50%; --leaf-bottom: 32%; --leaf-size: 13px; --leaf-color: #536f3d; --leaf-rotate: 34deg; --leaf-duration: 8.9s; --leaf-delay: -6.1s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 63%; --leaf-bottom: 18%; --leaf-size: 17px; --leaf-color: #8f6f3c; --leaf-rotate: -14deg; --leaf-duration: 10.6s; --leaf-delay: -2.8s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 74%; --leaf-bottom: 42%; --leaf-size: 19px; --leaf-color: #6f8b4b; --leaf-rotate: 19deg; --leaf-duration: 12.1s; --leaf-delay: -8.5s;"></span>
-        <span class="home-research__leaf" style="--leaf-left: 86%; --leaf-bottom: 12%; --leaf-size: 14px; --leaf-color: #a67a3c; --leaf-rotate: -30deg; --leaf-duration: 9.1s; --leaf-delay: -5.2s;"></span>
-      </div>
+    </section>
+
+    <section class="home-band home-band--light home-research home-research--aero" aria-labelledby="home-research-title">
       <div class="container home-research__grid">
         <div class="home-research__label-wrap">
-        <h2 class="home-research__label">Explore research across space and the Universe.</h2>
+          <h2 id="home-research-title" class="home-research__heading">Our<br>Research</h2>
+          <p class="home-research__label">Explore research across space and the Universe.</p>
         </div>
 
         <div class="home-research__stack">
-          <div class="planetary-orbit" style="--orbit: 12%; --planet-x: 100%; --planet-y: 50%;"><a class="home-circle-item home-circle-item--particle" href="../vi/fields/particle-physics.html"><span class="home-circle-item__visual"><img src="../image/ALICE.png" alt="ALICE detector, particle physics" /></span><span class="home-circle-item__title">Particle physics</span></a></div>
-          <div class="planetary-orbit" style="--orbit: 28%; --planet-x: 6.69873%; --planet-y: 75%;"><a class="home-circle-item home-circle-item--earth" href="../vi/fields/earth-sciences.html"><span class="home-circle-item__visual"><img src="../image/earth.png" alt="Earth science" /></span><span class="home-circle-item__title">Earth science</span></a></div>
-          <div class="planetary-orbit" style="--orbit: 44%; --planet-x: 25%; --planet-y: 6.69873%;"><a class="home-circle-item" data-overlay-trigger data-research-state="live" data-overlay-color="rgba(15, 54, 97, 0.92)" data-overlay-image="../image/remote.png" href="../vi/fields/remote-sensing.html"><span class="home-circle-item__visual"><img src="../image/remote.png" alt="Remote sensing" /></span><span class="home-circle-item__title">Remote sensing</span></a></div>
-          <div class="planetary-orbit" style="--orbit: 60%; --planet-x: 82.13938%; --planet-y: 88.30222%;"><a class="home-circle-item" data-overlay-trigger data-research-state="live" data-overlay-color="rgba(22, 47, 92, 0.92)" data-overlay-image="../image/sate.png" href="../vi/fields/satellite-technology.html"><span class="home-circle-item__visual"><img src="../image/sate.png" alt="Satellite technology" /></span><span class="home-circle-item__title">Satellite technology</span></a></div>
-          <div class="planetary-orbit" style="--orbit: 76%; --planet-x: 75%; --planet-y: 6.69873%;"><a class="home-circle-item" data-overlay-trigger data-research-state="live" data-overlay-color="rgba(18, 48, 88, 0.92)" data-overlay-image="../image/spacephy.png" href="../vi/fields/space-physics.html"><span class="home-circle-item__visual"><img src="../image/spacephy.png" alt="Space physics" /></span><span class="home-circle-item__title">Space physics</span></a></div>
-          <div class="planetary-orbit" style="--orbit: 92%; --planet-x: 50%; --planet-y: 100%;"><a class="home-circle-item" data-overlay-trigger data-research-state="live" data-overlay-color="rgba(10, 38, 79, 0.92)" data-overlay-image="../image/crabglass.png" href="../vi/fields/astrophysics-&amp;-cosmology.html"><span class="home-circle-item__visual"><img src="../image/crabglass.png" alt="Crab Nebula, astrophysics and cosmology" /></span><span class="home-circle-item__title">Astrophysics and cosmology</span></a></div>
+          <a class="home-circle-item" href="../vi/fields/astrophysics-&amp;-cosmology.html"><span class="home-circle-item__visual"><img src="../image/crabglass.png" alt="Crab Nebula, astrophysics and cosmology" /></span><span class="home-circle-item__title">Astrophysics and cosmology</span></a>
+          <a class="home-circle-item home-circle-item--earth" href="../vi/fields/earth-sciences.html"><span class="home-circle-item__visual"><img src="../image/earth.png" alt="Earth science" /></span><span class="home-circle-item__title">Earth science</span></a>
+          <a class="home-circle-item" href="../vi/fields/remote-sensing.html"><span class="home-circle-item__visual"><img src="../image/remote.png" alt="Remote sensing" /></span><span class="home-circle-item__title">Remote sensing</span></a>
+          <a class="home-circle-item" href="../vi/fields/satellite-technology.html"><span class="home-circle-item__visual"><img src="../image/sate.png" alt="Satellite technology" /></span><span class="home-circle-item__title">Satellite technology</span></a>
+          <a class="home-circle-item" href="../vi/fields/space-physics.html"><span class="home-circle-item__visual"><img src="../image/spacephy.png" alt="Space physics" /></span><span class="home-circle-item__title">Space physics</span></a>
+          <a class="home-circle-item home-circle-item--particle" href="../vi/fields/particle-physics.html"><span class="home-circle-item__visual"><img src="../image/ALICE.png" alt="ALICE detector, particle physics" /></span><span class="home-circle-item__title">Particle physics</span></a>
         </div>
       </div>
     </section>
-
   </main>
 
   <div id="site-footer"></div>
-  <script src="../assets/site-shell.js?v=20261130-footer-link-cleanup" defer></script>
-  <script src="../assets/vendor/gsap.min.js" defer></script>
-  <script src="../assets/planetary-motion.js?v=20260928-no-legend" defer></script>
-  <script>
-    function initResearchOverlay() {
-      const section = document.querySelector(".home-research");
-      const overlay = section ? section.querySelector(".home-research__overlay") : null;
-      const triggers = section ? section.querySelectorAll("[data-overlay-trigger]") : [];
-
-      if (!section || !overlay || !triggers.length || section.classList.contains("home-planetary")) return;
-
-      let activeTrigger = null;
-
-      function activate(trigger) {
-        const image = trigger.dataset.overlayImage;
-        const color = trigger.dataset.overlayColor || "#0f2748";
-        const position = trigger.dataset.overlayPosition || "center center";
-
-        if (activeTrigger && activeTrigger !== trigger) {
-          activeTrigger.classList.remove("is-overlay-source");
-        }
-
-        activeTrigger = trigger;
-        activeTrigger.classList.add("is-overlay-source");
-        overlay.style.backgroundImage = image ? 'url("' + image + '")' : "none";
-        overlay.style.backgroundColor = color;
-        overlay.style.backgroundPosition = position;
-        overlay.classList.add("is-active");
-      }
-
-      function deactivate() {
-        overlay.classList.remove("is-active");
-        if (activeTrigger) {
-          activeTrigger.classList.remove("is-overlay-source");
-          activeTrigger = null;
-        }
-      }
-
-      triggers.forEach(function (trigger) {
-        trigger.addEventListener("mouseenter", function () {
-          activate(trigger);
-        });
-
-        trigger.addEventListener("mouseleave", function () {
-          deactivate();
-        });
-
-        trigger.addEventListener("focus", function () {
-          activate(trigger);
-        });
-
-        trigger.addEventListener("blur", function () {
-          deactivate();
-        });
-      });
-
-      section.addEventListener("mouseleave", function () {
-        deactivate();
-      });
-
-      window.addEventListener("scroll", function () {
-        deactivate();
-      }, { passive: true });
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", initResearchOverlay);
-    } else {
-      initResearchOverlay();
-    }
-  </script>
+  <script src="../assets/site-shell.js?v=20261217-center-lead-footer" defer></script>
 </body>
 </html>

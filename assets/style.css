@@ -1,27 +1,10 @@
-@import url("./base.css");
-@import url("./layout.css?v=20260928-looking-heo");
-@import url("./header.css?v=20260928-hide-language");
-@import url("./footer.css?v=20260927-heo-mascot");
-@import url("./home.css?v=20260928-white-heo-frame");
-@import url("./resources.css?v=20260928-teach-heo");
-@import url("./fonts/nunito-sans.css");
-@import url("./planetary.css?v=20260928-larger-planets");
-
-@font-face {
-  font-family: "Noto Serif";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("./fonts/noto-serif-regular.ttf") format("truetype");
-}
-
-@font-face {
-  font-family: "Noto Serif";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("./fonts/noto-serif-bold.ttf") format("truetype");
-}
+@import url("./base.css?v=20261217-source-serif-inter");
+@import url("./layout.css?v=20261217-source-serif-inter");
+@import url("./header.css?v=20261217-nav-serif-navy");
+@import url("./footer.css?v=20261217-footer-font");
+@import url("./home.css?v=20261217-about-cue");
+@import url("./resources.css?v=20261217-source-serif-inter");
+@import url("./fonts/typography.css?v=20261217-source-serif-inter");
 
 .resource-intro .study-resources-subtitle {
   font-size: 1rem;
@@ -41,12 +24,57 @@ body[data-page^="fields/"] main :is(p, li, td, dd) :is(strong, b) {
 }
 
 :root body h1,
-:root body h2 {
-  font-family: Georgia, "Times New Roman", serif;
-}
-
-/* Use one complete Vietnamese font instead of mixing Georgia fallback glyphs. */
+:root body h2,
 :root:lang(vi) body h1,
 :root:lang(vi) body h2 {
-  font-family: "Noto Serif", Georgia, serif;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+}
+
+/* Shared site typography, using the homepage's Source Serif 4 + Inter scale. */
+body:not([data-page="index.html"]) main :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+}
+
+body:not([data-page="index.html"]) main h1 {
+  font-size: var(--type-display);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+body:not([data-page="index.html"]) main h2 {
+  font-size: var(--type-section);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+}
+
+body:not([data-page="index.html"]) main h3 {
+  font-size: var(--type-subsection);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+body:not([data-page="index.html"]) main :is(h4, h5, h6) {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+body:not([data-page="index.html"]) main :is(p, li, td, dd, blockquote) {
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  line-height: 1.65;
+}
+
+body:not([data-page="index.html"]) main small {
+  font-size: var(--type-caption);
+  line-height: 1.45;
+}
+
+body:not([data-page="index.html"]) main :is(button, input, select, textarea) {
+  font-family: var(--font-body);
+  font-size: 1rem;
 }
