@@ -2,7 +2,7 @@ Hub for Exploration Opportunities - HEO is a community project aimed at providin
 
 Access the web here: [thithilia.github.io/Hub-for-Exploration-Opportunities/](https://thithilia.github.io/Hub-for-Exploration-Opportunities/)
 
-Contributors: Do Quoc Trong, Nguyen Phu Huy, Luong Dinh Linh Chi.
+Contributors: Do Quoc Trong, Nguyen Phu Huy, Luong Dinh Linh Chi, Quach Khanh Duc.
 
 If you have any questions, or encounter incorrect information or typos, thank you to shoot me an email through trong.q.do.space@gmail.com
 
