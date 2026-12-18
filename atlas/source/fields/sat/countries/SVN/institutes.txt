@@ -1,0 +1,21 @@
+@city ljubljana | Ljubljana | 14.51, 46.06
+
+@inst University of Ljubljana — Faculty of Electrical Engineering (Space)
+city: ljubljana
+type: university
+url: https://www.fe.uni-lj.si
+research: Vệ tinh nhỏ (NEMO-HD, TRISAT), truyền thông vệ tinh.
+coverage: partial
+structure: 
+structureUrl: https://www.fe.uni-lj.si
+scope: Chỉ suy ra từ bài báo 2016 và giáo trình môn học; chưa có trang nhóm vũ trụ.
+
+#unit Liên lạc vệ tinh và Trung tâm xuất sắc Vesolje-SI
+kind: Nhóm nghiên cứu
+parent: University of Ljubljana
+topics: Liên lạc và định vị vệ tinh, kỹ thuật vô tuyến; Trung tâm xuất sắc Vesolje-SI ở Ljubljana làm vi vệ tinh (dưới 100 kg). Vệ tinh TRISAT thuộc Đại học Maribor, không thuộc trường này.
+url: https://fe.uni-lj.si/en/faculty-of-electrical-engineering/space-technologies/
+src: https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/
+p: Leon Pavlovič | Chưa rõ — Trung tâm xuất sắc Vesolje-SI (email của khoa) | https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/
+p: Boštjan Batagelj | Giáo sư, Phòng thí nghiệm Bức xạ và Quang học; phó trưởng khoa phụ trách nghiên cứu; tác giả giáo trình liên lạc vệ tinh | https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/
+p: Matjaž Vidmar | Giáo sư; trưởng Phòng thí nghiệm Bức xạ và Quang học; tác giả giáo trình kỹ thuật vô tuyến | https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/

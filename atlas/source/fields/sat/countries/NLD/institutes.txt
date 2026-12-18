@@ -1,0 +1,363 @@
+@city leiden | Leiden | 4.49, 52.16
+@city noordwijk | Noordwijk | 4.42, 52.22
+@city delft | Delft | 4.37, 52
+@city amsterdam | Amsterdam | 4.9, 52.37
+@city twente | Enschede | 6.89, 52.22
+
+@inst SRON — Netherlands Institute for Space Research
+city: leiden
+type: institute
+url: https://www.sron.nl
+research: Thiết bị khoa học cho vệ tinh: quan sát Trái Đất (TANGO), thiết bị đông lạnh và cảm biến cho sứ mệnh thiên văn (X-IFU, LISA, ASTRO-HE).
+coverage: full
+structure: 
+structureUrl: https://www.sron.nl
+scope: Theo trang People của SRON (12/2026); SRON có cơ sở ở Leiden và Groningen.
+
+#unit Nhân sự SRON
+kind: Nhóm nghiên cứu
+parent: SRON
+topics: Thiết bị vũ trụ cho quan sát Trái Đất và vật lý thiên văn; cảm biến siêu dẫn, quang học, điện tử, đông lạnh; phần mềm xử lý dữ liệu vệ tinh.
+url: https://www.sron.nl/people/
+src: https://www.sron.nl/people/
+p: Michael Wise | Giám đốc chung và giám đốc khoa học (Prof. Dr.) | https://www.sron.nl/people/
+p: Paul Krutzen | Quản lý viện | https://www.sron.nl/people/
+p: Aaldert van Amerongen | Trưởng chương trình Quan sát Trái Đất | https://www.sron.nl/pijlers/onze-mensen/aaldert-van-amerongen/
+p: Terri Brandt | Trưởng chương trình Vật lý thiên văn | https://www.sron.nl/pijlers/onze-mensen/terri-brandt/
+p: Jan Geralt Bij de Vaate | Trưởng bộ phận Khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/jan-geralt-bij-de-vaate/
+p: Vikki Wardley | Trưởng bộ phận Kỹ thuật | https://www.sron.nl/pijlers/onze-mensen/vikki-wardley/
+p: Durk Steenhuizen | Trưởng mảng Thiết kế cơ khí và chế tạo | https://www.sron.nl/people/
+p: Jan van Schaijk | Trưởng mảng Mua sắm và chế tạo điện tử | https://www.sron.nl/people/
+p: Jian-Rong Gao | Trưởng mảng Thiết bị đông lạnh | https://www.sron.nl/people/
+p: Lorenza Ferrari | Trưởng mảng Đông lạnh (Groningen) | https://www.sron.nl/people/
+p: David Thoen | Trưởng mảng Phát triển nano | https://www.sron.nl/people/
+p: Martin Grim | Trưởng mảng Kỹ thuật điện tử | https://www.sron.nl/pijlers/onze-mensen/martin-grim/
+p: Ralf Kohlhaas | Trưởng mảng OptX | https://www.sron.nl/people/
+p: Elisa Costantini | Trưởng nhóm năng lượng cao; nhà nghiên cứu cao cấp | https://www.sron.nl/pijlers/onze-mensen/elisa-costantini/
+p: Aurora Simionescu | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/aurora-simionescu/
+p: Bastiaan van Diedenhoven | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/bastiaan-van-diedenhoven/
+p: Bram Maasakkers | Nhà khoa học cao cấp | https://www.sron.nl/people/
+p: Floris van der Tak | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/floris-van-der-tak/
+p: Ilse Aben | Nhà khoa học cao cấp | https://www.sron.nl/people/
+p: Jochen Landgraf | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/jochen-landgraf/
+p: Michiel Min | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/michiel-min/
+p: Otto P Hasekamp | Nhà khoa học cao cấp | https://www.sron.nl/pijlers/onze-mensen/otto-p-hasekamp/
+p: Lucien Kuiper | Nhà khoa học cao cấp (ASTRO-HE) | https://www.sron.nl/pijlers/onze-mensen/lucien-kuiper/
+p: Lingyu Wang | Nhà khoa học cao cấp; phó giáo sư liên kết tại RUG | https://www.sron.nl/pijlers/onze-mensen/lingyu-wang/
+p: Peter Roelfsema | Nhà khoa học cao cấp; quản lý dự án cao cấp | https://www.sron.nl/pijlers/onze-mensen/peter-roelfsema/
+p: Andrew Barr | Nhà khoa học | https://www.sron.nl/pijlers/onze-mensen/andrew-barr/
+p: David Doelman-Oldenburger | Nhà khoa học | https://www.sron.nl/pijlers/onze-mensen/david-doelman/
+p: Hailing Jia | Nhà khoa học | https://www.sron.nl/people/
+p: Hélène Peiro | Nhà khoa học | https://www.sron.nl/people/
+p: Liyi Gu | Nhà khoa học | https://www.sron.nl/pijlers/onze-mensen/liyi-gu/
+p: Pratik Rao | Nhà khoa học | https://www.sron.nl/people/
+p: Srijana Lama | Nhà khoa học | https://www.sron.nl/people/
+p: Tobias Borsdorff | Nhà khoa học | https://www.sron.nl/people/
+p: Yusuf Bhatti | Nhà khoa học | https://www.sron.nl/pijlers/onze-mensen/yusuf-bhatti/
+p: Fiona Lippert | Nhà nghiên cứu | https://www.sron.nl/pijlers/onze-mensen/fiona-lippert/
+p: Ana Isabel Lopez Noreña | Nhà khoa học khí quyển | https://www.sron.nl/pijlers/onze-mensen/ana-isabel-lopez-norena/
+p: Thomas Newman | Nhà khoa học khí quyển | https://www.sron.nl/pijlers/onze-mensen/thomas-newman/
+p: Valeriya Korol | Nhà khoa học LISA | https://www.sron.nl/pijlers/onze-mensen/valeriya-korol/
+p: Jochem Baselmans | Nhà khoa học thiết bị cao cấp; giáo sư TU Delft | https://www.sron.nl/pijlers/onze-mensen/jochem-baselmans/
+p: Jeroen Rietjens | Nhà khoa học thiết bị cao cấp | https://www.sron.nl/people/
+p: Roland den Hartog | Nhà khoa học thiết bị cao cấp | https://www.sron.nl/pijlers/onze-mensen/roland-den-hartog/
+p: Ruud Hoogeveen | Nhà khoa học thiết bị cao cấp; quản lý dự án cao cấp | https://www.sron.nl/pijlers/onze-mensen/ruud-hoogeveen/
+p: Damian Audley | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/damian-audley/
+p: Davide Vaccaro | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/davide-vaccaro/
+p: Kenichi Karatsu | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/kenichi-karatsu/
+p: Luciano Gottardi | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/luciano-gottardi/
+p: Martin de Wit | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/martin-de-wit/
+p: Tim A. van Kempen | Nhà khoa học thiết bị | https://www.sron.nl/pijlers/onze-mensen/tim-van-kempen/
+p: Jochen Campo | Nhà khoa học thiết bị quang học | https://www.sron.nl/people/
+p: Laura van der Schaaf | Nhà khoa học thiết bị quang học | https://www.sron.nl/pijlers/onze-mensen/laura-van-der-schaaf-2/
+p: Marijn Siemons | Nhà khoa học thiết bị quang học | https://www.sron.nl/pijlers/onze-mensen/marijn-siemons/
+p: Pourya Khosropanah | Quản lý dự án X-IFU/NL; nhà khoa học thiết bị | https://www.sron.nl/people/
+p: Karin Louzada | Quản lý dự án mảng Trái Đất | https://www.sron.nl/people/
+p: Paul van der Hulst | Kỹ sư hệ thống | https://www.sron.nl/pijlers/onze-mensen/paul-van-der-hulst/
+p: Wouter Laauwen | Kỹ sư hệ thống | https://www.sron.nl/pijlers/onze-mensen/wouter-laauwen/
+p: Amine Adıgüzel | Kỹ sư thiết kế số | https://www.sron.nl/people/
+p: Channah Vogel | Kỹ sư thiết kế tương tự | https://www.sron.nl/people/
+p: Niek Blankers | Kỹ sư thiết kế tương tự | https://www.sron.nl/people/
+p: Mirco Muttillo | Kỹ sư thiết kế điện tử tương tự cao cấp | https://www.sron.nl/people/
+p: Gabby Aitink-Kroes | Kỹ sư thiết kế quang-cơ cao cấp | https://www.sron.nl/pijlers/onze-mensen/gabby-aitink-kroes/
+p: Micah Klettke | Kỹ sư thiết kế phần mềm cao cấp | https://www.sron.nl/pijlers/onze-mensen/micah-klettke/
+p: Raul Laasner | Kỹ sư thiết kế phần mềm cao cấp | https://www.sron.nl/people/
+p: Tobias Vos | Kỹ sư thiết kế phần mềm | https://www.sron.nl/pijlers/onze-mensen/tobias-vos/
+p: Jelle de Plaa | Kỹ sư phần mềm nghiên cứu | https://www.sron.nl/pijlers/onze-mensen/jelle-de-plaa/
+p: Sam Geen | Trưởng phần mềm khoa học (TANGO PDGS) | https://www.sron.nl/pijlers/onze-mensen/sam-geen/
+p: Daniela Perez Capelo | Kỹ sư quy trình phòng sạch | https://www.sron.nl/pijlers/onze-mensen/daniela-perez-capelo/
+p: Vishal Anvekar | Kỹ sư quy trình (nhóm khoa học thiết bị – nano) | https://www.sron.nl/pijlers/onze-mensen/vishal-anvekar/
+p: Nathalie Gorter | Quản lý đảm bảo sản phẩm | https://www.sron.nl/people/
+p: Lars Aafjes | Thợ chế tạo thiết bị nghiên cứu | https://www.sron.nl/pijlers/onze-mensen/lars-aafjes/
+p: Simon van Alphen | Thợ chế tạo thiết bị nghiên cứu | https://www.sron.nl/pijlers/onze-mensen/simon-van-alphen/
+p: Kevin Ravensberg | Trợ lý nghiên cứu vật lý | https://www.sron.nl/pijlers/onze-mensen/kevin-ravensberg/
+p: Ardit Arifi | Nghiên cứu sinh | https://www.sron.nl/people/
+p: Benjamin Ricketts | Nghiên cứu sinh | https://www.sron.nl/pijlers/onze-mensen/benjamin-ricketts/
+p: Berend J. Schuit | Nghiên cứu sinh | https://www.sron.nl/pijlers/onze-mensen/berend-j-schuit/
+p: Daan Roos | Nghiên cứu sinh | https://www.sron.nl/pijlers/onze-mensen/daan-roos/
+p: Michiel Darcis | Nghiên cứu sinh | https://www.sron.nl/people/
+p: Pieter Rijsdijk | Nghiên cứu sinh | https://www.sron.nl/people/
+p: Wilbert Ras-Vinke | Nghiên cứu sinh | https://www.sron.nl/pijlers/onze-mensen/wilbert-ras-vinke/
+p: Claudia van Oostrum | Trưởng phòng Truyền thông | https://www.sron.nl/pijlers/onze-mensen/claudia-van-oostrum/
+p: Erik Arends | Cố vấn truyền thông | https://www.sron.nl/people/
+p: Renske van den Berg | Cố vấn truyền thông | https://www.sron.nl/people/
+p: Frank Uittenbosch | Trưởng bộ phận CNTT | https://www.sron.nl/people/
+p: Hans Bosman | Trưởng bộ phận Cơ sở vật chất | https://www.sron.nl/people/
+p: Manon Birchall | Trưởng bộ phận Tài chính | https://www.sron.nl/people/
+p: Sandra van Gessel | Quản lý nhân sự | https://www.sron.nl/people/
+p: Rob Detmers | Chuyên viên chính sách; thư ký ban giám đốc | https://www.sron.nl/people/
+p: Alex Simon | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Alexander Eigenraam | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Arthur Bennebroek | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Arthur Waterschoot | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Axel Detrain | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Babak Jahani | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Billy Edwards | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Brecht Simon | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Chen Li | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Emanuele Taralli | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Erik van der Meer | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Frans Zwart | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Geert Jan Kalfsbeek | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Giulia Conenna | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Henk Hoevers | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Henk van Weers | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Irina Malysheva | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Jan van der Kuur | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Jan-Willem den Herder | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Jarno Panman | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Jean in ’t Zand | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/pijlers/onze-mensen/jean-in-t-zand/
+p: Jens Johansen | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Johannes Dercksen | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Joris van der Vlugt | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Jose Ribeiro | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Kenichiro Nagayoshi | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Marcel Bruijn | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Mario Vretenar | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Martijn Severijnen | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Martijn Smit | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Martin Frericks | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Matej Arko | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Nick de Keijzer | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Peter Paul Kooijman | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Phillip Laubert | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Pieter de Visser | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Pieter Dieleman | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Piyushkumar Patel | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: René van der Windt | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: René Wanders | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Ricardo Bolt | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Richard van Hees | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/pijlers/onze-mensen/richard-van-hees/
+p: Rob de la Rie | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Robert Huisman | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Russell Shipman | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Shahab Dabironezare | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Soumyajit Mandal | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Stephen Yates | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Theo Huegens | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Tonny Coppens | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Vitor Batista daSilva | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Willem Jan Vreeling | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Willem Jellema | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+p: Xin Zhang | Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh | https://www.sron.nl/people/
+
+@inst ESA ESTEC — European Space Research and Technology Centre
+city: noordwijk
+type: institute
+url: https://www.esa.int/About_Us/ESTEC
+research: Trung tâm kỹ thuật lớn nhất của ESA: thiết kế, thử nghiệm và quản lý vệ tinh; phòng thí nghiệm và cơ sở thử nghiệm môi trường.
+coverage: leaders
+structure: 
+structureUrl: https://www.esa.int/About_Us/ESTEC
+scope: Ban lãnh đạo: nhiều ghế trưởng phòng ban đang tuyển trong năm 2026 nên chưa ghi tên. Nhà khoa học: theo danh bạ thành viên Space Science Faculty của ESA (12/2026), chỉ lấy thành viên chính thức tại ESTEC; danh bạ bị cắt ở đoạn chữ P nên có thể thiếu vài người.
+
+#unit Ban lãnh đạo ESTEC
+kind: Nhóm nghiên cứu
+parent: ESA ESTEC
+topics: Trung tâm kỹ thuật lớn nhất của ESA: phát triển sứ mệnh, thử nghiệm môi trường, công nghệ (vệ tinh nhỏ, động cơ đẩy điện, AI, đảm bảo chất lượng).
+url: https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality
+src: https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality
+p: Dietmar Pilz | Giám đốc Công nghệ, Kỹ thuật và Chất lượng; trưởng ESTEC | https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality
+
+#unit Lãnh đạo trước đây
+kind: Nhóm nghiên cứu
+parent: ESA ESTEC
+topics: Trung tâm Nghiên cứu và Công nghệ Vũ trụ của ESA (Noordwijk): Ban Công nghệ, Kỹ thuật và Chất lượng (các phòng Điện, Cơ khí, Hệ thống, Chất lượng), phòng thử nghiệm, vệ tinh nhỏ trình diễn công nghệ.
+url: https://www.esa.int/About_Us/ESTEC
+src: https://impactpool.org/jobs/1198870
+p: Franco Ongaro | Cựu Giám đốc Công nghệ, Kỹ thuật và Chất lượng; cựu trưởng ESTEC (ảnh ESA 2020) | https://impactpool.org/jobs/1198870
+
+#unit Space Science Faculty — thành viên tại ESTEC
+kind: Nhóm nghiên cứu
+parent: ESA ESTEC
+topics: Nhà khoa học ESA làm việc tại ESTEC cho các sứ mệnh khoa học vũ trụ.
+url: https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+src: https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Michele Armano | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/michele-armano
+p: Luigi Cacciapuoti | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/luigi-cacciapuoti
+p: Jos de Bruijne | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/jos-de-bruijne
+p: Guido De Marchi | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/guido-de-marchi
+p: Jo Ann Egger | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/jo-ann-egger
+p: C. Philippe Escoubet | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/philippe-escoubet
+p: Sam Fayolle | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Adam Finley | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Jan Forbrich | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/jan-forbrich
+p: Adam Hazell | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: David Heather | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/david-heather
+p: Jörn Helbert | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/joern-helbert
+p: Ana M. Heras | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Gaitee Hussain | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/gaitee-hussain
+p: Kate Isaak | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Oliver Jennrich | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/oliver-jennrich
+p: Geraint Jones | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/geraint-jones
+p: Erik Kuulkers | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/erik-kuulkers
+p: Antonio La Marca | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/antonio-la-marca
+p: Nora Lützgendorf | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/nora-luetzgendorf
+p: Theresa Lueftinger | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Paul McNamara | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/paul-mcnamara
+p: Daniel Müller | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/daniel-mueller
+p: Sami-Matias Niemi | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Iris Nijman | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Valeria Pettorino | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/valeria-pettorino
+p: Ioanna Psaradaki | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Tineke Roegiers | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Elliot Sefton-Nash | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/elliot-sefton-nash
+p: Matilde Signorini | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/matilde-signorini
+p: Lorenzo Speri | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/lorenzo-speri
+p: Anamarija Stankov | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Anne Grete Straume-Lindner | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/anne-grete-straume-lindner
+p: Matt Taylor | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/matt-taylor
+p: Bert Vander Meulen | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/bert-vander-meulen
+p: Helena Vicente de Castro | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Colin Wilson | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/colin-wilson
+p: Olivier Witasse | Thành viên chính thức (Full) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/olivier-witasse
+
+#unit Space Science Faculty — thành viên liên kết tại ESTEC
+kind: Nhóm nghiên cứu
+parent: ESA ESTEC
+topics: Thành viên liên kết của Space Science Faculty làm việc tại ESTEC.
+url: https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+src: https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Stephanie Barron | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Nik Böhm | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Marco Braibanti | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Olivier Carraz | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Rodrigo Coutinho de Almeida | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/rodrigo-coutinho-de-almeida
+p: Hugh Evans | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Nicolas Floury | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Giovanna Giardino | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/giovanna-giardino
+p: Christiane Hahn | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Dario Izzo | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Piers Jiggens | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Eleni Koutsiona | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Alexandre Laroche | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/alexandre-laroche
+p: Martin J. Losekamm | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Adel Malatinszky | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Francesca McDonald | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Alex McNamara | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Mark Millinger | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Csilla Orgel | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Wim Sillekens | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Sebastien Vincent-Bonnieu | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/personal-profiles/sebastien-vincent-bonnieu
+p: Charlotte Whitworth | Thành viên liên kết (Associate) Space Science Faculty của ESA | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+
+@inst TU Delft — Space Engineering (Faculty of Aerospace Engineering)
+city: delft
+type: university
+url: https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering
+research: Hệ thống vệ tinh nhỏ (Delfi), động lực học quỹ đạo, cảm biến từ xa, đo đạc vệ tinh và điều khiển tư thế.
+coverage: full
+structure: 
+structureUrl: https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering
+scope: Đủ theo trang People của bộ môn (12/2026); bỏ trợ lý hành chính và thư ký.
+
+#unit Space Systems Engineering (SSE)
+kind: Nhóm nghiên cứu
+parent: TU Delft
+topics: Thu nhỏ vệ tinh (điều khiển tư thế, động cơ đẩy vi mô, tải trọng), hệ thống nhiều vệ tinh, vệ tinh nano và pico (Delfi).
+url: https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering
+src: https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Paco Lopez Dekker | Trưởng khoa Vũ trụ (Department Head) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Alessandra Menicucci | Trưởng bộ môn (Chairholder) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Angelo Cervone | Phó giáo sư (Associate Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Jian Guo | Phó giáo sư (Associate Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Jasper Bouwmeester | Trợ lý giáo sư (Assistant Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Alex Caon | Trợ lý giáo sư (Assistant Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Alberto Petrucci | Trợ lý giáo sư (Assistant Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Stefano Speretta | Trợ lý giáo sư (Assistant Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Jurgen Vanhamel | Trợ lý giáo sư (Assistant Professor) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Iklim Akay | Giảng viên (Lecturer) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Botchu Jyoti | Giảng viên (Lecturer) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Şevket Uludağ | Nghiên cứu viên (Researcher) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Wietske Brouwer | Nghiên cứu sau tiến sĩ | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Joshua Spaander | Nghiên cứu sau tiến sĩ | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Pallab Gogoi | Nghiên cứu sinh | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Gitte van Helden | Nghiên cứu sinh | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Rashika Jain | Nghiên cứu sinh | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Luca Marini | Nghiên cứu sinh | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+p: Martin Søndergaard | Kỹ thuật viên | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+x: Jasper Dijks | Nghiên cứu sinh khách (Guest PhD Candidate) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+x: Riccardo Gallon | Nghiên cứu sinh khách (Guest PhD Candidate) | https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering/space-systems-engineering/people
+
+@inst TNO — Space & Scientific Instrumentation
+city: delft
+type: institute
+url: https://www.tno.nl
+research: Thiết bị quang học cho vệ tinh quan sát Trái Đất và khoa học (TROPOMI), truyền thông quang học vệ tinh.
+coverage: leaders
+structure: 
+structureUrl: https://www.tno.nl
+scope: Theo trang Our People của TNO (2026).
+
+#unit Ban lãnh đạo và đầu mối
+kind: Nhóm nghiên cứu
+parent: TNO
+topics: Thiết bị quang cho quan sát Trái Đất (TROPOMI), liên lạc laser vệ tinh, thiết bị thiên văn mặt đất, chế tạo và hiệu chuẩn tải trọng.
+url: https://tno.nl/en/sustainable/space
+src: https://tno.nl/en/about-tno/our-people/andy-court
+p: Kees Buijsrogge | Giám đốc Space & Scientific Instrumentation | https://tno.nl/en/about-tno/our-people/andy-court
+p: Ton Maree | Phát triển kinh doanh cấp cao | https://tno.nl/en/about-tno/our-people/andy-court
+p: Andy Court | Quản lý dự án EU (tiến sĩ vật lý) | https://tno.nl/en/about-tno/our-people/andy-court
+
+@inst NLR — Royal Netherlands Aerospace Centre (Space)
+city: amsterdam
+type: institute
+url: https://www.nlr.org
+research: Kỹ thuật hệ thống vũ trụ, thử nghiệm vật liệu và cấu trúc vệ tinh, ứng dụng quan sát Trái Đất.
+coverage: leaders
+structure: 
+structureUrl: https://www.nlr.org
+scope: Theo các tin của NLR (2025–2026).
+
+#unit Ban lãnh đạo và mảng vũ trụ
+kind: Nhóm nghiên cứu
+parent: NLR
+topics: Trung tâm hàng không vũ trụ Hà Lan (hơn 1.000 người): thiết kế vệ tinh, tải trọng và hệ thống phóng, kiểm soát nhiệt, điện tử bay, nhận thức tình huống không gian, phòng thí nghiệm động cơ đẩy hoá học xanh của ESA.
+url: https://www.nlr.org/newsroom/expertise/space-technology/
+src: https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Tineke van der Veen | Thành viên ban điều hành; CEO | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Martin Nagelsmit | Thành viên ban điều hành; giám đốc công nghệ (CTO) | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Jan Lintsen | Thành viên ban điều hành | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Michel Keuning | Giám đốc Vũ trụ (Director Space) | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Olivier den Ouden | Trưởng khối Hệ thống hàng không vũ trụ (từ 07/2026) | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+p: Rik Bosma | Trưởng chương trình Vũ trụ cho Quốc phòng và Xã hội | https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts
+
+@inst University of Twente — ITC (Geo-Information Science and Earth Observation)
+city: twente
+type: university
+url: https://www.itc.nl
+research: Ứng dụng dữ liệu vệ tinh quan sát Trái Đất, viễn thám và địa tin học.
+coverage: leaders
+structure: 
+structureUrl: https://www.itc.nl
+scope: Theo tin của ITC (2024) và trang cá nhân.
+
+#unit Ban lãnh đạo ITC
+kind: Nhóm nghiên cứu
+parent: University of Twente
+topics: Khoa Khoa học Thông tin địa lý và Quan sát Trái Đất: viễn thám, phổ học cao cho khoáng sản, mạng lưới điểm quan sát GEOSS, hợp tác NASA SERVIR.
+url: https://www.utwente.nl/en/itc/
+src: https://research.utwente.nl/en/persons/wan-bakx/
+p: Freek van der Meer | Giáo sư; trưởng khoa (Dean) | https://research.utwente.nl/en/persons/wan-bakx/
+p: Jaap Zevenbergen | Giáo sư; phó trưởng khoa phụ trách đào tạo | https://research.utwente.nl/en/persons/wan-bakx/
+p: Wan Bakx | Giảng viên bộ môn Earth Observation Science; giám đốc chương trình Geoinformatics | https://research.utwente.nl/en/persons/wan-bakx/

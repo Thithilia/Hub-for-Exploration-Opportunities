@@ -1,0 +1,1180 @@
+{
+ "cities": [
+  {
+   "id": "davos",
+   "city": "Davos",
+   "coordinates": [
+    9.84,
+    46.8
+   ],
+   "institutions": [
+    {
+     "name": "PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center",
+     "type": "institute",
+     "research": "Thiết bị đo bức xạ Mặt Trời cho vệ tinh (DARA/PROBA-3), hiệu chuẩn bức xạ, vật lý Mặt Trời, mô hình khí hậu.",
+     "url": "https://www.pmodwrc.ch",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.pmodwrc.ch",
+     "scopeNote": "Theo danh sách nhân viên của PMOD/WRC (12/2026).",
+     "units": [
+      {
+       "name": "Nhân sự PMOD/WRC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "PMOD/WRC",
+       "topics": "Khoa học (Vật lý Mặt Trời, WRC, mô hình khí hậu), phòng kỹ thuật (dự án vũ trụ, điện tử, cơ khí) và hành chính.",
+       "url": "https://www.pmodwrc.ch/?p=10994",
+       "researchers": {
+        "people": [
+         {
+          "name": "Louise Harra",
+          "role": "Giám đốc viện; trưởng nhóm Vật lý Mặt Trời; giáo sư liên kết ETH Zürich",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Wolfgang Finsterle",
+          "role": "Trưởng mảng WRC-SRS (đồng trưởng WRC)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Julian Gröbner",
+          "role": "Đồng trưởng WRC; trưởng các mảng IRS, WORCC, WCC-UV và Ozone",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Timofei Sukhodolov",
+          "role": "Trưởng nhóm Mô hình khí hậu",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Werner Schmutz",
+          "role": "Nhà khoa học cao cấp; PI của DARA/PROBA-3; nguyên giám đốc",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Margit Haberreiter",
+          "role": "Quản lý dự án vũ trụ; nhà khoa học thiết bị (WRC-SRS)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Jean-Philippe Montillet",
+          "role": "Nhà khoa học thiết bị đo tổng bức xạ Mặt Trời (WRC-SRS)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Luca Egli",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Tatiana Egorova",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Gregor Hülsen",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Stelios Kazadzis",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Natalia Kouremeti",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Eugene Rozanov",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Jan Sedlacek",
+          "role": "Nhà khoa học",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Krzysztof Barczynski",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Kevin Kilchhofer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Kyriaki Papachristopoulou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Sandro Vattioni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Yingjie Zhu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Fernanda Cabello",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Miguel Huerta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Dhrona Jaine",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Andrin Jörimann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Angelos Karanikolas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Anna Moustaka",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Ricco Soder",
+          "role": "Kỹ sư nghiên cứu; quản lý hệ thống chất lượng",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Daniel Pfiffner",
+          "role": "Đồng trưởng phòng kỹ thuật; kỹ sư hệ thống",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Valeria Büchel",
+          "role": "Đồng trưởng phòng kỹ thuật; quản lý dự án vũ trụ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Andri Morandi",
+          "role": "Quản lý dự án vũ trụ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Florian Reinhard",
+          "role": "Quản lý dự án vũ trụ",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Etienne De Coulon",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Matthias Gander",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Manfred Gyo",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Christian Marty",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Jan Niklas Valär",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Markus Heim",
+          "role": "Kỹ sư cơ khí",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Patrik Langer",
+          "role": "Kỹ sư cơ khí",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Franz Zeilinger",
+          "role": "Kỹ sư kỹ thuật (mảng Ozone)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Christian Thomann",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Philipp Hiltbrunner",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Marcel Spescha",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Pascal Schlatter",
+          "role": "Quản lý xưởng; phụ trách an toàn",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Marco Senft",
+          "role": "Quản trị hệ thống CNTT",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Fabrizio Vignali",
+          "role": "Quản trị hệ thống CNTT",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Tomas Bartko",
+          "role": "Học viên học nghề (cơ khí chính xác / điện tử)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Sarina Heim",
+          "role": "Học viên học nghề (cơ khí chính xác / điện tử)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Janneo Morf",
+          "role": "Học viên học nghề (cơ khí chính xác / điện tử)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Eliane Tobler",
+          "role": "Trưởng hành chính, nhân sự và tài chính",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Kathrin Anhorn",
+          "role": "Điều phối tài chính dự án cao cấp",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Naomi Berchtold",
+          "role": "Nhân viên hành chính kinh doanh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Nina Mark",
+          "role": "Nhân viên hành chính kinh doanh",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Maria Sofia Ferreira Pinto",
+          "role": "Nhân viên quản lý toà nhà",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pmodwrc.ch/?p=10994"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Bổ sung từ bảng nhân viên PMOD/WRC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "PMOD/WRC",
+       "topics": "Mảng WRC.",
+       "url": "https://www.pmodwrc.ch/?p=10994",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xinyuan Hou",
+          "role": "Nghiên cứu sinh (mảng WRC)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         },
+         {
+          "name": "Salim Ferhat",
+          "role": "Nhà khoa học đo bức xạ quang học (mảng WRC)",
+          "url": "https://www.pmodwrc.ch/?p=10994"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pmodwrc.ch/?p=10994"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lausanne",
+   "city": "Lausanne",
+   "coordinates": [
+    6.57,
+    46.52
+   ],
+   "institutions": [
+    {
+     "name": "EPFL — eSpace (EPFL Space Center)",
+     "type": "university",
+     "research": "Bền vững vũ trụ và rác vũ trụ (ClearSpace), vệ tinh nhỏ (CHESS).",
+     "url": "https://espace.epfl.ch",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://espace.epfl.ch",
+     "scopeNote": "Đủ theo trang People (12/2026); bỏ IT, truyền thông, hành chính.",
+     "units": [
+      {
+       "name": "EPFL Space Center (eSpace)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EPFL",
+       "topics": "Bền vững không gian và rác vũ trụ (Space Sustainability Rating), quan sát vật thể trên quỹ đạo, hỗ trợ các đội sinh viên vệ tinh và tên lửa; nơi khởi nguồn SwissCube, Astrocast, ClearSpace.",
+       "url": "https://espace.epfl.ch",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuelle David",
+          "role": "Giám đốc điều hành (Executive Director)",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Jean-Paul Kneib",
+          "role": "Giáo sư; giám đốc học thuật",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Stephan Hellmich",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Andrew Price",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Cui Kaiqi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Marnix Verkammen",
+          "role": "Kỹ sư",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Mathieu Udriot",
+          "role": "Kỹ sư",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Pierre-Alain Maüsli",
+          "role": "Phụ trách dự án sinh viên",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Xiao-Shan Yap",
+          "role": "Cố vấn chính sách cao cấp (Senior Policy Advisor)",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Thai-Nam Hoang",
+          "role": "Phát triển phần mềm",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "zurich",
+   "city": "Zürich",
+   "coordinates": [
+    8.54,
+    47.38
+   ],
+   "institutions": [
+    {
+     "name": "ETH Zürich — Space Systems / ARIS",
+     "type": "university",
+     "research": "Vệ tinh nhỏ sinh viên, hệ thống vũ trụ.",
+     "url": "https://www.ethz.ch",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ethz.ch",
+     "scopeNote": "Theo phỏng vấn trên Bilanz và SATW (2025–2026).",
+     "units": [
+      {
+       "name": "ETH Zürich Space — lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ETH Zürich",
+       "topics": "Trung tâm vũ trụ mới của ETH: thạc sĩ Space Systems, vệ tinh thời tiết không gian Ethos (2030), robot Mặt Trăng LunarLeaper, Project and Innovation Hub.",
+       "url": "https://www.swissinfo.ch/eng/science/launch-of-new-space-systems-masters-degree-in-zurich/87685409",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Zurbuchen",
+          "role": "Giáo sư Khoa học và Công nghệ vũ trụ; giám đốc học thuật ETH Zürich Space",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         },
+         {
+          "name": "Richard Kornfeld",
+          "role": "Giáo sư; giám đốc điều hành ETH Zürich Space (từ 09/2025)",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         },
+         {
+          "name": "Florian Kehl",
+          "role": "Phụ trách nghiên cứu; trưởng Project and Innovation Hub",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bern",
+   "city": "Bern",
+   "coordinates": [
+    7.45,
+    46.95
+   ],
+   "institutions": [
+    {
+     "name": "Universität Bern — Physikalisches Institut (Space Research & Planetary Sciences)",
+     "type": "university",
+     "research": "Chế tạo thiết bị bay cho vệ tinh và tàu vũ trụ.",
+     "url": "https://www.space.unibe.ch",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.space.unibe.ch",
+     "scopeNote": "Theo các trang Team của Bộ phận WP (12/2026): nhân sự cấp cao, khoa học, kỹ thuật và hành chính.",
+     "units": [
+      {
+       "name": "Weltraumforschung und Planetologie (WP) — trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Thiết bị bay cho sứ mệnh hành tinh (khối phổ kế ROSINA, STROFIO trên BepiColombo, LIMS lên Mặt Trăng), camera CaSSIS, khoa học hành tinh và ngoại hành tinh.",
+       "url": "https://www.space.unibe.ch/about_us/team/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Mordasini",
+          "role": "Giáo sư; trưởng bộ phận",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_mordasini_christoph/index_eng.html"
+         },
+         {
+          "name": "Yann Alibert",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_alibert_yann/index_eng.html"
+         },
+         {
+          "name": "Brice-Olivier Demory",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_demory_brice_olivier/index_eng.html"
+         },
+         {
+          "name": "Jonas G. Kühn",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_kuehn_jonas_g/index_eng.html"
+         },
+         {
+          "name": "Ingo Leya",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_leya_ingo/index_eng.html"
+         },
+         {
+          "name": "Raphael Marschall",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_marschall_raphael/index_eng.html"
+         },
+         {
+          "name": "Marek Tulej",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_tulej_marek/index_eng.html"
+         },
+         {
+          "name": "Peter Wurz",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_wurz_peter/index_eng.html"
+         },
+         {
+          "name": "Nora Hänni",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/ass_prof_dr_haenni_nora/index_eng.html"
+         },
+         {
+          "name": "Hugh Osborn",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/ass_prof_dr_osborn_hugh/index_eng.html"
+         },
+         {
+          "name": "Audrey Vorburger",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/audreyvorburger/index_eng.html"
+         },
+         {
+          "name": "Daniel Kitzmann",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_kitzmann_daniel/index_eng.html"
+         },
+         {
+          "name": "Martin Jutzi",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_jutzi_martin/index_eng.html"
+         },
+         {
+          "name": "Antoine Pommerol",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_pommerol_antoine/index_eng.html"
+         },
+         {
+          "name": "Martin Rubin",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_rubin_martin/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.unibe.ch/about_us/team/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Cán bộ cấp cao (trưởng nhóm)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Ban Nghiên cứu Không gian và Khoa học Hành tinh: thiết bị cho các sứ mệnh của ESA, NASA, Roscosmos, ISRO.",
+       "url": "https://www.space.unibe.ch/about_us/team/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tina Rothenbühler",
+          "role": "Hành chính ban",
+          "url": "https://space.unibe.ch/research/current_projects/index_eng.html"
+         },
+         {
+          "name": "Dora Zimmerer",
+          "role": "Hành chính ban",
+          "url": "https://space.unibe.ch/research/current_projects/index_eng.html"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Thư ký dự án",
+          "url": "https://space.unibe.ch/research/current_projects/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.unibe.ch/research/current_projects/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Hành chính bộ phận WP",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Hành chính và thư ký dự án của Bộ phận Nghiên cứu Vũ trụ và Khoa học Hành tinh.",
+       "url": "https://www.space.unibe.ch/about_us/team/administration/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guido Schwarz",
+          "role": "Truyền thông / tiếp cận cộng đồng",
+          "url": "https://www.space.unibe.ch/about_us/team/administrative_staff/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.unibe.ch/about_us/team/administrative_staff/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhân sự khoa học WP",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Nhà khoa học, nghiên cứu sinh và khách mời của Bộ phận Nghiên cứu Vũ trụ và Khoa học Hành tinh.",
+       "url": "https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alizée Amsler Moulanier",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_amsler_moulanier_alize/index_eng.html"
+         },
+         {
+          "name": "Liliane Burkhard",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_burkhard_liliane/index_eng.html"
+         },
+         {
+          "name": "Holly Capelo",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_capelo_holly/index_eng.html"
+         },
+         {
+          "name": "Rico Fausch",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_fausch_rico/index_eng.html"
+         },
+         {
+          "name": "Fabio Ferrari",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_ferrari_fabio/index_eng.html"
+         },
+         {
+          "name": "Janis Hagelberg",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_hagelberg_janis/index_eng.html"
+         },
+         {
+          "name": "Tadahiro Kimura",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_kimura_tadahiro/index_eng.html"
+         },
+         {
+          "name": "Helena Lecoq Molinos",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_lecoq_molinos_helena/index_eng.html"
+         },
+         {
+          "name": "Lucas Marquis",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_marquis_lucas/index_eng.html"
+         },
+         {
+          "name": "Filip Matuszewski",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_matuszewski_filip/index_eng.html"
+         },
+         {
+          "name": "Christian Reinhardt",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_reinhardt_christian/index_eng.html"
+         },
+         {
+          "name": "Timm-Emanuel Riesen",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_riesen_timm_emanuel/index_eng.html"
+         },
+         {
+          "name": "Joost Wardenier",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_wardenier_joost/index_eng.html"
+         },
+         {
+          "name": "Jesse Weder",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_weder_jesse/index_eng.html"
+         },
+         {
+          "name": "Emily Wong",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_wong_emily/index_eng.html"
+         },
+         {
+          "name": "John Wimarsson",
+          "role": "Tiến sĩ (Dr.) — nhân sự khoa học",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_wimarsson_john/index_eng.html"
+         },
+         {
+          "name": "André Galli",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_galli_andr/index_eng.html"
+         },
+         {
+          "name": "Andreas Riedo",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/personen/pd_dr_riedo_andreas/index_eng.html"
+         },
+         {
+          "name": "Linus Stöckli",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_stoeckli_linus/index_eng.html"
+         },
+         {
+          "name": "Dominik Belousov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.space.unibe.ch/about_us/personen/belousov_dominik/index_eng.html"
+         },
+         {
+          "name": "Ruben Tandon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.space.unibe.ch/about_us/personen/tandon_ruben/index_eng.html"
+         },
+         {
+          "name": "Robin Bonny",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/bonny_robin/index_eng.html"
+         },
+         {
+          "name": "Drinor Cacaj",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/cacaj_drinor/index_eng.html"
+         },
+         {
+          "name": "Damian Duss",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/duss_damian/index_eng.html"
+         },
+         {
+          "name": "Tim Mosimann",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/mosimann_tim/index_eng.html"
+         },
+         {
+          "name": "Antea Doriot",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/doriot_antea/index_eng.html"
+         },
+         {
+          "name": "Taha El Moudden",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/el_moudden_taha/index_eng.html"
+         },
+         {
+          "name": "Romain Eltschinger",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/eltschinger_romain/index_eng.html"
+         },
+         {
+          "name": "Viktória Fröhlich",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/froehlich_viktria/index_eng.html"
+         },
+         {
+          "name": "Benedikt Gottstein",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/gottstein_benedikt/index_eng.html"
+         },
+         {
+          "name": "Luca Knecht",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/knecht_luca/index_eng.html"
+         },
+         {
+          "name": "Liurong Lin",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/lin_liurong/index_eng.html"
+         },
+         {
+          "name": "Brian Magee",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/magee_brian/index_eng.html"
+         },
+         {
+          "name": "Sara Marques",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/marques_sara/index_eng.html"
+         },
+         {
+          "name": "Onė Mikulskytė",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/mikulskyt_on/index_eng.html"
+         },
+         {
+          "name": "Farshid Nozarian",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/nozarian_farshid/index_eng.html"
+         },
+         {
+          "name": "Lorenzo Obersnel",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/obersnel_lorenzo/index_eng.html"
+         },
+         {
+          "name": "Eros Reij",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/reij_eros/index_eng.html"
+         },
+         {
+          "name": "Jamila Scammell",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/scammell_jamila/index_eng.html"
+         },
+         {
+          "name": "Esther Wang",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/wang_esther/index_eng.html"
+         },
+         {
+          "name": "Samuel Wyler",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh",
+          "url": "https://www.space.unibe.ch/about_us/personen/wyler_samuel/index_eng.html"
+         },
+         {
+          "name": "Xiumin Huang",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_huang_xiumin/index_eng.html"
+         },
+         {
+          "name": "Daniel Mege",
+          "role": "Nhà khoa học khách mời",
+          "url": "https://www.space.unibe.ch/about_us/personen/prof_dr_mege_daniel/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhân sự kỹ thuật WP",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Kỹ sư thiết bị bay, điện tử, CNTT, phòng thí nghiệm, quản lý dự án và xưởng cơ khí.",
+       "url": "https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Timothy Bandy",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/bandy_timothy/index_eng.html"
+         },
+         {
+          "name": "Matthias Blaukovitsch",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/blaukovitsch_matthias/index_eng.html"
+         },
+         {
+          "name": "Mathias Brändli",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/braendli_mathias/index_eng.html"
+         },
+         {
+          "name": "Virginie Cessa",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/cessa_virginie/index_eng.html"
+         },
+         {
+          "name": "Antonio Costanzo",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/costanzo_antonio/index_eng.html"
+         },
+         {
+          "name": "Ebru Dagtekin",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dagtekin_ebru/index_eng.html"
+         },
+         {
+          "name": "Thierry De Roche",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/de_roche_thierry/index_eng.html"
+         },
+         {
+          "name": "Joackim De Figueiredo",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/de_figueiredo_joackim/index_eng.html"
+         },
+         {
+          "name": "Miguel Dias Almeida",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dias_almeida_miguel/index_eng.html"
+         },
+         {
+          "name": "Vincent Dor",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dor_vincent/index_eng.html"
+         },
+         {
+          "name": "Davide Frey",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/frey_davide/index_eng.html"
+         },
+         {
+          "name": "Joël Fritschi",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/fritschi_jol/index_eng.html"
+         },
+         {
+          "name": "Otso Gächter",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/gaechter_otso/index_eng.html"
+         },
+         {
+          "name": "Martin Gäumann",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/gaeumann_martin/index_eng.html"
+         },
+         {
+          "name": "Edward Haynes",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/haynes_edward/index_eng.html"
+         },
+         {
+          "name": "Cornelia Heid",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_heid_cornelia/index_eng.html"
+         },
+         {
+          "name": "Hodel Vitus",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/vitus_hodel/index_eng.html"
+         },
+         {
+          "name": "Victor Huarcaya",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_huarcaya_victor/index_eng.html"
+         },
+         {
+          "name": "Alex Iseli",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/iseli_alex/index_eng.html"
+         },
+         {
+          "name": "Peter Keresztes Schmidt",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_keresztes_schmidt_peter/index_eng.html"
+         },
+         {
+          "name": "Thomas Lema",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/lema_thomas/index_eng.html"
+         },
+         {
+          "name": "Kimberley Mason-Piercy",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/mason_piercy_kimberley/index_eng.html"
+         },
+         {
+          "name": "Fabian Mast",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/mast_fabian/index_eng.html"
+         },
+         {
+          "name": "Neville Mehta",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/mehta_neville/index_eng.html"
+         },
+         {
+          "name": "Martin Monney",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/monney_martin/index_eng.html"
+         },
+         {
+          "name": "Daniele Piazza",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_piazza_daniele/index_eng.html"
+         },
+         {
+          "name": "Martin Rieder",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/rieder_martin/index_eng.html"
+         },
+         {
+          "name": "Mirsad Sarajlic",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/sarajlic_mirsad/index_eng.html"
+         },
+         {
+          "name": "Katelin Smith",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/smith_katelin/index_eng.html"
+         },
+         {
+          "name": "Simon Studer",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/studer_simon/index_eng.html"
+         },
+         {
+          "name": "Nico Sutter",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/sutter_nico/index_eng.html"
+         },
+         {
+          "name": "Sebastian Wolf",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/wolf_sebastian/index_eng.html"
+         },
+         {
+          "name": "Tiziano Zarro",
+          "role": "Kỹ sư",
+          "url": "https://www.space.unibe.ch/about_us/personen/zarro_tiziano/index_eng.html"
+         },
+         {
+          "name": "Oskar Eglin",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/eglin_oskar/index_eng.html"
+         },
+         {
+          "name": "Sébastien Hayoz",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/hayoz_sbastien/index_eng.html"
+         },
+         {
+          "name": "Oleksandr Liashko",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/liashko_oleksandr/index_eng.html"
+         },
+         {
+          "name": "Iljadin Manurung",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/manurung_iljadin/index_eng.html"
+         },
+         {
+          "name": "Patrik Mändli",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/maendli_patrik/index_eng.html"
+         },
+         {
+          "name": "Sven Riedo",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/riedo_sven/index_eng.html"
+         },
+         {
+          "name": "Andreas Schmitt",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/schmitt_andreas/index_eng.html"
+         },
+         {
+          "name": "Remo Sommer",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/sommer_remo/index_eng.html"
+         },
+         {
+          "name": "Simon Wälti",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/waelti_simon/index_eng.html"
+         },
+         {
+          "name": "Claudio Zimmermann",
+          "role": "Kỹ sư / kỹ thuật viên điện tử",
+          "url": "https://www.space.unibe.ch/about_us/personen/zimmermann_claudio/index_eng.html"
+         },
+         {
+          "name": "Gaetano Borrini",
+          "role": "CNTT",
+          "url": "https://www.space.unibe.ch/about_us/personen/borrini_gaetano/index_eng.html"
+         },
+         {
+          "name": "Urs Geissbühler",
+          "role": "CNTT",
+          "url": "https://www.space.unibe.ch/about_us/personen/geissbuehler_urs/index_eng.html"
+         },
+         {
+          "name": "Adrian Etter",
+          "role": "Kỹ thuật viên phòng thí nghiệm",
+          "url": "https://www.space.unibe.ch/about_us/personen/etter_adrian/index_eng.html"
+         },
+         {
+          "name": "Thomas Hübscher",
+          "role": "Kỹ thuật viên phòng thí nghiệm",
+          "url": "https://www.space.unibe.ch/about_us/personen/huebscher_thomas/index_eng.html"
+         },
+         {
+          "name": "Raphael Hänggi",
+          "role": "Kỹ thuật viên phòng thí nghiệm",
+          "url": "https://www.space.unibe.ch/about_us/personen/haenggi_raphael/index_eng.html"
+         },
+         {
+          "name": "Andrew Acciardo",
+          "role": "Quản lý dự án",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_acciardo_andrew/index_eng.html"
+         },
+         {
+          "name": "Patricio Becerra",
+          "role": "Quản lý dự án",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_becerra_patricio/index_eng.html"
+         },
+         {
+          "name": "Christopher Broeg",
+          "role": "Quản lý dự án",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_broeg_christopher/index_eng.html"
+         },
+         {
+          "name": "Benoit Plet",
+          "role": "Quản lý dự án",
+          "url": "https://www.space.unibe.ch/about_us/personen/dr_plet_benoit/index_eng.html"
+         },
+         {
+          "name": "Anthony Servonet",
+          "role": "Quản lý dự án",
+          "url": "https://www.space.unibe.ch/about_us/personen/servonet_anthony/index_eng.html"
+         },
+         {
+          "name": "Sacha Häusler",
+          "role": "Xưởng cơ khí",
+          "url": "https://www.space.unibe.ch/about_us/personen/haeusler_sacha/index_eng.html"
+         },
+         {
+          "name": "Harald Mischler",
+          "role": "Xưởng cơ khí",
+          "url": "https://www.space.unibe.ch/about_us/personen/mischler_harald/index_eng.html"
+         },
+         {
+          "name": "Alexander Schläfli",
+          "role": "Xưởng cơ khí",
+          "url": "https://www.space.unibe.ch/about_us/personen/schlaefli_alexander/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CHE",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

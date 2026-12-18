@@ -1,0 +1,899 @@
+{
+ "cities": [
+  {
+   "id": "roma",
+   "city": "Roma",
+   "coordinates": [
+    12.5,
+    41.9
+   ],
+   "institutions": [
+    {
+     "name": "ASI — Agenzia Spaziale Italiana",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA), trung tâm dữ liệu.",
+     "url": "https://www.asi.it",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.asi.it",
+     "scopeNote": "Sau khi chủ tịch qua đời (07/2026), ASI do ủy viên đặc biệt Mario Cospito điều hành tối đa 12 tháng trong lúc tuyển chủ tịch mới.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ASI",
+       "topics": "Cơ quan vũ trụ Ý: chòm vệ tinh radar COSMO-SkyMed, quan sát Trái Đất, khoa học vũ trụ, trung tâm NEO.",
+       "url": "https://www.asi.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mario Cospito",
+          "role": "Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         },
+         {
+          "name": "Maria Salamone",
+          "role": "Tổng giám đốc (Direttore Generale)",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Lãnh đạo trước đây",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ASI",
+       "topics": "Cơ quan Vũ trụ Ý (Roma): chương trình quốc gia và đóng góp ESA; Ý giữ ghế chủ tịch COPUOS (Liên Hợp Quốc) 2026–2027.",
+       "url": "https://www.asi.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Teodoro Valente",
+          "role": "Chủ tịch (06/2023–07/2026, qua đời khi đương nhiệm); chủ tịch COPUOS 2026–2027",
+          "url": "https://www.corrierecomunicazioni.it/?p=347577"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.corrierecomunicazioni.it/?p=347577"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sapienza Università di Roma — Scuola di Ingegneria Aerospaziale / S5Lab",
+     "type": "university",
+     "research": "Vệ tinh nano, theo dõi rác vũ trụ, hệ thống vũ trụ.",
+     "url": "https://www.s5lab.space",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.s5lab.space",
+     "scopeNote": "Theo hồ sơ cá nhân trên cổng của trường (12/2026); phòng thí nghiệm không có trang danh sách thành viên.",
+     "units": [
+      {
+       "name": "S5Lab — Space Systems and Space Surveillance Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sapienza",
+       "topics": "Vệ tinh nano (GreenCube, URSA MAIOR), quan sát rác vũ trụ bằng mạng kính thiên văn, xác định quỹ đạo và tư thế, thí nghiệm tầng bình lưu.",
+       "url": "https://research.uniroma1.it/researcher/b1c779a6260982a5d9ab4c5d41f1c7b860e4a2b7fcb924a544890293?page=2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabrizio Piergentili",
+          "role": "Giáo sư (Professore Ordinario); trưởng phòng thí nghiệm",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         },
+         {
+          "name": "Tommaso Pantalani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         },
+         {
+          "name": "Michela Boscia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "frascati",
+   "city": "Frascati",
+   "coordinates": [
+    12.68,
+    41.81
+   ],
+   "institutions": [
+    {
+     "name": "ESA ESRIN — Centre for Earth Observation",
+     "type": "institute",
+     "research": "Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.",
+     "url": "https://www.esa.int/About_Us/ESRIN",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ESRIN",
+     "scopeNote": "Theo trang AI-STAR của ESA và tài liệu Φ-lab 2020.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESRIN",
+       "topics": "Trung tâm quan sát Trái Đất của ESA (Frascati): Copernicus, các sứ mệnh Earth Explorer, xử lý và phân phối dữ liệu, Φ-lab.",
+       "url": "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simonetta Cheli",
+          "role": "Giám đốc Quan sát Trái Đất; trưởng ESRIN",
+          "url": "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Văn phòng Φ-lab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESRIN",
+       "topics": "Φ-lab: phòng thí nghiệm đổi mới của Ban Hệ thống Tương lai (EOP-Φ) — trí tuệ nhân tạo và công nghệ số cho quan sát Trái Đất.",
+       "url": "https://www.esa.int/About_Us/ESRIN",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pierre-Philippe Mathieu",
+          "role": "Trưởng Văn phòng Φ-lab Explore",
+          "url": "https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf"
+         },
+         {
+          "name": "Pierluigi Silvestrin",
+          "role": "Trưởng Ban Hệ thống Tương lai (theo tài liệu 2020)",
+          "url": "https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "milano",
+   "city": "Milano",
+   "coordinates": [
+    9.19,
+    45.46
+   ],
+   "institutions": [
+    {
+     "name": "Politecnico di Milano — Dipartimento di Scienze e Tecnologie Aerospaziali (DAER)",
+     "type": "university",
+     "research": "Động lực học vũ trụ, vệ tinh nano, nhiệm vụ sâu không gian (ASTRA, DART/LICIACube).",
+     "url": "https://www.aero.polimi.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.aero.polimi.it",
+     "scopeNote": "Đủ thành viên hiện tại theo trang Team (12/2026); bỏ mục cựu thành viên.",
+     "units": [
+      {
+       "name": "DART Lab — Deep-space Astrodynamics Research & Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Milano",
+       "topics": "Vệ tinh nano liên hành tinh (LUMIO, RCS-1 tới Apophis, Hera), dẫn đường – định vị – điều khiển tự động, động lực học tiểu hành tinh.",
+       "url": "https://dart.polimi.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Topputo",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Fabio Ferrari",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Paolo Lunghi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Morselli",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Iosto Fodde",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Paolo Panicucci",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Bellanca",
+          "role": "Quản lý chương trình (Program Manager)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Eric Scott Frizzell",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Maxime Robic",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Zhong Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Martinelli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Carmine Giordano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Fabio Ornati",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Michele Ceresoli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Irina Luciana San Sebastián",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alban Beshaj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessia Cremasco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Jimmy Pacursa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Pizzetti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Chenbao Xue",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Claudio Matarrese",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Davide Perico",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Elena Pilo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Gabriele Nuccio",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Giacomo Battaglia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Gonçalo Oliveira Pinho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Guido Grossi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Luca Frassinella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Lucia Francesca Civati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Luigi Bruzzese",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Marvin Ahlborn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Maurizio Ondeggia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Niccolò Michelotti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Omar Regantini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Pietro Califano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Sabrina Sughi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Samuele Vaghi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Silvia Della Torre",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Umberto Mondini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Michele Marrone",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Marion Burnichon",
+          "role": "Nghiên cứu sinh (ESA OSIP)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Nicali",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://dart.polimi.it/team/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dart.polimi.it/team/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "torino",
+   "city": "Torino",
+   "coordinates": [
+    7.69,
+    45.07
+   ],
+   "institutions": [
+    {
+     "name": "Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale",
+     "type": "university",
+     "research": "Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.",
+     "url": "https://www.dimeas.polito.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dimeas.polito.it",
+     "scopeNote": "Theo các bài báo của đội CubeSat và trang ESA.",
+     "units": [
+      {
+       "name": "STAR Lab — Systems and Technologies for Aerospace Research",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Torino",
+       "topics": "Thiết kế, chế tạo và vận hành vệ tinh nhỏ (e-st@r, SPEISAT, ELECTRA), dẫn đường – định vị – điều khiển, hẹn gặp và ghép nối, bay đội hình.",
+       "url": "https://www.polito.it/en/node/8831",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sabrina Corpino",
+          "role": "Giáo sư; điều phối STAR Lab và CubeSat Team",
+          "url": "https://iris.polito.it/handle/11583/2657687"
+         },
+         {
+          "name": "Fabrizio Stesina",
+          "role": "Chưa rõ — thành viên STAR Lab (trang không ghi chức danh)",
+          "url": "https://iris.polito.it/handle/11583/2657687"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iris.polito.it/handle/11583/2657687"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đội CubeSat và STARlab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Torino",
+       "topics": "Đội CubeSat (từ 2006–2008, hơn 150 sinh viên) do nhóm Hệ thống và Công nghệ Hàng không Vũ trụ (STARlab) điều phối: e-st@r-I (2012), e-st@r-II, SpeiSat (2023, cho ASI và Tòa Thánh Vatican), ELECTRA (với ESA).",
+       "url": "https://www.dimeas.polito.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Chiesa",
+          "role": "Giáo sư bảo trợ e-st@r; trưởng nhóm ASSET (2012)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         },
+         {
+          "name": "Nicole Viola",
+          "role": "Giáo sư bảo trợ e-st@r (2012)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         },
+         {
+          "name": "Luca Bartolucci",
+          "role": "Thành viên nghiên cứu SpeiSat (2024)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         },
+         {
+          "name": "Emanuela La Bella",
+          "role": "Thành viên nghiên cứu SpeiSat (2024)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         },
+         {
+          "name": "Raffaele Mozzillo",
+          "role": "Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         },
+         {
+          "name": "Fabio Nichele",
+          "role": "Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016)",
+          "url": "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "padova",
+   "city": "Padova",
+   "coordinates": [
+    11.88,
+    45.41
+   ],
+   "institutions": [
+    {
+     "name": "Università di Padova — CISAS \"Giuseppe Colombo\"",
+     "type": "university",
+     "research": "Thiết bị vũ trụ, động lực học vệ tinh, ứng dụng vũ trụ.",
+     "url": "https://cisas.unipd.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://cisas.unipd.it",
+     "scopeNote": "Theo các thông báo tuyển dụng/hợp đồng nghiên cứu của CISAS (2024–2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc CISAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Padova",
+       "topics": "Trung tâm vũ trụ của trường: thiết bị bay, robot vũ trụ, đo đạc hàng không vũ trụ, cấu trúc cho sứ mệnh.",
+       "url": "https://www.unipd.it/centri-di-ateneo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giampaolo Piotto",
+          "role": "Giám đốc trung tâm",
+          "url": "https://www.unipd.it/centri-di-ateneo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unipd.it/centri-di-ateneo"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Phụ trách khoa học đề tài",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Padova",
+       "topics": "Trung tâm Nghiên cứu và Hoạt động Vũ trụ (một trong 14 trung tâm của trường): thám hiểm và robot vũ trụ, thiết bị hàng không vũ trụ, đẩy plasma và ăng-ten plasma, GNSS.",
+       "url": "https://cisas.unipd.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefano Debei",
+          "role": "Cựu giám đốc CISAS (theo bài trình bày 2017)",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         },
+         {
+          "name": "Bortolino Saggin",
+          "role": "Giáo sư; phụ trách khoa học đề tài tại CISAS",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         },
+         {
+          "name": "Daniele Pavarin",
+          "role": "Giáo sư; phụ trách khoa học đề tài tại CISAS",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         },
+         {
+          "name": "Mirco Zaccariotto",
+          "role": "Giáo sư; phụ trách khoa học đề tài tại CISAS",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         },
+         {
+          "name": "Alessandro Caporali",
+          "role": "Giáo sư; phụ trách khoa học đề tài tại CISAS",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         },
+         {
+          "name": "Giampiero Naletto",
+          "role": "Giáo sư; phụ trách khoa học đề tài tại CISAS",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "forli",
+   "city": "Forlì",
+   "coordinates": [
+    12.04,
+    44.22
+   ],
+   "institutions": [
+    {
+     "name": "Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.",
+     "url": "https://site.unibo.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://site.unibo.it",
+     "scopeNote": "Theo các bài báo của phòng thí nghiệm.",
+     "units": [
+      {
+       "name": "Microsatellites and Space Microsystems Laboratory (u3S)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Bologna",
+       "topics": "Vi vệ tinh (ALMASat, ESEO), động cơ đẩy vi mô, dẫn đường bằng GPS, phân đoạn mặt đất, dẫn đường không gian sâu cho vệ tinh nhỏ.",
+       "url": "https://www.unibo.it/sitoweb/paolo.tortora",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paolo Tortora",
+          "role": "Giáo sư; phụ trách phòng thí nghiệm",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+         },
+         {
+          "name": "Dario Modenini",
+          "role": "Chưa rõ — thành viên theo bài trình bày của phòng thí nghiệm",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đồng tác giả nghiên cứu u3S",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Bologna",
+       "topics": "Hoạt động đào tạo vệ tinh nhỏ (ALMASat-1, ESEO) và thử nghiệm CubeSat liên kết với STARlab Torino.",
+       "url": "https://site.unibo.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Bosco",
+          "role": "Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015)",
+          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+         },
+         {
+          "name": "Alfredo Locarini",
+          "role": "Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015)",
+          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+         },
+         {
+          "name": "Andrea Curatolo",
+          "role": "Chưa rõ — đồng tác giả bài u3S và STARlab (2024)",
+          "url": "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "napoli",
+   "city": "Napoli",
+   "coordinates": [
+    14.27,
+    40.85
+   ],
+   "institutions": [
+    {
+     "name": "Università di Napoli Federico II — Dipartimento di Ingegneria Industriale (Space)",
+     "type": "university",
+     "research": "Bay đội hình vệ tinh, radar khẩu độ tổng hợp, hệ thống vũ trụ.",
+     "url": "https://www.dii.unina.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dii.unina.it",
+     "scopeNote": "Theo tờ giới thiệu nhóm và danh mục dự án của Khoa Kỹ thuật Công nghiệp.",
+     "units": [
+      {
+       "name": "Phân ngành Hàng không vũ trụ (DII)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Napoli Federico II",
+       "topics": "Động lực học và điều khiển hệ thống vũ trụ, vi trọng lực, động cơ đẩy, hệ thống vũ trụ, vật liệu chống nhiệt; hệ vệ tinh phân tán, tác nghiệp tiếp cận gần, nhận thức tình huống vũ trụ.",
+       "url": "https://c3harme.eu/?p=108",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giancarmine Fasano",
+          "role": "Phó giáo sư (Associate Professor); hệ vệ tinh phân tán và tác nghiệp tiếp cận gần",
+          "url": "https://www-cloudfront-alias.coursera.org/instructor/~101407834"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cloudfront-alias.coursera.org/instructor/~101407834"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm Hệ thống Hàng không Vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Napoli",
+       "topics": "Nhóm Hệ thống Hàng không Vũ trụ: dẫn đường và điều khiển, phân tích sứ mệnh và động lực học quỹ đạo, viễn thám từ vũ trụ (SAR song tĩnh, chòm CubeSat RODiO), giám sát không gian và quản lý giao thông vũ trụ; khí động lực siêu thanh (ARES, HEATS).",
+       "url": "https://www.dii.unina.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Grassi",
+          "role": "Trưởng nhóm Hệ thống Hàng không Vũ trụ",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         },
+         {
+          "name": "Antonio Moccia",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         },
+         {
+          "name": "Domenico Accardo",
+          "role": "Thành viên nhóm",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         },
+         {
+          "name": "Giancarlo Rufino",
+          "role": "Thành viên nhóm",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         },
+         {
+          "name": "Alfredo Renga",
+          "role": "Giáo sư phụ trách môn Thiết kế sứ mệnh vũ trụ",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         },
+         {
+          "name": "Raffaele Savino",
+          "role": "Giáo sư; chủ nhiệm dự án ARES",
+          "url": "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "capua",
+   "city": "Capua",
+   "coordinates": [
+    14.21,
+    41.11
+   ],
+   "institutions": [
+    {
+     "name": "CIRA — Centro Italiano Ricerche Aerospaziali",
+     "type": "institute",
+     "research": "Nghiên cứu hàng không vũ trụ: tái nhập, kết cấu và hệ thống vũ trụ.",
+     "url": "https://www.cira.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cira.it",
+     "scopeNote": "Theo bài đăng LinkedIn, CV công khai và đề xuất thực tập.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CIRA",
+       "topics": "Trung tâm nghiên cứu hàng không vũ trụ Ý (Capua): bay siêu thanh, tái nhập khí quyển, vệ tinh, thiết bị bay không người lái Mặt Trăng, chương trình PRORA.",
+       "url": "https://aiad.it/aziende-federate/cira-centro-italiano-ricerche-aerospaziali-2026/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tommaso Edoardo Frosini",
+          "role": "Chủ tịch",
+          "url": "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+         },
+         {
+          "name": "Stefania Cantoni",
+          "role": "Tổng giám đốc (Direttore Generale)",
+          "url": "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Ban và lãnh đạo khác",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CIRA",
+       "topics": "Trung tâm Nghiên cứu Hàng không Vũ trụ Ý (Capua, lập 1984, ASI là cổ đông kiểm soát); thực hiện Chương trình quốc gia PRORA; kế hoạch 2026–2028 có vệ tinh nhẹ thế hệ mới.",
+       "url": "https://www.cira.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Salvatore Borrelli",
+          "role": "Giám đốc Ban Vũ trụ (Direzione Spazio)",
+          "url": "https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C"
+         },
+         {
+          "name": "Mario Cosmo",
+          "role": "Cựu tổng giám đốc (01/2015–03/2017)",
+          "url": "https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C"
+         },
+         {
+          "name": "Alessandra Lucia Zollo",
+          "role": "Hướng dẫn thực tập, phòng thí nghiệm Khí tượng (METE)",
+          "url": "https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ITA",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

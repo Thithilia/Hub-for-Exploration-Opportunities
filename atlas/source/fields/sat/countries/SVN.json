@@ -1,0 +1,65 @@
+{
+ "cities": [
+  {
+   "id": "ljubljana",
+   "city": "Ljubljana",
+   "coordinates": [
+    14.51,
+    46.06
+   ],
+   "institutions": [
+    {
+     "name": "University of Ljubljana — Faculty of Electrical Engineering (Space)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (NEMO-HD, TRISAT), truyền thông vệ tinh.",
+     "url": "https://www.fe.uni-lj.si",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.fe.uni-lj.si",
+     "scopeNote": "Chỉ suy ra từ bài báo 2016 và giáo trình môn học; chưa có trang nhóm vũ trụ.",
+     "units": [
+      {
+       "name": "Liên lạc vệ tinh và Trung tâm xuất sắc Vesolje-SI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Ljubljana",
+       "topics": "Liên lạc và định vị vệ tinh, kỹ thuật vô tuyến; Trung tâm xuất sắc Vesolje-SI ở Ljubljana làm vi vệ tinh (dưới 100 kg). Vệ tinh TRISAT thuộc Đại học Maribor, không thuộc trường này.",
+       "url": "https://fe.uni-lj.si/en/faculty-of-electrical-engineering/space-technologies/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leon Pavlovič",
+          "role": "Chưa rõ — Trung tâm xuất sắc Vesolje-SI (email của khoa)",
+          "url": "https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/"
+         },
+         {
+          "name": "Boštjan Batagelj",
+          "role": "Giáo sư, Phòng thí nghiệm Bức xạ và Quang học; phó trưởng khoa phụ trách nghiên cứu; tác giả giáo trình liên lạc vệ tinh",
+          "url": "https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/"
+         },
+         {
+          "name": "Matjaž Vidmar",
+          "role": "Giáo sư; trưởng Phòng thí nghiệm Bức xạ và Quang học; tác giả giáo trình kỹ thuật vô tuyến",
+          "url": "https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fe.uni-lj.si/en/o-fakulteti/organiziranost-fakultete/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SVN",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

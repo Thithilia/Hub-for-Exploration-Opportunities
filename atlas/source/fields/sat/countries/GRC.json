@@ -1,0 +1,175 @@
+{
+ "cities": [
+  {
+   "id": "athens",
+   "city": "Athens",
+   "coordinates": [
+    23.73,
+    37.98
+   ],
+   "institutions": [
+    {
+     "name": "National Technical University of Athens — School of Electrical and Computer Engineering (Space)",
+     "type": "university",
+     "research": "Truyền thông vệ tinh, vệ tinh nhỏ.",
+     "url": "https://www.ece.ntua.gr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ece.ntua.gr",
+     "scopeNote": "Theo tin và trang nhân sự của Trường Kỹ thuật Điện và Máy tính NTUA.",
+     "units": [
+      {
+       "name": "Nhóm Thông tin vô tuyến và vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Technical University of Athens",
+       "topics": "Nhóm Thông tin vô tuyến và vệ tinh: kênh truyền vệ tinh (thí nghiệm AlphaSAT), liên kết quang cho mạng vệ tinh (dự án ESA ONSET), tối ưu hệ vệ tinh thông lượng cao bằng học sâu (SATNEX IV), thông tin quang vũ trụ sâu; Phòng thí nghiệm Thông tin vô tuyến và đường dài (WLDCL).",
+       "url": "https://www.ece.ntua.gr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Athanasios D. Panagopoulos",
+          "role": "Giáo sư (từ 09/2021); trưởng nhóm Thông tin vô tuyến và vệ tinh",
+          "url": "https://www.ece.ntua.gr/article/389"
+         },
+         {
+          "name": "Charilaos I. Kourogiorgas",
+          "role": "Thành viên dự án SATNEX IV",
+          "url": "https://www.ece.ntua.gr/article/389"
+         },
+         {
+          "name": "Christos N. Efrem",
+          "role": "Thành viên dự án SATNEX IV",
+          "url": "https://www.ece.ntua.gr/article/389"
+         },
+         {
+          "name": "Nikolaos K. Lyras",
+          "role": "Thành viên dự án SATNEX IV",
+          "url": "https://www.ece.ntua.gr/article/389"
+         },
+         {
+          "name": "Christos Capsalis",
+          "role": "Giáo sư danh dự; giám đốc WLDCL, dạy Thông tin vệ tinh",
+          "url": "https://www.ece.ntua.gr/article/389"
+         },
+         {
+          "name": "Pavlos-Petros P. Sotiriadis",
+          "role": "Giáo sư; thành viên HĐQT Trung tâm Vũ trụ Hy Lạp (2020–2025)",
+          "url": "https://www.ece.ntua.gr/article/389"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ece.ntua.gr/article/389"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Hellenic Space Center",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Hy Lạp; chương trình vệ tinh nhỏ quốc gia.",
+     "url": "https://hsc.gov.gr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://hsc.gov.gr",
+     "scopeNote": "Theo hồ sơ diễn giả và chương trình Greek Space Tech Forum (07/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hellenic Space Center",
+       "topics": "Cơ quan vũ trụ Hy Lạp: chiến lược vũ trụ quốc gia, chương trình HELLAS-SPACE 2.0, vệ tinh nhỏ quan sát Trái Đất, radar theo dõi không gian.",
+       "url": "https://hsc.gov.gr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuel Rammos",
+          "role": "Chủ tịch (từ 03/2025)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Dimitris Bliziotis",
+          "role": "Cán bộ khoa học (Scientific Officer)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Dimitris Christopoulos",
+          "role": "Cán bộ khoa học (Scientific Officer)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Athena Coustenis",
+          "role": "Thành viên hội đồng; giám đốc nghiên cứu CNRS",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "thessaloniki",
+   "city": "Thessaloniki",
+   "coordinates": [
+    22.94,
+    40.64
+   ],
+   "institutions": [
+    {
+     "name": "Aristotle University of Thessaloniki — SpaceDot / AcubeSAT",
+     "type": "university",
+     "research": "Vệ tinh nano sinh học (AcubeSAT, chương trình ESA Fly Your Satellite).",
+     "url": "https://acubesat.spacedot.gr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://acubesat.spacedot.gr",
+     "scopeNote": "Chỉ tìm được một giảng viên hướng dẫn qua hồ sơ cựu thành viên; trang nhóm chưa lấy được.",
+     "units": [
+      {
+       "name": "SpaceDot — AcubeSAT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "Nhóm sinh viên phi lợi nhuận (thành lập 2020) làm CubeSat 3U AcubeSAT với thí nghiệm sinh học nấm men trên chip vi lưu (chương trình ESA Fly Your Satellite!); trường còn có PeakSat (liên lạc quang laser) và trạm quang học mặt đất HolOGS-1.",
+       "url": "https://www.esa.int/Education/CubeSats_-_Fly_Your_Satellite/Meet_the_team_AcubeSAT",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alkiviadis Hatzopoulos",
+          "role": "Giáo sư (hướng dẫn luận văn FDIR cho AcubeSAT)",
+          "url": "https://www.esa.int/articles/greek-cubesats-ready-for-assembly"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/articles/greek-cubesats-ready-for-assembly"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GRC",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

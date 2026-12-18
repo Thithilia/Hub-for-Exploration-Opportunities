@@ -1,4 +1,4 @@
-﻿.home-page {
+.home-page {
   background: #ffffff;
 }
 
@@ -908,7 +908,7 @@ body[data-page="index.html"] .home-lead-hero .home-lead-hero__title {
 }
 
 .home-programs-hero--cartwheel {
-  --home-programs-bg-image: url("../image/cartwheel-galaxy-webb.webp");
+  --home-programs-bg-image: url("../image/cartwheel-galaxy-webb-web.webp");
   padding-bottom: calc(76px + 3cm);
   background: #292b58;
 }
@@ -1366,5 +1366,11 @@ body[data-page="index.html"] .home-research--aero .home-research__heading {
   .home-research--aero .home-circle-item:hover .home-circle-item__visual,
   .home-research--aero .home-circle-item:focus-visible .home-circle-item__visual {
     transform: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .home-programs-hero--cartwheel {
+    --home-programs-bg-image: url("../image/cartwheel-galaxy-webb-mobile.webp");
   }
 }

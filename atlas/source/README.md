@@ -4,7 +4,7 @@ Bản đồ thế giới tương tác về các cơ quan nghiên cứu thiên v�
 
 Bấm vào một nước để xem các thành phố. Bấm vào thành phố để xem cơ quan nghiên cứu. Bấm vào cơ quan để xem từng đơn vị hoặc nhóm và danh sách nhà nghiên cứu, kèm đường dẫn và nguồn.
 
-Dự án đi cùng [Space-Verse](https://thithilia.github.io/Space-Verse).
+Dự án đi cùng [Space-Verse](https://thithilia.github.io/Hub-for-Exploration-Opportunities).
 
 ## Tiến độ
 

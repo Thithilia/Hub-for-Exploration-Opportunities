@@ -1,0 +1,234 @@
+{
+ "cities": [
+  {
+   "id": "lisboa",
+   "city": "Lisboa",
+   "coordinates": [
+    -9.14,
+    38.72
+   ],
+   "institutions": [
+    {
+     "name": "Instituto Superior Técnico — ISTSat / Space Systems",
+     "type": "university",
+     "research": "Vệ tinh nano (ISTSat-1), hệ thống vũ trụ.",
+     "url": "https://tecnico.ulisboa.pt",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://tecnico.ulisboa.pt",
+     "scopeNote": "Theo trang Team của nhóm và tin INESC-ID (12/2026).",
+     "units": [
+      {
+       "name": "ISTNanosat / NanoSat Lab (ISTSat-1)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituto Superior Técnico",
+       "topics": "Vệ tinh nano ISTSat-1 (thu tín hiệu ADS-B máy bay từ quỹ đạo), anten, trạm mặt đất, phần mềm bay.",
+       "url": "https://istsat-one.tecnico.ulisboa.pt/~istsat-one.daemon/team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rui Rocha",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Gonçalo Tavares",
+          "role": "Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Moisés Piedade",
+          "role": "Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Alexandre Silva",
+          "role": "Kỹ sư phần mềm",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Afonso Muralha",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Bernardo Galego",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Manuel Santos",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Rafael Branco",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Tiago Santos",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inesc-id.pt/?p=7333"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Portugal Space — Agência Espacial Portuguesa",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Bồ Đào Nha.",
+     "url": "https://ptspace.pt",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://ptspace.pt",
+     "scopeNote": "Theo trang \"Our people\" của Portugal Space.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Portugal Space",
+       "topics": "Cơ quan vũ trụ Bồ Đào Nha: chiến lược Portugal Espaço 2030, cảng vũ trụ Santa Maria (Azores), chòm vệ tinh Atlantic, đại diện tại ESA.",
+       "url": "https://ptspace.pt",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ricardo Conde",
+          "role": "Chủ tịch",
+          "url": "https://ptspace.pt/wp-content/uploads/2026/06/New-Space-Atlantic-Summit-2026-Agenda-PT-1.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ptspace.pt/wp-content/uploads/2026/06/New-Space-Atlantic-Summit-2026-Agenda-PT-1.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Ban điều hành",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Portugal Space",
+       "topics": "Cơ quan vũ trụ Bồ Đào Nha (lập 2019, trụ sở đảo Santa Maria, Azores): thực hiện chiến lược \"Portugal Espaço 2030\", đại diện ở ESA, ESO, SKAO, EUSPA.",
+       "url": "https://ptspace.pt",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eduardo Ferreira",
+          "role": "Phó chủ tịch",
+          "url": "https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa"
+         },
+         {
+          "name": "Hugo André Costa",
+          "role": "Ủy viên ban điều hành",
+          "url": "https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa"
+         },
+         {
+          "name": "Chiara Manfletti",
+          "role": "Chủ tịch đầu tiên (03/2019–09/2020)",
+          "url": "https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "porto",
+   "city": "Porto",
+   "coordinates": [
+    -8.61,
+    41.15
+   ],
+   "institutions": [
+    {
+     "name": "Universidade do Porto — Faculdade de Engenharia (Space)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, hệ thống tự hành, quan sát đại dương.",
+     "url": "https://sigarra.up.pt/feup",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sigarra.up.pt/feup",
+     "scopeNote": "Theo tài liệu khóa học của FEUP.",
+     "units": [
+      {
+       "name": "FEUP — khóa học vệ tinh và Porto Space Team",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade do Porto",
+       "topics": "Khóa ngắn hạn về cảm biến vệ tinh, kỹ thuật hệ thống vệ tinh nhỏ và New Space; vật liệu kết cấu hàng không vũ trụ (LAETA); nhóm sinh viên Porto Space Team làm CubeSat 1U ICARUS.",
+       "url": "https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-aos-Sensores-de-Satelites.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paulo Garcia",
+          "role": "Phụ trách khóa Giới thiệu cảm biến vệ tinh",
+          "url": "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+         },
+         {
+          "name": "Pedro Camanho",
+          "role": "Giáo sư FEUP; chủ tịch phòng thí nghiệm liên kết LAETA (vật liệu, kết cấu hàng không vũ trụ)",
+          "url": "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đào tạo vệ tinh nhỏ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade do Porto",
+       "topics": "Khóa ngắn hạn về kỹ thuật hệ thống vệ tinh nhỏ (Khoa Kỹ thuật Điện và Máy tính).",
+       "url": "https://sigarra.up.pt/feup",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sérgio Reis Cunha",
+          "role": "Phụ trách khóa Giới thiệu kỹ thuật hệ thống vệ tinh nhỏ",
+          "url": "https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-a-Engenharia-de-Sistemas-de-Pequenos-Satelites.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-a-Engenharia-de-Sistemas-de-Pequenos-Satelites.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "PRT",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,160 @@
+{
+ "cities": [
+  {
+   "id": "luxembourg",
+   "city": "Luxembourg",
+   "coordinates": [
+    6.13,
+    49.61
+   ],
+   "institutions": [
+    {
+     "name": "Luxembourg Space Agency (LSA)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Luxembourg; tài nguyên vũ trụ và công nghiệp vệ tinh.",
+     "url": "https://space-agency.public.lu",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://space-agency.public.lu",
+     "scopeNote": "Theo thông cáo chính phủ (09/2026) và trang The Agency. CEO cũ Marc Serres và phó CEO đều đã rời đi.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Luxembourg Space Agency",
+       "topics": "Cơ quan vũ trụ Luxembourg: tài nguyên vũ trụ (SpaceResources.lu), quan sát Trái Đất, công nghệ, thương mại hoá quỹ đạo thấp.",
+       "url": "https://space-agency.public.lu/en/agency.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ruy Pinto",
+          "role": "CEO tạm quyền (từ 14/09/2026)",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Bob Lamboray",
+          "role": "Quản lý cấp cao; trưởng mảng Thám hiểm và Tài nguyên vũ trụ",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Alessandro Grasso",
+          "role": "Quản lý; trưởng mảng Quan sát Trái Đất",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Charles Koner",
+          "role": "Quản lý; trưởng mảng Công nghệ",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Estelle Badie",
+          "role": "Quản lý quan hệ quốc tế",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space-agency.public.lu/en/agency.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Luxembourg — SnT (SpaceR, SIGCOM)",
+     "type": "university",
+     "research": "Robot vũ trụ, truyền thông vệ tinh.",
+     "url": "https://www.uni.lu/snt-en",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.uni.lu/snt-en",
+     "scopeNote": "Đủ theo trang People của nhóm (12/2026).",
+     "units": [
+      {
+       "name": "SpaceR — Space Robotics Research Group (SnT)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Luxembourg",
+       "topics": "Robot cho thám hiểm Mặt Trăng và hành tinh, robot trên quỹ đạo và thao tác bằng tay máy, LunaLab và Zero-G Lab, AI cho vận hành tự hành.",
+       "url": "https://www.uni.lu/snt-en/research-groups/spacer/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel Angel Olivares Mendez",
+          "role": "Phó giáo sư (Associate Professor / Chief Scientist 2); trưởng nhóm",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Carol Martinez Luna",
+          "role": "Trợ lý giáo sư; phó trưởng nhóm",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Raul Castilla Arquillo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Loick Chovet",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Mhamed Matteo El Hariry",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Lina Maria Amaya Mejia",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Aman Arora",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Alexandre Frantz",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Zhanna Bokal",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Joao Miguel da Costa Magalhaes",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Pedro Lima",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni.lu/snt-en/research-groups/spacer/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "LUX",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

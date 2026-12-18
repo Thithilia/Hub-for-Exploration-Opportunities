@@ -1,0 +1,51 @@
+@city luxembourg | Luxembourg | 6.13, 49.61
+
+@inst Luxembourg Space Agency (LSA)
+city: luxembourg
+type: institute
+url: https://space-agency.public.lu
+research: Cơ quan vũ trụ Luxembourg; tài nguyên vũ trụ và công nghiệp vệ tinh.
+coverage: partial
+structure: 
+structureUrl: https://space-agency.public.lu
+scope: Theo thông cáo chính phủ (09/2026) và trang The Agency. CEO cũ Marc Serres và phó CEO đều đã rời đi.
+
+#unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
+parent: Luxembourg Space Agency
+topics: Cơ quan vũ trụ Luxembourg: tài nguyên vũ trụ (SpaceResources.lu), quan sát Trái Đất, công nghệ, thương mại hoá quỹ đạo thấp.
+url: https://space-agency.public.lu/en/agency.html
+src: https://space-agency.public.lu/en/agency.html
+p: Ruy Pinto | CEO tạm quyền (từ 14/09/2026) | https://space-agency.public.lu/en/agency.html
+p: Bob Lamboray | Quản lý cấp cao; trưởng mảng Thám hiểm và Tài nguyên vũ trụ | https://space-agency.public.lu/en/agency.html
+p: Alessandro Grasso | Quản lý; trưởng mảng Quan sát Trái Đất | https://space-agency.public.lu/en/agency.html
+p: Charles Koner | Quản lý; trưởng mảng Công nghệ | https://space-agency.public.lu/en/agency.html
+p: Estelle Badie | Quản lý quan hệ quốc tế | https://space-agency.public.lu/en/agency.html
+
+@inst University of Luxembourg — SnT (SpaceR, SIGCOM)
+city: luxembourg
+type: university
+url: https://www.uni.lu/snt-en
+research: Robot vũ trụ, truyền thông vệ tinh.
+coverage: full
+structure: 
+structureUrl: https://www.uni.lu/snt-en
+scope: Đủ theo trang People của nhóm (12/2026).
+
+#unit SpaceR — Space Robotics Research Group (SnT)
+kind: Nhóm nghiên cứu
+parent: University of Luxembourg
+topics: Robot cho thám hiểm Mặt Trăng và hành tinh, robot trên quỹ đạo và thao tác bằng tay máy, LunaLab và Zero-G Lab, AI cho vận hành tự hành.
+url: https://www.uni.lu/snt-en/research-groups/spacer/
+src: https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Miguel Angel Olivares Mendez | Phó giáo sư (Associate Professor / Chief Scientist 2); trưởng nhóm | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Carol Martinez Luna | Trợ lý giáo sư; phó trưởng nhóm | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Raul Castilla Arquillo | Nghiên cứu sau tiến sĩ | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Loick Chovet | Nghiên cứu sau tiến sĩ | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Mhamed Matteo El Hariry | Nghiên cứu sau tiến sĩ | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Lina Maria Amaya Mejia | Nghiên cứu sinh (Doctoral researcher) | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Aman Arora | Nghiên cứu sinh (Doctoral researcher) | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Alexandre Frantz | Nghiên cứu sinh (Doctoral researcher) | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Zhanna Bokal | Kỹ thuật viên / chuyên viên R&D | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Joao Miguel da Costa Magalhaes | Kỹ thuật viên / chuyên viên R&D | https://www.uni.lu/snt-en/research-groups/spacer/people
+p: Pedro Lima | Kỹ thuật viên / chuyên viên R&D | https://www.uni.lu/snt-en/research-groups/spacer/people

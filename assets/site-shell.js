@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   const pagesByLocale = {
     en: new Set(["index.html", "about.html", "projects.html", "contact.html", "research.html", "opportunities.html", "resources.html", "licensing.html"]),
     fr: new Set(["index.html", "about.html", "projects.html", "contact.html", "research.html", "opportunities.html", "resources.html", "licensing.html"]),
@@ -17,13 +17,13 @@
       "opportunities/summer-schools-workshops-conferences.html",
       "opportunities/competitions.html",
       "resources.html",
-      "fields/astrophysics-&-cosmology.html",
+      "fields/astrophysics-and-cosmology.html",
       "fields/astrophysics/exoplanets.html",
       "fields/astrophysics/gamma-ray-astronomy.html",
       "fields/astrophysics/microlensing.html",
       "fields/satellite-technology.html",
       "fields/remote-sensing.html",
-      "fields/remote-sensing-&-earth-sciences.html",
+      "fields/remote-sensing.html",
       "fields/earth-sciences.html",
       "fields/space-physics.html",
       "fields/particle-physics.html",
@@ -32,7 +32,7 @@
       "resources/profile-building.html",
       "resources/scientific-programming.html",
       "resources/maths.html",
-      "resources/CM-SR.html",
+      "resources/classical-mechanics-special-relativity.html",
       "resources/thermostat.html",
       "resources/electromagnetism.html",
       "resources/optics.html",
@@ -41,7 +41,7 @@
       "resources/remote-sensing.html",
       "resources/fluid-mechanics.html",
       "resources/earth-science.html",
-      "resources/QM.html",
+      "resources/quantum-mechanics.html",
       "resources/plasma-physics.html",
       "resources/atomic-physics.html",
       "resources/astro-cosmo.html",
@@ -55,7 +55,7 @@
       code: "VI",
       flag: "vi.svg",
       topLinks: [
-        { label: "GitHub", href: "https://github.com/Thithilia/Space-Verse" },
+        { label: "GitHub", href: "https://github.com/Thithilia/Hub-for-Exploration-Opportunities" },
         { label: "Liên hệ", href: "mailto:contact.space-verse@gmail.com" }
       ],
       footer: {
@@ -65,12 +65,12 @@
         contactTitle: "Liên hệ",
         quickLinks: [
           { label: "Về chúng tôi", href: "about.html" },
-          { label: "Nghiên cứu", href: "fields/astrophysics-&-cosmology.html" },
+          { label: "Nghiên cứu", href: "fields/astrophysics-and-cosmology.html" },
           { label: "Tài nguyên", href: "resources.html" }
         ],
         contactLines: [
           "Email: contact.space-verse@gmail.com",
-          "GitHub: github.com/Thithilia/Space-Verse"
+          "GitHub: github.com/Thithilia/Hub-for-Exploration-Opportunities"
         ],
         copyright: "Hub for Exploration Opportunities. Nội dung được cập nhật cho cộng đồng học thuật Việt Nam."
       },
@@ -87,9 +87,9 @@
         {
           type: "submenu",
           label: "Nghiên cứu",
-          href: "fields/astrophysics-&-cosmology.html",
+          href: "fields/astrophysics-and-cosmology.html",
           items: [
-            { label: "Vật lý thiên văn và vũ trụ học", href: "fields/astrophysics-&-cosmology.html" },
+            { label: "Vật lý thiên văn và vũ trụ học", href: "fields/astrophysics-and-cosmology.html" },
             { label: "Công nghệ vệ tinh", href: "fields/satellite-technology.html" },
             { label: "Viễn thám", href: "fields/remote-sensing.html" },
             { label: "Khoa học Trái Đất", href: "fields/earth-sciences.html" },
@@ -117,7 +117,7 @@
       code: "EN",
       flag: "gb.svg",
       topLinks: [
-        { label: "GitHub", href: "https://github.com/Thithilia/Space-Verse" },
+        { label: "GitHub", href: "https://github.com/Thithilia/Hub-for-Exploration-Opportunities" },
         { label: "Contact", href: "mailto:contact.space-verse@gmail.com" }
       ],
       footer: {
@@ -133,7 +133,7 @@
         ],
         contactLines: [
           "Email: contact.space-verse@gmail.com",
-          "GitHub: github.com/Thithilia/Space-Verse"
+          "GitHub: github.com/Thithilia/Hub-for-Exploration-Opportunities"
         ],
         copyright: "Hub for Exploration Opportunities. Shared openly for the student community."
       },
@@ -145,7 +145,7 @@
           label: "Research",
           href: "research.html",
           items: [
-            { label: "Astrophysics and cosmology · Vietnamese", href: "fields/astrophysics-&-cosmology.html", locale: "vi" },
+            { label: "Astrophysics and cosmology · Vietnamese", href: "fields/astrophysics-and-cosmology.html", locale: "vi" },
             { label: "Satellite technology · Vietnamese", href: "fields/satellite-technology.html", locale: "vi" },
             { label: "Remote sensing · Vietnamese", href: "fields/remote-sensing.html", locale: "vi" },
             { label: "Earth science · Vietnamese", href: "fields/earth-sciences.html", locale: "vi" },
@@ -174,7 +174,7 @@
       code: "FR",
       flag: "fr.svg",
       topLinks: [
-        { label: "GitHub", href: "https://github.com/Thithilia/Space-Verse" },
+        { label: "GitHub", href: "https://github.com/Thithilia/Hub-for-Exploration-Opportunities" },
         { label: "Contact", href: "mailto:contact.space-verse@gmail.com" }
       ],
       footer: {
@@ -190,7 +190,7 @@
         ],
         contactLines: [
           "Email: contact.space-verse@gmail.com",
-          "GitHub: github.com/Thithilia/Space-Verse"
+          "GitHub: github.com/Thithilia/Hub-for-Exploration-Opportunities"
         ],
         copyright: "Hub for Exploration Opportunities. Ressources ouvertes pour la communauté étudiante."
       },
@@ -202,7 +202,7 @@
           label: "Recherche",
           href: "research.html",
           items: [
-            { label: "Astrophysique et cosmologie · en vietnamien", href: "fields/astrophysics-&-cosmology.html", locale: "vi" },
+            { label: "Astrophysique et cosmologie · en vietnamien", href: "fields/astrophysics-and-cosmology.html", locale: "vi" },
             { label: "Technologies satellitaires · en vietnamien", href: "fields/satellite-technology.html", locale: "vi" },
             { label: "Télédétection · en vietnamien", href: "fields/remote-sensing.html", locale: "vi" },
             { label: "Sciences de la Terre · en vietnamien", href: "fields/earth-sciences.html", locale: "vi" },
@@ -265,7 +265,7 @@
           return `<a href="${href}"${current}>${subItem.label}</a>`;
         }).join("");
         const href = item.href ? ` data-href="${localeHref(locale, item.href)}"` : "";
-        const active = item.href === page || (item.href === "fields/astrophysics-&-cosmology.html" && page.startsWith("fields/")) || (["opportunities.html", "opportunities/graduate-programs.html"].includes(item.href) && page.startsWith("opportunities/"));
+        const active = item.href === page || (item.href === "fields/astrophysics-and-cosmology.html" && page.startsWith("fields/")) || (["opportunities.html", "opportunities/graduate-programs.html"].includes(item.href) && page.startsWith("opportunities/"));
         return `<div class="nav-item has-submenu" data-active="${active}"><button type="button" aria-expanded="false"${href}>${item.label}</button><div class="submenu">${submenu}</div></div>`;
       }
       const href = localeHref(locale, item.href);
@@ -291,7 +291,7 @@
         <div class="site-header__bar">
           <a class="brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
             <span class="brand__mark" aria-hidden="true">
-              <img src="${root}assets/space-verse-logo.png" alt="" width="1254" height="1254">
+              <img src="${root}assets/space-verse-logo-256.webp" alt="" width="256" height="256">
             </span>
             <span class="brand__name">Hub for Exploration Opportunities</span>
           </a>
@@ -316,10 +316,10 @@
 
   function renderFooter() {
     if (!footerRoot) return;
-    const researchHref = locale === "vi" ? localeHref("vi", "fields/astrophysics-&-cosmology.html") : localeHref(locale, "research.html");
+    const researchHref = locale === "vi" ? localeHref("vi", "fields/astrophysics-and-cosmology.html") : localeHref(locale, "research.html");
     const opportunitiesHref = locale === "vi" ? localeHref("vi", "opportunities/graduate-programs.html") : localeHref(locale, "opportunities.html");
     const resourcesHref = localeHref(locale, "resources.html");
-    const githubHref = "https://github.com/Thithilia/Space-Verse";
+    const githubHref = "https://github.com/Thithilia/Hub-for-Exploration-Opportunities";
 
     const footerContent = {
       vi: {
@@ -332,7 +332,7 @@
         ],
         researchHeading: "Nghiên cứu",
         researchItems: [
-          { label: "Vật lý thiên văn và vũ trụ học", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Vật lý thiên văn và vũ trụ học", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
           { label: "Công nghệ vệ tinh", href: localeHref("vi", "fields/satellite-technology.html") },
           { label: "Viễn thám", href: localeHref("vi", "fields/remote-sensing.html") },
           { label: "Khoa học Trái Đất", href: localeHref("vi", "fields/earth-sciences.html") },
@@ -360,7 +360,7 @@
         ],
         researchHeading: "Research",
         researchItems: [
-          { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
           { label: "Satellite technology", href: localeHref("vi", "fields/satellite-technology.html") },
           { label: "Remote sensing", href: localeHref("vi", "fields/remote-sensing.html") },
           { label: "Earth science", href: localeHref("vi", "fields/earth-sciences.html") },
@@ -388,7 +388,7 @@
         ],
         researchHeading: "Recherche",
         researchItems: [
-          { label: "Astrophysique et cosmologie", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+          { label: "Astrophysique et cosmologie", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
           { label: "Technologies satellitaires", href: localeHref("vi", "fields/satellite-technology.html") },
           { label: "Télédétection", href: localeHref("vi", "fields/remote-sensing.html") },
           { label: "Sciences de la Terre", href: localeHref("vi", "fields/earth-sciences.html") },
@@ -416,7 +416,7 @@
       ],
       researchHeading: "Research",
       researchItems: [
-        { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-&-cosmology.html") },
+        { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
         { label: "Satellite technology", href: localeHref("vi", "fields/satellite-technology.html") },
         { label: "Remote sensing", href: localeHref("vi", "fields/remote-sensing.html") },
         { label: "Earth science", href: localeHref("vi", "fields/earth-sciences.html") },
@@ -446,11 +446,11 @@
           <div class="site-footer__identity">
             <a class="site-footer__brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
               <span class="site-footer__mark" aria-hidden="true">
-                <img src="${root}assets/space-verse-logo.png" alt="" width="1254" height="1254">
+                <img src="${root}assets/space-verse-logo-256.webp" alt="" width="256" height="256">
               </span>
               <span>Hub for Exploration Opportunities</span>
             </a>
-            <img class="site-footer__mascot" src="${root}image/coolheo.png" alt="${footerContent.mascotAlt}" width="1254" height="1254" loading="lazy">
+            <img class="site-footer__mascot" src="${root}image/coolheo-footer.webp" alt="${footerContent.mascotAlt}" width="320" height="320" loading="lazy">
             <div class="site-footer__utility" aria-label="GitHub repository and copyright">
               <a class="site-footer__utility-link" href="${githubHref}" target="_blank" rel="noopener noreferrer">${githubIcon}<span>GitHub</span></a>
               <div class="site-footer__copyright">© <span id="footer-year"></span> Hub for Exploration Opportunities.</div>
@@ -539,17 +539,6 @@
     });
   }
 
-  function updateAlternateLinks() {
-    const existing = Array.from(document.querySelectorAll('link[rel="alternate"][hreflang]'));
-    existing.forEach((element) => element.remove());
-    Object.keys(localeConfig).forEach((key) => {
-      const link = document.createElement("link");
-      link.rel = "alternate";
-      link.hreflang = key;
-      link.href = localeHref(key, resolveLocaleTarget(key));
-      document.head.appendChild(link);
-    });
-  }
 
   renderFavicon();
   const analyticsScript = document.createElement("script");
@@ -559,5 +548,5 @@
   renderHeader();
   renderFooter();
   enhanceInteractions();
-  updateAlternateLinks();
+
 })();

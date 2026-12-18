@@ -11,7 +11,7 @@
       overviewText: "Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu.",
       items: [
         {
-          href: "fields/astrophysics-&-cosmology.html",
+          href: "fields/astrophysics-and-cosmology.html",
           title: "Vật lý thiên văn và vũ trụ học",
           summary: "Từ quan sát đa bước sóng đến cấu trúc, lịch sử và tương lai của vũ trụ."
         },
@@ -101,7 +101,7 @@
   const compactNavigation = window.matchMedia("(max-width: 1199px), (hover: none) and (pointer: coarse)");
 
   function activeHref() {
-    if (page.startsWith("fields/astrophysics/")) return "fields/astrophysics-&-cosmology.html";
+    if (page.startsWith("fields/astrophysics/")) return "fields/astrophysics-and-cosmology.html";
     if (page.startsWith("fields/earth-sciences/")) return "fields/earth-sciences.html";
     return page;
   }

@@ -1,0 +1,2128 @@
+{
+ "cities": [
+  {
+   "id": "guildford",
+   "city": "Guildford",
+   "coordinates": [
+    -0.57,
+    51.24
+   ],
+   "institutions": [
+    {
+     "name": "University of Surrey — Surrey Space Centre",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, robot vũ trụ, động cơ đẩy, rác vũ trụ (RemoveDEBRIS).",
+     "url": "https://www.surrey.ac.uk/surrey-space-centre",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.surrey.ac.uk/surrey-space-centre",
+     "scopeNote": "Giảng viên và nghiên cứu viên theo hai trang danh sách (12/2026); chưa có nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Surrey Space Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Surrey",
+       "topics": "Vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh, cơ học quỹ đạo, viễn thám vệ tinh, động cơ đẩy điện, môi trường bức xạ vũ trụ.",
+       "url": "https://www.surrey.ac.uk/surrey-space-centre",
+       "researchers": {
+        "people": [
+         {
+          "name": "Keith Ryden",
+          "role": "Trưởng trung tâm; giáo sư kỹ thuật vũ trụ",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Martin Sweeting",
+          "role": "Giáo sư xuất sắc (Distinguished Professor) kỹ thuật vũ trụ",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Christopher Bridges",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Raffaella Guida",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Andrea Lucca Fabris",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Nicola Baresi",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Sungwoo Lim",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Ben Clewer",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Christopher Davis",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Alesia Herasimenka",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Fan Lei",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Craig Underwood",
+          "role": "Giáo sư danh dự (Emeritus Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         }
+        ],
+        "external": [
+         {
+          "name": "Clive Dyer",
+          "role": "Giáo sư thỉnh giảng (Visiting Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         }
+        ],
+        "sources": [
+         "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Cán bộ học thuật Surrey Space Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Surrey",
+       "topics": "Kỹ thuật vũ trụ, cơ học quỹ đạo, xử lý dữ liệu trên tàu, viễn thám vệ tinh, đẩy điện.",
+       "url": "https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhân sự nghiên cứu Surrey Space Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Surrey",
+       "topics": "Thời tiết vũ trụ và bức xạ khí quyển, robot vũ trụ.",
+       "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rachel Moloney",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://www.surrey.ac.uk/people/sam-simaei"
+         },
+         {
+          "name": "Sam Simaei",
+          "role": "Nghiên cứu viên robot vũ trụ",
+          "url": "https://www.surrey.ac.uk/people/sam-simaei"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.surrey.ac.uk/people/sam-simaei"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nghiên cứu sinh Surrey Space Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Surrey",
+       "topics": "Rác vũ trụ và lập kế hoạch gắp, động cơ đẩy điện, cơ học quỹ đạo, môi trường bức xạ vũ trụ.",
+       "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students",
+       "researchers": {
+        "people": [
+         {
+          "name": "Al Adil Al Hinai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Thomas Barbier",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Colin Chau",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Chedi Chedi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Wojciech Kalinowski",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Silvia Masillo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Caroline O'Connell",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "John Papoudos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Chris Rees",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Robert Skilton",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Phillip Thomas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Mansur Tisaev",
+          "role": "Nghiên cứu sinh",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Matthew Barker",
+          "role": "Nghiên cứu viên môi trường bức xạ vũ trụ (trong danh sách nghiên cứu sinh)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Hamza Eren Gunaltay",
+          "role": "Nghiên cứu viên động cơ đẩy điện (trong danh sách nghiên cứu sinh)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         },
+         {
+          "name": "Oliver Hitchens",
+          "role": "Chưa rõ — có tên trong danh sách nghiên cứu sinh, trang không ghi vai trò",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "harwell",
+   "city": "Harwell (Oxfordshire)",
+   "coordinates": [
+    -1.31,
+    51.57
+   ],
+   "institutions": [
+    {
+     "name": "ESA ECSAT — European Centre for Space Applications and Telecommunications",
+     "type": "institute",
+     "research": "Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí hậu.",
+     "url": "https://www.esa.int/About_Us/ECSAT",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ECSAT",
+     "scopeNote": "Theo chú thích ảnh của ESA, 07/2023.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ECSAT",
+       "topics": "Trung tâm ứng dụng và viễn thông của ESA (Harwell): viễn thông vệ tinh, định vị, khả năng chống chịu.",
+       "url": "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laurent Jaffart",
+          "role": "Giám đốc Khả năng chống chịu, Định vị và Kết nối (từ 02/2026); trưởng ECSAT",
+          "url": "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Lãnh đạo trước đây",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ECSAT",
+       "topics": "Trung tâm của ESA ở Harwell (khánh thành 2015): viễn thông vệ tinh, khí hậu, Trung tâm 5G/6G, ươm tạo doanh nghiệp (BIC UK), chương trình Moonlight.",
+       "url": "https://www.esa.int/About_Us/ECSAT",
+       "researchers": {
+        "people": [
+         {
+          "name": "Magali Vaissiere",
+          "role": "Cựu trưởng ECSAT; Giám đốc Viễn thông và Ứng dụng tích hợp của ESA",
+          "url": "https://esa.int/Space_in_Member_States/United_Kingdom/Ambitious_10-year_vision_for_ESA_s_facility_in_the_UK"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://esa.int/Space_in_Member_States/United_Kingdom/Ambitious_10-year_vision_for_ESA_s_facility_in_the_UK"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Quyền trưởng trung tâm (2023)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ECSAT",
+       "topics": "Trước khi Laurent Jaffart nhận chức (05/2024).",
+       "url": "https://www.esa.int/About_Us/ECSAT",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nick Appleyard",
+          "role": "Quyền trưởng ECSAT (chú thích ảnh 07/2023)",
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2023/07/ESA_unveils_its_Magali_Vaissiere_Conference_Centre"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/ESA_Multimedia/Images/2023/07/ESA_unveils_its_Magali_Vaissiere_Conference_Centre"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "STFC RAL Space",
+     "type": "institute",
+     "research": "Thiết bị vệ tinh khoa học và quan sát Trái Đất, thử nghiệm, trạm mặt đất Chilbolton.",
+     "url": "https://www.ralspace.stfc.ac.uk",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ralspace.stfc.ac.uk",
+     "scopeNote": "Theo các trang ban lãnh đạo của RAL Space. Giám đốc Sarah Beardsley rời chức cuối 10/2026 để sang Surrey Space Institute.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "STFC RAL Space",
+       "topics": "Phòng thí nghiệm vũ trụ quốc gia của Anh (khoảng 350 người): thiết bị bay quan sát Trái Đất và khoa học vũ trụ, thử nghiệm môi trường, dữ liệu CEDA, đài Chilbolton.",
+       "url": "https://www.ralspace.stfc.ac.uk",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brian Moyna",
+          "role": "Trưởng Vận hành; thay giám đốc khi vắng",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Zoe Snelling",
+          "role": "Trưởng Danh mục dự án (Head of Portfolio)",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Charlie Haire",
+          "role": "Trưởng Phát triển kinh doanh",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Paul Eccleston",
+          "role": "Trưởng chủ đề Khoa học và Thám hiểm vũ trụ",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "glasgow",
+   "city": "Glasgow",
+   "coordinates": [
+    -4.25,
+    55.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Strathclyde — Aerospace Centre of Excellence",
+     "type": "university",
+     "research": "Động lực học vũ trụ, vệ tinh nhỏ, tối ưu hoá nhiệm vụ, rác vũ trụ.",
+     "url": "https://www.strath.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.strath.ac.uk",
+     "scopeNote": "Theo trang People của trung tâm (12/2026). Trang có vẻ lâu chưa cập nhật: ghi 26 nghiên cứu viên nhưng chỉ liệt kê 12 nghiên cứu sinh, một số có thể đã tốt nghiệp.",
+     "units": [
+      {
+       "name": "Aerospace Centre of Excellence",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Strathclyde",
+       "topics": "Quản lý giao thông vũ trụ và rác vũ trụ, tối ưu thiết kế đa ngành, phương tiện tiếp cận không gian, khí động lực học khi tái nhập, điều khiển thông minh trên tàu.",
+       "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Massimiliano Vasile",
+          "role": "Giáo sư; giám đốc trung tâm",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Matthew Cartmell",
+          "role": "Giáo sư",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Marcello Lappa",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Marco Fossati",
+          "role": "Giảng viên chính (Senior Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Edmondo Minisci",
+          "role": "Giảng viên chính (Senior Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Christie Maddock",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Annalisa Riccardi",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Mohammed Afsar",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Jinglang Feng",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Jie Yuan",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Deep Bandivadekar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Luis Sanchez Fernandez-Mellado",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Olga Ganilova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Ana Catarina Garbacz Gomes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Robert Garner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Giuseppe Fortunato",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Francesco Marchetti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Fabio Morgado",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Carlos Ortega",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Francesco Torre",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Federico Toso",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         },
+         {
+          "name": "Callum Wilson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Glasgow — Space Glasgow / Space and Exploration Technology Group",
+     "type": "university",
+     "research": "Hệ thống vệ tinh, công nghệ vũ trụ và cảm biến.",
+     "url": "https://www.gla.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gla.ac.uk",
+     "scopeNote": "Trợ lý nghiên cứu và nghiên cứu sinh đủ theo trang nhóm (12/2026); mục giảng viên trên trang để trống nên chỉ có ba đầu mối ở trang liên hệ.",
+     "units": [
+      {
+       "name": "Space and Exploration Technology (SET)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Glasgow",
+       "topics": "Tiếp cận không gian, công nghệ trên quỹ đạo và thám hiểm hành tinh, động lực học quỹ đạo và tư thế, năng lượng từ không gian, khoan trong vi trọng lực.",
+       "url": "https://www.gla.ac.uk/research/az/space-exploration-technology",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Harkness",
+          "role": "Giáo sư; đầu mối chủ đề Tiếp cận không gian và thám hiểm bề mặt",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Colin McInnes",
+          "role": "Giáo sư Khoa học Kỹ thuật (James Watt Chair); đầu mối chủ đề Công nghệ vũ trụ mới và năng lượng từ không gian",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Matteo Ceriotti",
+          "role": "Giảng viên chính (Senior Lecturer) kỹ thuật hệ thống vũ trụ; đầu mối chủ đề Động lực học quỹ đạo và tư thế",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "James Beeley",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Litesh Sulbhewar",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Iain Moore",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Satyam Bhatti",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Vaibhav Somaji Anuse",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Khaldon Al-Areqi",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Robbie Gordon",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Jonathan Draper",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Alicia Gardiner",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Luca Löttgen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Christopher Teale",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Majid Alhajeri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Jack Tufft",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Zitong Lin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Claudia Jimenez Cuesta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Matthew Deans",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Edward Tomanek-Volynets",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Jack Davies",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Abdullah Akdogan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Miguel Rosa Morales",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Fabienne Seibert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         },
+         {
+          "name": "Alexander Lake",
+          "role": "Nghiên cứu sinh",
+          "url": "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm Công nghệ Vũ trụ và Thám hiểm (SET) và thành viên Space Glasgow",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Glasgow",
+       "topics": "Tiếp cận vũ trụ, công nghệ mới, động lực học quỹ đạo, năng lượng từ không gian, hạ cánh và khoan thăm dò.",
+       "url": "https://www.gla.ac.uk/research/az/space-exploration-technology",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gilles Bailet",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Lee Cronin",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Lyndsay Fletcher",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Duncan Gregory",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Iain Hannah",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Eduard Kontar",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Martin Lee",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Euan McGookin",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Darren Mark",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "David Moran",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Paul Siebert",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Radostin Simitev",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Finlay Stuart",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Douglas Thomson",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Harry Ward",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "Ian Watson",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         },
+         {
+          "name": "David MacTaggart",
+          "role": "Thành viên Space Glasgow (trang không ghi chức vụ)",
+          "url": "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/research/az/space-exploration-technology/contact/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cranfield",
+   "city": "Cranfield",
+   "coordinates": [
+    -0.63,
+    52.07
+   ],
+   "institutions": [
+    {
+     "name": "Cranfield University — Centre for Autonomous and Cyberphysical Systems (Space)",
+     "type": "university",
+     "research": "Kỹ thuật hệ thống vũ trụ, vệ tinh nhỏ, rác vũ trụ.",
+     "url": "https://www.cranfield.ac.uk",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.cranfield.ac.uk",
+     "scopeNote": "Theo tài liệu năng lực vũ trụ và trang cá nhân của trường (2026).",
+     "units": [
+      {
+       "name": "Centre for Space Systems",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Cranfield University",
+       "topics": "Thiết kế vệ tinh nhỏ, thiết bị tăng lực cản để rời quỹ đạo (buồm hãm), kỹ thuật hệ thống vũ trụ, động lực học quỹ đạo, robot vũ trụ; khoá thạc sĩ Astronautics lâu đời nhất ở Anh.",
+       "url": "https://www.cranfield.ac.uk/centres/centre-for-space-systems",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jennifer Kingston",
+          "role": "Giảng viên chính (Senior Lecturer) hệ thống vũ trụ; giám đốc khoá thạc sĩ Astronautics",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Stephen Hobbs",
+          "role": "Giáo sư (hệ thống vũ trụ, thiết bị rời quỹ đạo)",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Leonard Felicetti",
+          "role": "Giảng viên (Lecturer) kỹ thuật vũ trụ",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Nicola Garzaniti",
+          "role": "Giảng viên (Lecturer) kỹ thuật vũ trụ",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "southampton",
+   "city": "Southampton",
+   "coordinates": [
+    -1.4,
+    50.9
+   ],
+   "institutions": [
+    {
+     "name": "University of Southampton — Astronautics Research Group",
+     "type": "university",
+     "research": "Động cơ đẩy điện, môi trường vũ trụ, thiết kế nhiệm vụ vệ tinh.",
+     "url": "https://www.southampton.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.southampton.ac.uk",
+     "scopeNote": "Giảng viên đủ theo trang nhóm (12/2026); trang không liệt kê nghiên cứu sau tiến sĩ và nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Astronautics Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Southampton",
+       "topics": "Môi trường vũ trụ và rác vũ trụ, động cơ đẩy điện, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, tự hành và điều khiển tàu vũ trụ.",
+       "url": "https://www.southampton.ac.uk/research/groups/astronautics-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea Cammarano",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Charlie Ryan",
+          "role": "Giáo sư",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Minkwan Kim",
+          "role": "Giáo sư",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Scott Walker",
+          "role": "Giáo sư",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Alexander Wittig",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Hanna Sykulska-Lawrence",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Cristiano Martinelli",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Isha Gupta",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Susmita Naskar",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         },
+         {
+          "name": "Taiwo Raphael Tejumola",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Thành viên nhóm Du hành vũ trụ (Astronautics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Southampton",
+       "topics": "Động lực học quỹ đạo, rác vũ trụ, cấu trúc tàu vũ trụ, đẩy, thiết bị khoa học thu nhỏ.",
+       "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group?page=0",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hugh Lewis",
+          "role": "Giáo sư Du hành vũ trụ",
+          "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
+         },
+         {
+          "name": "Nina Vaidya",
+          "role": "Giảng viên Du hành vũ trụ và Kỹ thuật tàu vũ trụ",
+          "url": "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cdn.southampton.ac.uk/research/groups/astronautics-group"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Thành viên nhóm Astronautics (trang nhóm)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Southampton",
+       "topics": "Môi trường vũ trụ và rác vũ trụ, viễn thám, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, động cơ đẩy, AI và tự hành cho tàu vũ trụ.",
+       "url": "https://www.southampton.ac.uk/research/groups/astronautics-group",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leicester",
+   "city": "Leicester",
+   "coordinates": [
+    -1.13,
+    52.64
+   ],
+   "institutions": [
+    {
+     "name": "University of Leicester — Space Park Leicester",
+     "type": "university",
+     "research": "Thiết bị vệ tinh, quan sát Trái Đất, công nghệ vũ trụ.",
+     "url": "https://www.spaceparkleicester.co.uk",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.spaceparkleicester.co.uk",
+     "scopeNote": "Đủ theo trang liên hệ của nhóm (12/2026); bỏ hành chính. Trang không ghi chức danh của giảng viên có học vị Dr. nên để là giảng viên.",
+     "units": [
+      {
+       "name": "Space Projects and Instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Leicester",
+       "topics": "Thiết bị bay cho sứ mệnh vũ trụ (tia X, hành tinh, Mặt Trăng), nguồn năng lượng hạt nhân cho tàu vũ trụ, Trung tâm Không gian sâu Wolfson.",
+       "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts",
+       "researchers": {
+        "people": [
+         {
+          "name": "Richard Ambrosi",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Nigel Bannister",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Martin Barstow",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "John Bridges",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Emma Bunce",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Jon Lapington",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Mark Sims",
+          "role": "Giáo sư",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "John Pye",
+          "role": "Giảng viên (Dr.)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Emily Jane Watkinson",
+          "role": "Giảng viên (Dr.)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Eleanor Armstrong",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Alessandra Barco",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Kris Bell",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Julia Cartwright",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Rebecca Cordell",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Charly Feldman",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Adam Fox",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Graeme Hall",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Graeme Hansford",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Kaori Hirata",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Kjell Koch-Mehrin",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Steve Leach",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Hongyu Li",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Simon Lindsay",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Ramy Mesalam",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Ivan Reading",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Sam Roberts",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Piyal Samara-Ratna",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Hannah Sargeant",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Steve Sembay",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Vassilia Spathis",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Roisin Speight",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Tuomo Tikkanen",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Rob Tute",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Hina Verma",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Jack Wright",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Guoyu Yu",
+          "role": "Nghiên cứu viên (Research staff)",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Francis Bell",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Kieran Bujdoso",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Tom Buteux",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Natasha Carr",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Alec McCrea",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Jose Martinez Varela",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Jazmin Stewart",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Niamh Topping",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Francesca Willcocks",
+          "role": "Nghiên cứu sinh",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Chris Bicknell",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Oliver Blake",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Charlotte Bouldin",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Gareth Bustin",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Andy Cheney",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Tony Crawford",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Alex Davies",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Richard Hampson",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "John Holt",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Paul Houghton",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Matthew Jones",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Cassie Lakin",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Anna Maskolenko",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Bhargav Narasimha Swamy",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Will Oughton",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Parthil Patel",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Duncan Ross",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Chris Saunders",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Johnathan Sykes",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         },
+         {
+          "name": "Adam White",
+          "role": "Kỹ thuật viên",
+          "url": "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://le.ac.uk/physics/research/space-projects-instrumentation/contacts"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "london",
+   "city": "London",
+   "coordinates": [
+    -0.13,
+    51.51
+   ],
+   "institutions": [
+    {
+     "name": "Imperial College London — Space Lab / Department of Aeronautics",
+     "type": "university",
+     "research": "Động cơ đẩy vệ tinh, cấu trúc triển khai, robot vũ trụ.",
+     "url": "https://www.imperial.ac.uk",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.imperial.ac.uk",
+     "scopeNote": "Toàn bộ Ban chỉ đạo Space Lab theo trang About us.",
+     "units": [
+      {
+       "name": "Ban điều hành Space Lab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Imperial College London",
+       "topics": "Mạng lưới xuất sắc gom mọi hoạt động vũ trụ của trường: phân hệ và cơ cấu triển khai vệ tinh, thiết kế sứ mệnh và tàu vũ trụ, kết cấu hàng không vũ trụ, định vị–dẫn đường, quan sát Trái Đất, viễn thông, vật lý không gian.",
+       "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jonathan Eastwood",
+          "role": "Giáo sư Vật lý không gian; giám đốc Space Lab",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Helen Brindley",
+          "role": "Giáo sư Quan sát Trái Đất",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Michael Damzen",
+          "role": "Giáo sư Vật lý laser thực nghiệm",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Deniz Gunduz",
+          "role": "Giáo sư Xử lý thông tin",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Washington Ochieng",
+          "role": "Giáo sư Hệ thống định vị và dẫn đường",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Matthew Santer",
+          "role": "Giáo sư Kết cấu hàng không vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Mark Sephton",
+          "role": "Giáo sư Địa hóa hữu cơ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Enrico Biffis",
+          "role": "Giáo sư Tài chính bảo hiểm",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Deeph Chana",
+          "role": "Giáo sư, Trường Kinh doanh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Aaron Knoll",
+          "role": "Phó giáo sư Kỹ thuật tàu vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Michel Alexandre Cardin",
+          "role": "Phó giáo sư Thiết kế hệ thống kỹ thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Edward Gryspeerdt",
+          "role": "Phó giáo sư Vật lý khí quyển",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Fouzia Khan",
+          "role": "Giảng viên chính (Senior Teaching Fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Sophie Armstrong-Brown",
+          "role": "Trưởng phòng chiến lược và phát triển nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Eleanor Green",
+          "role": "Phụ trách truyền thông khoa học",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Simon Foster",
+          "role": "Quản lý hoạt động cộng đồng của khoa",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         },
+         {
+          "name": "Mei Chong",
+          "role": "Phụ trách đối tác điều hành",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.imperial.ac.uk/a-z-research/space-lab/about-us/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Imperial College London — Space and Atmospheric Physics Group (SPAT)",
+     "type": "university",
+     "research": "Vật lý vũ trụ và khí quyển: plasma vũ trụ, thiết bị từ kế cho tàu vũ trụ, quan sát Trái Đất (GERB), khí hậu.",
+     "url": "https://www.imperial.ac.uk/spat",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.imperial.ac.uk/spat",
+     "scopeNote": "Theo trang People của nhóm (trang không ghi ngày cập nhật; vai trò lấy từ trang). Khách mời và người có chức danh danh dự ở trường khác được ghi là người ngoài.",
+     "units": [
+      {
+       "name": "Thành viên nhóm SPAT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Imperial College London — Space and Atmospheric",
+       "topics": "Giảng viên, nghiên cứu viên, nghiên cứu sinh và đội kỹ thuật thiết bị vũ trụ (phòng thí nghiệm từ kế).",
+       "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Helen Brindley",
+          "role": "Giáo sư quan sát Trái Đất",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Chris Carr",
+          "role": "Giảng viên nghiên cứu cao cấp (thiết bị vũ trụ)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Paulo Ceppi",
+          "role": "Giảng viên chính (vật lý khí hậu)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Arnaud Czaja",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Bob Forsyth",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Michele Dougherty",
+          "role": "Giáo sư vật lý vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Tim Horbury",
+          "role": "Giáo sư vật lý vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Jonathan Eastwood",
+          "role": "Giáo sư vật lý vũ trụ; phó trưởng khoa (cơ sở hạ tầng, sức khoẻ và an toàn)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Marina Galand",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Heather Graven",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ingo Mueller-Wodarg",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Juliet Pickering",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ralf Toumi",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Apostolos Voulgarakis",
+          "role": "Giáo sư",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Edward Gryspeerdt",
+          "role": "Nghiên cứu viên Royal Society (URF), Viện Grantham",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Adam Masters",
+          "role": "Phó giáo sư (Reader); nghiên cứu viên Royal Society URF",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Lorenzo Matteini",
+          "role": "Giảng viên chính (vật lý plasma vũ trụ)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Martin Archer",
+          "role": "Nghiên cứu viên cao cấp (Future Leader Fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Richard Bantges",
+          "role": "Quản lý dự án khoa học",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Arnaud Beth",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Michaela Flegrova",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Orestis Gazetas",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Niklas Grimmich",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Hyoji Kang",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Adrian LaMoury",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Donghyun Lee",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Harry Lewis",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Fang Liu",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Nabir Mamnun",
+          "role": "Nghiên cứu viên (research associate)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Patrick Brown",
+          "role": "Trưởng phòng thí nghiệm từ kế",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Josh Duffield",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Min Li",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Sajedeh Marjani",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Aleena Moolakkunnel Jaison",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Joseph Ovwemuvwose",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Christian Clear",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Jonathan Murray",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Colleen Golja",
+          "role": "Nghiên cứu viên UKRI",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Helen O'Brien",
+          "role": "Quản lý thiết bị cao cấp (thiết bị đo từ trường vũ trụ)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "James Rufus",
+          "role": "Nghiên cứu viên; nhà khoa học vận hành GERB",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Jacqueline Russell",
+          "role": "Nghiên cứu viên cao cấp; nhà khoa học dự án GERB",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Fiona Simpson",
+          "role": "Nghiên cứu viên độc lập NERC",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Nathan Sparks",
+          "role": "Nhà nghiên cứu đổi mới",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Matthew Acevski",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Alexandra Beikert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Anzhuo Dai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Koh Kawaguchi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Caroline McGee",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Sophie Mosselmans",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Oscar O'Flanagan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ben Pery",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Stefani Petropolou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Geoffrey Pugsley",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Abel Shibu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Maddie Stedman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Victor Steinwand",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Joseph Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Luke Wivell",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Alina Yang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ifeoluwa Ajiboye",
+          "role": "Kỹ sư thiết bị",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Irene Ruiz",
+          "role": "Kỹ sư thiết bị",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Richard Baughen",
+          "role": "Kỹ sư thiết bị",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Emanuele Cupido",
+          "role": "Quản lý thiết bị",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "John Hodgkins",
+          "role": "Kỹ sư điện tử",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Michele Facchinelli",
+          "role": "Kỹ sư thiết bị vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Tim Oddy",
+          "role": "Kỹ sư vận hành tàu vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Luke Kratzmann Owen",
+          "role": "Trợ lý hành chính",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Alastair Crabtree",
+          "role": "Kiến trúc sư phần mềm cao cấp",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Christopher Greenaway",
+          "role": "Quản lý tích hợp và thử nghiệm thiết bị vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Alan Roberts",
+          "role": "Kỹ sư điện – điện tử MAG",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Madeleine Tomes",
+          "role": "Kỹ sư hệ thống cao cấp thiết bị vũ trụ",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Andre Balogh",
+          "role": "Nghiên cứu viên danh dự (Distinguished Research Fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Joanna Haigh",
+          "role": "Nghiên cứu viên danh dự (Distinguished Research Fellow)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "David Southwood",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ken Bignell",
+          "role": "Giảng viên danh dự (khí tượng)",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Wenyi Zhong",
+          "role": "Nghiên cứu viên danh dự",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Peter Cargill",
+          "role": "Nghiên cứu viên danh dự — Imperial / Đại học St Andrews",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Matt Owens",
+          "role": "Giảng viên danh dự — Đại học Reading",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Steve Schwartz",
+          "role": "Nghiên cứu viên danh dự — Đại học Colorado Boulder",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Martin Goldman",
+          "role": "Giáo sư thỉnh giảng",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Richard Harrison",
+          "role": "Giáo sư thỉnh giảng",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Stuart Bale",
+          "role": "Giáo sư thỉnh giảng",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Teruca Belmonte",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Douglas Blackie",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Simon Good",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Paul Green",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Lars Mejnertsen",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Licia Ray",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Sunil Varma",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ali Haidar Sulaiman",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Andreas Pollinger",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Chon Fai (Charlie) Lok",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Christoph Beischl",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Christophe Bellisario",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Christopher HK Chen",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Ekin Ozturk",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Guangtao Dong",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Hao Cao",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Joshua Michael Chadney",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Maciej Szymon Bendyk",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Heli Hietala",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Steve Kellock",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Vincent John Hare",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         },
+         {
+          "name": "Giulia Zazzeri",
+          "role": "Khách học thuật",
+          "url": "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+         }
+        ],
+        "sources": [
+         "https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "swindon",
+   "city": "Swindon",
+   "coordinates": [
+    -1.78,
+    51.56
+   ],
+   "institutions": [
+    {
+     "name": "UK Space Agency",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và đóng góp cho ESA.",
+     "url": "https://www.gov.uk/government/organisations/uk-space-agency",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.gov.uk/government/organisations/uk-space-agency",
+     "scopeNote": "Theo trang quản trị khi Paul Bate còn là CEO; ông rời cơ quan cuối 03/2026.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UK Space Agency",
+       "topics": "Cơ quan vũ trụ Anh; từ 04/2026 sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT) nhưng giữ tên UK Space Agency.",
+       "url": "https://www.gov.uk/uksa",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rebecca Evernden",
+          "role": "Giám đốc UK Space Agency mới (trong DSIT)",
+          "url": "https://www.gov.uk/government/people/mark-bacon"
+         },
+         {
+          "name": "Mark Bacon",
+          "role": "Phó giám đốc Chiến lược",
+          "url": "https://www.gov.uk/government/people/mark-bacon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.uk/government/people/mark-bacon"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Ban điều hành (trước 04/2026)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UK Space Agency",
+       "topics": "Cơ quan Vũ trụ Anh (lập 2010): năm tài chính 2025–26 là năm cuối với tư cách cơ quan điều hành độc lập, sau đó sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT).",
+       "url": "https://www.gov.uk/government/organisations/uk-space-agency",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul Bate",
+          "role": "Cựu giám đốc điều hành (khoảng 2021–03/2026)",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         },
+         {
+          "name": "Annelies Look",
+          "role": "Phó giám đốc điều hành",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         },
+         {
+          "name": "Chris White-Horne",
+          "role": "Phó giám đốc điều hành",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         },
+         {
+          "name": "Evan Haselwood",
+          "role": "Giám đốc Tài chính",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         },
+         {
+          "name": "Craig Brown",
+          "role": "Giám đốc Đầu tư",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         },
+         {
+          "name": "David Willetts",
+          "role": "Chủ tịch Hội đồng (thành viên không điều hành)",
+          "url": "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GBR",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,182 @@
+{
+ "cities": [
+  {
+   "id": "riga",
+   "city": "Riga",
+   "coordinates": [
+    24.11,
+    56.95
+   ],
+   "institutions": [
+    {
+     "name": "Riga Technical University — Institute of Aeronautics",
+     "type": "university",
+     "research": "Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.",
+     "url": "https://www.rtu.lv",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.rtu.lv",
+     "scopeNote": "Theo tin của RTU và cơ sở dữ liệu ORTUS.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Riga Technical University",
+       "topics": "Đào tạo kỹ sư hàng không và hệ thống hàng không vũ trụ; vật liệu thông minh và chế tạo bồi đắp, quản lý và bảo vệ nhiệt; dự án Astro Pi của ESA; tên lửa và khí cầu tầng bình lưu của sinh viên.",
+       "url": "https://latviaspace.gov.lv/en/directory/rtu-institute-of-aeronautics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilmārs Blumbergs",
+          "role": "Phó giáo sư; giám đốc Viện Hàng không (AERTI, theo trang cũ)",
+          "url": "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+         },
+         {
+          "name": "Aleksejs Klokovs",
+          "role": "Quyền giám đốc viện sau tái cấu trúc (trang ASETI)",
+          "url": "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm hàng không vũ trụ và nghiên cứu vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Riga Technical",
+       "topics": "Hệ thống phóng pico- và nano-vệ tinh lên quỹ đạo thấp (đang phát triển); dự án Astro Pi; Viện Vật liệu và Kết cấu nghiên cứu kết cấu vệ tinh cho ESA.",
+       "url": "https://www.rtu.lv",
+       "researchers": {
+        "people": [
+         {
+          "name": "Viktors Gutakovskis",
+          "role": "Trợ lý giáo sư; trưởng nhóm hàng không vũ trụ (AKITI)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Sofija Pakalka",
+          "role": "Sinh viên năm 3, thành viên nhóm hàng không vũ trụ",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Didzis Špaks",
+          "role": "Sinh viên năm 3, thành viên nhóm hàng không vũ trụ",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Nikolajs Kuļešovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Sergey Kravchenko",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Vladimirs Šestakovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Dmitrijs Titovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Natalia Panova",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Kaspars Kalniņš",
+          "role": "Nhà nghiên cứu chính, Viện Vật liệu và Kết cấu",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ims.rtu.lv/2017/01/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ventspils",
+   "city": "Ventspils",
+   "coordinates": [
+    21.56,
+    57.39
+   ],
+   "institutions": [
+    {
+     "name": "Ventspils University of Applied Sciences — VIRAC",
+     "type": "university",
+     "research": "Trạm mặt đất, vệ tinh nano (Venta-1), radar.",
+     "url": "https://www.venta.lv",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.venta.lv",
+     "scopeNote": "Theo tin của trường và Văn phòng Tổng thống Latvia (2024–2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và nhà nghiên cứu VIRAC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ventspils University of Applied Sciences",
+       "topics": "Viện nghiên cứu kỹ thuật của trường: kính thiên văn vô tuyến RT-32, trạm LOFAR Irbene, máy thu tự phát triển, phần mềm trên vệ tinh và mặt đất, thiết bị và tải trọng, dịch vụ thử nghiệm.",
+       "url": "https://en.venta.lv/virac",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mārcis Donerblics",
+          "role": "Giám đốc VIRAC",
+          "url": "https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation"
+         },
+         {
+          "name": "Juris Kalvāns",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation"
+         },
+         {
+          "name": "Jesus Alberto Cazares Montes",
+          "role": "Nghiên cứu viên chính thỉnh giảng",
+          "url": "https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation"
+         },
+         {
+          "name": "Kristaps Blumbergs",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "LVA",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,8 +1,8 @@
 # Space-Verse Atlas on HEO
 
-This directory contains the HEO-hosted interactive map and a source snapshot copied from [Space-Verse Atlas](https://github.com/luongdinhlinhchi-bot/Space-Verse-Atlas) with the repository owner's permission.
+This directory contains the HEO-hosted interactive map and a source snapshot copied from [Space-Verse Atlas](https://github.com/luongdinhlinhchi-bot/Space-Verse-Atlas/tree/bilingual) with the repository owner's permission.
 
-The snapshot is based on upstream commit `2cfd242` from 2026-11-28. The original repository README, country data, source notes, geometry, build script, and tools are preserved in `source/`. The nested `.git` directory is omitted.
+The snapshot is based on upstream `bilingual` branch commit `5207bc8` from 2026-12-17. The rebuilt app supports bilingual UI (`vi` / `en`, `?lang=vi|en`) and three research fields (`?field=astro`, `?field=sat`, `?field=rs`). The original repository README, country data, field datasets, translations, source notes, geometry, build script, and tools are preserved in `source/`. The nested `.git` directory is omitted.
 
 ## Rebuild
 

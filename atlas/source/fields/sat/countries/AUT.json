@@ -1,0 +1,865 @@
+{
+ "cities": [
+  {
+   "id": "graz",
+   "city": "Graz",
+   "coordinates": [
+    15.44,
+    47.07
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Graz — Institute of Communication Networks and Satellite Communications",
+     "type": "university",
+     "research": "Truyền thông vệ tinh, vệ tinh nano (TUGSAT/BRITE, PRETTY).",
+     "url": "https://www.tugraz.at",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.tugraz.at",
+     "scopeNote": "Theo trang Team của viện (12/2026) và tin của TU Graz (2019–2024).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện (IKS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Graz",
+       "topics": "Vệ tinh nano BRITE-Austria (TUGSAT-1), OPS-SAT, PRETTY; truyền thông vệ tinh, kỹ thuật vi sóng, vận hành sứ mệnh.",
+       "url": "https://www.tugraz.at/institute/iks/institut/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Klaus Witrisal",
+          "role": "Giáo sư; viện trưởng",
+          "url": "https://tugraz.at/institute/iks/institut/team/klaus-witrisal"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tugraz.at/institute/iks/institut/team/klaus-witrisal"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Graz",
+       "topics": "Phát triển nano-vệ tinh: OPS-SAT (phòng thí nghiệm bay của ESA, phóng 2019) và OPS-SAT PRETTY.",
+       "url": "https://www.tugraz.at",
+       "researchers": {
+        "people": [
+         {
+          "name": "Otto Koudelka",
+          "role": "Trưởng viện (theo tin 2019); trưởng dự án phát triển OPS-SAT",
+          "url": "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+         },
+         {
+          "name": "Manuela Wenger",
+          "role": "Quản lý dự án OPS-SAT PRETTY",
+          "url": "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+         },
+         {
+          "name": "Andreas Hörmer",
+          "role": "Thành viên nhóm dự án PRETTY",
+          "url": "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+         },
+         {
+          "name": "Maximilian Henkel",
+          "role": "Thành viên nhóm dự án PRETTY",
+          "url": "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+         },
+         {
+          "name": "Robert Finsterbusch",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đội ngũ viện IKS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Graz",
+       "topics": "Truyền thông vô tuyến và vệ tinh, định vị vô tuyến, kỹ thuật vi sóng.",
+       "url": "https://www.tugraz.at/institute/iks/institut/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carola Pauser-Greistorfer",
+          "role": "Thư ký viện",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Marika Scheer",
+          "role": "Thư ký viện",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Franz Teschl",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Patrick Christoph Hödl",
+          "role": "Trợ lý đại học (university assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Erik Leitinger",
+          "role": "Trợ lý đại học (university assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Jakob Möderl",
+          "role": "Trợ lý đại học (university assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Lukas D'Angelo",
+          "role": "Trợ lý dự án (project assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Benjamin Deutschmann",
+          "role": "Trợ lý dự án (project assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Peter Schrotter",
+          "role": "Trợ lý dự án (project assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Cornelia Tieber-Hubmann",
+          "role": "Trợ lý dự án (project assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Hong Zhu",
+          "role": "Trợ lý dự án (project assistant)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Andreas Merdonig",
+          "role": "Nhân viên hợp đồng",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Christoph Amtmann",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "David Fischer",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Werner Gryksa",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Werner Magnes",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Stefan Oschkera",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         },
+         {
+          "name": "Evgeny Panov",
+          "role": "Giảng viên thỉnh giảng (lecturer)",
+          "url": "https://www.tugraz.at/institute/iks/institut/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tugraz.at/institute/iks/institut/team"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ÖAW — Space Research Institute (IWF)",
+     "type": "institute",
+     "research": "Chế tạo từ kế và máy tính bay cho vệ tinh, đo laser vệ tinh.",
+     "url": "https://www.oeaw.ac.at/iwf",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.oeaw.ac.at/iwf",
+     "scopeNote": "Theo danh sách nhân sự trong báo cáo thường niên 2023 của IWF và các trang nhóm (vai trò lấy từ trang nhóm khi có).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ÖAW",
+       "topics": "Thiết bị bay (từ kế cho BepiColombo, SMILE), plasma không gian, khí quyển hành tinh và ngoại hành tinh, trạm đo khoảng cách laser vệ tinh Lustbühel.",
+       "url": "https://www.oeaw.ac.at/en/iwf/institute/this-is-us",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christiane Helling",
+          "role": "Giám đốc viện; giáo sư (TU Graz)",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/helling-christiane"
+         }
+        ],
+        "external": [
+         {
+          "name": "Wolfgang Baumjohann",
+          "role": "Giám đốc danh dự (nghỉ hưu)",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/baumjohann-wolfgang"
+         }
+        ],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ÖAW",
+       "topics": "Viện Nghiên cứu Vũ trụ (khoảng 100 người, 8 trưởng nhóm); trạm đo laser vệ tinh tại Lustbühel.",
+       "url": "https://www.oeaw.ac.at/iwf",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/institute/this-is-us"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhân sự IWF",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ÖAW",
+       "topics": "Khoảng 100 nhân viên: từ kế vũ trụ, máy tính trên tàu, đo khoảng cách laser tới vệ tinh và rác vũ trụ, plasma không gian, khí quyển hành tinh và ngoại hành tinh.",
+       "url": "https://www.oeaw.ac.at/en/iwf/institute/this-is-us",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martín A. Agú",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/agu-martin-alejandro"
+         },
+         {
+          "name": "Nanna Bach-Møller",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Thorsten Balduin",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Nidhi R. Bangera",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/bangera-nidhi"
+         },
+         {
+          "name": "Gerhard Berghofer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Bruno P. Besser",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/besser-bruno"
+         },
+         {
+          "name": "Alexander-Pieter Betzler",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/betzler-alexander"
+         },
+         {
+          "name": "Andrea Bonfanti",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/bonfanti-andrea"
+         },
+         {
+          "name": "Mohammed Y. Boudjada",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/boudjada-mohammed-yahia"
+         },
+         {
+          "name": "Beatriz Campos Estrada",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Ludmila Carone",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/carone-ludmila"
+         },
+         {
+          "name": "Magda Delva",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/delva-magda"
+         },
+         {
+          "name": "Peter Fabian",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Daniel Fauland",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/fauland-daniel"
+         },
+         {
+          "name": "Barbara Flock",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/flock-barbara"
+         },
+         {
+          "name": "Gerhard Fremuth",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fremuth-gerhard"
+         },
+         {
+          "name": "Franz Gabalier",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Franz Giner",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giner-franz"
+         },
+         {
+          "name": "Gabriel Giono",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giono-gabriel"
+         },
+         {
+          "name": "Christian Graf",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/graf-christian"
+         },
+         {
+          "name": "Alexander J. Gratzer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/gratzer-alexander"
+         },
+         {
+          "name": "Claudia Grill",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/grill-claudia"
+         },
+         {
+          "name": "Johann Hasiba",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hasiba-johann"
+         },
+         {
+          "name": "Eduard Höck",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Karl Hofmann",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hofmann-karl"
+         },
+         {
+          "name": "Doris Hradecky",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/hradecky-doris"
+         },
+         {
+          "name": "Irmgard Jernej",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jernej-irmgard"
+         },
+         {
+          "name": "Harald Jeszenszky",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jeszenszky-harald"
+         },
+         {
+          "name": "Kundan V. Kadam",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/kadam-kundan"
+         },
+         {
+          "name": "Günter Kargl",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/kargl-guenter"
+         },
+         {
+          "name": "Till F. Käufer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Maxim L. Khodachenko",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/khodachenko-maxim"
+         },
+         {
+          "name": "Sven Kiefer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Franz Koidl",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/koidl-franz"
+         },
+         {
+          "name": "Andreas F. Krenn",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Daria Kubyshkina",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Christoph Kürbisch",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/kuerbisch-christoph"
+         },
+         {
+          "name": "Gunter Laky",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/laky-gunter"
+         },
+         {
+          "name": "Helena Lecoq Molinos",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Mario Leichtfried",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/leichtfried-mario"
+         },
+         {
+          "name": "Constant M. F. Lentz",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/lentz-constant"
+         },
+         {
+          "name": "Maurice Lentz",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "David A. Lewis",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Wolfgang Macher",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/macher-wolfgang"
+         },
+         {
+          "name": "Cosima Muck",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/muck-cosima"
+         },
+         {
+          "name": "Yasuhito Narita",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Sonja Neukirchner",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/neukirchner-sonja"
+         },
+         {
+          "name": "Harald Ottacher",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/ottacher-harald"
+         },
+         {
+          "name": "Martin Pitterle",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/pitterle-martin"
+         },
+         {
+          "name": "Amit Reza",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/reza-amit"
+         },
+         {
+          "name": "Owen W. Roberts",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Dominic B. S. Samra",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Maximilian Scherzer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Sebastian Schneider",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/schneider-sebastian"
+         },
+         {
+          "name": "Manfred Stachel",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/stachel-manfred"
+         },
+         {
+          "name": "Michael Steinberger",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steinberger-michael"
+         },
+         {
+          "name": "Raphael Steinhöfler",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/raphael-steinhoefler"
+         },
+         {
+          "name": "Manfred B. Steller",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steller-manfred"
+         },
+         {
+          "name": "Reinhard Stieninger",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Elena Suslina",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Ruth-Sophie Taubner",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/taubner-ruth-sophie"
+         },
+         {
+          "name": "Jorge L. Tonfat Seclen",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/tonfat-seclen-jorge-lucio"
+         },
+         {
+          "name": "Nadine M. Trummer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/trummer-nadine"
+         },
+         {
+          "name": "Aris Valavanoglou",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/valavanoglou-aris"
+         },
+         {
+          "name": "Sierk van Terwisga",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Ali Varsani",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/varsani-ali"
+         },
+         {
+          "name": "Robert Wallner",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/wallner-robert"
+         },
+         {
+          "name": "Peiyuan Wang",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/wang-peiyuan"
+         },
+         {
+          "name": "Fabian Weichbold",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/weichbold-fabian"
+         },
+         {
+          "name": "Josef Wilfinger",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/wilfinger-josef"
+         },
+         {
+          "name": "Peter Woitke",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/woitke-peter"
+         },
+         {
+          "name": "Stephan Zivithal",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/zivithal-stephan"
+         },
+         {
+          "name": "Sreejith Aickara Gopinathan",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/aickara-gopinathan-sreejith"
+         },
+         {
+          "name": "Hans U. Eichelberger",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/eichelberger-hans-ulrich"
+         },
+         {
+          "name": "David Fischer",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fischer-david"
+         },
+         {
+          "name": "Hyangpyo Kim",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/kim-hyangpyo"
+         },
+         {
+          "name": "Evgeny Panov",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/panov-evgeny"
+         },
+         {
+          "name": "Luis F. Preisser Renteria",
+          "role": "Nhà khoa học",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Daniel Schmid",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/schmid-daniel"
+         },
+         {
+          "name": "Adriana Settino",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/settino-adriana"
+         },
+         {
+          "name": "Cyril Laurent Simon Wedlund",
+          "role": "Nhà khoa học",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Martin Volwerk",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/volwerk-martin"
+         },
+         {
+          "name": "Zoltan Vörös",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/voeroes-zoltan"
+         },
+         {
+          "name": "Seiji Zenitani",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zenitani-seiji"
+         },
+         {
+          "name": "Tie-Long Zhang",
+          "role": "Nhà khoa học",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Patricio Ernesto Cubillos Vallejos",
+          "role": "Nhà khoa học",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/cubillos-vallejos-patricio-ernesto"
+         },
+         {
+          "name": "Kevin-Alexander Blasl",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Martin Hosner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Daniel Teubenbacher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Luca Fossati",
+          "role": "Phó giám đốc; trưởng nhóm Đặc trưng và Tiến hoá Ngoại hành tinh",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/fossati-luca"
+         },
+         {
+          "name": "Helmut Lammer",
+          "role": "Trưởng nhóm Vật lý Hành tinh trong Hệ Mặt Trời",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/lammer-helmut"
+         },
+         {
+          "name": "Werner Magnes",
+          "role": "Trưởng nhóm Từ kế vũ trụ (từ 2002); nguyên phó giám đốc (2015–2022)",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/magnes-werner"
+         },
+         {
+          "name": "Rumi Nakamura",
+          "role": "Trưởng nhóm Vật lý Plasma Không gian",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/nakamura-rumi"
+         },
+         {
+          "name": "Ute Nischelwitzer-Fennes",
+          "role": "CNTT",
+          "url": "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+         },
+         {
+          "name": "Alexandra Scherr",
+          "role": "Quan hệ công chúng",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/administration/scherr-alexandra"
+         },
+         {
+          "name": "Michael Steindorfer",
+          "role": "Trưởng nhóm (tạm quyền, từ 2022) Đo khoảng cách laser vệ tinh",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/steindorfer-michael"
+         },
+         {
+          "name": "Elvira Tschachler",
+          "role": "Hành chính",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/tschachler-elvira"
+         },
+         {
+          "name": "Wolfgang G. Voller",
+          "role": "CNTT; phó chủ tịch thứ nhất hội đồng người lao động",
+          "url": "https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/voller-wolfgang"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wien",
+   "city": "Wien",
+   "coordinates": [
+    16.37,
+    48.21
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)",
+     "type": "university",
+     "research": "Viễn thám vệ tinh (radar, độ ẩm đất), trắc địa vệ tinh.",
+     "url": "https://www.geo.tuwien.ac.at",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.geo.tuwien.ac.at",
+     "scopeNote": "Theo tin tuyển dụng, tiểu sử và danh mục công bố của TU Wien; tên chỉ có chữ cái đầu được giữ nguyên như nguồn.",
+     "units": [
+      {
+       "name": "Viễn thám khí hậu–môi trường và trắc địa quang học",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Radar vệ tinh theo dõi độ ẩm đất và thảm thực vật toàn cầu, viễn thám khí hậu–môi trường, LiDAR và đo sâu quang học.",
+       "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wouter Dorigo",
+          "role": "Giáo sư Viễn thám khí hậu và môi trường; trưởng nhóm CLIMERS",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Gottfried Mandlburger",
+          "role": "Giáo sư Đo sâu quang học (từ 04/2024)",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/en/mg/geo/news/5"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đơn vị Viễn thám và nhóm liên quan",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Đơn vị nghiên cứu Viễn thám (khoảng 20 người): viễn thám vi sóng, độ ẩm đất toàn cầu từ radar vệ tinh (Sentinel-1, ASCAT), dịch vụ giám sát lũ toàn cầu Sentinel-1.",
+       "url": "https://www.geo.tuwien.ac.at",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wolfgang Wagner",
+          "role": "Giáo sư; trưởng Đơn vị Viễn thám; trưởng khoa Toán và Thông tin địa lý (từ 2020)",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         },
+         {
+          "name": "M. Vreugdenhil",
+          "role": "Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025)",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         },
+         {
+          "name": "B. Bauer-Marschallinger",
+          "role": "Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025)",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         },
+         {
+          "name": "S. Hahn",
+          "role": "Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025)",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         },
+         {
+          "name": "C. Navacchi",
+          "role": "Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025)",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         },
+         {
+          "name": "Hans-Berndt Neuner",
+          "role": "Giáo sư; trưởng Đơn vị Trắc địa công trình",
+          "url": "https://www.tuwien.at/en/mg/geo/ig/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/en/mg/geo/ig/team"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUT",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -20,11 +20,17 @@
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --font-display: var(--font-serif);
-  --type-body: 1.04rem;
-  --type-display: clamp(2.5rem, 4.6vw, 4.25rem);
-  --type-section: clamp(2.25rem, 3.7vw, 3.45rem);
-  --type-subsection: clamp(1.5rem, 1.65vw, 1.8rem);
-  --type-caption: 0.88rem;
+  --text-h1: clamp(2.15rem, 3.4vw, 3.1rem);
+  --text-h2: clamp(1.45rem, 2vw, 1.95rem);
+  --text-h3: clamp(1.15rem, 1.35vw, 1.35rem);
+  --text-lead: clamp(1.04rem, 1.15vw, 1.16rem);
+  --text-body: 1rem;
+  --text-meta: 0.875rem;
+  --type-body: var(--text-body);
+  --type-display: var(--text-h1);
+  --type-section: var(--text-h2);
+  --type-subsection: var(--text-h3);
+  --type-caption: var(--text-meta);
 }
 
 *,
@@ -42,7 +48,8 @@ body {
   background: radial-gradient(circle at top, #ffffff 0%, var(--color-bg) 60%, #edf2fb 100%);
   color: var(--color-text);
   font-family: var(--font-body);
-  line-height: 1.5;
+  font-size: var(--text-body);
+  line-height: 1.65;
 }
 
 .section-title,

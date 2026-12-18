@@ -1,80 +1,8 @@
-@import url("./base.css?v=20261217-source-serif-inter");
-@import url("./layout.css?v=20261217-source-serif-inter");
+@import url("./base.css?v=20261217-unified-type");
+@import url("./layout.css?v=20261217-ref-two-col");
 @import url("./header.css?v=20261217-nav-serif-navy");
 @import url("./footer.css?v=20261217-footer-font");
-@import url("./home.css?v=20261217-about-cue");
-@import url("./resources.css?v=20261217-source-serif-inter");
+@import url("./home.css?v=seo-2");
+@import url("./resources.css?v=20261217-unified-type");
 @import url("./fonts/typography.css?v=20261217-source-serif-inter");
-
-.resource-intro .study-resources-subtitle {
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.5;
-}
-.study-resources-subtitle a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-/* Shared page titles and second-level headings across all languages. */
-/* Research body copy uses regular weight, including emphasized phrases. */
-body[data-page^="fields/"] main :is(p, li, td, dd),
-body[data-page^="fields/"] main :is(p, li, td, dd) :is(strong, b) {
-  font-weight: 400;
-}
-
-:root body h1,
-:root body h2,
-:root:lang(vi) body h1,
-:root:lang(vi) body h2 {
-  font-family: var(--font-serif);
-  font-optical-sizing: auto;
-}
-
-/* Shared site typography, using the homepage's Source Serif 4 + Inter scale. */
-body:not([data-page="index.html"]) main :is(h1, h2, h3, h4, h5, h6) {
-  font-family: var(--font-serif);
-  font-optical-sizing: auto;
-}
-
-body:not([data-page="index.html"]) main h1 {
-  font-size: var(--type-display);
-  font-weight: 400;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-}
-
-body:not([data-page="index.html"]) main h2 {
-  font-size: var(--type-section);
-  font-weight: 400;
-  line-height: 1.14;
-  letter-spacing: -0.02em;
-}
-
-body:not([data-page="index.html"]) main h3 {
-  font-size: var(--type-subsection);
-  font-weight: 500;
-  line-height: 1.25;
-}
-
-body:not([data-page="index.html"]) main :is(h4, h5, h6) {
-  font-size: 1.15rem;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-body:not([data-page="index.html"]) main :is(p, li, td, dd, blockquote) {
-  font-family: var(--font-body);
-  font-size: var(--type-body);
-  line-height: 1.65;
-}
-
-body:not([data-page="index.html"]) main small {
-  font-size: var(--type-caption);
-  line-height: 1.45;
-}
-
-body:not([data-page="index.html"]) main :is(button, input, select, textarea) {
-  font-family: var(--font-body);
-  font-size: 1rem;
-}
+@import url("./site-rules.css?v=seo-1");

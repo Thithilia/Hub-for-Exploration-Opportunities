@@ -66,10 +66,11 @@
 
 .resource-sidebar__heading h2 {
   color: #000000;
-  font-size: 1.45rem;
-  font-weight: 800;
-  line-height: 1.15;
-  text-transform: uppercase;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.22;
 }
 
 .resource-list,
@@ -95,7 +96,8 @@
   padding: 15px 0;
   border-bottom: 1px solid rgba(17, 17, 17, 0.14);
   color: #111111;
-  font-size: 1.05rem;
+  font-family: var(--font-body);
+  font-size: 0.96rem;
   line-height: 1.45;
 }
 
@@ -125,8 +127,11 @@
 
 .resource-intro .section-title {
   max-width: 18ch;
-  font-size: clamp(2rem, 2.6vw, 3.25rem);
-  line-height: 1.08;
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
 }
 
 .field-page .resource-intro .section-title {
@@ -139,8 +144,9 @@
   max-width: 74ch;
   margin: 0;
   color: #111111;
-  font-size: clamp(1.15rem, 1.35vw, 1.55rem);
-  line-height: 1.58;
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  line-height: 1.65;
 }
 
 .resource-overview-list {
@@ -155,12 +161,13 @@
   padding: 20px 0;
   border-bottom: 1px solid rgba(17, 17, 17, 0.16);
   color: #111111;
+  font-family: var(--font-body);
 }
 
 .resource-overview-link span:first-child {
   color: #000000;
-  font-size: clamp(1.2rem, 1.45vw, 1.7rem);
-  font-weight: 600;
+  font-size: 1.04rem;
+  font-weight: 500;
 }
 
 .resource-overview-link span:last-child {
@@ -205,10 +212,18 @@
   display: grid;
   gap: 28px;
   color: #111111;
-  font-size: clamp(1.15rem, 1.4vw, 1.55rem);
-  line-height: 1.58;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.7;
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.resource-detail p,
+.resource-detail li {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.7;
 }
 
 .resource-detail h1,
@@ -222,16 +237,19 @@
 
 .resource-detail h1 {
   color: #000000;
-  font-size: clamp(2rem, 3vw, 3.65rem);
-  font-weight: 600;
-  line-height: 1.08;
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
 }
 
 .resource-detail h2 {
   color: #000000;
-  font-size: clamp(1.35rem, 1.7vw, 2.05rem);
-  font-weight: 500;
-  line-height: 1.22;
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  font-weight: 400;
+  line-height: 1.24;
 }
 
 .resource-detail h2.document-heading {
@@ -240,8 +258,10 @@
 
 .resource-detail h3 {
   color: #000000;
-  font-size: clamp(1.1rem, 1.25vw, 1.4rem);
+  font-family: var(--font-serif);
+  font-size: var(--text-h3);
   font-weight: 600;
+  line-height: 1.32;
 }
 
 .resource-detail section {
@@ -367,7 +387,7 @@ body.section-ui .menu-toggle {
   color: #0d0f14;
 }
 
-body[data-page="fields/astrophysics-&-cosmology.html"] .resource-top-band {
+body[data-page="fields/astrophysics-and-cosmology.html"] .resource-top-band {
   background: #f5f5f5;
 }
 

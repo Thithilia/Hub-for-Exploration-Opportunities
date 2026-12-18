@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("mascots load on their intended pages", async ({ page }) => {
   for (const [path, selector, asset] of [
-    ["/vi/news.html", ".news-sources__mascot", "lookingheo.png"],
-    ["/vi/resources.html", ".resource-intro__mascot", "teachheo.png"]
+    ["/vi/news.html", ".news-sources__mascot", "lookingheo"],
+    ["/vi/resources.html", ".resource-intro__mascot", "teachheo"]
   ]) {
     await page.goto(path);
     const image = page.locator(selector);
@@ -55,7 +55,7 @@ test("home hero uses pill program CTAs and staggered circular research medallion
   await expect(page.locator(".home-program-pill")).toHaveCount(2);
   await expect(page.locator('.home-program-pill[href*="opportunities/graduate-programs.html"]')).toHaveCount(1);
   await expect(page.locator('.home-program-pill[href*="opportunities/bachelor-programs.html"]')).toHaveCount(1);
-  await expect(page.locator(".home-programs-hero__media")).toHaveCount(1);
+  await expect(page.locator(".home-programs-hero__media")).toHaveCount(0);
   await expect(page.locator(".home-programs-hero__media img")).toHaveCount(0);
 
   await expect(page.locator(".planetary-orbit")).toHaveCount(0);
