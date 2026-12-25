@@ -4,12 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
-  <link rel="stylesheet" href="../../assets/style.css?v=seo-2">
-  <style>
-    .field-atlas[aria-labelledby="astro-categories-title"] .taxonomy-intro p {
-      color: #000000;
-    }
-  </style>
+  <link rel="stylesheet" href="../../assets/style.css?v=20261225-quanta-toc-6">
   <title>Vật lý thiên văn và vũ trụ học | Hub for Exploration Opportunities</title>
   <meta name="description" content="Tìm hiểu các hướng nghiên cứu thiên văn học, vật lý thiên văn và vũ trụ học, từ quan sát đa bước sóng đến mô hình và dữ liệu vũ trụ.">
   <meta name="robots" content="index, follow">
@@ -38,20 +33,26 @@
     </div>
   </nav>
 
-  <main class="site-main field-page">
+  <main class="site-main field-page field-page--quanta">
+    <header class="resource-intro page-intro field-article-head">
+      <p class="field-article-head__kicker">Nghiên cứu</p>
+      <h1 class="section-title">Vật lý thiên văn và vũ trụ học</h1>
+      <p class="field-article-head__deck">Tìm hiểu các hướng nghiên cứu thiên văn học, vật lý thiên văn và vũ trụ học, từ quan sát đa bước sóng đến mô hình và dữ liệu vũ trụ.</p>
+    </header>
+
+    <figure class="field-hero-banner">
+      <div class="field-hero-banner__frame">
+        <img src="../../image/field-banner-alma.webp" alt="Đài thiên văn vô tuyến ALMA dưới dải Ngân Hà tại sa mạc Atacama" width="1280" height="557" fetchpriority="high" />
+      </div>
+      <figcaption class="field-hero-banner__credit">ALMA Observatory under the Milky Way · Credit: ESO / ALMA</figcaption>
+    </figure>
+
     <div class="container page-section resource-layout">
       <div class="page-grid">
         <aside id="research-sidebar"></aside>
         <div class="field-page__inner field-page__inner--wide">
-          <header class="resource-intro page-intro">
-            <span class="eyebrow">Research area</span>
-            <h1 class="section-title">Vật lý thiên văn và vũ trụ học</h1>
-            <p class="study-resources-subtitle">(<a href="../resources/astro-cosmo.html">Tài liệu học Thiên văn học, Vật lý thiên văn và Vũ trụ học</a>)</p>
-            <p class="study-resources-subtitle">(<a href="../../atlas/index.html?field=astro">Bản đồ các cơ quan và nhà nghiên cứu thiên văn</a>)</p>
-          </header>
-
-          <section class="field-copy field-copy--lead">
-            <h2>Giới thiệu chung</h2>
+          <section class="field-copy field-copy--lead field-copy--intro">
+            <h2 id="astro-intro-title">Giới thiệu chung</h2>
             <p>Thiên văn học, Vật lý thiên văn và Vũ trụ học là ba lĩnh vực khoa học có mối liên hệ chặt chẽ với nhau, cùng nghiên cứu về vũ trụ từ những góc độ khác nhau. Đây là những ngành khoa học cơ bản quan trọng nhất trong việc khám phá và hiểu biết về thế giới xung quanh chúng ta.</p>
 
             <p>Là một trong những ngành khoa học lâu đời nhất, vai trò của thiên văn học đã được thể hiện từ lâu khi những nền văn minh đầu tiên được thiết lập. Đã có rất nhiều các ghi chép về thiên văn cổ được tìm thấy ở nhiều nền văn minh khác nhau bao gồm Lưỡng Hà, Ai Cập, Trung Quốc, Ấn Độ và Trung Mỹ. Chúng cho thấy con người đã quan sát bầu trời một cách có hệ thống với độ chính xác đáng kinh ngạc từ hàng nghìn năm trước. Những tính toán về lịch biểu và khí tượng thủy văn dựa trên các quan sát này đã là một trong những yếu tố tất yếu để lập lịch gieo trồng, dự đoán lũ lụt, điều hướng trên biển, và tổ chức nghi lễ tôn giáo.</p>
@@ -63,51 +64,117 @@
             <p>Nhìn chung, thiên văn học là một ngành khoa học cơ bản đã và đang được đầu tư mạnh mẽ bởi không chỉ các quốc gia mà còn bởi các tổ chức hợp tác quốc tế. Các dự án thiên văn quốc tế không chỉ góp phần khám phá những khía cạnh của vũ trụ mà con người chưa biết đến, mà còn có những đóng góp, trực tiếp và gián tiếp, vào các lĩnh vực khác của xã hội như công nghệ thông tin, điện tử, quang học, vật liệu tiên tiến và quốc phòng an ninh,... Cho thấy thiên văn học hiện nay là một trong những lĩnh vực tiên phong tiếp cận những phát triển mới trong khoa học và công nghệ, kiến tạo cho sự phát triển của quốc gia và toàn cầu.</p>
           </section>
 
-          <section class="field-copy field-copy--lead" aria-labelledby="astro-directions-title">
-            <h2 id="astro-directions-title">Các hướng nghiên cứu</h2>
-            <p>Thiên văn học, Vật lý thiên văn và Vũ trụ học có thể được chia thành các hướng nghiên cứu chính dựa trên phương pháp tiếp cận:</p>
+          <figure class="field-inline-figure">
+            <img src="../../image/crab-nebula-multiwavelength.webp" alt="Tinh vân Con Cua (Crab Nebula) quan sát qua nhiều dải bước sóng khác nhau" width="1600" height="370" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Tinh vân Con Cua (Crab Nebula) được quan sát trên 6 dải bước sóng từ vô tuyến đến tia gamma, minh họa cách mỗi dải phổ hé lộ những cấu trúc vật lý khác nhau của cùng một thiên thể.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Crab_Nebula_in_Multiple_Wavelengths.png" target="_blank" rel="noopener noreferrer">NASA / ESA / NRAO — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
 
-            <h3 class="astrophysics-direction">Thiên văn Quan sát Đa bước sóng &amp; Đa sứ giả (Observational &amp; Multi-messenger Astronomy)</h3>
-            <p>Hướng nghiên cứu này thu thập, hiệu chuẩn và phân tích tín hiệu từ vũ trụ qua toàn bộ phổ điện từ (vô tuyến, milimét, hồng ngoại, khả kiến, tử ngoại, tia X, tia gamma) bằng kính thiên văn mặt đất lẫn không gian (như ALMA, VLT, JWST, Fermi), kết hợp với các kênh quan sát phi điện từ gồm sóng hấp dẫn (LIGO/Virgo/KAGRA), neutrino năng lượng cao (IceCube) và tia vũ trụ để giải mã những thiên thể từ ngoại hành tinh đến lỗ đen siêu khối lượng.</p>
+          <section class="field-copy field-copy--lead" aria-labelledby="astro-methods-title">
+            <h2 id="astro-methods-title">Các phương pháp nghiên cứu</h2>
+            <p>Ta có thể chia vật lý thiên văn theo đối tượng — từ đám mây khí lạnh, ngôi sao, lỗ đen tới cấu trúc lớn của vũ trụ. Để nghiên cứu những đối tượng đó, ta cần sử dụng và phát triển các phương pháp tiếp cận. Các phương pháp tiếp cận thường phải độc lập với nhau về mặt công cụ và phương pháp luận, để có thể đưa ra những kết quả đối chiếu được với các phương pháp còn lại, từ đó thống nhất được bản chất vật lý của một hiện tượng. Mỗi cách tiếp cận đặt câu hỏi theo một lối riêng, đối diện với những nguồn sai số riêng và dùng các chuẩn kiểm chứng khác biệt. Trên thực tế, một nhà nghiên cứu thường gắn bó với một phương pháp cụ thể, nhưng vẫn linh hoạt dùng thêm các hướng tiếp cận khác khi bài toán đòi hỏi. Hơn nữa, phần lớn các hiện tượng trong vũ trụ vượt quá tầm giải thích của một phương pháp đơn lẻ, nên các nhóm có chuyên môn khác nhau thường xuyên hợp tác để ghép các mảnh bằng chứng lại với nhau. Những phương pháp nghiên cứu trong vật lý thiên văn thường được chia thành:</p>
 
-            <h3 class="astrophysics-direction">Vật lý Thiên văn Lý thuyết &amp; Vũ trụ học (Theoretical Astrophysics &amp; Cosmology)</h3>
-            <p>Lĩnh vực này xây dựng các mô hình vật lý và phương trình toán học dựa trên thuyết tương đối rộng, cơ học lượng tử, vật lý hạt nhân, nhiệt động lực học và từ thủy động lực học nhằm giải thích cơ chế hình thành sao – hành tinh, cấu trúc vật thể đặc (sao neutron, lỗ đen), sự tiến hóa thiên hà, cũng như lịch sử giãn nở, bức xạ nền vi sóng vũ trụ (CMB), vật chất tối và năng lượng tối của toàn vũ trụ.</p>
+            <p><strong>Quan sát (observational astrophysics):</strong> Là phương pháp thu thập, hiệu chuẩn và phân tích trực tiếp các tín hiệu vật lý tự nhiên truyền từ các hệ thiên văn tới thiết bị đo. Tùy vào hướng nghiên cứu quan tâm, dữ liệu thu được từ các hạ tầng quan sát có thể là sóng điện từ (từ sóng vô tuyến đến tia gamma) và các kênh phi điện từ như tia vũ trụ, neutrino, sóng hấp dẫn. Về mặt phương pháp luận, quan sát thiên văn vận hành như một bài toán nghịch: từ các đại lượng đo được vốn chịu giới hạn bởi hình chiếu không gian, độ phân giải góc–phổ–thời gian, nhiễu thiết bị và nhiễu môi trường, các nhà nghiên cứu tiến hành suy luận thống kê nhằm xác định các tính chất vật lý nội tại, động học, động lực học và phân bố của đối tượng.</p>
 
-            <h3 class="astrophysics-direction">Vật lý Thiên văn Tính toán &amp; Khoa học Dữ liệu Thiên văn (Computational Astrophysics &amp; Astroinformatics)</h3>
-            <p>Đóng vai trò cầu nối giữa mô hình lý thuyết và các cuộc khảo sát bầu trời quy mô lớn, mảng này sử dụng siêu máy tính để chạy các mô phỏng N-body vũ trụ học, thủy động lực học bức xạ và tương đối tính số cho va chạm sao neutron/lỗ đen; đồng thời ứng dụng thống kê Bayes (Astrostatistics) và học máy để khai phá hàng petabyte dữ liệu từ các đài khảo sát thế hệ mới như Gaia, Vera C. Rubin Observatory hay SKA.</p>
+            <p><strong>Lý thuyết (theoretical astrophysics):</strong> Là phương pháp nghiên cứu xuất phát từ nguyên lý đầu tiên (first principles), vận dụng khung toán học của các ngành vật lý cơ bản (cơ học cổ điển, điện từ học, nhiệt động lực học và vật lý thống kê, cơ học lượng tử, vật lý hạt nhân, hạt cơ bản, thuyết tương đối rộng) để xây dựng mô hình giải tích, thiết lập các định luật và thực hiện ước lượng bậc độ lớn. Mục tiêu cốt lõi của nhánh lý thuyết là cô lập cơ chế vật lý chi phối hiện tượng, hệ thống hóa các kết quả thực nghiệm trong một khung nhất quán, đưa ra dự đoán có thể kiểm chứng và xác định ranh giới hiệu lực của các mô hình vật lý hiện hành.</p>
 
-            <h3 class="astrophysics-direction">Quang học, Đầu dò &amp; Thiết bị Thiên văn (Astronomical Instrumentation)</h3>
-            <p>Mảng nghiên cứu kỹ thuật – thực nghiệm này tập trung thiết kế, chế tạo và thử nghiệm các hệ thống gương quang học thích ứng (adaptive optics), máy quang phổ độ phân giải cao, giao thoa kế vô tuyến và các đầu dò siêu nhạy làm lạnh sâu (CCD, hồng ngoại, bolometer siêu dẫn) cho cả đài quan sát mặt đất lẫn sứ mệnh kính thiên văn không gian, mở rộng giới hạn độ nhạy và độ phân giải của nhân loại trước vũ trụ.</p>
+            <p><strong>Mô hình hóa và tính toán (astrophysical modelling and computational astrophysics):</strong> Là phương pháp xây dựng các phương pháp giải số các hệ phương trình vi phân vật lý phức tạp (phi tuyến, số chiều cao,...) trên hạ tầng tính toán hiệu năng cao nhằm tái hiện cấu trúc, động lực học và quá trình tiến hóa của hệ thiên văn trong những chế độ mà lời giải giải tích không khả thi (như thủy động lực học bức xạ, từ thủy động lực học, bài toán N-vật và tương đối tính số). Phương pháp này gồm hai quy trình bổ trợ: mô phỏng tiến hóa vật lý từ điều kiện đầu và mô hình hóa thuận (forward modeling) — chuyển đổi đầu ra mô phỏng thành các quan sát tổng hợp (synthetic observations) kèm đặc trưng thiết bị và sai số thống kê để đối chiếu định lượng với dữ liệu thực nghiệm.</p>
+
+            <p><strong>Thiết bị (astronomical instrumentation):</strong> Là nhánh kỹ thuật – thực nghiệm nghiên cứu, thiết kế, chế tạo, tích hợp và hiệu chuẩn các hệ thống thu nhận, điều biến và ghi nhận tín hiệu thiên văn đặt trên mặt đất, dưới lòng đất hoặc trong không gian. Phạm vi của phương pháp này bao gồm hệ quang học và cơ khí chính xác, quang học chủ động và thích ứng (adaptive optics), máy quang phổ và phân cực kế, mảng giao thoa kế, công nghệ đầu dò (cảm biến bán dẫn, đầu dò hồng ngoại, bolometer siêu dẫn, đầu dò hạt và giao thoa kế laser đo sóng hấp dẫn) cùng kỹ thuật làm lạnh sâu và điện tử đọc tín hiệu, nhằm mở rộng trực tiếp giới hạn độ nhạy, độ phân giải và dải năng lượng quan sát của toàn ngành.</p>
+
+            <p><strong>Thiên văn học phòng thí nghiệm (laboratory astrophysics):</strong> Là phương pháp thực nghiệm trong phòng thí nghiệm, kết hợp với các tính toán vật lý vi mô nền tảng nhằm xác định các hằng số nguyên tử, phân tử, hạt nhân và đặc tính vật liệu dùng làm chuẩn đối chiếu cho phân tích quan sát và tham số đầu vào cho mô hình thiên văn. Theo phân loại chuẩn của Liên đoàn Thiên văn Quốc tế (IAU) và Hiệp hội Thiên văn Hoa Kỳ (AAS), lĩnh vực này gồm các mảng chính: quang phổ học nguyên tử – phân tử độ phân giải cao, đo tiết diện phản ứng hạt nhân và tán xạ plasma, hóa học thiên văn thực nghiệm (pha khí và bề mặt băng/bụi), cùng việc tổng hợp và đo tính chất quang học – vật lý của các chất tương tự bụi vũ trụ và vật chất hành tinh.</p>
+          </section>
+
+          <figure class="field-inline-figure">
+            <img src="../../image/observable-universe-logarithmic-map.webp" alt="Bản đồ thang logarit của vũ trụ khả kiến từ Hệ Mặt Trời ra đến mạng lưới vũ trụ và bức xạ nền vi sóng" width="1600" height="393" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Bản đồ biểu diễn vũ trụ khả kiến theo thang khoảng cách logarit (bố cục ngang), trải dài từ Hệ Mặt Trời, Dải Ngân Hà, các siêu cụm thiên hà đến mạng lưới vũ trụ và bức xạ nền vi sóng.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Observable_Universe_Logarithmic_Map_(horizontal_layout_no_annotations).png" target="_blank" rel="noopener noreferrer">Pablo Carlos Budassi / CC BY-SA 4.0 — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+
+          <section class="field-copy field-copy--lead" aria-labelledby="astro-categories-title">
+            <h2 id="astro-categories-title">Các lĩnh vực của thiên văn học</h2>
+            <p>Thiên văn học và vật lý thiên văn có thể được chia nhỏ theo nhiều cách khác nhau tùy thuộc vào đối tượng vật lý, thang kích thước hay quá trình tiến hóa được ưu tiên. Không có một phân loại duy nhất cho toàn bộ ngành vì các hiện tượng trong vũ trụ luôn đan xen và liên thông từ thang hành tinh tới thang vũ trụ học. Độc giả có thể tham khảo các hệ thống phân loại và từ vựng chuẩn đầy đủ hơn tại:</p>
+            <ul>
+              <li><a href="https://arxiv.org/archive/astro-ph">arXiv (astro-ph)</a></li>
+              <li><a href="https://astrothesaurus.org/">Unified Astronomy Thesaurus - UAT</a></li>
+            </ul>
+            <p>Trong khuôn khổ bài tổng hợp này, để dễ theo dõi theo trật tự quy mô không gian từ gần đến xa, thiên văn học và vật lý thiên văn được nhóm thành năm nhánh chính:</p>
+
+            <h3 class="astro-subfield-title">1. Hành tinh, Ngoại hành tinh &amp; Sinh học thiên văn</h3>
+            <p>Nhánh nghiên cứu này khảo sát sự hình thành, cấu trúc, động lực học và khả năng duy trì sự sống của các thiên thể dưới ngưỡng sao — bao gồm hành tinh, vệ tinh tự nhiên, tiểu hành tinh, sao chổi trong Hệ Mặt Trời cũng như hàng nghìn ngoại hành tinh (exoplanets) đã được xác nhận quanh các sao khác. Việc đối chiếu trực tiếp giữa Hệ Mặt Trời và quần thể ngoại hành tinh vô cùng đa dạng — từ những hành tinh khí khổng lồ nóng sát sao (hot Jupiters), các siêu Trái Đất (super-Earths), tiểu Hải Vương tinh (sub-Neptunes) cho đến những hành tinh đá nằm trong vùng ở được — cho phép kiểm nghiệm tính phổ quát của các lý thuyết hình thành hệ hành tinh thay vì chỉ suy diễn từ một mẫu duy nhất là Hệ Mặt Trời.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/astro-subfield-1-hl-tauri.webp" alt="Đĩa tiền hành tinh HL Tauri với các vành bụi và khe trống đồng tâm do ALMA quan sát" width="1400" height="1400" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Đĩa tiền hành tinh bao quanh ngôi sao trẻ HL Tauri do mảng giao thoa kế ALMA ghi nhận ở bước sóng dưới milimét, cho thấy các vành bụi đồng tâm và những khe trống nơi các tiền hành tinh đang hình thành và quét sạch vật chất dọc quỹ đạo.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg" target="_blank" rel="noopener noreferrer">ALMA (ESO / NAOJ / NRAO) / CC BY 4.0 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Về mặt vật lý, lĩnh vực này bắt đầu từ quá trình kết tụ bụi, tăng trưởng cuội (pebble accretion) và bồi tụ lõi (core accretion) bên trong đĩa tiền hành tinh (protoplanetary disk), sau đó là sự di cư quỹ đạo do tương tác đĩa – hành tinh và tán xạ hấp dẫn giữa nhiều hành tinh. Sau khi đĩa khí tan biến, các mô hình tập trung vào cấu trúc bên trong dưới áp suất và nhiệt độ cực cao thông qua phương trình trạng thái (EOS) của silicat, băng và hydro kim loại; cơ chế phát từ trường (dynamo) bảo vệ hành tinh khỏi gió sao; gia nhiệt thủy triều trên các vệ tinh băng giá; cũng như hóa học quang hóa, tuần hoàn khí hậu và quá trình thoát khí quyển. Trong khi đó, sinh học thiên văn (astrobiology) liên kết địa hóa học, khí hậu học hành tinh và hóa học tiền sinh học nhằm xác định ranh giới vùng có thể ở được (habitable zone) và phân biệt tín hiệu sinh học thực sự (biosignatures) như trạng thái mất cân bằng hóa học khí quyển với các nguồn tạo tín hiệu giả phi sinh học.</p>
+            <p>Phương pháp nghiên cứu kết hợp mô phỏng động lực học – khí hậu học 3D với các chiến dịch quan sát độ chính xác cao từ mặt đất và không gian. Các kỹ thuật phát hiện và mô tả đặc trưng gồm phương pháp quá cảnh (transit), vận tốc xuyên tâm (radial velocity), trắc lượng thiên văn (astrometry), vi thấu kính hấp dẫn (microlensing), chụp ảnh tương phản cao (high-contrast imaging) và quang phổ truyền qua hay phát xạ khí quyển. Những hạ tầng chủ lực hiện tại và sắp tới gồm ALMA (chụp cấu trúc đĩa tiền hành tinh), TESS, Gaia, JWST (đo phổ khí quyển ngoại hành tinh), cũng như các sứ mệnh thế hệ mới như PLATO, Ariel, kính thiên văn cực lớn ELT, cùng hai tàu Europa Clipper và JUICE thám hiểm các đại dương ngầm dưới lớp băng trong Hệ Mặt Trời.</p>
+
+            <h3 class="astro-subfield-title">2. Môi trường liên sao, Hình thành sao &amp; Vật lý sao</h3>
+            <p>Lĩnh vực này nghiên cứu chu trình vật chất baryon khép kín bên trong các thiên hà: từ môi trường liên sao (interstellar medium, ISM) loãng và phân tán, đến sự sụp đổ hấp dẫn tạo thành các ngôi sao mới, quá trình tiến hóa bên trong lòng sao và cuối cùng là sự hoàn trả vật chất đã được làm giàu nguyên tố nặng trở lại ISM. Môi trường liên sao tồn tại đồng thời trong nhiều pha vật lý — từ khí nhật hoa nóng trên một triệu kelvin, khí nguyên tử trung hòa HI phát xạ vạch 21 cm, cho tới các đám mây phân tử lạnh, đặc và hạt bụi vũ trụ. Trạng thái nhiệt và động lực học của các pha này được chi phối bởi sự cân bằng giữa làm lạnh bức xạ, nung nóng do tia vũ trụ và bức xạ cực tím, nhiễu loạn từ thủy động lực học (MHD) siêu thanh và áp suất từ trường.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/astro-subfield-2-carina-cliffs.webp" alt="Vách đá Vũ trụ trong vùng hình thành sao NGC 3324 của Tinh vân Carina do kính thiên văn James Webb chụp" width="1400" height="811" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Vùng hình thành sao NGC 3324 ("Vách đá Vũ trụ") trong Tinh vân Carina qua quan sát hồng ngoại của kính thiên văn không gian James Webb, hé lộ bức tường khí – bụi phân tử bị bức xạ cực tím và gió sao trẻ bào mòn cùng hàng loạt tiền sao đang ẩn mình bên trong.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_(1).png" target="_blank" rel="noopener noreferrer">NASA / ESA / CSA / STScI — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Khi những vùng lõi đặc trong đám mây phân tử vượt qua ngưỡng bất ổn định Jeans (với vai trò kiềm chế của nhiễu loạn và từ trường), chúng sụp đổ thành tiền sao kèm theo đĩa bồi tụ, tia phóng (jet) và dòng thổi lưỡng cực giúp mang bớt mômen động lượng. Một câu hỏi nền tảng là nguồn gốc hàm khối lượng ban đầu (initial mass function, IMF) quyết định tỷ lệ sao khối lượng thấp và cao được tạo ra. Khi phản ứng nhiệt hạch hydro khởi động, vật lý sao mô tả cấu trúc thủy tĩnh và cân bằng nhiệt bên trong sao bằng các chuỗi phản ứng hạt nhân (proton–proton, CNO, tổng hợp heli và các nguyên tố nặng hơn), truyền tải năng lượng qua bức xạ và đối lưu, cùng tương tác giữa tự quay, từ trường và dynamo (với Mặt Trời là phòng thí nghiệm chuẩn gần nhất). Ở giai đoạn cuối đời và trong các hệ sao đôi tương tác, quá trình trao đổi khối lượng, thổi gió sao và các vụ nổ siêu tân tinh kích hoạt phản ứng tổng hợp hạt nhân bắt neutron chậm và nhanh (s-process và r-process), tạo nên phần lớn các nguyên tố nặng trong bảng tuần hoàn.</p>
+            <p>Nghiên cứu dựa chặt chẽ vào quan sát đa bước sóng kết hợp vật lý vi mô phòng thí nghiệm và mô phỏng số MHD bức xạ. Quan sát milimét, dưới milimét và hồng ngoại (ALMA, JWST) xuyên qua lớp bụi dày để đo động học khí phân tử và cấu trúc đĩa tiền sao; thiên văn địa chấn (asteroseismology) từ Kepler và TESS dò cấu trúc nội tại của sao qua dao động bề mặt; trong khi khảo sát trắc lượng và quang phổ quy mô lớn (Gaia, SDSS) dựng lại lịch sử tiến hóa quần thể sao trong Dải Ngân Hà. Cơ chế phản hồi (feedback) từ bức xạ ion hóa, gió sao và sóng xung kích siêu tân tinh tiếp tục điều tiết tốc độ hình thành sao và giữ nhịp cho cả thiên hà.</p>
+
+            <h3 class="astro-subfield-title">3. Năng lượng cao &amp; Vật lý hạt thiên văn</h3>
+            <p>Nhánh nghiên cứu này tập trung vào những môi trường cực đoan nhất của vũ trụ — nơi trường hấp dẫn tương đối tính, từ trường siêu mạnh, mật độ vật chất trên ngưỡng hạt nhân và các dòng hạt chuyển động gần vận tốc ánh sáng chiếm ưu thế. Các đối tượng nghiên cứu tiêu biểu bao gồm sao lùn trắng, sao neutron (pulsar và magnetar có từ trường lên tới hàng trăm triệu đến hàng tỷ tesla), lỗ đen khối lượng sao đến lỗ đen siêu khối lượng tại nhân thiên hà hoạt động (AGN, quasar và blazar), tàn dư siêu tân tinh (SNR), chớp tia gamma (GRB), chớp sóng vô tuyến nhanh (FRB) và sự kiện phá hủy do thủy triều (TDE). Thông qua việc quan sát các hệ này, các nhà vật lý có thể kiểm nghiệm thuyết tương đối rộng ở chế độ trường mạnh và phương trình trạng thái (EOS) của vật chất siêu đặc vốn không thể tái tạo trong phòng thí nghiệm mặt đất.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/astro-subfield-3-cassiopeia-a.webp" alt="Ảnh tổ hợp đa bước sóng của tàn dư siêu tân tinh Cassiopeia A từ Chandra, NuSTAR, JWST, Hubble và Spitzer" width="1400" height="1158" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Ảnh tổ hợp đa bước sóng của tàn dư siêu tân tinh Cassiopeia A kết hợp dữ liệu tia X năng lượng cao (Chandra, NuSTAR), hồng ngoại (JWST, Spitzer) và khả kiến (Hubble), cho thấy sóng xung kích tương đối tính gia tốc hạt năng lượng cao cùng lớp vật chất giàu nguyên tố nặng bắn ra sau vụ nổ.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Cassiopeia_A_(Cas_A)_is_a_supernova_remnant_located_about_11,000_light-years_from_Earth_in_the_constellation_Cassiopeia_(adding-dimension-to-cassiopeia-a).jpg" target="_blank" rel="noopener noreferrer">NASA / CXC / JPL-Caltech / STScI — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Nền tảng lý thuyết của nhánh gắn liền với vật lý bồi tụ đĩa khí quanh vật thể đặc (trong đó bất ổn định quay từ MRI đóng vai trò vận chuyển mômen động lượng), cơ chế phóng tia tương đối tính (Blandford–Znajek và Blandford–Payne), gia tốc hạt hiệu suất cao qua sóng xung kích (cơ chế Fermi) và tái nối từ (magnetic reconnection). Những dòng hạt siêu năng lượng này phát ra bức xạ phi nhiệt (non-thermal) bao gồm synchrotron, tán xạ Compton ngược (inverse Compton) và phát xạ hadron từ phân rã pion. Song song đó, vật lý hạt thiên văn (astroparticle physics) kết nối trực tiếp thiên văn học với vật lý hạt cơ bản để giải mã nguồn gốc các nguồn tăng tốc PeVatron, tia vũ trụ năng lượng siêu cao (UHECR), neutrino năng lượng cao từ vũ trụ sâu, đồng thời săn tìm tín hiệu vật chất tối (qua phân rã hoặc tự hủy) và kiểm nghiệm các giới hạn của thuyết tương đối như bất biến Lorentz.</p>
+            <p>Đặc trưng phương pháp luận nổi bật nhất của lĩnh vực này là thiên văn học đa sứ giả (multi-messenger astronomy), kết hợp đồng thời bức xạ điện từ năng lượng cao với các kênh quan sát phi điện từ. Phía điện từ sử dụng các đài quan sát tia X, phân cực tia X và tia gamma trên không gian lẫn mặt đất như Chandra, XMM-Newton, IXPE, Fermi, LHAASO và CTAO; giao thoa kế đường cơ sở siêu dài Event Horizon Telescope (EHT) chụp ảnh bóng lỗ đen; mạng lưới giao thoa kế laser LIGO–Virgo–KAGRA (và trong tương lai là LISA) ghi nhận sóng hấp dẫn từ các vụ va chạm lỗ đen hay sao neutron; còn IceCube, KM3NeT và đài quan sát Pierre Auger đảm nhiệm việc thu nhận neutrino và tia vũ trụ năng lượng cực cao để truy vết các nguồn phát gốc.</p>
+
+            <h3 class="astro-subfield-title">4. Thiên hà &amp; Tiến hóa thiên hà</h3>
+            <p>Thiên hà là những hệ sinh thái phức tạp trong đó quầng vật chất tối (dark matter halo), hàng triệu đến hàng nghìn tỷ ngôi sao, khí và bụi liên sao đa pha, môi trường quanh thiên hà (circumgalactic medium, CGM) và lỗ đen siêu khối lượng ở trung tâm liên tục tương tác và đồng tiến hóa với nhau. Lĩnh vực này nghiên cứu hình thái và cấu trúc của các nhóm thiên hà — từ thiên hà lùn, thiên hà xoắn ốc (như Dải Ngân Hà), thiên hà elip cho tới các thiên hà bùng nổ sao và thiên hà hoạt động ở dịch chuyển đỏ cao — đồng thời thiết lập các hệ thức tỷ lệ thực nghiệm nền tảng nối khối lượng sao, vận tốc quay, độ kim loại, tốc độ hình thành sao và khối lượng lỗ đen trung tâm (như quan hệ M_BH–σ và dãy chính hình thành sao).</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/astro-subfield-4-stephans-quintet.webp" alt="Nhóm thiên hà tương tác Stephan's Quintet qua quan sát kết hợp của JWST, Hubble và Subaru" width="1400" height="1073" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Nhóm năm thiên hà tương tác Stephan's Quintet qua quan sát kết hợp của kính thiên văn không gian James Webb, Hubble và kính thiên văn mặt đất Subaru, minh họa rõ đuôi thủy triều kéo dài hàng trăm nghìn năm ánh sáng, sóng xung kích liên thiên hà, vùng bùng nổ hình thành sao và nhân thiên hà hoạt động.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_by_Subaru_and_JWST.jpg" target="_blank" rel="noopener noreferrer">NASA / ESA / CSA / STScI / NAOJ (Subaru) · Processing: Robert Gendler — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Theo mô hình lắp ghép phân cấp (hierarchical assembly), các thiên hà hình thành và lớn lên thông qua dòng khí lạnh chảy vào dọc theo các sợi của mạng lưới vũ trụ, quá trình tiến hóa nội tại (secular evolution) do thanh chắn và nhánh xoắn, cũng như các vụ va chạm và sáp nhập thiên hà. Tuy nhiên, không phải mọi lượng khí đều biến thành sao ngay lập tức: hiệu suất hình thành sao thực tế thấp hơn nhiều so với dự đoán rơi tự do thuần túy, đòi hỏi các cơ chế phản hồi mạnh (feedback) từ gió sao và siêu tân tinh ở các thiên hà khối lượng thấp, cùng phản hồi từ nhân thiên hà hoạt động (AGN feedback) ở các thiên hà khối lượng lớn để nung nóng hoặc đẩy khí ra khỏi giếng hấp dẫn. Trong môi trường cụm thiên hà dày đặc, áp suất động khi chuyển động qua môi trường liên thiên hà (ram-pressure stripping) và lực thủy triều còn tước bỏ nguồn khí lạnh, dẫn tới sự dập tắt hình thành sao (quenching).</p>
+            <p>Để tái dựng lịch sử kéo dài hơn 13 tỷ năm, giới nghiên cứu kết hợp khảo cổ học Ngân Hà (Galactic archaeology) bằng dữ liệu vị trí, vận tốc và thành phần hóa học chính xác của Gaia, WEAVE và 4MOST với quan sát trường rộng và quang phổ trường tích phân (IFU) độ phân giải không gian cao như MUSE. Ở vũ trụ xa, JWST và ALMA soi sáng những thiên hà đầu tiên hình thành ở z &gt; 10 và thời kỳ đỉnh cao hình thành sao (Cosmic Noon), sắp tới được mở rộng bằng Euclid, đài quan sát Vera C. Rubin và SKA. Các mô hình bán giải tích cùng mô phỏng thủy động lực học vũ trụ quy mô lớn (IllustrisTNG, EAGLE, FIRE) đóng vai trò cầu nối trực tiếp để kiểm chứng mọi giả thuyết tiến hóa trước các bộ dữ liệu quan sát ngày càng sâu.</p>
+
+            <h3 class="astro-subfield-title">5. Vũ trụ học</h3>
+            <p>Vũ trụ học (cosmology) nghiên cứu nguồn gốc, hình học không – thời gian, thành phần vật chất – năng lượng, lịch sử nhiệt và quy luật tiến hóa quy mô lớn của toàn bộ vũ trụ như một hệ vật lý thống nhất. Nền tảng lý thuyết hiện đại dựa trên thuyết tương đối rộng của Einstein áp dụng cho một vũ trụ đồng nhất và đẳng hướng ở quy mô lớn (mêtric FLRW), dẫn tới mô hình chuẩn ΛCDM. Theo các phép đo chính xác nhất hiện nay, vũ trụ gồm khoảng 5% vật chất baryon thông thường, khoảng 27% vật chất tối lạnh (cold dark matter) chỉ tương tác chủ yếu qua hấp dẫn và xấp xỉ 68% năng lượng tối (dark energy) chịu trách nhiệm cho sự giãn nở tăng tốc hiện tại.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/astro-subfield-5-cmb-map.webp" alt="Bản đồ toàn bầu trời bức xạ nền vi sóng vũ trụ CMB do vệ tinh WMAP ghi nhận trong 9 năm" width="1400" height="700" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Bản đồ toàn bầu trời ghi lại những thăng giáng nhiệt độ vi mô (±200 microkelvin) của bức xạ nền vi sóng vũ trụ (CMB) do vệ tinh WMAP đo đạc trong 9 năm — bức ảnh tàn dư từ thời điểm vũ trụ khoảng 380.000 năm tuổi, chứa các hạt giống mật độ hình thành nên mạng lưới cấu trúc lớn ngày nay.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:WMAP_2012.png" target="_blank" rel="noopener noreferrer">NASA / WMAP Science Team — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Về mặt lịch sử vũ trụ, nhánh nghiên cứu lần theo các giai đoạn từ thời kỳ lạm phát nguyên thủy (primordial inflation) sinh ra các thăng giáng mật độ lượng tử, tổng hợp hạt nhân nguyên thủy (BBN) tạo ra heli và deuteri trong những phút đầu, quá trình tái hợp (recombination) giải phóng bức xạ nền vi sóng vũ trụ (CMB) ở khoảng 380.000 năm sau Big Bang, cho đến Kỷ nguyên Tối (Dark Ages), Bình minh Vũ trụ (Cosmic Dawn), Kỷ nguyên Tái ion hóa (Epoch of Reionization) và sự tăng trưởng hấp dẫn tạo nên mạng lưới sợi – đám mây – khoảng trống vũ trụ (cosmic web). Dù ΛCDM thành công vượt trội trong việc giải thích hàng loạt quan sát độc lập, vũ trụ học hiện đại vẫn đối diện những câu hỏi căn bản chưa có lời giải: bản chất vi mô của vật chất tối, năng lượng tối có biến thiên theo thời gian hay là hằng số vũ trụ học, dấu vết sóng hấp dẫn nguyên thủy trong phân cực B-mode của CMB, khối lượng tuyệt đối của neutrino, cùng các sai lệch thống kê đáng chú ý như căng thẳng hằng số Hubble (H₀) và tham số tụ cụm vật chất (S₈).</p>
+            <p>Để kiểm chứng mô hình với độ chính xác ngày càng cao, vũ trụ học dựa vào mạng lưới phép đo độc lập bổ trợ chéo lẫn nhau: quan sát dị hướng nhiệt độ và phân cực CMB (Planck, ACT, SPT, Simons Observatory, LiteBIRD); đo dao động âm baryon (BAO) và biến dạng không gian dịch chuyển đỏ thông qua khảo sát hàng chục triệu thiên hà (DESI, Euclid); thấu kính hấp dẫn yếu và mạnh (weak/strong gravitational lensing); siêu tân tinh loại Ia và nguồn sóng hấp dẫn chuẩn (standard sirens) để dựng lại lịch sử giãn nở; đếm số lượng cụm thiên hà; cùng vũ trụ học vạch 21 cm của hydro trung hòa (HERA, SKA) nhằm mở khóa thời kỳ sơ khai trước khi những ngôi sao đầu tiên xuất hiện.</p>
           </section>
 
           <div class="astronomy-reference-group">
-            <section class="field-atlas field-atlas--taxonomy" aria-labelledby="astro-categories-title">
-              <div class="atlas-heading taxonomy-intro">
-                <h2 id="astro-categories-title">Các lĩnh vực của thiên văn học</h2>
-                <p>Thiên văn học có thể được chia nhỏ thành nhiều lĩnh vực dựa trên cách tiếp cận. Không có một phân loại duy nhất cho các lĩnh vực của thiên văn học, nhưng trong cộng đồng khoa học và các tổ chức quản lý tri thức quốc tế, Thiên văn học có thể được phân loại theo tiêu chuẩn của Liên đoàn Thiên văn Quốc tế (International Astronomical Union, IAU) như sau:</p>
-              </div>
-
-              <ul class="field-taxonomy-list field-taxonomy-list--compact iau-division-list">
-                <li><strong>Division A:</strong> Thiên văn học cơ bản (Fundamental Astronomy)</li>
-                <li><strong>Division B:</strong> Cơ sở vật chất, công nghệ và khoa học dữ liệu (Facilities, Technologies and Data Science)</li>
-                <li><strong>Division C:</strong> Giáo dục, truyền thông và di sản (Education, Outreach and Heritage)</li>
-                <li><strong>Division D:</strong> Hiện tượng năng lượng cao và vật lý cơ bản (High Energy Phenomena and Fundamental Physics)</li>
-                <li><strong>Division E:</strong> Mặt Trời và nhật quyển (Sun and Heliosphere)</li>
-                <li><strong>Division F:</strong> Các hệ hành tinh và sinh học thiên văn (Planetary Systems and Astrobiology)</li>
-                <li><strong>Division G:</strong> Các sao và vật lý sao (Stars and Stellar Physics)</li>
-                <li><strong>Division H:</strong> Vật chất liên sao và vũ trụ địa phương (Interstellar Matter and Local Universe)</li>
-                <li><strong>Division J:</strong> Các thiên hà và vũ trụ học (Galaxies and Cosmology)</li>
-              </ul>
-            </section>
-
-            <section class="field-copy field-copy--lead astronomy-reference-copy" aria-label="Nguồn phân loại và công bố thiên văn học">
-              <p>Độc giả có thể tham khảo các cách phân loại cũng như thông tin đầy đủ về các lĩnh vực thông qua:</p>
-              <ul>
-                <li><a href="https://arxiv.org/archive/astro-ph">arXiv (astro-ph)</a></li>
-                <li><a href="https://astrothesaurus.org/">Unified Astronomy Thesaurus - UAT</a></li>
-              </ul>
-
-              <h2>Các tạp chí khoa học</h2>
+            <section class="field-copy field-copy--lead astronomy-reference-copy" aria-label="Nguồn công bố thiên văn học">
+              <h2 id="astro-journals-title">Các tạp chí khoa học</h2>
               <ul>
                 <li><a href="https://iopscience.iop.org/journal/0004-637X">The Astrophysical Journal (ApJ)</a></li>
                 <li><a href="https://www.aanda.org/">Astronomy &amp; Astrophysics (A&amp;A)</a></li>
@@ -141,12 +208,20 @@
             </section>
           </div>
         </div>
+        <aside class="field-article-rail" aria-label="Dự án Heosphere">
+          <h2 class="field-article-rail__title">Dự án Heosphere</h2>
+          <p class="field-article-rail__desc">Bản đồ các cơ quan và nhà nghiên cứu thiên văn</p>
+          <a class="field-article-rail__media" href="../../atlas/index.html?field=astro">
+            <img src="../../image/heosphere-map.webp" alt="Bản đồ dự án Heosphere" width="1024" height="722" loading="lazy" />
+          </a>
+          <a class="field-article-rail__cta" href="../../atlas/index.html?field=astro">Khám phá ngay</a>
+        </aside>
       </div>
     </div>
   </main>
 
   <div id="site-footer"></div>
   <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/section-catalog.js?v=20260929-competitions" defer></script>
+  <script src="../../assets/section-catalog.js?v=20261225-quanta-toc-1" defer></script>
 </body>
 </html>

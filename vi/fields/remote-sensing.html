@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
-  <link rel="stylesheet" href="../../assets/style.css?v=seo-2">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261225-quanta-toc-6">
   <title>Viễn thám | Hub for Exploration Opportunities</title>
   <meta name="description" content="Tìm hiểu viễn thám, dữ liệu quan sát Trái Đất, phương pháp phân tích ảnh và ứng dụng vệ tinh trong theo dõi môi trường.">
   <meta name="robots" content="index, follow">
@@ -23,70 +23,146 @@
 
   <section class="resource-top-band" aria-hidden="true"></section>
 
-  <main class="site-main field-page">
+  <main class="site-main field-page field-page--quanta">
+    <header class="resource-intro page-intro field-article-head">
+      <p class="field-article-head__kicker">Nghiên cứu</p>
+      <h1 class="section-title">Viễn thám</h1>
+      <p class="field-article-head__deck">Tìm hiểu viễn thám, dữ liệu quan sát Trái Đất, phương pháp phân tích ảnh và ứng dụng vệ tinh trong theo dõi môi trường.</p>
+    </header>
+
+    <figure class="field-hero-banner">
+      <div class="field-hero-banner__frame">
+        <img src="../../image/field-banner-remote-sensing.webp" alt="Ảnh vệ tinh Copernicus Sentinel-2 chụp sa mạc Namib" width="1920" height="1564" fetchpriority="high" />
+      </div>
+      <figcaption class="field-hero-banner__credit">Namib Desert (Copernicus Sentinel-2) · Credit: ESA</figcaption>
+    </figure>
+
     <div class="container page-section resource-layout">
       <div class="page-grid">
         <aside id="research-sidebar"></aside>
         <div class="field-page__inner">
-          <header class="resource-intro page-intro">
-            <h1 class="section-title">Viễn thám</h1>
-            <p class="study-resources-subtitle">(<a href="../resources/remote-sensing.html">Tài liệu học Viễn thám</a>)</p>
-            <p class="study-resources-subtitle">(<a href="../../atlas/index.html?field=rs">Bản đồ các cơ quan và nhà nghiên cứu viễn thám</a>)</p>
-          </header>
+          <section class="field-copy field-copy--lead field-copy--intro">
+            <h2 id="remote-intro-title">Giới thiệu chung</h2>
+            <p>Viễn thám (Remote Sensing) là khoa học và công nghệ thu thập, hiệu chuẩn, xử lý và phân tích thông tin định lượng về một đối tượng, bề mặt hoặc hiện tượng trên Trái Đất cũng như các thiên thể khác từ xa mà không cần tiếp xúc vật lý trực tiếp. Dựa vào việc đo lường bức xạ điện từ phản xạ, tán xạ hoặc phát xạ từ đối tượng — trải dài từ vùng tử ngoại, khả kiến, hồng ngoại cho tới vi ba — viễn thám cho phép nhân loại quan sát toàn bộ hành tinh như một hệ vật lý liên kết chặt chẽ và biến đổi không ngừng.</p>
 
+            <p>Lịch sử của viễn thám khởi đầu từ giữa thế kỷ XIX khi những bức ảnh chụp Trái Đất đầu tiên được thực hiện từ khinh khí cầu, sau đó phát triển mạnh mẽ với trắc ảnh hàng không trong nửa đầu thế kỷ XX. Tuy nhiên, bước ngoặt thực sự chỉ diễn ra khi kỷ nguyên không gian mở ra và chương trình Landsat (NASA/USGS) phóng vệ tinh Landsat-1 vào năm 1972, thiết lập chuỗi dữ liệu quan sát Trái Đất liên tục dài nhất trong lịch sử. Tiếp nối nền tảng đó, các chương trình quy mô lớn như Earth Observing System (EOS) của NASA và hệ thống Copernicus Sentinel của Châu Âu đã phổ cập hóa dữ liệu mở độ phân giải cao, chuyển viễn thám từ công cụ vẽ bản đồ định tính sang khoa học đo đạc định lượng toàn cầu.</p>
 
-          <section class="field-copy field-copy--lead">
-            <h2>Giới thiệu chung</h2>
-            <p>Viễn thám (Remote Sensing) là khoa học và công nghệ thu thập, xử lý và phân tích thông tin về một đối tượng, bề mặt hoặc hiện tượng từ xa mà không cần tiếp xúc vật lý trực tiếp với đối tượng đó.</p>
+            <p>Về mặt kỹ thuật, một hệ thống viễn thám được định hình bởi nguồn năng lượng và bốn độ phân giải cốt lõi. Theo nguồn năng lượng, cảm biến được chia thành viễn thám thụ động (đo ánh sáng Mặt Trời phản xạ hoặc nhiệt lượng tự phát xạ như ảnh quang học, hồng ngoại nhiệt) và viễn thám chủ động (tự phát sóng điện từ và thu tín hiệu dội lại như radar khẩu độ tổng hợp SAR, radar đo độ cao và LiDAR xuyên mây hoặc dựng địa hình 3D). Năng lực của mọi cảm biến đều được đánh giá qua bốn chuẩn mực liên hệ chặt chẽ: độ phân giải không gian (kích thước phần tử ảnh từ dưới 1 m đến trên 100 m), độ phân giải phổ (toàn sắc, đa phổ hay siêu phổ hàng trăm kênh liên tục), độ phân giải thời gian (chu kỳ quay lại chụp cùng một vị trí từ vài chục phút với vệ tinh địa tĩnh tới vài tuần với vệ tinh quỹ đạo cực) và độ phân giải bức xạ (số bit lượng tử hóa phản ánh độ nhạy phân biệt năng lượng, thường 8–16 bit).</p>
 
-            <p>Khái niệm về quan sát bề mặt Trái Đất đã tiến hóa mạnh mẽ gắn liền với lịch sử phát triển công nghệ của nhân loại. Mặc dù tư tưởng sơ khai của viễn thám bắt đầu từ giữa thế kỷ XIX khi con người thực hiện chụp ảnh hàng không từ khí cầu hoặc khinh khí cầu, bước ngoặt thực sự chỉ diễn ra cùng với sự bùng nổ của kỷ nguyên không gian vào nửa sau thế kỷ XX. Việc phóng các vệ tinh nhân tạo đầu tiên và sự ra đời của chương trình Landsat (NASA/USGS) vào năm 1972 đã đánh dấu bình minh của kỷ nguyên quan sát Trái Đất liên tục từ quỹ đạo, mở ra khả năng giám sát tài nguyên thiên nhiên và môi trường ở quy mô toàn cầu.</p>
+            <p>Bước sang thế kỷ XXI, viễn thám hiện đại gắn liền với lập trình khoa học, điện toán đám mây và trí tuệ nhân tạo. Mỗi ngày, các chòm vệ tinh quan sát Trái Đất, thiết bị bay không người lái (UAV/drone) và cảm biến hàng không thu thập hàng trăm terabyte dữ liệu đa nguồn. Để khai phá khối lượng dữ liệu khổng lồ này theo mô hình khối dữ liệu không gian – địa lý (spatiotemporal data cubes), các nhà nghiên cứu không chỉ cần nền tảng vật lý truyền bức xạ mà còn phải thành thạo Python, C++, Google Earth Engine, xử lý ảnh số và học sâu không gian – địa lý (GeoAI) nhằm tự động khử nhiễu, dung hợp cảm biến và tái dựng chuỗi biến động dài nhiều thập kỷ.</p>
 
-            <p>Sự bứt phá của viễn thám hiện đại gắn liền với sự đa dạng hóa của các hệ thống cảm biến (sensor) và phương tiện mang (platform). Bên cạnh các vệ tinh quang học truyền thống đo đạc ánh sáng nhìn thấy và hồng ngoại, sự xuất hiện của hệ thống Radar khẩu độ tổng hợp (SAR) cho phép quan sát xuyên qua mây mù, bóng đêm và kỹ thuật LiDAR giúp dựng mô hình 3D cấu trúc bề mặt với độ chính xác cao. Hiện nay, việc kết hợp giữa các chòm vệ tinh quan sát Trái Đất thế hệ mới, thiết bị bay không người lái (Drone/UAV), cùng công nghệ xử lý dữ liệu lớn (Big Data) và Trí tuệ Nhân tạo (AI) đã đưa viễn thám trở thành một công cụ định lượng chính xác cao - cung cấp thông tin thời gian thực phục vụ giám sát biến đổi khí hậu, quản lý tài nguyên và ứng phó thiên tai.</p>
+            <p>Nhìn chung, viễn thám đã trở thành một trong những hạ tầng tri thức chiến lược được đầu tư mạnh mẽ bởi cả các cơ quan vũ trụ quốc gia lẫn các liên minh quốc tế và khu vực tư nhân. Từ việc giám sát cam kết cắt giảm phát thải khí nhà kính, quản lý tài nguyên nước – rừng – nông nghiệp, theo dõi biến đổi khí hậu cực đoan cho tới hỗ trợ ứng phó nhanh sau bão lũ và động đất, viễn thám đang trực tiếp kết nối khoa học không gian với phát triển bền vững và an ninh con người trên toàn cầu.</p>
           </section>
 
-          <section class="field-copy field-copy--lead" aria-labelledby="remote-sensing-directions-title">
-            <h2 id="remote-sensing-directions-title">Các hướng nghiên cứu</h2>
-            <p>Viễn thám hiện đại có thể được chia thành các hướng nghiên cứu dựa trên chuỗi quy trình từ tương tác vật lý đến khai thác dữ liệu:</p>
+          <figure class="field-inline-figure">
+            <img src="../../image/rs-breakout-1-atmospheric-windows.webp" alt="Biểu đồ độ chắn sóng điện từ của khí quyển Trái Đất theo bước sóng từ tia gamma đến sóng vô tuyến" width="1600" height="757" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Độ chắn sóng điện từ của khí quyển Trái Đất theo bước sóng, lý giải vì sao viễn thám mặt đất và vệ tinh tập trung khai thác các "cửa sổ khí quyển" ở dải khả kiến – hồng ngoại gần, hồng ngoại nhiệt và vùng vi ba/radar xuyên mây.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Atmospheric_electromagnetic_opacity.svg" target="_blank" rel="noopener noreferrer">NASA / Mysid — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
 
-            <h3 class="remote-sensing-direction">Vật lý Truyền bức xạ &amp; Hiệu chỉnh Cảm biến (Radiative Transfer &amp; Calibration)</h3>
-            <p>Hướng nghiên cứu nền tảng này mô hình hóa sự tương tác giữa sóng điện từ với khí quyển và bề mặt vật chất (phản xạ, hấp thụ, tán xạ, phát xạ). Các nhà nghiên cứu phát triển thuật toán hiệu chỉnh bức xạ, khử nhiễu khí quyển và đồng bộ hóa dữ liệu giữa nhiều thế hệ vệ tinh khác nhau nhằm biến tín hiệu số thô của cảm biến thành các đại lượng vật lý định lượng đáng tin cậy (như suất phản chiếu bề mặt hay nhiệt độ sáng).</p>
+          <section class="field-copy field-copy--lead" aria-labelledby="remote-methods-title">
+            <h2 id="remote-methods-title">Các phương pháp nghiên cứu</h2>
+            <p>Ta có thể chia viễn thám theo các quyển của hệ Trái Đất — từ lục địa, đại dương, khí quyển, băng quyển tới hạ tầng đô thị. Để quan sát định lượng những hệ phức tạp đó, các nhà nghiên cứu sử dụng và phát triển nhiều phương pháp tiếp cận độc lập về cơ chế vật lý, nguồn sai số và quy trình kiểm chứng. Trong thực tế, không một loại cảm biến đơn lẻ nào giải quyết trọn vẹn mọi điều kiện thời tiết, độ phủ hay độ sâu vật lý; vì vậy các nhóm nghiên cứu thường xuyên phối hợp đa cảm biến và ghép nối các bằng chứng lại với nhau. Các phương pháp chính trong viễn thám gồm:</p>
 
-            <h3 class="remote-sensing-direction">Viễn thám Quang học, Siêu phổ &amp; Nhiệt (Optical, Hyperspectral &amp; Thermal Sensing)</h3>
-            <p>Lĩnh vực này khai thác phổ phản xạ và phát xạ từ vùng khả kiến đến hồng ngoại nhiệt để nhận diện thành phần hóa – lý của bề mặt. Nghiên cứu trải dài từ việc sử dụng ảnh đa phổ và siêu phổ hàng trăm kênh hẹp để phân biệt khoáng vật, chất lượng nước, sức khỏe thảm thực vật và khí nhà kính, đến việc sử dụng hồng ngoại nhiệt để đo nhiệt độ bề mặt đất – biển, đảo nhiệt đô thị và cân bằng năng lượng bốc thoát hơi nước.</p>
+            <p><strong>Quang phổ thụ động đa phổ, siêu phổ và hồng ngoại nhiệt (passive optical, hyperspectral and thermal remote sensing):</strong> Là phương pháp đo bức xạ Mặt Trời phản xạ từ bề mặt trong vùng khả kiến, hồng ngoại gần và hồng ngoại sóng ngắn (0,4–2,5 µm) cùng bức xạ nhiệt tự phát của vật thể trong dải hồng ngoại nhiệt (3–14 µm). Cảm biến đa phổ cung cấp các dải phổ rời rạc tối ưu cho theo dõi thực vật, nước và sử dụng đất, trong khi cảm biến siêu phổ ghi nhận hàng trăm kênh hẹp liên tục giúp nhận diện trực tiếp dấu vân tay hấp thụ của khoáng vật, sắc tố thực vật và khí vết nhà kính. Đối với dải nhiệt, phương pháp này cho phép suy luận nhiệt độ bề mặt đất – biển (LST/SST), cân bằng năng lượng và tốc độ bốc thoát hơi nước, nhưng chịu giới hạn khi gặp mây che phủ hoặc bóng đêm đối với dải phản xạ.</p>
 
-            <h3 class="remote-sensing-direction">Viễn thám Chủ động: SAR &amp; LiDAR (Microwave SAR &amp; LiDAR Sensing)</h3>
-            <p>Tập trung vào các hệ thống tự phát sóng và thu tín hiệu phản xạ, nhánh nghiên cứu này giải quyết bài toán quan sát hình học và cấu trúc bất kể mây mù hay ngày đêm. Các hướng mũi nhọn gồm Giao thoa radar (InSAR) đo biến dạng bề mặt Trái Đất ở cấp độ milimét (sụt lún, động đất, núi lửa), Phân cực radar (PolSAR) giải đoán cấu trúc tán rừng và độ ẩm đất, cùng với LiDAR không gian/hàng không tái dựng mô hình địa hình số và sinh khối rừng 3D.</p>
+            <p><strong>Viễn thám chủ động siêu cao tần và laser (active microwave SAR, radar altimetry and LiDAR remote sensing):</strong> Là phương pháp tự phát xung năng lượng điện từ (sóng vi ba ở các băng X, C, L, P hoặc xung laser quang học) và phân tích biên độ, pha, phân cực cũng như thời gian truyền đi – về của tín hiệu tán xạ ngược. Nhờ bước sóng dài, radar khẩu độ tổng hợp (SAR) hoạt động xuyên mây và suốt ngày đêm; kỹ thuật giao thoa radar (InSAR) đo biến dạng vỏ Trái Đất ở cấp độ milimét còn phân cực radar (PolSAR) giải đoán cấu trúc tán rừng và độ ẩm đất. Trong khi đó, radar đo cao vệ tinh xác định chính xác mực nước biển và địa hình băng, còn LiDAR cung cấp đám mây điểm 3D dày đặc phục vụ tái dựng địa hình số dưới tán cây và định lượng sinh khối rừng.</p>
 
-            <h3 class="remote-sensing-direction">Học máy Không gian – Địa lý &amp; Chuỗi Thời gian Lớn (GeoAI &amp; Time-Series Analysis)</h3>
-            <p>Đóng vai trò cầu nối với khoa học máy tính hiện đại, hướng này phát triển các mô hình học sâu, mô hình nền tảng không gian – địa lý (Geospatial Foundation Models) và thuật toán dung hợp đa nguồn dữ liệu (data fusion giữa quang học, SAR và đo đạc mặt đất) để tự động phát hiện biến động, phân tích chuỗi thời gian hàng chục năm trên điện toán đám mây và cảnh báo sớm thiên tai quy mô toàn cầu.</p>
+            <p><strong>Mô hình hóa truyền bức xạ và bài toán nghịch vật lý (radiative transfer modelling and physical inversion):</strong> Là phương pháp sử dụng các phương trình truyền bức xạ vật lý để mô phỏng sự tương tác giữa sóng điện từ với khí quyển, đám mây, tán lá, mặt nước hoặc lớp đất trước khi suy ngược lại các tham số nội tại của đối tượng từ tín hiệu đo được tại cảm biến. Do nhiễu tán xạ khí quyển, hiệu ứng hình học góc chiếu – góc nhìn (BRDF) và hiện tượng chồng lấn phổ giữa nhiều thành phần trong cùng một pixel, quá trình này vận hành như một bài toán nghịch thường kém xác định. Việc giải bài toán nghịch đòi hỏi kết hợp hiệu chỉnh khí quyển, bảng tra cứu (LUT), ước lượng tối ưu Bayes và ràng buộc vật lý chặt chẽ để thu được sản phẩm có độ bất định được lượng hóa rõ ràng.</p>
+
+            <p><strong>Xử lý tín hiệu, dung hợp đa nguồn và học máy không gian – địa lý (geospatial signal processing, data fusion and GeoAI):</strong> Là phương pháp ứng dụng thống kê không gian, xử lý ảnh số và trí tuệ nhân tạo để khai phá các chuỗi thời gian ảnh vệ tinh dài hàng chục năm ở quy mô toàn cầu. Trọng tâm gồm lọc nhiễu lốm đốm (speckle) cho ảnh SAR, đăng ký hình học chính xác, đồng hóa và dung hợp đa độ phân giải (data fusion) giữa quang học, radar, trọng lực và số liệu quan trắc mặt đất. Gần đây, các mạng học sâu (CNN, Vision Transformer) và mô hình nền tảng không gian – địa lý (Geospatial Foundation Models) tự học đặc trưng từ hàng tỷ pixel chưa gán nhãn giúp tăng tốc phân loại lớp phủ, phát hiện biến động tinh vi và dự báo sớm thiên tai vượt xa ngưỡng của các chỉ số phổ cổ điển.</p>
+
+            <p><strong>Thiết bị cảm biến, hiệu chuẩn và kiểm chứng thực địa (sensor instrumentation, calibration and ground-truth validation):</strong> Là nhánh kỹ thuật – thực nghiệm bảo đảm độ tin cậy đo lường tuyệt đối cho toàn bộ chuỗi dữ liệu viễn thám từ khi thiết kế cảm biến cho tới khi vận hành trên quỹ đạo. Trước lúc phóng, các nhóm kỹ thuật thiết kế hệ quang học, mảng anten radar, cảm biến hồng ngoại làm lạnh sâu và hiệu chuẩn đáp ứng phổ – bức xạ trong phòng thí nghiệm; sau khi vào quỹ đạo, vệ tinh tiếp tục được hiệu chuẩn chéo định kỳ qua các bãi kiểm chứng ổn định (như sa mạc Libya) và đèn chiếu nội bộ. Song song đó, các chiến dịch đo thực địa bằng quang phổ kế cầm tay, trạm đo dòng năng lượng (flux tower), phao hải dương hay UAV cung cấp dữ liệu chân lý mặt đất (ground truth) thiết yếu để kiểm định sai số và duy trì tính nhất quán liên thế hệ vệ tinh.</p>
           </section>
 
-          <section class="field-copy field-copy--lead remote-sensing-taxonomy" aria-labelledby="remote-sensing-taxonomy-title">
-            <h2 id="remote-sensing-taxonomy-title">Phân loại viễn thám</h2>
-            <p>Bên cạnh hướng nghiên cứu, cộng đồng viễn thám thường phân loại các hệ thống quan sát một cách thống nhất theo ba nhóm tiêu chí khoa học – kỹ thuật sau:</p>
+          <figure class="field-inline-figure">
+            <img src="../../image/rs-breakout-2-blue-marble-modis.webp" alt="Bản đồ tổ hợp toàn cầu Blue Marble ghép từ ảnh đa phổ MODIS trên vệ tinh Terra của NASA" width="1600" height="800" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Bản đồ tổ hợp toàn cầu "Blue Marble" ghép từ chuỗi quan sát đa phổ của cảm biến MODIS trên vệ tinh Terra (NASA), ghi nhận đồng bộ bề mặt lục địa, thảm thực vật, màu nước đại dương, băng vùng cực và hệ thống mây.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Blue_Marble_2002.png" target="_blank" rel="noopener noreferrer">NASA Goddard Space Flight Center / Reto Stöckli &amp; Robert Simmon — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
 
-            <h3>Phân loại theo Nguồn Năng lượng</h3>
+          <section class="field-copy field-copy--lead" aria-labelledby="remote-categories-title">
+            <h2 id="remote-categories-title">Các lĩnh vực của viễn thám</h2>
+            <p>Viễn thám có thể được phân chia theo nhiều tiêu chí khác nhau tùy vào đối tượng quan sát, dải bước sóng hay bài toán ứng dụng. Không có một phân loại duy nhất cho toàn bộ ngành vì các quyển vật lý trên Trái Đất — đất, nước, khí quyển, băng và hệ thống nhân sinh — luôn trao đổi năng lượng và vật chất liên tục với nhau. Độc giả có thể tham khảo các hệ thống từ khóa và phân loại chuyên ngành quốc tế đầy đủ hơn tại:</p>
             <ul>
-              <li>Viễn thám thụ động (Passive Remote Sensing): Cảm biến đo bức xạ tự nhiên (phản xạ ánh sáng Mặt Trời hoặc phát xạ nhiệt từ vật thể). Ví dụ: ảnh quang học Landsat, Sentinel-2, ảnh nhiệt.</li>
-              <li>Viễn thám chủ động (Active Remote Sensing): Cảm biến tự phát ra nguồn năng lượng điện từ và đo tín hiệu phản hồi lại. Ví dụ: Radar khẩu độ tổng hợp (SAR), LiDAR, radar đo độ cao (Altimeter).</li>
+              <li><a href="https://www.earthdata.nasa.gov/learn/find-data/idn/gcmd-keywords">NASA Earthdata / Global Change Master Directory (GCMD Science Keywords)</a></li>
+              <li><a href="https://www.grss-ieee.org/">IEEE Geoscience and Remote Sensing Society (GRSS)</a></li>
+              <li><a href="https://www.isprs.org/">International Society for Photogrammetry and Remote Sensing (ISPRS)</a></li>
             </ul>
+            <p>Trong khuôn khổ bài tổng hợp này, để người đọc dễ hình dung phạm vi tác động của viễn thám trên toàn bộ hành tinh, các hướng nghiên cứu được nhóm thành năm lĩnh vực chính:</p>
 
-            <h3>Phân loại theo Dải sóng Điện từ</h3>
-            <ul>
-              <li>Viễn thám Quang học (Optical): Ánh sáng nhìn thấy (VIS), hồng ngoại gần (NIR), hồng ngoại sóng ngắn (SWIR).</li>
-              <li>Viễn thám Nhiệt (Thermal): Dải hồng ngoại nhiệt (TIR) phục vụ đo nhiệt độ và phát xạ bề mặt.</li>
-              <li>Viễn thám Siêu cao tần (Microwave / Radar): Sóng vi ba chủ động và thụ động (băng X, C, L, P) có khả năng xuyên mây, hoạt động cả ngày lẫn đêm.</li>
-            </ul>
+            <h3 class="remote-subfield-title">1. Viễn thám Lục địa, Sinh quyển &amp; Nông – Lâm nghiệp</h3>
+            <p>Nhánh nghiên cứu này tập trung theo dõi trạng thái sinh lý, cấu trúc không gian và sự biến đổi theo thời gian của bề mặt lục địa, lớp phủ đất (land cover), việc sử dụng đất (land use), hệ sinh thái rừng, đồng cỏ, đất ngập nước cũng như vùng sản xuất nông nghiệp trên toàn cầu. Thay vì chỉ tạo ra các bản đồ phân loại tĩnh, viễn thám lục địa hiện đại hướng tới việc định lượng trực tiếp các tham số sinh – lý – hóa của bề mặt như chỉ số diện tích lá (LAI), hàm lượng diệp lục, độ ẩm tán lá, sinh khối trên mặt đất (AGB), trữ lượng carbon rừng, độ phì đất và năng suất sơ cấp thực (NPP) ở quy mô từ từng thửa ruộng vài mét cho đến toàn bộ các châu lục.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-1-landsat-lena-delta.webp" alt="Ảnh màu giả đa phổ vệ tinh Landsat 7 chụp châu thổ sông Lena với thảm thực vật, đất ngập nước và hệ thống kênh rạch" width="1400" height="1050" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Ảnh màu giả đa phổ của vệ tinh Landsat 7 (ETM+) chụp vùng châu thổ sông Lena rộng lớn, kết hợp các kênh hồng ngoại sóng ngắn, hồng ngoại gần và khả kiến để phân tách sắc nét thảm thực vật, đất ngập nước, vùng băng tan và mạng lưới kênh rạch.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg" target="_blank" rel="noopener noreferrer">NASA / USGS Landsat 7 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Cơ sở vật lý của lĩnh vực khai thác phổ phản xạ đặc trưng của thực vật, đất trống và bề mặt ngập nước từ vùng khả kiến đến hồng ngoại gần (NIR) và hồng ngoại sóng ngắn (SWIR). Thực vật xanh hấp thụ mạnh ánh sáng đỏ và xanh lam phục vụ quang hợp nhưng phản xạ rất mạnh bức xạ NIR do cấu trúc xốp của mô lá, tạo nên bước nhảy biên đỏ (red edge) cực kỳ nhạy cảm với stress cây trồng và hàm lượng nitơ; trong khi các dải SWIR phản ánh trực tiếp hàm lượng nước trong lá và thành phần khoáng vật đất. Kết hợp chuỗi ảnh đa phổ và siêu phổ (EnMAP, PRISMA) với radar khẩu độ tổng hợp (SAR) xuyên mây ở băng C/L và dữ liệu LiDAR không gian (như sứ mệnh GEDI của NASA), các nhà nghiên cứu đo được chiều cao tán cây, cấu trúc tầng tán ba chiều và phát hiện tức thời nạn phá rừng, cháy rừng hay hạn hán dưới lớp mây dày đặc quanh năm ở vùng nhiệt đới.</p>
+            <p>Trong thực tiễn và nghiên cứu ứng dụng, dữ liệu mở dài hạn từ Landsat, MODIS và cặp vệ tinh Copernicus Sentinel-2 (độ phân giải không gian 10 m, chu kỳ chụp lại 5 ngày) đã trở thành hạ tầng nền tảng cho nông nghiệp chính xác, dự báo sản lượng lương thực, giám sát dịch sâu bệnh và kiểm kê phát thải carbon theo các hiệp định khí hậu quốc tế (chẳng hạn cơ chế REDD+). Sự kết hợp giữa chuỗi thời gian quang học – SAR dài nhiều thập kỷ, cảm biến UAV độ phân giải siêu cao và mô hình học sâu không gian – địa lý cho phép tái dựng chính xác lịch sử mất rừng, phục hồi sinh thái, suy thoái đất và sa mạc hóa với độ tin cậy kiểm chứng độc lập, hỗ trợ trực tiếp cho công tác bảo tồn đa dạng sinh học và an ninh lương thực bền vững.</p>
 
-            <h3>Phân loại theo Độ phân giải (4 tiêu chuẩn kỹ thuật cốt lõi)</h3>
-            <p>Các cơ quan vũ trụ đánh giá năng lực của một hệ thống cảm biến viễn thám dựa trên 4 độ phân giải cốt lõi:</p>
-            <ul>
-              <li>Độ phân giải Không gian (Spatial Resolution): Kích thước phần tử ảnh nhỏ nhất trên mặt đất — thô (&gt;100 m), trung bình (10–100 m), cao (1–10 m), rất cao (&lt;1 m).</li>
-              <li>Độ phân giải Phổ (Spectral Resolution): Số lượng và độ rộng các dải bước sóng ghi nhận — toàn sắc (Panchromatic), đa phổ (Multispectral — vài đến hơn chục kênh), siêu phổ (Hyperspectral — hàng trăm kênh phổ liên tục).</li>
-              <li>Độ phân giải Thời gian (Temporal Resolution): Tần suất vệ tinh quay lại quan sát cùng một vị trí trên Trái Đất (từ vài chục phút với vệ tinh địa tĩnh đến vài ngày hoặc vài tuần với vệ tinh quỹ đạo cực).</li>
-              <li>Độ phân giải Bức xạ (Radiometric Resolution): Độ nhạy của cảm biến trong việc phân biệt các mức chênh lệch nhỏ của cường độ năng lượng điện từ, thường biểu diễn bằng độ sâu bit lượng tử hóa (ví dụ 8-bit, 12-bit, 16-bit).</li>
-            </ul>
+            <h3 class="remote-subfield-title">2. Viễn thám Đại dương, Đới bờ &amp; Thủy văn Lục địa</h3>
+            <p>Nước chiếm hơn 70% bề mặt Trái Đất và giữ vai trò trung tâm trong điều hòa khí hậu toàn cầu, chu trình sinh địa hóa carbon cũng như sinh kế của hàng tỷ người sống tại các vùng ven biển và lưu vực sông lớn. Nhánh nghiên cứu này sử dụng vệ tinh để quan sát đồng bộ cả đại dương khơi xa, hệ sinh thái đới bờ năng động (rừng ngập mặn, rạn san hô, cửa sông, bãi triều) lẫn tài nguyên nước ngọt lục địa gồm sông, hồ tự nhiên, hồ chứa thủy điện, độ ẩm đất tầng mặt và tầng chứa nước ngầm sâu. Bằng cách ghi nhận bức xạ từ mặt nước và trường trọng lực ở quy mô toàn cầu, viễn thám khắc phục triệt để hạn chế về không gian, tần suất và chi phí của mạng lưới phao đo hay trạm thủy văn mặt đất truyền thống.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-2-ocean-phytoplankton.webp" alt="Ảnh vệ tinh MODIS chụp dải thực vật phù du nở hoa ngoài khơi Nam Đại Tây Dương gần quần đảo Falkland" width="1400" height="1117" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Ảnh màu thật độ nhạy bức xạ cao do cảm biến MODIS (NASA) chụp vùng biển Nam Đại Tây Dương quanh quần đảo Falkland, phô diễn các dải xoáy thực vật phù du nở hoa phản ánh động lực hải lưu và phân bố dinh dưỡng tầng mặt.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Bloom_in_the_South_Atlantic_Ocean_(MODIS_2024-11-05).jpg" target="_blank" rel="noopener noreferrer">NASA GSFC / MODIS Rapid Response Team — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Về mặt vật lý đại dương, phổ màu nước (ocean color) đo bởi các cảm biến đa phổ – siêu phổ độ nhạy bức xạ rất cao (MODIS, VIIRS, Sentinel-3 OLCI, PACE) giúp tách biệt tín hiệu phản xạ yếu của nước khỏi ánh sáng tán xạ khí quyển nhằm định lượng nồng độ diệp lục-a (ước tính sinh khối thực vật phù du), chất hữu cơ hòa tan màu (CDOM) và hàm lượng phù sa lơ lửng ven bờ. Hồng ngoại nhiệt và vi ba thụ động cung cấp bản đồ nhiệt độ mặt biển (SST) và độ mặn mặt biển (SSS), trong khi radar đo cao vệ tinh (altimetry như Jason, Sentinel-6, SWOT) đo mực nước biển dâng, độ cao sóng, dòng hải lưu địa chuyển, mực nước hồ chứa và lưu lượng sông ngòi toàn cầu với độ chính xác cấp centimet. Ngoài ra, cặp vệ tinh đo trọng lực GRACE và GRACE-FO cho phép suy luận biến động trữ lượng nước lục địa và tình trạng khai thác cạn kiệt nước ngầm thông qua những thay đổi cực nhỏ của trường hấp dẫn Trái Đất.</p>
+            <p>Trong bối cảnh biến đổi khí hậu diễn biến nhanh, nhánh nghiên cứu này là công cụ cốt lõi để giám sát hiện tượng tảo nở hoa độc hại, xói lở đường bờ, vết dầu loang, nước biển dâng, xâm nhập mặn vùng châu thổ, chu kỳ El Niño – La Niña (ENSO) cũng như sức khỏe rạn san hô trước tình trạng tẩy trắng do nhiệt. Dữ liệu viễn thám đại dương – thủy văn được đồng hóa liên tục vào các mô hình tuần hoàn biển, dự báo bão và mô hình lũ lụt – hạn hán lưu vực, hỗ trợ quản trị nguồn nước xuyên biên giới và bảo vệ cộng đồng dân cư tại các đồng bằng ven biển thấp dễ tổn thương trên toàn thế giới (như Đồng bằng sông Cửu Long, sông Nile hay vùng ven vịnh Bengal).</p>
+
+            <h3 class="remote-subfield-title">3. Viễn thám Khí quyển, Khí hậu &amp; Chất lượng Không khí</h3>
+            <p>Khí quyển Trái Đất là một hệ chất lưu động lực học phức tạp nơi các khí nhà kính, khí vết ô nhiễm, hơi nước, sol khí (aerosol) và nhiều tầng mây liên tục tương tác với bức xạ Mặt Trời lẫn bức xạ hồng ngoại nhiệt từ bề mặt. Nhánh viễn thám khí quyển hướng tới việc đo đạc liên tục phân bố ngang và trắc diện thẳng đứng của nhiệt độ, độ ẩm, trường gió, áp suất, thành phần hóa học và tính chất vi vật lý của mây lẫn bụi khí dung trên toàn hành tinh. Nguồn dữ liệu vệ tinh phủ kín cả đại dương lẫn vùng hoang mạc không có trạm đo mặt đất này chính là xương sống cho cả dự báo thời tiết số trị hàng ngày (NWP) lẫn việc theo dõi định lượng xu hướng biến đổi khí hậu trong nhiều thập kỷ.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-3-atrain-constellation.webp" alt="Sơ đồ đội hình vệ tinh quan sát khí quyển A-Train của NASA bay nối đuôi đồng bộ trên quỹ đạo cực" width="1400" height="946" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Đội hình vệ tinh quan sát khí quyển nối đuôi A-Train của NASA (gồm Aura, CloudSat, CALIPSO, Aqua, GCOM-W1 và OCO-2), phối hợp đồng bộ cảm biến thụ động, quang phổ, radar mây và LiDAR trên cùng một cột khí quyển chỉ cách nhau vài giây đến vài phút.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:A-Train_w-Time2013_Web.jpg" target="_blank" rel="noopener noreferrer">NASA / JPL-Caltech — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Khác với viễn thám bề mặt vốn coi khí quyển là lớp nhiễu cần hiệu chỉnh loại bỏ, nhánh nghiên cứu này khai thác trực tiếp các vạch hấp thụ, tán xạ và phát xạ phân tử đặc trưng của khí quyển từ dải tử ngoại (UV), khả kiến, hồng ngoại gần/nhiệt cho đến vi ba milimét. Các máy quang phổ độ phân giải cao như TROPOMI (Sentinel-5P), OMI, GOME-2 và IASI đo chính xác hàm lượng ozon (O₃), nitơ điôxít (NO₂), lưu huỳnh điôxít (SO₂), carbon mônôxít (CO) và mêtan (CH₄); trong khi các sứ mệnh chuyên biệt như OCO-2/3, GOSAT hay MethaneSAT lập bản đồ nguồn phát thải carbon điôxít (CO₂) và phát hiện rò rỉ mêtan quy mô từng khu công nghiệp hay mỏ khí. Bên cạnh đó, radar đám mây và LiDAR không gian (CloudSat, CALIPSO, EarthCARE) cắt lớp cấu trúc thẳng đứng của mây và khói bụi, còn các vệ tinh địa tĩnh thế hệ mới (GOES-R, Himawari-8/9, MTG) quét đĩa hành tinh mỗi 10 phút để bám sát bão nhiệt đới, tro bụi núi lửa và giông lốc cực đoan.</p>
+            <p>Để tối đa hóa độ chính xác, các cơ quan vũ trụ thường kết nối nhiều loại cảm biến trong các đội hình vệ tinh bay đồng bộ theo quỹ đạo cực (như chùm A-Train của NASA), cho phép chồng khớp dữ liệu quang phổ khí vết, bức xạ nhiệt và LiDAR chủ động gần như tức thời. Mọi sản phẩm vệ tinh sau đó đều được kiểm chứng chéo bằng mạng lưới trạm đo mặt đất chuẩn quốc tế (AERONET, TCCON) và đồng hóa trực tiếp vào mô hình khí hậu – chất lượng không khí toàn cầu, phục vụ đánh giá tiến độ thực thi Thỏa thuận Paris, cảnh báo ô nhiễm bụi mịn PM2.5 đô thị và theo dõi quá trình phục hồi lỗ thủng tầng ozon Nam Cực, đồng thời hỗ trợ các hệ thống cảnh báo sớm dịch bụi xuyên biên giới và sóng nhiệt kéo dài.</p>
+
+            <h3 class="remote-subfield-title">4. Viễn thám Băng quyển &amp; Địa vật lý Rắn</h3>
+            <p>Băng quyển (cryosphere) — bao gồm hai dải băng lục địa Greenland và Nam Cực, sông băng núi cao, băng biển, lớp phủ tuyết theo mùa và đất đóng băng vĩnh cửu — cùng vỏ Trái Đất rắn là những thành phần lưu giữ dấu ấn sâu sắc của động lực học hành tinh và biến đổi khí hậu dài hạn. Do đa số vùng băng cực và đới núi cao đều vô cùng xa xôi, khắc nghiệt và thường xuyên chìm trong bóng tối vùng cực hay bão tuyết dày đặc, viễn thám vệ tinh đóng vai trò gần như độc nhất trong việc giám sát liên tục tốc độ tan băng, biến động khối lượng và các dịch chuyển kiến tạo địa chất ở độ chính xác tới milimét trên toàn cầu.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-4-laquila-insar.webp" alt="Ảnh giao thoa radar vi sai DInSAR từ vệ tinh TerraSAR-X cho thấy độ lún mặt đất sau động đất L'Aquila 2009" width="1154" height="1202" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Ảnh giao thoa radar vi sai (DInSAR) do vệ tinh TerraSAR-X ghi nhận sau trận động đất L'Aquila (Ý, 2009); mỗi chu kỳ vân cầu vồng biểu thị độ dịch chuyển 16 mm theo phương nhìn radar, hé lộ vùng sụt lún mặt đất lên tới 20 cm dọc đới đứt gãy.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Laquila_differential_interferogram_by_TerraSAR-X.jpg" target="_blank" rel="noopener noreferrer">DLR (German Aerospace Center) / CC BY 3.0 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Ở vùng băng quyển, radar đo cao và LiDAR laser quỹ đạo (CryoSat-2, ICESat-2) đo lường tinh vi sự hạ thấp độ cao bề mặt dải băng và độ dày băng nổi; cặp vệ tinh trọng lực GRACE-FO lượng hóa trực tiếp lượng băng mất đi theo hàng trăm tỷ tấn mỗi năm; còn cảm biến vi ba thụ động và SAR xuyên mây (Sentinel-1, RADARSAT) theo dõi diện tích, độ tuổi, chuyển động trôi dạt và ranh giới tan chảy của băng biển bất kể đêm vùng cực hay thời tiết xấu. Đối với địa vật lý rắn, kỹ thuật giao thoa radar khẩu độ tổng hợp vi sai (DInSAR) và chuỗi thời gian InSAR (PS-InSAR, SBAS) so sánh độ lệch pha sóng vi ba giữa nhiều lần chụp để vẽ nên các vân giao thoa phản ánh biến dạng bề mặt từ milimét tới centimet — từ đứt gãy động đất, sự phồng xẹp của kho magma dưới núi lửa hoạt động, hiện tượng sụt lún nền đô thị do khai thác nước ngầm quá mức cho tới dịch chuyển chậm của các sườn dốc có nguy cơ trượt lở đất đá.</p>
+            <p>Bên cạnh đo biến dạng cơ học vỏ Trái Đất, viễn thám đa phổ – siêu phổ ở dải hồng ngoại sóng ngắn SWIR và hồng ngoại nhiệt (ASTER, EnMAP, PRISMA) hỗ trợ lập bản đồ cấu trúc đới đứt gãy, thành phần khoáng vật thay đổi do thủy nhiệt và thăm dò địa chất bền vững ít xâm lấn môi trường. Sự kết hợp liên ngành giữa dữ liệu InSAR toàn cầu, mạng lưới định vị vệ tinh chính xác cao (GNSS) và mô hình vật lý địa cơ học giúp giới khoa học giải mã cơ chế tích tụ ứng suất kiến tạo, lượng hóa đóng góp thực tế của băng tan vào mực nước biển dâng toàn cầu, và vận hành hệ thống cảnh báo sớm tai biến địa chất bảo vệ cộng đồng dân cư tại các đới hút chìm, vùng núi lửa và các đồng bằng sụt lún lớn trên toàn thế giới.</p>
+
+            <h3 class="remote-subfield-title">5. Viễn thám Đô thị, Hạ tầng &amp; Ứng phó Thiên tai</h3>
+            <p>Hơn một nửa dân số thế giới hiện sinh sống tại các khu vực đô thị, khiến tốc độ đô thị hóa nhanh, biến đổi vi khí hậu cục bộ, áp lực hạ tầng giao thông – năng lượng và rủi ro thiên tai cực đoan trở thành những thách thức quản trị trung tâm của thế kỷ XXI. Nhánh viễn thám đô thị và nhân sinh khai thác ảnh vệ tinh độ phân giải không gian cao (từ vài mét xuống dưới 30 cm), dữ liệu ánh sáng ban đêm, cảm biến nhiệt và radar để theo dõi liên tục quá trình mở rộng đất xây dựng, phân bố mật độ dân số, biến động công trình hạ tầng trọng yếu cũng như khả năng chống chịu của cộng đồng trước bão lũ, động đất, cháy rừng và hạn hán kéo dài.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-5-city-lights.webp" alt="Bản đồ ánh sáng đèn đêm toàn cầu do hệ thống vệ tinh DMSP thu nhận thể hiện các hành lang đô thị và hạ tầng nhân sinh" width="1400" height="700" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Bản đồ ánh sáng nhân tạo ban đêm toàn cầu từ chương trình vệ tinh DMSP (NASA/NOAA), phác họa trực quan mạng lưới đại đô thị, các hành lang giao thông, mức độ điện khí hóa và sự phân bố hoạt động kinh tế – xã hội giữa các châu lục.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Earth_lights_lrg.jpg" target="_blank" rel="noopener noreferrer">NASA GSFC / NOAA NGDC — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Một loạt đặc trưng vật lý và kinh tế – xã hội có thể được lượng hóa khách quan từ quỹ đạo. Ảnh hồng ngoại nhiệt (Landsat, ECOSTRESS, Sentinel-3) xác định chính xác cường độ và phân bố không gian của hiệu ứng đảo nhiệt đô thị (urban heat island, UHI), hỗ trợ quy hoạch mảng xanh, mặt nước và hành lang thông gió nhằm giảm căng thẳng nhiệt cho cư dân. Chuỗi dữ liệu ánh sáng nhân tạo ban đêm (DMSP-OLS, VIIRS Day/Night Band) cung cấp chỉ báo gián tiếp tin cậy về mức độ điện khí hóa, tốc độ tăng trưởng kinh tế vùng, bất bình đẳng phát triển hạ tầng và tình trạng mất điện trên diện rộng ngay sau bão lớn. Song song đó, ảnh SAR đa thời gian, ảnh quang học siêu nét và LiDAR cho phép dựng mô hình chiều cao nhà ba chiều (3D), phát hiện sụt lún mặt đường, cầu cống, đê điều hoặc đánh giá nhanh mức độ hư hại kết cấu công trình ngay cả khi bầu trời phủ kín mây bão.</p>
+            <p>Trong công tác ứng phó khẩn cấp, các cơ chế hợp tác quốc tế như Hiến chương Không gian và Thảm họa Lớn (International Charter Space and Major Disasters) hay dịch vụ Copernicus Emergency Management Service điều phối tức thời nhiều chòm vệ tinh thương mại và chính phủ để cung cấp bản đồ vùng ngập lụt, ranh giới cháy rừng, thiệt hại động đất và các tuyến giao thông bị cô lập chỉ trong vài giờ sau sự kiện. Nhờ tích hợp dữ liệu viễn thám tần suất cao với hệ thống thông tin địa lý (GIS) và mô hình AI phân đoạn ảnh tự động, các cơ quan quy hoạch và lực lượng cứu hộ có thể chuyển từ phản ứng bị động sang giám sát chủ động, nâng cao hiệu quả cứu trợ và giảm thiểu tối đa thiệt hại về người lẫn tài sản cho cộng đồng và các cơ quan quản lý đô thị.</p>
           </section>
+
           <div class="field-reference-group">
             <section class="field-copy field-copy--lead" aria-labelledby="remote-journals-title">
               <h2 id="remote-journals-title">Các tạp chí khoa học</h2>
@@ -123,12 +199,20 @@
           </div>
 
         </div>
+        <aside class="field-article-rail" aria-label="Dự án Heosphere">
+          <h2 class="field-article-rail__title">Dự án Heosphere</h2>
+          <p class="field-article-rail__desc">Bản đồ các cơ quan và nhà nghiên cứu viễn thám</p>
+          <a class="field-article-rail__media" href="../../atlas/index.html?field=rs">
+            <img src="../../image/heosphere-map.webp" alt="Bản đồ dự án Heosphere" width="1024" height="722" loading="lazy" />
+          </a>
+          <a class="field-article-rail__cta" href="../../atlas/index.html?field=rs">Khám phá ngay</a>
+        </aside>
       </div>
     </div>
   </main>
 
   <div id="site-footer"></div>
   <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/section-catalog.js?v=20260929-competitions" defer></script>
+  <script src="../../assets/section-catalog.js?v=20261225-quanta-toc-1" defer></script>
 </body>
 </html>

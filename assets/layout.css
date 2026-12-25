@@ -1562,3 +1562,581 @@ body[data-page^="fields/"] .menu-toggle {
     padding: 20px 0;
   }
 }
+
+/* ==========================================================================
+   Quanta-inspired editorial layout for research field pages
+   ========================================================================== */
+
+main.field-page--quanta {
+  background: #ffffff;
+}
+
+main.field-page--quanta .field-article-head {
+  width: min(920px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 68px) 0 clamp(28px, 3.5vw, 44px);
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+
+main.field-page--quanta .field-article-head__kicker {
+  margin: 0;
+  width: fit-content;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid #0b2442;
+  color: #111111;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+main.field-page--quanta .field-article-head .section-title {
+  margin: 0;
+  max-width: none;
+  white-space: nowrap;
+  color: #111111;
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 3.2vw, 2.95rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+main.field-page--quanta .field-article-head__deck {
+  margin: 0;
+  max-width: 66ch;
+  color: #111111;
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 1.45vw, 1.28rem);
+  font-style: italic;
+  line-height: 1.55;
+}
+
+main.field-page--quanta .field-hero-banner {
+  position: relative;
+  width: 100%;
+  margin: 0 0 clamp(36px, 4.5vw, 60px);
+}
+
+main.field-page--quanta .field-hero-banner__frame {
+  width: 100%;
+  height: clamp(240px, 36vw, 480px);
+  overflow: hidden;
+  background: #071426;
+}
+
+main.field-page--quanta .field-hero-banner__frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+}
+
+main.field-page--quanta .field-hero-banner__credit {
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  width: auto;
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: rgba(6, 16, 30, 0.56);
+  color: rgba(255, 255, 255, 0.9);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.35;
+  text-align: right;
+}
+
+main.field-page--quanta .field-hero-banner--placeholder .field-hero-banner__frame {
+  height: clamp(160px, 20vw, 260px);
+  background:
+    radial-gradient(circle at 72% 35%, rgba(92, 169, 230, 0.24), transparent 52%),
+    linear-gradient(120deg, #061428 0%, #0b2442 52%, #10325b 100%);
+}
+
+main.field-page--quanta .resource-layout {
+  width: min(1320px, calc(100% - 48px));
+  padding-top: 8px;
+  padding-bottom: 96px;
+}
+
+main.field-page--quanta .page-grid {
+  --quanta-left-col: 224px;
+  --quanta-right-col: 240px;
+  --quanta-grid-gap: clamp(28px, 3.2vw, 48px);
+  grid-template-columns: minmax(200px, var(--quanta-left-col)) minmax(0, 1fr) minmax(200px, var(--quanta-right-col));
+  gap: var(--quanta-grid-gap);
+  align-items: start;
+}
+
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+  main.field-page--quanta #research-sidebar {
+    --toc-muted: rgba(17, 17, 17, 0.58);
+    align-self: stretch;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-sidebar {
+    position: sticky;
+    top: 28px;
+    gap: 0;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-sidebar__heading {
+    gap: 0;
+    margin-bottom: 6px;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-sidebar__heading::after {
+    display: none;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link {
+    position: relative;
+    padding: 6px 0 6px 18px;
+    border-bottom: 0;
+    color: var(--toc-muted);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 18px;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link::before {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--toc-muted);
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link:first-child::before {
+    top: -4px;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link:last-child::before {
+    bottom: auto;
+    height: 16px;
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link::after {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 15px;
+    width: 12px;
+    height: 1px;
+    background: var(--toc-muted);
+  }
+
+  main.field-page--quanta #research-sidebar .resource-link:hover,
+  main.field-page--quanta #research-sidebar .resource-link:focus-visible,
+  main.field-page--quanta #research-sidebar .resource-link.is-active {
+    color: #111111;
+    font-weight: 600;
+  }
+}
+
+main.field-page--quanta .field-page__inner h2 {
+  scroll-margin-top: 32px;
+}
+
+main.field-page--quanta .field-article-rail {
+  position: static;
+  display: grid;
+  gap: 14px;
+  padding-top: 2px;
+}
+
+body:not([data-page="index.html"]) main.field-page--quanta .resource-sidebar__heading h2,
+body:not([data-page="index.html"]) main.field-page--quanta .field-article-rail h2.field-article-rail__title {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: #111111;
+}
+
+main.field-page--quanta .field-article-rail__title {
+  margin: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(11, 36, 66, 0.14);
+}
+
+main.field-page--quanta .field-article-rail__media {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(11, 36, 66, 0.12);
+  background: #f5f8fc;
+  overflow: hidden;
+}
+
+main.field-page--quanta .field-article-rail__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+main.field-page--quanta .field-article-rail__desc {
+  margin: 0;
+  color: #5b6674;
+  font-family: var(--font-serif);
+  font-size: 0.94rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+main.field-page--quanta .field-article-rail__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 18px;
+  border: 2px solid #0b2442;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #0b2442;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+main.field-page--quanta .field-article-rail__cta:hover,
+main.field-page--quanta .field-article-rail__cta:focus-visible {
+  background: #0b2442;
+  color: #ffffff;
+}
+
+main.field-page--quanta .page-grid > .field-page__inner {
+  width: 100%;
+  gap: 56px;
+  padding: 0;
+}
+
+main.field-page--quanta .field-copy--lead {
+  width: min(720px, 100%);
+  justify-self: start;
+}
+
+main.field-page--quanta .field-copy {
+  gap: 20px;
+  line-height: 1.78;
+}
+
+main.field-page--quanta .field-copy h3 {
+  margin-top: 14px;
+}
+
+body[data-page^="fields/"] main.field-page--quanta .field-copy p > strong:first-child {
+  font-weight: 700;
+}
+
+main.field-page--quanta .field-copy--intro > p:first-of-type::first-letter {
+  float: left;
+  padding: 4px 10px 0 0;
+  color: #0b2442;
+  font-family: var(--font-serif);
+  font-size: 3.35rem;
+  font-weight: 600;
+  line-height: 0.86;
+}
+
+main.field-page--quanta .field-page__inner .standard-model-figure,
+main.field-page--quanta .field-page__inner .solar-wind-figure {
+  justify-self: start;
+}
+
+main.field-page--quanta .field-inline-figure {
+  --quanta-breakout-left: 0px;
+  --quanta-breakout-right: calc(var(--quanta-grid-gap) + var(--quanta-right-col));
+  width: calc(100% + var(--quanta-breakout-left) + var(--quanta-breakout-right));
+  max-width: none;
+  margin: 0 calc(-1 * var(--quanta-breakout-right)) 0 calc(-1 * var(--quanta-breakout-left));
+  justify-self: start;
+}
+
+main.field-page--quanta .field-inline-figure.field-inline-figure--column {
+  --quanta-breakout-left: 0px;
+  --quanta-breakout-right: 0px;
+  width: 100%;
+  margin: 6px 0 8px;
+}
+
+main.field-page--quanta .field-inline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+main.field-page--quanta .field-inline-figure figcaption {
+  display: grid;
+  gap: 10px;
+  max-width: min(760px, 100%);
+  margin-top: 14px;
+}
+
+main.field-page--quanta .field-inline-figure__caption {
+  color: #111111;
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+main.field-page--quanta .field-inline-figure__rule {
+  display: block;
+  width: 14px;
+  height: 1px;
+  background: rgba(17, 17, 17, 0.45);
+}
+
+main.field-page--quanta .field-inline-figure__credit {
+  color: #222222;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+main.field-page--quanta .field-inline-figure__credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main.field-page--quanta .field-inline-figure__credit a:hover,
+main.field-page--quanta .field-inline-figure__credit a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+main.field-page--quanta .field-more {
+  padding: clamp(48px, 5vw, 72px) 0 clamp(64px, 6vw, 88px);
+  border-top: 1px solid rgba(11, 36, 66, 0.1);
+  background: #ffffff;
+}
+
+main.field-page--quanta .field-more__inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 40px;
+  column-gap: 20px;
+  row-gap: 24px;
+  align-items: start;
+}
+
+body:not([data-page="index.html"]) main.field-page--quanta .field-more__heading {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  color: #0b2442;
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+main.field-page--quanta .field-more__nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-top: clamp(68px, 7vw, 84px);
+  padding: 0;
+  border: 1.5px solid #0b2442;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b2442;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+main.field-page--quanta .field-more__nav--prev {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+main.field-page--quanta .field-more__nav--next {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+main.field-page--quanta .field-more__nav:hover,
+main.field-page--quanta .field-more__nav:focus-visible {
+  background: #0b2442;
+  color: #ffffff;
+}
+
+main.field-page--quanta .field-more__viewport {
+  grid-column: 2;
+  grid-row: 2;
+  width: 100%;
+  overflow: hidden;
+}
+
+main.field-page--quanta .field-more__track {
+  --field-more-gap: 36px;
+  --field-more-cols: 3;
+  display: flex;
+  gap: var(--field-more-gap);
+  will-change: transform;
+}
+
+main.field-page--quanta .field-more__card {
+  flex: 0 0 calc((100% - var(--field-more-gap) * (var(--field-more-cols) - 1)) / var(--field-more-cols));
+  min-width: 0;
+}
+
+main.field-page--quanta .field-more__card-link {
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  align-content: start;
+  padding-top: 8px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+main.field-page--quanta .field-more__thumb {
+  width: clamp(168px, 16vw, 208px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 10px solid #091d38;
+  background: #091d38;
+  box-shadow: 0 8px 20px rgba(9, 29, 56, 0.08);
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+main.field-page--quanta .field-more__card-link:hover .field-more__thumb,
+main.field-page--quanta .field-more__card-link:focus-visible .field-more__thumb {
+  border-color: var(--color-primary);
+  transform: scale(1.03);
+  box-shadow: 0 12px 26px rgba(9, 29, 56, 0.14);
+}
+
+main.field-page--quanta .field-more__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body:not([data-page="index.html"]) main.field-page--quanta .field-more__title {
+  margin: 0;
+  color: #111111;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.24;
+  transition: color 0.2s ease;
+}
+
+main.field-page--quanta .field-more__card-link:hover .field-more__title,
+main.field-page--quanta .field-more__card-link:focus-visible .field-more__title {
+  color: #0b2442;
+}
+
+main.field-page--quanta .field-more__excerpt {
+  margin: 0;
+  max-width: 30ch;
+  color: #4c5c70;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  main.field-page--quanta .field-more__track {
+    --field-more-cols: 2;
+    --field-more-gap: 24px;
+  }
+
+  main.field-page--quanta .field-more__nav {
+    margin-top: 64px;
+  }
+}
+
+@media (max-width: 640px) {
+  main.field-page--quanta .field-more__inner {
+    width: calc(100% - 24px);
+    grid-template-columns: 34px minmax(0, 1fr) 34px;
+    column-gap: 10px;
+  }
+
+  main.field-page--quanta .field-more__nav {
+    width: 34px;
+    height: 34px;
+    margin-top: 56px;
+    font-size: 0.9rem;
+  }
+
+  main.field-page--quanta .field-more__track {
+    --field-more-cols: 1;
+  }
+}
+
+@media (max-width: 1199px), (hover: none) and (pointer: coarse) {
+  main.field-page--quanta .page-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  main.field-page--quanta #research-sidebar {
+    display: none;
+  }
+
+  main.field-page--quanta .field-article-rail {
+    position: static;
+  }
+
+  main.field-page--quanta .field-copy--lead,
+  main.field-page--quanta .field-inline-figure {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  main.field-page--quanta .field-article-head {
+    width: calc(100% - 32px);
+    padding: 28px 0 24px;
+  }
+
+  main.field-page--quanta .field-article-head .section-title {
+    white-space: normal;
+  }
+
+  main.field-page--quanta .field-hero-banner__frame {
+    height: clamp(190px, 48vw, 280px);
+  }
+
+  main.field-page--quanta .field-hero-banner--placeholder .field-hero-banner__frame {
+    height: clamp(120px, 28vw, 180px);
+  }
+
+  main.field-page--quanta .field-hero-banner__credit {
+    right: 10px;
+    bottom: 8px;
+    max-width: calc(100% - 20px);
+    font-size: 0.72rem;
+  }
+}

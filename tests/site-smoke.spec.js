@@ -9,32 +9,32 @@ const pages = [
   {
     path: "/vi/fields/astrophysics-and-cosmology.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-websites", 1], [".field-website", 5], ["#astro-categories-title", 1], [".taxonomy-intro p", 1], [".iau-division-list li", 9]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-websites", 1], [".field-website", 5], ["#astro-categories-title", 1], [".astro-subfield-title", 5]]
   },
   {
     path: "/vi/fields/satellite-technology.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".satellite-technology-direction", 4]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".satellite-subfield-title", 5]]
   },
   {
     path: "/vi/fields/remote-sensing.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".remote-sensing-taxonomy h3", 3]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".remote-subfield-title", 5]]
   },
   {
     path: "/vi/fields/earth-sciences.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".earth-science-direction", 4]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".earth-subfield-title", 5]]
   },
   {
     path: "/vi/fields/space-physics.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-copy", 2], [".space-physics-direction", 4]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-copy", 2], [".space-subfield-title", 5]]
   },
   {
     path: "/vi/fields/particle-physics.html",
     title: /Vật lý hạt/,
-    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 6], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".particle-physics-direction", 4]]
+    checks: [[".resource-sidebar", 1], ["#research-sidebar .resource-link", 4], [".field-websites", 1], [".field-website", 4], [".field-copy", 2], [".particle-subfield-title", 5]]
   },
   {
     path: "/vi/resources.html",
@@ -274,19 +274,29 @@ test.describe("site smoke checks", () => {
     }
   });
 
-  test("research sidebar links open the selected field detail", async ({ page }) => {
+  test("research sidebar renders sticky article table of contents and jumps to sections", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/vi/fields/astrophysics-and-cosmology.html", { waitUntil: "domcontentloaded" });
 
-    await expect(page.locator("#research-sidebar .resource-link")).toHaveCount(6);
-    await expect(page.locator("#research-sidebar .resource-link", { hasText: /^Viễn thám/ })).toHaveCount(1);
-    await expect(page.locator("#research-sidebar .resource-link", { hasText: /^Khoa học Trái Đất/ })).toHaveCount(1);
-    await expect(page.locator("#research-sidebar .resource-link", { hasText: "Vật lý hạt" })).toHaveCount(1);
+    const tocLinks = page.locator("#research-sidebar .resource-link");
+    await expect(page.locator("#research-sidebar .resource-sidebar__heading h2")).toHaveText("Mục lục");
+    await expect(tocLinks).toHaveCount(5);
 
-    await page.locator("#research-sidebar .resource-link", { hasText: /^Khoa học Trái Đất/ }).click();
+    const headingCount = await page.locator("main.field-page--quanta .field-page__inner h2").count();
+    expect(headingCount).toBe(5);
 
-    await expect(page).toHaveURL(/\/vi\/fields\/earth-sciences\.html$/);
-    await expect(page.locator("h1")).toContainText("Khoa học Trái Đất");
-    await expect(page.locator("#research-sidebar .resource-link.is-active")).toContainText("Khoa học Trái Đất");
+    const methodsLink = page.locator("#research-sidebar .resource-link", { hasText: "Các phương pháp nghiên cứu" });
+    await methodsLink.click();
+
+    await expect(page).toHaveURL(/#astro-methods-title$/);
+    await expect(methodsLink).toHaveClass(/is-active/);
+
+    await expect.poll(async () => {
+      return page.locator("#research-sidebar .resource-sidebar").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    }).toBeGreaterThanOrEqual(20);
+    await expect.poll(async () => {
+      return page.locator("#research-sidebar .resource-sidebar").evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    }).toBeLessThanOrEqual(40);
   });
 
   test("opportunity sidebar links open the selected detail", async ({ page }) => {
@@ -359,6 +369,11 @@ test.describe("site smoke checks", () => {
     for (const path of ["/vi/index.html", "/vi/fields/astrophysics-and-cosmology.html"]) {
       await page.goto(path, { waitUntil: "domcontentloaded" });
       await page.locator(".menu-toggle").click();
+      await page.locator("img").evaluateAll((images) => {
+        images.forEach((image) => {
+          if (image.loading === "lazy") image.loading = "eager";
+        });
+      });
 
       await expect.poll(() =>
         page.locator("img").evaluateAll((images) =>

@@ -4,26 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
-  <link rel="stylesheet" href="../../assets/style.css?v=seo-2">
-  <style>
-    .solar-wind-figure {
-      width: min(720px, 100%);
-      margin: 0;
-      justify-self: center;
-    }
-    .solar-wind-figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-    .solar-wind-figure figcaption {
-      margin-top: 12px;
-      font-size: 0.95rem;
-      line-height: 1.5;
-      text-align: center;
-      color: #111;
-    }
-  </style>
+  <link rel="stylesheet" href="../../assets/style.css?v=20261225-quanta-toc-6">
   <title>Vật lý không gian | Hub for Exploration Opportunities</title>
   <meta name="description" content="Tìm hiểu vật lý không gian qua plasma, gió Mặt Trời, từ quyển và thời tiết vũ trụ, cùng các hướng học tập và nghiên cứu.">
   <meta name="robots" content="index, follow">
@@ -52,19 +33,26 @@
     </div>
   </nav>
 
-  <main class="site-main field-page">
+  <main class="site-main field-page field-page--quanta">
+    <header class="resource-intro page-intro field-article-head">
+      <p class="field-article-head__kicker">Nghiên cứu</p>
+      <h1 class="section-title">Vật lý không gian</h1>
+      <p class="field-article-head__deck">Tìm hiểu vật lý không gian qua plasma, gió Mặt Trời, từ quyển và thời tiết vũ trụ, cùng các hướng học tập và nghiên cứu.</p>
+    </header>
+
+    <figure class="field-hero-banner">
+      <div class="field-hero-banner__frame">
+        <img src="../../image/field-banner-space-physics.webp" alt="Tàu vũ trụ Parker Solar Probe bay gần vành nhật hoa Mặt Trời" width="1920" height="1245" fetchpriority="high" />
+      </div>
+      <figcaption class="field-hero-banner__credit">Parker Solar Probe &amp; the Sun · Credit: NASA</figcaption>
+    </figure>
+
     <div class="container page-section resource-layout">
       <div class="page-grid">
         <aside id="research-sidebar"></aside>
         <div class="field-page__inner">
-          <header class="resource-intro page-intro">
-            <span class="eyebrow">Research area</span>
-            <h1 class="section-title">Vật lý không gian</h1>
-            <p class="study-resources-subtitle">(<a href="../resources/plasma-physics.html">Tài liệu nền tảng Vật lý plasma</a>)</p>
-          </header>
-
-          <section class="field-copy field-copy--lead">
-            <h2>Giới thiệu chung</h2>
+          <section class="field-copy field-copy--lead field-copy--intro">
+            <h2 id="space-intro-title">Giới thiệu chung</h2>
             <p>Vật lý Không gian (Space Physics), hay còn được gọi là Vật lý Môi trường Vũ trụ, là ngành khoa học nghiên cứu về môi trường plasma, từ trường, sóng và các hạt tích điện năng lượng cao trong không gian liên hành tinh - trải dài từ tầng trên khí quyển Trái Đất, qua heliosphere (nhật quyển) cho đến ranh giới với môi trường liên sao.</p>
 
             <p>Khái niệm về không gian liên hành tinh đã dịch chuyển đáng kể qua nhiều thế kỷ. Mặc dù tư tưởng cổ điển từng coi vũ trụ bên ngoài Trái Đất là môi trường chân không tuyệt đối hoặc chứa đầy "ether", những bước tiến thực sự của vật lý không gian chỉ bắt đầu khi khoa học nhận thức được bản chất điện từ của Mặt Trời và Trái Đất. Đầu thế kỷ XX, Kristian Birkeland đề xuất rằng cực quang được tạo ra bởi các dòng hạt mang điện từ Mặt Trời phóng vào từ trường Trái Đất, trong khi Sydney Chapman và Ferraro xây dựng những mô hình lý thuyết đầu tiên về tương tác giữa dòng plasma Mặt Trời và từ quyển.</p>
@@ -76,26 +64,113 @@
             <p>Nhìn chung, vật lý không gian là một mũi nhọn của khoa học Trái Đất và Vũ trụ, kết nối trực tiếp vật lý cơ bản với sự an toàn công nghệ của văn minh hiện đại. Bằng việc trực tiếp khám phá đại dương plasma bao bọc quanh hành tinh, vật lý không gian vừa giải mã cơ chế vận hành của hệ Mặt Trời, vừa đóng vai trò là tiền đồn bảo vệ và mở đường cho hành trình vươn xa của con người vào vũ trụ bao la.</p>
           </section>
 
-          <figure class="solar-wind-figure">
-            <img src="../../image/solarwind-web.webp" alt="Tương tác của gió mặt trời với từ trường trái đất" width="1833" height="1353" loading="lazy">
-            <figcaption>Tương tác của gió mặt trời với từ trường trái đất<br>Nguồn: <a href="https://sarahamiraslani.com/projects/3_project/">Tracing the Origins of Solar Wind, Sarah Amiraslani</a>.</figcaption>
+          <figure class="field-inline-figure">
+            <img src="../../image/solarwind-web.webp" alt="Sơ đồ tương tác giữa gió Mặt Trời với từ quyển Trái Đất gồm sóng xung kích mũi, vòm cực quang, đai bức xạ Van Allen và đuôi từ quyển" width="1833" height="1353" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Tương tác giữa gió Mặt Trời siêu thanh với từ trường Trái Đất tạo thành sóng xung kích mũi (bow shock), vỏ từ (magnetosheath), hai đai bức xạ Van Allen, phễu cực (polar cusp) và đuôi từ quyển kéo dài phía tối.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://sarahamiraslani.com/projects/3_project/" target="_blank" rel="noopener noreferrer">Tracing the Origins of Solar Wind — Sarah Amiraslani</a></span>
+            </figcaption>
           </figure>
 
-          <section class="field-copy field-copy--lead" aria-labelledby="space-physics-directions-title">
-            <h2 id="space-physics-directions-title">Các hướng nghiên cứu</h2>
-            <p>Vật lý Không gian có thể được chia thành các hướng nghiên cứu dựa trên cách tiếp cận:</p>
+          <section class="field-copy field-copy--lead" aria-labelledby="space-methods-title">
+            <h2 id="space-methods-title">Các phương pháp nghiên cứu</h2>
+            <p>Vật lý không gian nghiên cứu các hệ plasma hầu như không va chạm trải rộng trên nhiều bậc độ lớn — từ bán kính cyclotron vài mét của electron cho tới toàn bộ nhật quyển rộng hơn 100 đơn vị thiên văn. Để làm chủ một đối tượng đa thang đo như vậy, giới nghiên cứu phối hợp nhiều phương pháp độc lập về thiết bị, mô hình toán học và giới hạn sai số. Một kết luận vững chắc về tái nối từ hay gia tốc hạt thường đòi hỏi sự đối chiếu đồng thời giữa số liệu đo trực tiếp trên quỹ đạo, ảnh viễn thám Mặt Trời, lý thuyết plasma và mô phỏng siêu máy tính. Các phương pháp cốt lõi trong ngành gồm:</p>
 
-            <h3 class="space-physics-direction">Vật lý Không gian Thực nghiệm &amp; Đo đạc In-situ (Experimental &amp; In-situ Space Physics)</h3>
-            <p>Hướng nghiên cứu này tập trung thu thập, xử lý và phân tích dữ liệu trực tiếp từ các tàu vũ trụ, vệ tinh và trạm quan sát đất liền. Lĩnh vực bao gồm việc đo đạc dòng hạt tích điện, từ trường liên hành tinh (IMF), sóng plasma và mật độ khí quyển tầng cao thông qua các vệ tinh quỹ đạo Trái Đất (như Cluster, MMS) hoặc các tàu thám hiểm không gian sâu (như SOHO, Parker Solar Probe, Solar Orbiter, Voyager). Bên cạnh đó, nhánh này cũng sử dụng các kính thiên văn Mặt Trời và mạng lưới đài ra-đa trên Mặt Đất (như SuperDARN) để theo dõi cực quang và biến động tầng điện ly.</p>
+            <p><strong>Đo đạc trực tiếp tại chỗ bằng tàu vũ trụ (in-situ spacecraft measurements):</strong> Là phương pháp đưa cảm biến bay trực tiếp xuyên qua môi trường plasma, từ quyển hoặc vành nhật hoa để ghi nhận chính xác tại từng thời điểm các đại lượng vật lý vi mô: mật độ, vận tốc và nhiệt độ ion – electron, hàm phân bố pha, vectơ từ trường (IMF), điện trường và phổ sóng điện từ. Nhờ các sứ mệnh đơn lẻ (Parker Solar Probe, Solar Orbiter, Voyager 1 &amp; 2) lẫn đội hình bay đa vệ tinh (Cluster, THEMIS, MMS), phương pháp này tách bạch được biến thiên theo không gian với biến thiên theo thời gian, qua đó kiểm chứng trực tiếp cấu trúc mặt sóng xung kích, lớp dòng điện và cơ chế tái nối từ ở quy mô hạt.</p>
 
-            <h3 class="space-physics-direction">Vật lý Không gian Lý thuyết &amp; Mô hình hóa (Theoretical &amp; Modeling Space Physics)</h3>
-            <p>Lĩnh vực này xây dựng các khung lý thuyết toán học nhằm giải thích bản chất của các hiện tượng plasma trong vũ trụ. Nghiên cứu lý thuyết dựa trên nền tảng của Thủy động lực học từ (MHD), lý thuyết động học plasma (Kinetic Theory) và Vật lý Sóng. Các nhà lý thuyết tập trung giải mã các cơ chế nền tảng như: gia tốc hạt năng lượng cao, hiện tượng tái nối từ (magnetic reconnection) - nguồn gốc bùng nổ năng lượng trong hiện tượng lóe sáng Mặt Trời (solar flares) -, sự lan truyền của sóng Alfvén, cũng như tương tác giữa gió Mặt Trời với từ quyển của Trái Đất và các hành tinh.</p>
+            <p><strong>Viễn thám Mặt Trời và quan trắc tầng cao khí quyển từ quỹ đạo – mặt đất (solar remote sensing and ground-based geospace observation):</strong> Là phương pháp thu nhận bức xạ điện từ (từ sóng vô tuyến, khả kiến, cực tím xa EUV đến tia X cứng và tia gamma) cũng như các nguyên tử trung hòa năng lượng cao (ENA) để quan sát toàn cảnh nguồn phát và đáp ứng toàn cầu của hệ Mặt Trời – Trái Đất. Trên quỹ đạo, các vệ tinh như SDO, SOHO, STEREO, IRIS hay IBEX liên tục chụp ảnh vành nhật hoa, lóe sáng, vụ phun trào nhật hoa (CME) và biên giới nhật quyển. Dưới mặt đất, mạng lưới radar tán xạ kết hợp SuperDARN, máy đo tầng điện ly, máy đo từ trường và camera toàn bầu trời theo dõi trực tiếp cực quang, dòng điện tầng điện ly và bão từ theo thời gian thực.</p>
 
-            <h3 class="space-physics-direction">Vật lý Không gian Tính toán &amp; Mô phỏng (Computational Space Physics)</h3>
-            <p>Đóng vai trò cầu nối giữa lý thuyết phức tạp và dữ liệu thực nghiệm đồ sộ, mảng tính toán sử dụng hệ thống siêu máy tính để mô phỏng các môi trường plasma không thể tái tạo trong phòng thí nghiệm. Các nhà nghiên cứu phát triển các mô hình MHD 3D toàn cầu để dự báo dòng chảy gió Mặt Trời và cấu trúc từ quyển, áp dụng phương pháp Particle-in-Cell (PIC) để mô phỏng tương tác vi mô của từng hạt tích điện, đồng thời ứng dụng Trí tuệ Nhân tạo (AI) và Học máy (Machine Learning) để phân tích dữ liệu thời gian thực từ vệ tinh phục vụ công tác dự báo thời tiết vũ trụ.</p>
+            <p><strong>Vật lý lý thuyết plasma không gian và điện động lực học (theoretical space plasma physics and magnetohydrodynamics):</strong> Là phương pháp xuất phát từ phương trình Maxwell, động lực học thống kê Vlasov và cơ học chất lưu dẫn điện để xây dựng khung giải tích cho plasma không va chạm. Tùy thang đo quan tâm, các nhà lý thuyết áp dụng mô hình từ thủy động lực học (MHD) cho cấu trúc vĩ mô của gió Mặt Trời và từ quyển, mô hình Hall-MHD hoặc lai (hybrid) cho thang ion, và lý thuyết động học plasma (kinetic theory) cho tương tác sóng – hạt, nhiễu loạn Alfvén, bất ổn định plasma cũng như cơ chế gia tốc Fermi và tái nối từ. Khung lý thuyết giúp cô lập cơ chế vật lý chi phối hiện tượng, đưa ra các hệ quả kiểm chứng được và định hướng thiết kế cảm biến mới.</p>
 
-            <h3 class="space-physics-direction">Kỹ thuật Thu nhận &amp; Thiết bị Đo đạc Vũ trụ (Space Instrumentation &amp; Engineering)</h3>
-            <p>Mảng nghiên cứu này tập trung vào thiết kế, chế tạo và hiệu chỉnh các cảm biến, thiết bị đo đạc chuyên dụng hoạt động trong môi trường khắc nghiệt của vũ trụ. Lĩnh vực bao gồm phát triển các cảm biến từ trường (Magnetometers), máy phân tích tĩnh điện (Electrostatic Analyzers) để đo năng lượng plasma, cảm biến phát hiện hạt năng lượng cao, cũng như các thiết bị đo sóng điện từ. Ngoài ra, hướng nghiên cứu này còn giải quyết các thách thức kỹ thuật về độ bền bức xạ của linh kiện, công nghệ vệ tinh nhỏ (CubeSat) và tối ưu hóa hệ thống truyền nhận dữ liệu xa từ không gian về Trái Đất.</p>
+            <p><strong>Mô phỏng số plasma đa thang đo và dự báo thời tiết không gian (computational plasma simulation and space weather modeling):</strong> Là phương pháp giải số các hệ phương trình MHD 3D toàn cầu, mô hình lai và thuật toán hạt-trong-ô (Particle-in-Cell — PIC) trên siêu máy tính để tái dựng những môi trường plasma cực đoan không thể đo phủ kín bằng vài vệ tinh. Các mô hình nối tiếp (như từ mô phỏng nhật hoa đến lan truyền CME trong không gian liên hành tinh và ghép nối từ quyển – tầng điện ly) tạo thành xương sống cho dự báo thời tiết không gian tác nghiệp tại NOAA và ESA. Gần đây, kỹ thuật đồng hóa dữ liệu và học máy (machine learning) còn được tích hợp nhằm phát hiện sớm bão địa từ, tối ưu hóa mô phỏng đa thang đo và dự báo suy giảm tầng bức xạ theo thời gian thực.</p>
+
+            <p><strong>Thiết kế thiết bị đo đạc vũ trụ, kỹ thuật chịu bức xạ và thí nghiệm plasma phòng thí nghiệm (space instrumentation, radiation-hardened engineering and laboratory plasma experiments):</strong> Là nhánh kỹ thuật – thực nghiệm bảo đảm độ nhạy, độ tin cậy và tuổi thọ cho các công cụ khoa học làm việc giữa môi trường chân không, chênh lệch nhiệt khắc nghiệt và bức xạ hạt năng lượng cao. Công việc bao gồm chế tạo từ kế thông lượng (fluxgate/search-coil magnetometers), máy phân tích tĩnh điện (ESA), đầu dò hạt năng lượng cao, kính ngắm EUV/coronagraph và điện tử chịu bức xạ gắn trên vệ tinh cỡ lớn lẫn CubeSat. Bổ trợ cho đo đạc quỹ đạo là các buồng thí nghiệm plasma trên mặt đất (như MRX, LAPD) cho phép tái tạo có kiểm soát quá trình tái nối từ, sóng Alfvén và tương tác plasma – bề mặt nhằm kiểm định định lượng các giả thuyết cơ bản.</p>
+          </section>
+
+          <figure class="field-inline-figure">
+            <img src="../../image/space-breakout-2-heliophysics-fleet.webp" alt="Sơ đồ hạm đội các sứ mệnh vật lý nhật quyển của NASA phân bố từ Mặt Trời qua không gian gần Trái Đất đến Sao Hỏa và biên giới liên sao" width="1600" height="900" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Hạm đội các sứ mệnh vật lý nhật quyển (Heliophysics System Observatory) của NASA cùng các đối tác quốc tế, bố trí từ sát vành nhật hoa (Parker Solar Probe, Solar Orbiter) qua không gian gần Trái Đất (SDO, MMS, THEMIS, ICON) đến Sao Hỏa và không gian liên sao (Voyager).</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:NASA_Heliophysics_Division_fleet_as_of_July_2024.png" target="_blank" rel="noopener noreferrer">NASA Goddard Space Flight Center — Wikimedia Commons (Public domain)</a></span>
+            </figcaption>
+          </figure>
+
+          <section class="field-copy field-copy--lead" aria-labelledby="space-categories-title">
+            <h2 id="space-categories-title">Các lĩnh vực của vật lý không gian</h2>
+            <p>Vật lý không gian nằm tại giao điểm giữa vật lý Mặt Trời, vật lý plasma, địa vật lý và kỹ thuật vũ trụ, nên không tồn tại một bảng phân loại duy nhất được áp dụng cố định cho mọi tổ chức. Năng lượng từ Mặt Trời truyền liền mạch qua gió Mặt Trời, từ quyển tới tầng khí quyển trên của Trái Đất, khiến nhiều đề tài đồng thời thuộc về nhiều nhánh. Độc giả có thể tham khảo cách phân chia chuyên môn quốc tế đầy đủ hơn tại:</p>
+            <ul>
+              <li><a href="https://science.nasa.gov/heliophysics/">NASA Science — Heliophysics Division</a></li>
+              <li><a href="https://www.agu.org/Learn-about-AGU/About-AGU/Governance/Sections">American Geophysical Union (AGU) — Space Physics and Aeronomy (SPA)</a></li>
+              <li><a href="https://www.egu.eu/st/home/">European Geosciences Union (EGU) — Solar-Terrestrial Sciences (ST)</a></li>
+            </ul>
+            <p>Trong bài tổng hợp này, để người học dễ theo dõi dòng năng lượng và vật chất từ Mặt Trời đến Trái Đất cùng tác động công nghệ của nó, các hướng nghiên cứu được hệ thống hóa thành năm nhánh chính:</p>
+
+            <h3 class="space-subfield-title">1. Vật lý Mặt Trời, Vành nhật hoa &amp; Bùng phát Mặt Trời</h3>
+            <p>Vật lý Mặt Trời tập trung nghiên cứu ngôi sao trung tâm như một phòng thí nghiệm plasma khổng lồ ngay cạnh Trái Đất và là động cơ chính điều khiển toàn bộ môi trường không gian trong Hệ Mặt Trời. Phạm vi nghiên cứu trải từ nội tại đối lưu và máy phát từ trường (solar dynamo) tạo chu kỳ hoạt động 11 năm, đến quang cầu với các vết đen Mặt Trời, sắc cầu, vùng chuyển tiếp và bầu khí quyển ngoài cực nóng mang tên vành nhật hoa (corona). Trọng tâm lớn nhất hiện nay là giải mã vì sao nhiệt độ vành nhật hoa vọt lên trên một triệu độ Kelvin trong khi bề mặt quang cầu chỉ khoảng 5.800 K — bài toán kinh điển "làm nóng vành nhật hoa" — cũng như cơ chế tích tụ và giải phóng đột ngột năng lượng từ trường qua các sự kiện bùng phát.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/space-subfield-1-solar-cme.webp" alt="Ảnh cực tím xa từ vệ tinh SDO của NASA chụp vụ phun trào sợi nhật hoa và phóng thích khối lượng vành nhật hoa ngày 31/8/2012" width="1400" height="788" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Vụ phun trào sợi nhật hoa khổng lồ kéo dài hàng trăm nghìn km kèm phóng thích khối lượng vành nhật hoa (CME) được đài quan sát SDO của NASA ghi lại ở dải cực tím xa ngày 31/8/2012, minh họa quy mô giải phóng năng lượng từ trường trên Mặt Trời.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg" target="_blank" rel="noopener noreferrer">NASA Goddard Space Flight Center / SDO — Wikimedia Commons (CC BY 2.0)</a></span>
+              </figcaption>
+            </figure>
+            <p>Những hiện tượng bùng nổ dữ dội nhất gồm lóe sáng Mặt Trời (solar flares) phát ra xung tia X, cực tím và hạt năng lượng cao chỉ trong vài phút, cùng các vụ phun trào khối lượng vành nhật hoa (Coronal Mass Ejections — CME) tống hàng tỷ tấn plasma mang từ trường vào không gian với vận tốc hàng trăm đến hơn 2.000 km/giây. Quan sát đa bước sóng từ SDO, IRIS, Hinode, DKIST kết hợp đo đạc cận cảnh của Parker Solar Probe và Solar Orbiter cho thấy quá trình tái nối từ tại các cung từ rối rắm và sóng Alfvén đóng vai trò then chốt trong cả việc đốt nóng vành nhật hoa lẫn khởi phát phun trào. Thông qua nhật chấn học (helioseismology), các nhà nghiên cứu còn theo dõi dòng chảy plasma dưới bề mặt để dự đoán vùng hoạt động mới hình thành trước cả khi chúng quay về hướng Trái Đất.</p>
+            <p>Về mặt khoa học cơ bản lẫn ứng dụng, hiểu rõ vật lý Mặt Trời mang ý nghĩa kép. Một mặt, đây là ngôi sao duy nhất cho phép con người phân giải chi tiết cấu trúc từ trường, đối lưu quang cầu và tương tác plasma ở độ phân giải hàng chục kilômét, cung cấp chuẩn đối chiếu không thể thay thế cho thiên văn học các ngôi sao khác và ngoại hành tinh. Mặt khác, theo dõi sớm vết đen, vùng từ trường phức tạp và cơ chế phóng CME là tuyến phòng thủ đầu tiên trong chuỗi dự báo thời tiết không gian, giúp các cơ quan vận hành vệ tinh viễn thông, định vị toàn cầu, hàng không vùng cực và lưới điện quốc gia có thêm thời gian vàng (từ vài chục phút đến vài ngày) trước khi luồng bức xạ hay đám mây plasma ập tới không gian gần Trái Đất.</p>
+
+            <h3 class="space-subfield-title">2. Gió Mặt Trời, Nhật quyển &amp; Môi trường Liên hành tinh</h3>
+            <p>Khi vành nhật hoa giãn nở siêu thanh ra mọi hướng, nó tạo thành gió Mặt Trời — dòng plasma liên tục chứa proton, electron, hạt alpha và từ trường liên hành tinh (IMF) bị kéo giãn thành hình xoắn ốc Parker do sự tự quay của Mặt Trời. Không gian bị gió Mặt Trời thống trị tạo nên một "bong bóng từ trường" khổng lồ gọi là nhật quyển (heliosphere), bao bọc toàn bộ các hành tinh trước khi va chạm với môi trường liên sao cục bộ tại ranh giới nhật phong (heliopause) cách Mặt Trời hơn 120 đơn vị thiên văn. Nhánh nghiên cứu này khảo sát cơ chế gia tốc gió Mặt Trời chậm và nhanh, nhiễu loạn plasma (turbulence), các cấu trúc sóng xung kích liên hành tinh cũng như hành trình lan truyền của tia vũ trụ thiên hà xuyên qua lớp khiên từ trường tự nhiên này.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/space-subfield-2-heliosphere.webp" alt="Sơ đồ thang logarit vị trí các hành tinh, sóng xung kích kết thúc, ranh giới nhật phong, tàu Voyager 1 và đám mây Oort" width="1400" height="779" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Cấu trúc nhật quyển theo thang khoảng cách logarit (đơn vị thiên văn — AU), đánh dấu sóng xung kích kết thúc (termination shock), ranh giới nhật phong (heliopause) nơi tàu Voyager 1 vượt sang không gian liên sao vào năm 2012, và khoảng cách tới đám mây Oort cùng các sao lân cận.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:PIA17046_-_Voyager_1_Goes_Interstellar.jpg" target="_blank" rel="noopener noreferrer">NASA / JPL-Caltech — Wikimedia Commons (Public domain)</a></span>
+              </figcaption>
+            </figure>
+            <p>Các phép đo lịch sử từ cặp tàu Voyager 1 và Voyager 2 khi lần lượt vượt qua sóng xung kích kết thúc (termination shock), lớp vỏ nhật quyển (heliosheath) và chính thức tiến vào không gian liên sao (2012 và 2018) đã mở ra kỷ nguyên quan sát trực tiếp biên giới Hệ Mặt Trời. Ở phía bên trong, tàu Parker Solar Probe lao sâu vào vùng dưới bề mặt Alfvén đã phát hiện hàng loạt cấu trúc "switchback" — những khúc gập chữ S đột ngột của đường sức từ chứa năng lượng lớn — góp phần giải thích cách gió Mặt Trời tiếp tục được gia tốc sau khi rời vành nhật hoa. Song song đó, tàu IBEX và sứ mệnh kế nhiệm IMAP dựng bản đồ toàn bầu trời bằng nguyên tử trung hòa năng lượng cao (ENA) nhằm xác định hình dạng thực sự và sự tương tác bất đối xứng giữa nhật quyển với từ trường liên sao.</p>
+            <p>Tầm quan trọng của lĩnh vực vượt xa biên giới Hệ Mặt Trời. Môi trường liên hành tinh chính là "xa lộ" mà mọi cơn bão CME, vùng tương tác đồng quay (CIR) và hạt năng lượng cao Mặt Trời (SEP) phải đi qua trước khi chạm tới Trái Đất, Mặt Trăng hoặc Sao Hỏa — quyết định trực tiếp liều bức xạ và thiết kế che chắn đối với các sứ mệnh thám hiểm không gian sâu có người lái như Artemis. Đồng thời, nhật quyển che chắn hơn ba phần tư luồng tia vũ trụ thiên hà năng lượng cao; nghiên cứu sự điều biến của tia vũ trụ theo chu kỳ Mặt Trời còn giúp cộng đồng thiên văn suy luận cấu trúc "astrosphere" (sao quyển) bao quanh các ngôi sao khác và đánh giá khả năng bảo toàn bầu khí quyển của các ngoại hành tinh đá nằm trong vùng có thể sinh sống.</p>
+
+            <h3 class="space-subfield-title">3. Vật lý Từ quyển, Đai bức xạ &amp; Từ quyển Hành tinh</h3>
+            <p>Từ quyển (magnetosphere) là khoang không gian nơi từ trường nội tại của hành tinh chi phối chuyển động của plasma trước sức ép liên tục từ gió Mặt Trời. Đối với Trái Đất, sự tương tác này nén phía ban ngày xuống khoảng 10 bán kính Trái Đất nhưng kéo dài phía ban đêm thành đuôi từ quyển hàng trăm bán kính Trái Đất, tạo nên một hệ thống điện từ phức tạp gồm sóng xung kích mũi, lớp biên từ (magnetopause), lớp plasma, dòng điện vòng (ring current), cầu plasma (plasmasphere) và hai đai bức xạ Van Allen chứa electron – proton năng lượng cao bị bẫy. Ngoài Trái Đất, nhánh này còn nghiên cứu từ quyển cảm ứng ở Sao Kim – Sao Hỏa và các từ quyển khổng lồ quay nhanh của Sao Mộc, Sao Thổ cùng các hành tinh băng.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/space-subfield-3-jupiter-magnetosphere.webp" alt="Mô hình 3D từ quyển Sao Mộc thể hiện đường sức từ màu xanh, vành plasma Io và các ống thông lượng nối từ mặt trăng Io về cực Sao Mộc" width="1280" height="960" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Cấu trúc 3D từ quyển Sao Mộc — từ quyển hành tinh lớn nhất trong Hệ Mặt Trời — nổi bật với các đường sức từ (xanh ngọc), vành plasma lưu huỳnh – oxy sinh ra từ hoạt động núi lửa trên vệ tinh Io (vàng cam) và ống thông lượng điện từ nối trực tiếp Io với vùng cực hành tinh.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Jupiter_magnetosphere_schematic.jpg" target="_blank" rel="noopener noreferrer">Volcanopele — Wikimedia Commons (CC BY-SA 3.0)</a></span>
+              </figcaption>
+            </figure>
+            <p>Động lực học từ quyển Trái Đất chịu chi phối bởi hướng thành phần nam – bắc (Bz) của từ trường liên hành tinh. Khi Bz hướng xuống phía nam, đường sức từ Mặt Trời dễ dàng tái nối với đường sức từ Trái Đất ở mặt ban ngày, mở "cửa ngõ" bơm ồ ạt năng lượng và plasma vào đuôi từ quyển; khi năng lượng tích tụ vượt ngưỡng, tái nối từ phía ban đêm bùng phát thành bão phụ (substorm) hoặc bão địa từ mạnh. Các vệ tinh Van Allen Probes, THEMIS và MMS đã làm sáng tỏ cơ chế sóng chorus và sóng hiss gia tốc electron lên năng lượng tương đối tính (hàng MeV) hoặc đẩy chúng rơi xuống khí quyển gây mất mát hạt. Tại Sao Mộc, tàu Juno lại hé lộ một kiểu vật lý khác hẳn khi nguồn plasma nội tại từ vệ tinh núi lửa Io và lực ly tâm của hành tinh quay nhanh thống trị cấu trúc dòng điện toàn cục.</p>
+            <p>Nghiên cứu so sánh giữa các từ quyển hành tinh mang lại góc nhìn sâu sắc về điều kiện duy trì sự sống và bảo vệ công nghệ. Với Trái Đất, biến động mạnh của đai bức xạ và dòng điện vòng trực tiếp gây hiện tượng tích điện bề mặt, tích điện xuyên sâu (deep dielectric charging) và suy giảm linh kiện bán dẫn trên vệ tinh địa tĩnh lẫn quỹ đạo trung bình (GPS, viễn thông). Ở quy mô hành tinh học, hiểu vì sao Sao Hỏa mất phần lớn khí quyển vào không gian do phún xạ ion sau khi từ trường nội tại suy giảm trong khi Trái Đất bảo toàn được đại dương và sinh quyển đang giúp giải đáp các câu hỏi lớn về tiến hóa khí quyển cổ đại, cũng như định hướng tiêu chí tìm kiếm chữ ký phát xạ vô tuyến từ trường ở những ngoại hành tinh đá ngoài Hệ Mặt Trời.</p>
+
+            <h3 class="space-subfield-title">4. Tầng Điện ly, Tầng Nhiệt &amp; Vật lý Cực quang</h3>
+            <p>Từ độ cao khoảng 80 km đến hơn 1.000 km, khí quyển trung hòa của Trái Đất chuyển dần sang môi trường bị ion hóa một phần dưới tác dụng của bức xạ cực tím – tia X Mặt Trời và các chùm hạt năng lượng từ từ quyển: đó là hệ thống ghép nối tầng nhiệt – tầng điện ly (thermosphere–ionosphere). Khác với plasma gần như không va chạm ở không gian xa, vùng chuyển tiếp này là nơi plasma va chạm thường xuyên với phân tử khí trung hòa (oxy nguyên tử, nitơ phân tử), tạo ra các lớp điện ly D, E, F với mật độ electron biến đổi mạnh theo ngày – đêm, mùa và hoạt động Mặt Trời. Khi dòng hạt tích điện từ từ quyển đổ dọc theo đường sức từ về hai cực, chúng kích thích nguyên tử và phân tử khí phát sáng tạo nên màn trình diễn cực quang ngoạn mục.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/space-subfield-4-aurora-iss.webp" alt="Dải cực quang phương nam màu xanh lục uốn lượn phía trên bầu khí quyển Trái Đất chụp từ Trạm Vũ trụ Quốc tế" width="1400" height="932" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Dải cực quang phương nam (Aurora Australis) phát ánh sáng xanh lục đặc trưng của nguyên tử oxy bị kích thích ở độ cao trên 100 km, được phi hành đoàn Expedition 23 chụp từ Trạm Vũ trụ Quốc tế (ISS) năm 2010 — dấu ấn quang học của dòng hạt năng lượng từ từ quyển đổ xuống tầng điện ly.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG" target="_blank" rel="noopener noreferrer">NASA / ISS Expedition 23 Crew — Wikimedia Commons (Public domain)</a></span>
+              </figcaption>
+            </figure>
+            <p>Nghiên cứu hiện đại xem tầng điện ly – tầng nhiệt là một hệ thống liên kết hai chiều chặt chẽ cả từ trên xuống lẫn từ dưới lên. Từ phía trên, dòng điện Birkeland nối liền từ quyển với vùng cực gây đốt nóng Joule mạnh mẽ, làm không khí tầng nhiệt giãn nở nhanh chóng và đẩy ra các sóng trọng lực khí quyển lan truyền về phía xích đạo. Từ phía dưới, thủy triều khí quyển, sóng hành tinh và bão đối lưu mạnh từ tầng đối lưu cũng truyền động lượng lên cao, gây biến động bất thường trong phân bố mật độ electron xích đạo (Equatorial Ionization Anomaly) và hình thành các bọt plasma (plasma bubbles) ban đêm. Dữ liệu phối hợp từ các vệ tinh ICON, GOLD, Swarm, cặp radar SuperDARN và mạng lưới trạm thu GNSS toàn cầu đang giúp mô hình hóa định lượng các cơ chế ghép nối đa tầng này.</p>
+            <p>Những biến động tại tầng điện ly và tầng nhiệt có tác động trực tiếp hàng ngày lên hạ tầng hàng không vũ trụ và viễn thông toàn cầu. Hiện tượng nhấp nháy tín hiệu điện ly (ionospheric scintillation) làm sai lệch nghiêm trọng độ chính xác định vị GPS/GNSS, gây gián đoạn liên lạc vô tuyến sóng ngắn (HF) của hàng không xuyên cực và suy giảm chất lượng ảnh radar khẩu độ tổng hợp (SAR) ở băng L/P. Đặc biệt, trong các cơn bão địa từ mạnh, sự giãn nở nhiệt của tầng nhiệt làm tăng đột ngột lực cản khí quyển (atmospheric drag) lên hàng nghìn vệ tinh quỹ đạo thấp (LEO) và mảnh vỡ không gian — điển hình như sự cố mất hàng chục vệ tinh phóng mới vào tháng 2/2022 — biến dự báo mật độ tầng nhiệt trở thành yêu cầu sống còn cho quản lý giao thông quỹ đạo.</p>
+
+            <h3 class="space-subfield-title">5. Vật lý Plasma Vũ trụ, Tái nối từ &amp; Thời tiết Không gian</h3>
+            <p>Nhánh nghiên cứu này kết nối trực tiếp các định luật cơ bản của vật lý plasma không va chạm với bài toán ứng dụng cấp thiết bậc nhất của kỷ nguyên số: thời tiết không gian (space weather). Ở tầng lý thuyết và cơ chế vi mô, trọng tâm xoay quanh hiện tượng tái nối từ (magnetic reconnection) — quá trình các đường sức từ trái chiều đứt gãy và nối lại để chuyển hóa đột ngột năng lượng từ trường thành động năng dòng plasma và nhiệt — cùng với nhiễu loạn plasma, sóng xung kích không va chạm và gia tốc hạt năng lượng cao. Ở tầng ứng dụng, thời tiết không gian theo dõi và dự báo chuỗi tác động dây chuyền từ một vụ bùng phát trên Mặt Trời tới toàn bộ hệ thống công nghệ trên quỹ đạo lẫn dưới mặt đất.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/space-subfield-5-space-weather.webp" alt="Sơ đồ minh họa các tác động của thời tiết không gian lên vệ tinh, phi hành gia, hàng không, định vị GNSS, liên lạc vô tuyến và lưới điện" width="1400" height="996" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Tổng quan chuỗi tác động của thời tiết không gian từ CME, lóe sáng Mặt Trời và tia vũ trụ lên hạ tầng xã hội: suy giảm pin mặt trời và lỗi bit đơn trên vệ tinh, liều bức xạ đối với phi hành gia và chuyến bay vùng cực, nhiễu định vị GNSS, mất sóng HF và dòng điện cảm ứng địa từ (GIC) trên lưới điện.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Space_weather_effects.jpg" target="_blank" rel="noopener noreferrer">ESA / Science Office — Wikimedia Commons (CC BY-SA 3.0 igo)</a></span>
+              </figcaption>
+            </figure>
+            <p>Để dự báo chính xác cường độ và thời điểm ập tới của bão địa từ, các trung tâm như SWPC (NOAA) và mạng lưới ESA Space Weather kết hợp chuỗi mô hình vật lý liên kết từ Mặt Trời đến Trái Đất (như mô hình truyền CME ENLIL hoặc EUHFORIA) với các vệ tinh cảnh báo sớm treo tại điểm Lagrange L1 (DSCOVR, ACE và tương lai là SWFO-L1) cùng sứ mệnh Vigil đặt ở điểm L5 để quan sát sườn Mặt Trời trước khi quay về hướng Trái Đất. Việc hiểu chính xác cơ chế tái nối từ từ sứ mệnh bốn vệ tinh MMS — nơi bốn tàu bay cách nhau chỉ vài kilômét để "chụp cắt lớp" vùng khuếch tán electron — còn giúp nâng cao khả năng tham số hóa giải phóng năng lượng trong mô phỏng MHD toàn cầu và thậm chí cung cấp tri thức chéo cho nghiên cứu nhiệt hạch từ giam (tokamak) trong phòng thí nghiệm.</p>
+            <p>Rủi ro từ các sự kiện cực đoan cỡ Carrington (1859) hay bão tháng 3/1989 (gây mất điện toàn tỉnh Quebec, Canada) cho thấy văn minh hiện đại phụ thuộc ngày càng sâu vào độ bền vững trước thời tiết không gian. Hạt năng lượng cao có thể gây lỗi bit đơn (SEU) trên vi mạch vệ tinh, làm hỏng dần tấm pin mặt trời và tăng liều bức xạ cho phi hành gia lẫn phi hành đoàn đường bay vùng cực; trong khi biến thiên nhanh của từ trường dưới đất sinh ra dòng điện cảm ứng địa từ (GIC) đe dọa làm nóng chảy máy biến áp cao thế và ăn mòn đường ống dẫn dầu khí. Vì vậy, vật lý plasma và dự báo thời tiết không gian đã trở thành lĩnh vực liên ngành chiến lược kết nối giới hàn lâm với công nghiệp hàng không vũ trụ, viễn thông, năng lượng và an ninh hạ tầng quốc gia.</p>
           </section>
 
           <div class="field-reference-group">
@@ -129,12 +204,20 @@
             </section>
           </div>
         </div>
+        <aside class="field-article-rail" aria-label="Dự án Heosphere">
+          <h2 class="field-article-rail__title">Dự án Heosphere</h2>
+          <p class="field-article-rail__desc">Bản đồ Khoa học và Công nghệ Vũ trụ</p>
+          <a class="field-article-rail__media" href="../../atlas/index.html?lang=vi">
+            <img src="../../image/heosphere-map.webp" alt="Bản đồ dự án Heosphere" width="1024" height="722" loading="lazy" />
+          </a>
+          <a class="field-article-rail__cta" href="../../atlas/index.html?lang=vi">Khám phá ngay</a>
+        </aside>
       </div>
     </div>
   </main>
 
   <div id="site-footer"></div>
   <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/section-catalog.js?v=20260929-competitions" defer></script>
+  <script src="../../assets/section-catalog.js?v=20261225-quanta-toc-1" defer></script>
 </body>
 </html>

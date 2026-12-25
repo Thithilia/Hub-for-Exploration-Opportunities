@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
-  <link rel="stylesheet" href="../../assets/style.css?v=seo-2">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261225-quanta-toc-6">
   <title>Công nghệ vệ tinh | Hub for Exploration Opportunities</title>
   <meta name="description" content="Khám phá công nghệ vệ tinh, các hệ thống và ứng dụng trong không gian, cùng tài liệu và hướng nghiên cứu dành cho người học.">
   <meta name="robots" content="index, follow">
@@ -33,21 +33,26 @@
     </div>
   </nav>
 
-  <main class="site-main field-page">
+  <main class="site-main field-page field-page--quanta">
+    <header class="resource-intro page-intro field-article-head">
+      <p class="field-article-head__kicker">Nghiên cứu</p>
+      <h1 class="section-title">Công nghệ vệ tinh</h1>
+      <p class="field-article-head__deck">Khám phá công nghệ vệ tinh, các hệ thống và ứng dụng trong không gian, cùng tài liệu và hướng nghiên cứu dành cho người học.</p>
+    </header>
+
+    <figure class="field-hero-banner">
+      <div class="field-hero-banner__frame">
+        <img src="../../image/field-banner-satellite.webp" alt="Lắp ráp tấm pin mặt trời cho tàu vũ trụ Psyche tại Trung tâm Vũ trụ Kennedy của NASA" width="1920" height="1280" fetchpriority="high" />
+      </div>
+      <figcaption class="field-hero-banner__credit">NASA’s Psyche Solar Array Integration · Credit: NASA / Kim Shiflett</figcaption>
+    </figure>
+
     <div class="container page-section resource-layout">
       <div class="page-grid">
         <aside id="research-sidebar"></aside>
         <div class="field-page__inner">
-          <header class="resource-intro page-intro">
-            <span class="eyebrow">Research area</span>
-            <h1 class="section-title">Công nghệ vệ tinh</h1>
-            <p class="study-resources-subtitle">(<a href="../resources/satellite-technology.html">Tài liệu học Công nghệ vệ tinh</a>)</p>
-            <p class="study-resources-subtitle">(<a href="../../atlas/index.html?field=sat">Bản đồ các cơ quan và nhà nghiên cứu công nghệ vệ tinh</a>)</p>
-          </header>
-
-
-          <section class="field-copy field-copy--lead">
-            <h2>Giới thiệu chung</h2>
+          <section class="field-copy field-copy--lead field-copy--intro">
+            <h2 id="satellite-intro-title">Giới thiệu chung</h2>
             <p>Công nghệ Vệ tinh (Satellite Technology) là ngành khoa học - kỹ thuật ứng dụng nghiên cứu việc thiết kế, chế tạo, phóng, vận hành và khai thác các thiết bị nhân tạo trên quỹ đạo nhằm thu thập thông tin, truyền dẫn dữ liệu và phục vụ các mục tiêu khoa học, kinh tế và an ninh của con người.</p>
 
             <p>Khái niệm về vệ tinh và chuyển động quỹ đạo có nguồn gốc từ nghiên cứu cơ học thiên thể. Năm 1687, Isaac Newton xuất bản tác phẩm Principia, đề xuất lý thuyết về trọng lực và tưởng tượng ra thí nghiệm "Pháo Newton" (Newton's Cannonball), mô tả cơ chế một vật thể khi đạt đủ vận tốc ngang có thể rơi liên tục về phía Trái Đất mà không bao giờ chạm đất, đặt nền móng lý thuyết cho chuyển động quỹ đạo. Tiến trình này bước sang giai đoạn kỹ thuật ứng dụng khi Konstantin Tsiolkovsky thiết lập phương trình động lực học tên lửa vào năm 1903, chứng minh khả năng đưa thiết bị vào không gian bằng tên lửa nhiên liệu lỏng. Năm 1945, Arthur C. Clarke công bố ý tưởng xuất sắc về việc sử dụng chùm ba vệ tinh đặt tại quỹ đạo địa tĩnh để tạo nên mạng lưới viễn thông phủ sóng toàn cầu.</p>
@@ -59,22 +64,115 @@
             <p>Công nghệ vệ tinh là một mũi nhọn của khoa học kỹ thuật hiện đại, đòi hỏi sự đầu tư quy mô lớn và hợp tác quốc tế sâu rộng. Bằng việc làm chủ không gian quỹ đạo, công nghệ vệ tinh không chỉ giải quyết các bài toán phát triển bền vững dưới mặt đất mà còn đóng vai trò là động cơ thúc đẩy đổi mới công nghệ, khẳng định vị thế tiên phong của con người trong hành trình chinh phục vũ trụ.</p>
           </section>
 
-          <section class="field-copy field-copy--lead" aria-labelledby="satellite-directions-title">
-            <h2 id="satellite-directions-title">Các hướng nghiên cứu</h2>
-            <p>Công nghệ Vệ tinh có thể được chia thành các hướng nghiên cứu dựa trên cách tiếp cận:</p>
+          <figure class="field-inline-figure">
+            <img src="../../image/sat-breakout-1-reusable-launch.webp" alt="Sơ đồ chu trình phóng và hạ cánh thu hồi tầng đẩy thứ nhất của tên lửa Falcon 9 tái sử dụng" width="1600" height="911" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Sơ đồ chu trình phóng đưa vệ tinh lên quỹ đạo kết hợp thu hồi hạ cánh thẳng đứng tầng đẩy thứ nhất của tên lửa tái sử dụng — bước đột phá kỹ thuật giúp hạ mạnh chi phí tiếp cận không gian và thúc đẩy kỷ nguyên chòm vệ tinh quy mô lớn.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Falcon_9_First_Stage_Reusability_Graphic.jpg" target="_blank" rel="noopener noreferrer">SpaceX / CC0 — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
 
-            <h3 class="satellite-technology-direction">Thiết kế &amp; Kỹ thuật Vệ tinh (Satellite Engineering &amp; Payload Development)</h3>
-            <p>Hướng nghiên cứu này tập trung vào khía cạnh phần cứng và kiến trúc hệ thống của bản thân vệ tinh để đảm bảo khả năng hoạt động bền bỉ trong môi trường bức xạ và chân không khắc nghiệt. Lĩnh vực này gồm hai nhánh chính: phát triển hệ thống nền tảng (satellite bus) đảm nhận chức năng điều khiển tư thế/quỹ đạo (ADCS), quản lý năng lượng mặt trời, kiểm soát nhiệt và máy tính onboard; và nghiên cứu phát triển thiết bị phụ tải (payloads) bao gồm chế tạo các cảm biến quang học độ phân giải cao, radar khẩu độ tổng hợp (SAR), cảm biến siêu phổ và các bộ thu phát sóng viễn thông tần số cao.</p>
+          <section class="field-copy field-copy--lead" aria-labelledby="satellite-methods-title">
+            <h2 id="satellite-methods-title">Các phương pháp nghiên cứu</h2>
+            <p>Ta có thể chia công nghệ vệ tinh theo phân hệ phần cứng hoặc loại sứ mệnh — từ hệ thống nền tảng (bus), phụ tải (payload), phương tiện phóng cho tới mạng lưới trạm mặt đất. Để thiết kế, kiểm chứng và vận hành những hệ thống phức tạp ấy trong môi trường chân không, vi trọng lực, bức xạ ion hóa và chênh lệch nhiệt khắc nghiệt, các kỹ sư và nhà nghiên cứu sử dụng nhiều phương pháp tiếp cận độc lập nhưng đan xen chặt chẽ trong suốt vòng đời sứ mệnh (từ Pha A ý tưởng tới Pha E khai thác). Các phương pháp chính trong công nghệ vệ tinh gồm:</p>
 
-            <h3 class="satellite-technology-direction">Cơ học Quỹ đạo &amp; Điều khiển Sứ mệnh (Astrodynamics &amp; Mission Control)</h3>
-            <p>Lĩnh vực này xây dựng các mô hình toán học và thuật toán tự động để tính toán, mô phỏng và điều khiển chuyển động của vệ tinh trong không gian. Nghiên cứu trải dài từ việc tối ưu hóa quỹ đạo phóng và nghiệm di chuyển quỹ đạo (chuyển tiếp Hohmann, động cơ ion), tính toán tác động của các nhiễu loạn trọng lực, lực cản khí quyển thưa và áp suất bức xạ mặt trời, đến phát triển các thuật toán duy trì quỹ đạo, tránh va chạm với rác thải vũ trụ và điều phối hoạt động đồng bộ của các chùm vệ tinh quy mô hàng nghìn vệ tinh.</p>
+            <p><strong>Kỹ thuật hệ thống vũ trụ và thiết kế đa vật lý (space systems engineering and multiphysics design):</strong> Là phương pháp quản trị và tối ưu hóa đồng thời mọi ràng buộc giữa khối lượng, công suất điện, cân bằng nhiệt, độ cứng kết cấu, độ tin cậy và chi phí trên toàn bộ con tàu vũ trụ. Kỹ thuật hệ thống phân rã yêu cầu sứ mệnh thành ngân sách kỹ thuật (mass/power/link/delta-v budgets) theo từng phân hệ và kiểm soát nghiêm ngặt các giao diện cơ – điện – nhiệt – dữ liệu. Về mặt phân tích, phương pháp phần tử hữu hạn (FEA) và động lực học chất lưu tính toán (CFD) được dùng để mô phỏng rung động phóng, ứng suất nhiệt chu kỳ ngày – đêm quỹ đạo (−150 °C đến +120 °C), cũng như hiện tượng thoát khí vật liệu trong chân không sâu.</p>
 
-            <h3 class="satellite-technology-direction">Xử lý Dữ liệu Viễn thám &amp; Định vị (Remote Sensing &amp; Navigation Data Processing)</h3>
-            <p>Đóng vai trò cầu nối giữa dữ liệu không gian và các ứng dụng thực tế, mảng nghiên cứu này ứng dụng toán tin, xử lý tín hiệu và trí tuệ nhân tạo để khai thác nguồn dữ liệu khổng lồ từ vũ trụ. Các nhà nghiên cứu phát triển thuật toán hiệu chỉnh khí quyển và hình học cho ảnh vệ tinh thô, giải đoán tín hiệu SAR/quang học, tăng cường độ chính xác định vị GNSS (PPP, RTK), đồng thời ứng dụng học máy và AI để tự động phân loại thảm thực vật, giám sát biến đổi bề mặt, dự báo thời tiết và xử lý chuỗi dữ liệu không-thời gian lớn.</p>
+            <p><strong>Mô hình hóa cơ học thiên thể, dẫn đường và điều khiển tự hành (astrodynamics modelling, GNC and autonomous control):</strong> Là phương pháp xây dựng các mô hình toán học phi tuyến và thuật toán điều khiển để dự đoán, tối ưu hóa và duy trì quỹ đạo lẫn tư thế của vệ tinh trong không gian. Công cụ bao gồm tích phân số phương trình chuyển động dưới tác động của thế trọng trường không cầu (nhiễu loạn J₂ và bậc cao), lực cản khí quyển thượng tầng, áp suất bức xạ Mặt Trời và lực hấp dẫn Mặt Trăng – Mặt Trời. Ở phân hệ điều khiển tư thế và quỹ đạo (GNC/ADCS), các kỹ sư kết hợp bộ lọc Kalman mở rộng (EKF), cảm biến sao – con quay hồi chuyển, bánh đà phản lực và cuộn từ để giữ hướng chính xác tới vài giây cung, đồng thời phát triển thuật toán bay đội hình và tránh va chạm tự động.</p>
 
-            <h3 class="satellite-technology-direction">Trạm Mặt đất &amp; Kỹ thuật Phóng (Ground Segment &amp; Launch Technology)</h3>
-            <p>Mảng nghiên cứu này tập trung vào hạ tầng mặt đất và các phương tiện vận chuyển phục vụ cho việc đưa và duy trì vệ tinh trên quỹ đạo. Lĩnh vực bao gồm kỹ thuật trạm mặt đất chịu trách nhiệm thiết kế hệ thống anten theo dõi quỹ đạo, phát triển các phương thức truyền dữ liệu không dây băng thông rộng (RF dải Ka/Ku và truyền thông quang học laser); cùng với nghiên cứu công nghệ phóng tập trung vào tối ưu hóa động cơ tên lửa, công nghệ vật liệu siêu nhẹ và phát triển các kỹ thuật thu hồi, tái sử dụng tầng tên lửa đẩy để tối ưu hóa chi phí tiếp cận không gian.</p>
+            <p><strong>Kỹ thuật tần số vô tuyến, vi mạch chịu bức xạ và truyền thông quang học (RF/microwave engineering, space-grade electronics and free-space optical links):</strong> Là phương pháp thiết kế hệ thống truyền nhận dữ liệu xuyên khí quyển và phần cứng điện tử sống sót bền bỉ trong trường bức xạ vũ trụ. Về thông tin liên lạc, phương pháp dựa vào tính toán ngân sách đường truyền (link budget), thiết kế anten mảng pha quét điện tử, bộ khuếch đại công suất cao trên các băng L/S/X/Ku/Ka và đầu cuối laser quang học cho tốc độ truyền gấp hàng chục lần RF truyền thống. Về điện tử hàng không (avionics), các nhà nghiên cứu thiết kế vi mạch chống bức xạ (rad-hard), cơ chế dự phòng ba lần (TMR) và mã sửa lỗi để chống lại hiện tượng lật bit đơn lẻ (SEU) và tích tụ liều ion hóa (TID).</p>
+
+            <p><strong>Chế tạo phòng sạch, thử nghiệm môi trường vũ trụ và bản sao số (cleanroom AIT, environmental qualification and digital twins):</strong> Là nhánh thực nghiệm đảm bảo vệ tinh hoạt động đúng như thiết kế ngay sau khi rời bệ phóng vì hầu như không thể sửa chữa trực tiếp trên quỹ đạo. Quy trình lắp ráp, tích hợp và thử nghiệm (AIT) diễn ra trong phòng sạch kiểm soát hạt bụi nghiêm ngặt (ISO 5–8), tiếp theo là chuỗi bài kiểm tra môi trường khắt khe: bàn rung mô phỏng gia tốc và âm thanh tên lửa, buồng chân không – nhiệt (TVAC) lặp lại chu kỳ nóng lạnh quỹ đạo, buồng cách âm/điện từ (EMC/EMI) và chiếu xạ proton mô phỏng vành đai bức xạ. Song song đó, mô hình phần cứng trong vòng lặp (HIL) và bản sao số (digital twin) giúp mô phỏng lỗi và xác thực phần mềm bay trước khi phóng.</p>
+
+            <p><strong>Vận hành sứ mệnh mặt đất, đo xa – điều khiển và nhận thức tình huống không gian (mission operations, TT&amp;C and Space Situational Awareness):</strong> Là phương pháp quản lý, giám sát sức khỏe và khai thác dữ liệu của vệ tinh xuyên suốt nhiều năm hoạt động trên quỹ đạo. Trung tâm điều khiển sứ mệnh sử dụng mạng lưới trạm mặt đất toàn cầu và giao thức đo xa – theo dõi – điều khiển (TT&amp;C chuẩn CCSDS) để giải mã trạng thái pin, nhiệt độ, tư thế và gửi lệnh hiệu chỉnh quỹ đạo hay cập nhật phần mềm bay. Đồng thời, lĩnh vực nhận thức tình huống không gian (SSA/STM) kết hợp radar mặt đất, kính thiên văn quang học và mô hình dự báo va chạm (CDM) nhằm theo dõi hàng chục nghìn vật thể quỹ đạo, phối hợp tránh va chạm rác vũ trụ và tối ưu lịch trình lập nhiệm vụ cho các chòm hàng trăm đến hàng nghìn vệ tinh.</p>
           </section>
+
+          <figure class="field-inline-figure">
+            <img src="../../image/sat-breakout-2-orbital-arrays.webp" alt="Giàn pin mặt trời quang điện và tấm tản nhiệt bức xạ hoạt động trên quỹ đạo thấp phía trên đường chân trời Trái Đất" width="1600" height="1067" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">Hệ thống giàn pin mặt trời quang điện, tấm tản nhiệt bức xạ và kết cấu cơ khí không gian hoạt động trên quỹ đạo thấp phía trên đường chân trời Trái Đất — minh họa bài toán cân bằng năng lượng, kiểm soát nhiệt và độ bền vật liệu trong chân không.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:ISS-54_ELC-1,_main_solar_arrays_and_radiators_seen_from_the_Cupola.jpg" target="_blank" rel="noopener noreferrer">NASA — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+
+          <section class="field-copy field-copy--lead" aria-labelledby="satellite-categories-title">
+            <h2 id="satellite-categories-title">Các lĩnh vực của công nghệ vệ tinh</h2>
+            <p>Công nghệ vệ tinh có thể được phân chia theo nhiều góc độ khác nhau tùy thuộc vào phân hệ kỹ thuật, hạng khối lượng, tầng quỹ đạo hay dịch vụ ứng dụng. Không có một phân loại duy nhất cho toàn bộ ngành vì cơ học quỹ đạo, phần cứng nền tảng vệ tinh, thiết bị phụ tải, phương tiện phóng và hạ tầng mặt đất luôn vận hành như một "hệ thống của các hệ thống" (system-of-systems) liên kết chặt chẽ. Độc giả có thể tham khảo các bộ tiêu chuẩn kỹ thuật và phân loại công nghệ không gian quốc tế đầy đủ hơn tại:</p>
+            <ul>
+              <li><a href="https://www.nasa.gov/reference/nasa-taxonomy/">NASA Technology Taxonomy (TX01–TX17)</a></li>
+              <li><a href="https://ecss.nl/">European Cooperation for Space Standardization (ECSS)</a></li>
+              <li><a href="https://ccsds.org/">Consultative Committee for Space Data Systems (CCSDS)</a></li>
+            </ul>
+            <p>Trong khuôn khổ bài tổng hợp này, các hướng nghiên cứu và phát triển cốt lõi của công nghệ vệ tinh được nhóm thành năm lĩnh vực chính:</p>
+
+            <h3 class="satellite-subfield-title">1. Hệ thống Nền tảng Vệ tinh &amp; Thiết kế Vi vệ tinh</h3>
+            <p>Mọi vệ tinh nhân tạo đều được cấu tạo từ hai phần chính: phụ tải (payload) thực hiện nhiệm vụ khoa học hay thương mại, và hệ thống nền tảng (satellite bus) cung cấp toàn bộ hạ tầng sống còn để phụ tải hoạt động ổn định trong không gian. Nhánh nghiên cứu này tập trung thiết kế, tích hợp và thu nhỏ hóa các phân hệ cốt lõi gồm kết cấu cơ khí siêu nhẹ (nhôm tổ ong, vật liệu composite sợi carbon), hệ thống nguồn điện (EPS với pin mặt trời GaAs đa tiếp giáp hiệu suất cao và pin Li-ion chịu chu kỳ phóng – nạp hàng chục nghìn lần), kiểm soát nhiệt thụ động lẫn chủ động (MLI, ống dẫn nhiệt, bộ tản nhiệt bức xạ), máy tính xử lý lệnh trên khoang (OBC) và phần mềm bay thời gian thực có khả năng tự phát hiện, cô lập và phục hồi lỗi (FDIR).</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/sat-subfield-1-cubesats.webp" alt="Hai vệ tinh nhỏ chuẩn 3U CubeSat bay tự do trên quỹ đạo thấp phía trên đường chân trời xanh của Trái Đất" width="1400" height="1050" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Hai vệ tinh nhỏ chuẩn 3U CubeSat (kích thước xấp xỉ 10 × 10 × 34 cm) vừa được triển khai lên quỹ đạo thấp — biểu tượng của xu hướng tiêu chuẩn hóa mô-đun và dân chủ hóa công nghệ không gian cho các viện nghiên cứu lẫn trường đại học.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Two_3U_CubeSats.jpg" target="_blank" rel="noopener noreferrer">NASA — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Một cuộc cách mạng nổi bật trong hai thập kỷ qua là sự trỗi dậy của dòng vệ tinh nhỏ (SmallSat, MicroSat, NanoSat) và đặc biệt là chuẩn CubeSat theo đơn vị 1U (10 × 10 × 10 cm, nặng khoảng 1–2 kg) ghép nối thành 3U, 6U, 12U hoặc 16U. Nhờ áp dụng phương pháp linh kiện thương mại off-the-shelf (COTS) kết hợp lớp bảo vệ phần mềm – cơ khí hợp lý, chu kỳ phát triển một vệ tinh đã rút ngắn từ 5–10 năm xuống chỉ còn 1–3 năm với chi phí giảm hàng chục lần. Hiện nay, nghiên cứu nền tảng thế hệ mới còn hướng tới vệ tinh định nghĩa bằng phần mềm (software-defined satellites) cho phép tái cấu hình chức năng ngay trên quỹ đạo, chip xử lý AI tại biên (edge AI onboard) lọc dữ liệu rác trước khi truyền về Trái Đất và các kiến trúc mô-đun ghép nối linh hoạt phục vụ cả sứ mệnh liên hành tinh như cặp CubeSat MarCO bay cùng tàu InSight tới Sao Hỏa.</p>
+            <p>Bên cạnh khả năng thu nhỏ, độ bền trước môi trường bức xạ ion hóa tại quỹ đạo thấp (LEO), quỹ đạo trung (MEO qua vành đai Van Allen) hay địa tĩnh (GEO) luôn là bài toán trung tâm. Các nhà nghiên cứu vật liệu và kỹ thuật điện tử phải giải quyết đồng thời sự ăn mòn của oxy nguyên tử ở LEO, hiện tượng tích điện bề mặt do bão địa từ, lão hóa lớp quang học và tính toán phân bổ tải trọng rung xóc cực lớn khi phóng. Nhờ sự giao thoa giữa cơ khí chính xác, vi điện tử chịu bức xạ và khoa học máy tính nhúng, phân hệ nền tảng ngày càng nhẹ, thông minh và bền bỉ, mở rộng biên độ thực hiện của cả sứ mệnh học thuật lẫn thương mại toàn cầu.</p>
+
+            <h3 class="satellite-subfield-title">2. Cơ học Quỹ đạo, Điều khiển Tư thế &amp; Động cơ Vũ trụ</h3>
+            <p>Nếu hệ thống nền tảng là "cơ thể" thì cơ học quỹ đạo (astrodynamics), phân hệ dẫn đường – điều khiển tư thế (GNC/ADCS) và hệ thống động cơ đẩy (propulsion) chính là "hệ vận động" quyết định vệ tinh bay đến đâu, giữ hướng chính xác tới mức nào và duy trì tuổi thọ trên quỹ đạo bao lâu. Nhánh nghiên cứu này bao quát toàn bộ từ quỹ đạo Kepler cơ bản, quỹ đạo chuyển tiếp Hohmann và hai xung elip (bi-elliptic), quỹ đạo đồng bộ Mặt Trời (SSO) cho vệ tinh viễn thám, quỹ đạo Molniya độ nghiêng cao đến các quỹ đạo đặc biệt quanh điểm Lagrange (như L1, L2 của hệ Mặt Trời – Trái Đất nơi đặt kính thiên văn JWST) hay kỹ thuật mượn lực hấp dẫn (gravity assist) tiết kiệm nhiên liệu.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/sat-subfield-2-hall-thruster.webp" alt="Động cơ đẩy plasma hiệu ứng Hall chạy khí xenon phát ánh sáng xanh lam khi thử nghiệm tại phòng thí nghiệm JPL của NASA" width="1400" height="906" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Thử nghiệm kích hoạt động cơ đẩy điện hiệu ứng Hall sử dụng nhiên liệu khí xenon tại Phòng thí nghiệm Sức đẩy Phản lực (JPL/NASA); dù lực đẩy rất nhỏ, xung đẩy riêng (Isp) cao vượt trội giúp vệ tinh tiết kiệm đáng kể khối lượng nhiên liệu cho các thao tác nâng và duy trì quỹ đạo dài hạn.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Xenon_hall_thruster.jpg" target="_blank" rel="noopener noreferrer">NASA / JPL-Caltech — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Ở quy mô điều khiển góc quay quanh trọng tâm, các vệ tinh viễn thám siêu nét hay truyền thông laser đòi hỏi sai số chỉ hướng cực nhỏ và độ ổn định chống rung (jitter) ở mức micro-radian. Các kỹ sư phối hợp hệ cảm biến (cảm biến Mặt Trời, cảm biến từ trường, con quay hồi chuyển sợi quang, star tracker định vị bằng chòm sao) cùng bộ chấp hành (bánh đà phản lực, con quay mômen điều khiển CMG, cuộn từ và động cơ đẩy vi mô) thông qua lý thuyết điều khiển tối ưu và bền vững. Khi triển khai nhiều vệ tinh hoạt động đồng bộ (formation flying hoặc mega-constellation), các bài toán cơ học quỹ đạo mở rộng sang tối ưu hóa Δv toàn cục dưới tác động của nhiễu loạn J₂, lực cản khí quyển thượng tầng biến đổi theo chu kỳ Mặt Trời và thuật toán phân tán tránh va chạm tự động.</p>
+            <p>Về mặt công nghệ lực đẩy, bên cạnh động cơ hóa học truyền thống (hydrazine, nhiên liệu xanh ít độc như ADN/HAN) cung cấp lực đẩy tức thời lớn, động cơ đẩy điện (electric propulsion — động cơ ion lưới, động cơ hiệu ứng Hall dùng xenon hoặc krypton, động cơ electrospray siêu nhỏ) đang chiếm ưu thế cho giữ vị trí quỹ đạo GEO, nâng quỹ đạo và đẩy chòm vệ tinh LEO nhờ xung đẩy riêng cao gấp 5–10 lần động cơ hóa học. Đồng thời, các hướng nghiên cứu tiền phong như buồm Mặt Trời (solar sails), động cơ nhiệt hạt nhân và tối ưu hóa quỹ đạo năng lượng thấp (low-thrust trajectory optimization) đang mở ra khả năng tiếp cận các mục tiêu vũ trụ sâu với chi phí nhiên liệu tối thiểu. Ngoài ra, sự kết hợp giữa cơ học quỹ đạo liên hành tinh và trí tuệ nhân tạo trên khoang đang giúp các tàu vũ trụ tự tính toán hiệu chỉnh đường bay khi độ trễ tín hiệu về Trái Đất lên tới hàng chục phút, mở đường cho các sứ mệnh khám phá tiểu hành tinh, Mặt Trăng và hệ Sao Mộc.</p>
+
+            <h3 class="satellite-subfield-title">3. Thông tin Vệ tinh, Chòm Vệ tinh &amp; Truyền thông Quang học</h3>
+            <p>Truyền dẫn dữ liệu tin cậy xuyên qua khoảng cách từ vài trăm kilômét (LEO) đến 36.000 km (GEO) hoặc hàng triệu kilômét ngoài không gian sâu là huyết mạch của mọi sứ mệnh vũ trụ. Nhánh thông tin vệ tinh nghiên cứu từ lý thuyết truyền tin, điều chế – mã hóa sửa lỗi (LDPC, Turbo, DVB-S2X), anten chùm hẹp tái cấu hình cho tới kiến trúc mạng lai không gian – mặt đất (Non-Terrestrial Networks, NTN) tích hợp trực tiếp vào chuẩn viễn thông 5G/6G. Sự kết hợp giữa vệ tinh GEO dung lượng cực lớn (HTS) và các siêu chòm vệ tinh LEO băng thông rộng đã biến không gian thành lớp hạ tầng internet toàn cầu phục vụ cả hàng hải, hàng không và vùng sâu vùng xa.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/sat-subfield-3-goldstone-dsn.webp" alt="Tổ hợp anten parabol khổng lồ của trạm mặt đất Goldstone thuộc Mạng lưới Không gian Sâu DSN của NASA lúc bình minh" width="1400" height="933" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Tổ hợp anten parabol đường kính lớn tại khu phức hợp Goldstone (California) thuộc Mạng lưới Không gian Sâu (DSN) của NASA — mắt xích mặt đất chiến lược chuyên thu nhận tín hiệu yếu ớt từ các tàu thám hiểm và vệ tinh cách Trái Đất hàng triệu đến hàng tỷ kilômét.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Dawn_in_the_Apollo_Valley,_Goldstone_Deep_Space_Communications_Complex.jpg" target="_blank" rel="noopener noreferrer">NASA / JPL-Caltech — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Khi dung lượng dữ liệu từ cảm biến siêu phổ và radar SAR bùng nổ lên mức hàng terabyte mỗi ngày, băng tần vô tuyến truyền thống (băng S, X, Ku, Ka) nhanh chóng tiệm cận giới hạn phổ và chịu ảnh hưởng suy hao do mưa. Vì vậy, truyền thông quang học không gian tự do (free-space optical/laser communications — FSO) trở thành mũi nhọn nghiên cứu hàng đầu. Sử dụng tia laser hồng ngoại gần (thường ở bước sóng 1.550 nm), các liên kết laser liên vệ tinh (ISL) và từ quỹ đạo xuống mặt đất đạt tốc độ hàng chục đến hàng trăm Gbps trên đầu cuối gọn nhẹ và tiêu thụ điện thấp, đổi lại đòi hỏi công nghệ bám bắt chính xác siêu cao (PAT) và quang học thích ứng (adaptive optics) để bù đắp nhiễu loạn khí quyển cũng như đa dạng trạm mặt đất để né mây.</p>
+            <p>Trên bình diện mạng lưới và an ninh thông tin, các nhà nghiên cứu giải quyết bài toán định tuyến động trên đồ thị chòm vệ tinh luôn thay đổi (khi vệ tinh di chuyển với vận tốc ~7,5 km/s ở LEO), chuyển giao chùm tia mượt mà, quản trị tài nguyên phổ tránh nhiễu xuyên biên giới (theo quy định ITU) và mật mã hóa lượng tử qua vệ tinh (QKD — như sứ mệnh thử nghiệm Micius). Ngoài ra, sự phát triển của các thiết bị vô tuyến định nghĩa bằng phần mềm (SDR) và bộ xử lý tái cấu hình trực tiếp trên quỹ đạo giúp nhà khai thác linh hoạt phân bổ băng thông theo mật độ người dùng thực tế giữa ngày và đêm, tối ưu hiệu suất sử dụng phổ tần và giảm mạnh năng lượng tiêu thụ cho mỗi gigabit dữ liệu truyền tải. Những tiến bộ này đồng thời thu hẹp khoảng cách số toàn cầu và tạo dựng nền tảng liên lạc bền vững cho các sứ mệnh thám hiểm Mặt Trăng và Sao Hỏa trong thập kỷ tới.</p>
+
+            <h3 class="satellite-subfield-title">4. Định vị, Dẫn đường &amp; Đồng bộ Thời gian Toàn cầu (GNSS/PNT)</h3>
+            <p>Hệ thống vệ tinh định vị, dẫn đường và đồng bộ thời gian toàn cầu (Positioning, Navigation and Timing — PNT/GNSS) là một trong những ứng dụng không gian tác động sâu rộng nhất tới hạ tầng kinh tế hiện đại: từ hàng không, hàng hải, nông nghiệp chính xác, xe tự hành cho đến đồng bộ hóa lưới điện quốc gia, mạng di động và giao dịch tài chính toàn cầu. Bên cạnh bốn chòm vệ tinh toàn cầu chủ lực ở quỹ đạo trung (MEO) là GPS (Mỹ), GLONASS (Nga), Galileo (Châu Âu) và BeiDou (Trung Quốc), nhiều quốc gia còn phát triển hệ thống tăng cường khu vực (SBAS/QZSS/NavIC) nhằm cải thiện độ tin cậy và độ chính xác tại các vùng địa lý đặc thù.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/sat-subfield-4-gnss-orbits.webp" alt="Biểu đồ so sánh độ cao và chu kỳ quỹ đạo của các hệ thống vệ tinh định vị GPS, GLONASS, Galileo, BeiDou cùng LEO, GEO và vành đai bức xạ Van Allen" width="1400" height="1400" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Sơ đồ so sánh độ cao, bán kính, vận tốc và chu kỳ quỹ đạo giữa các chòm định vị toàn cầu MEO (GPS, GLONASS, Galileo, BeiDou) với quỹ đạo thấp (ISS, Iridium, Hubble), quỹ đạo địa tĩnh (GEO), quỹ đạo nghĩa địa và hai vành đai bức xạ Van Allen.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Comparison_satellite_navigation_orbits.svg" target="_blank" rel="noopener noreferrer">Cmglee / CC BY-SA 3.0 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Nguyên lý vật lý cốt lõi của GNSS dựa trên phép đo khoảng cách từ thời gian truyền sóng vô tuyến (time-of-flight) phát bởi tối thiểu bốn vệ tinh mang đồng hồ nguyên tử siêu chính xác (rubidi, cesi hoặc maser hydro) có độ ổn định tới vài phần tỷ giây mỗi ngày. Để đạt sai số cấp mét hoặc tốt hơn, hệ thống bắt buộc phải hiệu chỉnh chính xác cả hiệu ứng tương đối tính hẹp và tương đối rộng của Einstein (sai lệch ~38 microgiây/ngày — tương đương hơn 10 km/ngày nếu bỏ qua!), độ trễ tầng điện ly và tầng đối lưu, sai số quỹ đạo thiên lịch (ephemeris) cũng như phản xạ đa đường (multipath) trong đô thị cao tầng. Khi kết hợp phép đo pha sóng mang (carrier phase) và dữ liệu trạm tham chiếu, các kỹ thuật động học thời gian thực (RTK) và định vị điểm chính xác (PPP) nâng độ chính xác lên tới cấp centimet hoặc milimét.</p>
+            <p>Hướng nghiên cứu tiên phong hiện nay tập trung khắc phục điểm yếu vốn có của tín hiệu GNSS yếu ớt: dễ bị gây nhiễu (jamming), giả mạo tín hiệu (spoofing) hoặc che khuất trong đường hầm, hẻm núi đô thị và dưới lòng biển. Các giải pháp mới bao gồm bổ sung chòm vệ tinh PNT quỹ đạo thấp (LEO-PNT) cho tín hiệu mạnh gấp hàng chục lần và hình học đổi nhanh, tích hợp đồng hồ nguyên tử quang học mini, xác thực mật mã tín hiệu (OSNMA) chống giả mạo và dung hợp sâu cảm biến quán tính (IMU), thị giác máy tính với GNSS. Song song đó, kỹ thuật phản xạ tín hiệu GNSS (GNSS-R) còn tận dụng chính sóng định vị dội từ mặt biển, đất ẩm hay băng tuyết để đo tốc độ gió bão, độ ẩm đất và mực nước biển như một mạng lưới cảm biến viễn thám thụ động miễn phí toàn cầu. Đồng thời, kiến trúc Moonlight của ESA và LunaNet của NASA đang mở rộng khái niệm PNT ra tới không gian quanh Mặt Trăng phục vụ kỷ nguyên thám hiểm mới.</p>
+
+            <h3 class="satellite-subfield-title">5. Công nghệ Phóng, Dịch vụ Quỹ đạo &amp; Bền vững Không gian</h3>
+            <p>Để mở rộng quy mô ứng dụng vệ tinh mà không làm tắc nghẽn môi trường quỹ đạo chung của nhân loại, nhánh nghiên cứu này kết nối trực tiếp hai đầu vòng đời: công nghệ tên lửa phóng đưa vệ tinh lên không gian và các giải pháp quản trị, bảo trì, thu dọn rác thải khi vệ tinh kết thúc sứ mệnh. Về vận tải không gian, xu hướng chi phối toàn ngành là khả năng tái sử dụng tầng đẩy thông qua động cơ điều tiết lực đẩy sâu, điều khiển hạ cánh phản lực chính xác (powered vertical landing), tấm chắn nhiệt tái sử dụng và nhiên liệu mới sạch hơn như metan lỏng/oxy lỏng (methalox). Sự phổ biến của các chuyến bay đi chung (rideshare) cũng giúp hàng trăm vệ tinh nhỏ tiếp cận quỹ đạo với chi phí giảm mạnh, kích thích làn sóng đổi mới trên toàn thế giới.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/sat-subfield-5-orbital-debris.webp" alt="Mô phỏng mật độ rác thải vũ trụ và vệ tinh quanh Trái Đất do Văn phòng Chương trình Rác Vũ trụ NASA thực hiện" width="1280" height="1024" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Mô phỏng phân bố các vật thể nhân tạo và rác thải vũ trụ đang được theo dõi quanh Trái Đất (gồm cả vùng tập trung dày đặc tại quỹ đạo thấp LEO và vành đai địa tĩnh GEO) — nhấn mạnh thách thức cấp bách về bền vững không gian và quản trị giao thông quỹ đạo.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg" target="_blank" rel="noopener noreferrer">NASA Orbital Debris Program Office — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Song hành với số lượng vệ tinh phóng mới tăng vọt theo hàm mũ là nguy cơ bùng nổ rác thải vũ trụ và hiệu ứng va chạm dây chuyền Kessler tại các hành lang quỹ đạo đông đúc như LEO (500–1.200 km) và GEO (~35.786 km). Với vận tốc va chạm tương đối có thể vượt 10 km/s, ngay cả một mảnh kim loại kích thước vài centimet cũng đủ phá hủy hoàn toàn một vệ tinh đang hoạt động. Vì thế, nghiên cứu bền vững không gian tập trung vào tiêu chuẩn hóa hạ quỹ đạo sau khi hết hạn hoạt động (quy tắc rút ngắn xuống còn 5 năm ở LEO hoặc đẩy lên quỹ đạo nghĩa địa cao hơn GEO 300 km), thiết kế vệ tinh "cháy hết khi hồi quyển" (design for demise), đồng thời nâng cao năng lực quan sát và điều phối giao thông quỹ đạo (STM).</p>
+            <p>Một lĩnh vực kỹ thuật đầy hứa hẹn đang chuyển nhanh từ thử nghiệm sang thương mại là dịch vụ bảo trì, lắp ráp và chế tạo ngay trên quỹ đạo (ISAM / On-Orbit Servicing). Các tàu dịch vụ tự hành có thể tiếp cận, bắt giữ mềm bằng cánh tay robot, lưới hoặc lao móc để tiếp nhiên liệu kéo dài tuổi thọ vệ tinh giá trị cao (như sứ mệnh MEV), sửa chữa lỗi cơ khí, nâng cấp mô-đun hoặc chủ động thu dọn rác thải không gian kích thước lớn (Active Debris Removal — ADR như ClearSpace-1). Sự trưởng thành của công nghệ phóng tái sử dụng, vật liệu composite chịu nhiệt và dịch vụ bảo trì quỹ đạo đánh dấu bước chuyển lịch sử từ nền kinh tế không gian "phóng rồi bỏ" sang hệ sinh thái quỹ đạo tuần hoàn, an toàn và bền vững lâu dài cho các thế hệ tương lai.</p>
+          </section>
+
           <div class="field-reference-group">
             <section class="field-copy field-copy--lead" aria-labelledby="satellite-journals-title">
               <h2 id="satellite-journals-title">Các tạp chí khoa học</h2>
@@ -108,12 +206,20 @@
           </div>
 
         </div>
+        <aside class="field-article-rail" aria-label="Dự án Heosphere">
+          <h2 class="field-article-rail__title">Dự án Heosphere</h2>
+          <p class="field-article-rail__desc">Bản đồ các cơ quan và nhà nghiên cứu công nghệ vệ tinh</p>
+          <a class="field-article-rail__media" href="../../atlas/index.html?field=sat">
+            <img src="../../image/heosphere-map.webp" alt="Bản đồ dự án Heosphere" width="1024" height="722" loading="lazy" />
+          </a>
+          <a class="field-article-rail__cta" href="../../atlas/index.html?field=sat">Khám phá ngay</a>
+        </aside>
       </div>
     </div>
   </main>
 
   <div id="site-footer"></div>
   <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/section-catalog.js?v=20260929-competitions" defer></script>
+  <script src="../../assets/section-catalog.js?v=20261225-quanta-toc-1" defer></script>
 </body>
 </html>
