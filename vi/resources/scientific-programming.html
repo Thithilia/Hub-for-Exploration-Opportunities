@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
-  <link rel="stylesheet" href="../../assets/style.css?v=seo-2">
-  <title>Lập trình khoa học với Python | Tài liệu tự học</title>
-  <meta name="description" content="Tài liệu tự học về lập trình Python và xử lý dữ liệu khoa học. Xem các chủ đề nền tảng, nội dung nâng cao và nguồn tham khảo cho sinh viên khoa học vũ trụ.">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261226-black-strong">
+  <title>Lập trình khoa học | Tài liệu tự học</title>
+  <meta name="description" content="Tổng quan về lập trình khoa học: lựa chọn giữa Python, C/C++, Fortran, R, Julia, Rust cùng công cụ tính toán, giáo trình và tài nguyên mở.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/scientific-programming.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hub for Exploration Opportunities">
-  <meta property="og:title" content="Lập trình khoa học với Python | Tài liệu tự học">
-  <meta property="og:description" content="Tài liệu tự học về lập trình Python và xử lý dữ liệu khoa học. Xem các chủ đề nền tảng, nội dung nâng cao và nguồn tham khảo cho sinh viên khoa học vũ trụ.">
+  <meta property="og:title" content="Lập trình khoa học | Tài liệu tự học">
+  <meta property="og:description" content="Tổng quan về lập trình khoa học: lựa chọn giữa Python, C/C++, Fortran, R, Julia, Rust cùng công cụ tính toán, giáo trình và tài nguyên mở.">
   <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/scientific-programming.html">
   <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
   <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
@@ -21,7 +21,7 @@
 <body data-locale="vi" data-page="resources/scientific-programming.html" data-root="../../">
   <div id="site-header"></div>
 
-    <section class="resource-top-band" aria-hidden="true"></section>
+  <section class="resource-top-band" aria-hidden="true"></section>
 
   <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
     <div class="container">
@@ -32,37 +32,69 @@
       <span data-resource-current>scientific-programming</span>
     </div>
   </nav>
-<main class="site-main">
+
+  <main class="site-main">
     <div class="container page-section resource-layout">
       <div class="page-grid">
         <aside id="resource-sidebar"></aside>
         <section class="content-stack">
           <article class="resource-detail rich-text">
-<h1>Lập trình khoa học với Python</h1>
-<ul>
-<li>Fundamentals: Syntax, Comments, Variables, Functions, Lists, Tuples, Sets, Loop, If-else,..</li>
-<li>Data Handling: Read, Write, Delete files.</li>
-<li>Modules: NumPy, Pandas, Scipy, Matplotlib, AstroPy,...</li>
-<li>Data Analysis and Visulization.</li>
-<li>Machine Learning: Linear, Polynomial, Logistic regression, Supervized, Unsupervized, Reinforcement learning, Classification, Neural network, AUC-ROC curve, confussion matrix,...</li>
-</ul>
-<h2>Recommended resources</h2>
-<ul>
-<li><a href="https://www.cl.cam.ac.uk/teaching/2425/SciComp/">Scientific Computing - University of Cambridge</a></li>
-<li><a href="https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/">Machine Learning</a></li>
-<li>Python W3School</li>
-<li><a href="https://prappleizer.github.io/">Python for Astronomers</a></li>
-<li>Thomas Stocker - Introduction to Climate Modelling</li>
-<li>Wes McKinney - Python for Data Analysis Data Wrangling with pandas, NumPy & Jupyter</li>
-</ul>
-</article>
+            <h1>Lập trình khoa học</h1>
+
+            <h2>Tổng quan các ngôn ngữ và công cụ</h2>
+            <p>Không có một ngôn ngữ duy nhất tối ưu cho mọi bài toán nghiên cứu. Lựa chọn thường phụ thuộc vào tốc độ chạy, hệ sinh thái thư viện và mã nguồn sẵn có của nhóm nghiên cứu:</p>
+            <ul>
+              <li><strong>Python:</strong> Dễ học và dễ đọc nhất, rất hợp cho người mới bắt đầu hoặc khi cần thử nhanh một ý tưởng và vẽ đồ thị. Python phổ biến rộng rãi trong phân tích dữ liệu, thiên văn, viễn thám và học máy nhờ có sẵn rất nhiều thư viện (NumPy, SciPy, pandas, Matplotlib, Astropy, xarray, PyTorch). Điểm yếu là tốc độ chạy chậm hơn nếu phải tự lặp hàng triệu phép tính, nên những phần nặng thường nhờ các thư viện nhanh hơn xử lý ngầm bên dưới.</li>
+              <li><strong>C và C++:</strong> Chạy rất nhanh và cho phép kiểm soát sát sao bộ nhớ lẫn phần cứng máy tính. Thường dùng cho các mô phỏng vật lý và vũ trụ lớn, phần mềm điều khiển trên vệ tinh và các công cụ phân tích dữ liệu vật lý hạt như ROOT hay Geant4. Đổi lại, cú pháp phức tạp hơn, viết lâu hơn và khó tìm lỗi hơn nhiều so với Python nên ít ai chọn làm ngôn ngữ đầu tiên nếu không thật sự cần tốc độ.</li>
+              <li><strong>Fortran:</strong> Một trong những ngôn ngữ lâu đời nhất, ra đời dành riêng cho tính toán số học với các bảng số liệu và ma trận khổng lồ. Dù cũ nhưng Fortran vẫn chạy rất nhanh và được dùng rộng rãi trong các mô hình khí hậu – thời tiết, mô phỏng tiến hóa sao và tính toán trên siêu máy tính, phần lớn vì hàng chục năm mã nguồn khoa học đáng tin cậy đã được viết sẵn bằng ngôn ngữ này.</li>
+              <li><strong>R:</strong> Được thiết kế riêng cho thống kê, làm việc với bảng số liệu và vẽ biểu đồ phục vụ báo cáo khoa học. Rất thuận tiện khi bài toán xoay quanh kiểm định, hồi quy, phân tích chuỗi thời gian hay dữ liệu khí hậu – môi trường nhờ kho gói công cụ sẵn có rất lớn (CRAN). Tuy vậy, R ít phù hợp để viết phần mềm thông thường hoặc chạy các mô phỏng vật lý nặng.</li>
+              <li><strong>Julia:</strong> Ngôn ngữ mới hướng tới việc kết hợp hai ưu điểm: dễ đọc gần giống Python nhưng chạy nhanh gần bằng C và Fortran. Mục tiêu là giúp nhà nghiên cứu viết thẳng chương trình từ lúc thử nghiệm đến khi chạy thật mà không phải chuyển sang ngôn ngữ thứ hai. Julia mạnh trong giải phương trình vi phân và toán số học, nhưng cộng đồng và số lượng thư viện hiện vẫn nhỏ hơn Python.</li>
+              <li><strong>Rust:</strong> Ngôn ngữ mới có tốc độ ngang ngửa C/C++ nhưng được thiết kế để chặn nhiều lỗi bộ nhớ và lỗi sập chương trình ngay từ khi chưa chạy. Ngày càng được dùng nhiều hơn để xây dựng các công cụ xử lý dữ liệu tốc độ cao và phần mềm nhúng cần độ tin cậy lớn. Dù vậy, người mới thường mất nhiều thời gian làm quen hơn so với Python hay Julia.</li>
+              <li><strong>Công cụ dùng chung:</strong> Quản lý phiên bản bằng Git/GitHub, môi trường tính toán cụm (HPC với Slurm) và lập trình song song (OpenMP, MPI, GPU/CUDA) cần thiết gần như bất kể bạn dùng ngôn ngữ nào.</li>
+            </ul>
+
+            <h2>Làm quen với hệ điều hành Linux</h2>
+            <p>Hầu hết máy chủ của phòng thí nghiệm, siêu máy tính và nhiều phần mềm chuyên ngành trong thiên văn, vật lý hạt, viễn thám hay khí hậu đều chạy trên <strong>Linux</strong> (phổ biến nhất cho người mới là Ubuntu, ngoài ra có Debian, Fedora). Quen dùng Linux giúp cài đặt thư viện khoa học mượt hơn, chạy ổn định khi xử lý dữ liệu lớn và làm việc trực tiếp được với máy chủ từ xa.</p>
+            <ul>
+              <li><strong>Cách bắt đầu không cần cài lại máy:</strong> Nếu đang dùng Windows, bạn có thể cài <strong>WSL (Windows Subsystem for Linux)</strong> để chạy Ubuntu ngay bên trong Windows, hoặc cài song song (dual-boot) khi đã quen. Người dùng macOS có sẵn ứng dụng Terminal với cách gõ lệnh rất gần Linux.</li>
+              <li><strong>Những thao tác cơ bản nên nắm sớm:</strong> Di chuyển giữa các thư mục và thao tác tệp bằng dòng lệnh (Terminal), cài đặt phần mềm và quản lý môi trường Python/C++, kết nối tới máy chủ của nhóm nghiên cứu qua <strong>SSH</strong>, và viết các đoạn lệnh ngắn (shell script) để tự động chạy lặp lại nhiều phép tính. Bạn có thể bắt đầu ngay với khóa <em>MIT Missing Semester</em> và <em>Software Carpentry</em> ở mục tài nguyên bên dưới.</li>
+            </ul>
+
+            <h2>Giáo trình khuyến nghị</h2>
+            <p>Dưới đây là một số đầu sách chọn lọc kèm nhận xét ngắn về phong cách viết, độ khó và đối tượng phù hợp:</p>
+            <ul>
+              <li><strong>Wes McKinney, <em>"Python for Data Analysis: Data Wrangling with pandas, NumPy &amp; Jupyter"</em>:</strong> Do tác giả thư viện pandas viết, tập trung trực tiếp vào thao tác bảng dữ liệu, mảng số học và trực quan hóa bằng Python.</li>
+              <li><strong>Jake VanderPlas, <em>"Python Data Science Handbook"</em>:</strong> Trình bày rõ về NumPy, pandas, Matplotlib và nhập môn scikit-learn; phù hợp cho sinh viên vật lý và thiên văn bắt đầu làm việc với dữ liệu số lượng lớn.</li>
+              <li><strong>William H. Press et al., <em>"Numerical Recipes: The Art of Scientific Computing"</em>:</strong> Sách tham khảo phổ biến về thuật toán giải số (nội suy, tích phân số, giải phương trình vi phân, FFT, tối ưu hóa), đi kèm giải thích ngắn gọn về ưu – nhược điểm từng phương pháp.</li>
+              <li><strong>Bjarne Stroustrup, <em>"A Tour of C++"</em>:</strong> Tổng quan súc tích về C++ hiện đại do tác giả ngôn ngữ viết; phù hợp với người đã biết lập trình cơ bản và cần nắm nhanh C++ để đọc hoặc viết mã khoa học hiệu năng cao.</li>
+              <li><strong>Thomas Stocker, <em>"Introduction to Climate Modelling"</em>:</strong> Sách nhập môn cho sinh viên hướng <em>Khoa học Trái Đất</em> về cách chuyển các phương trình vật lý khí hậu thành mô hình số.</li>
+            </ul>
+
+            <h2>Bài giảng mở &amp; Tài nguyên trực tuyến</h2>
+            <p>Lập trình là một trong những kỹ năng có nhiều tài liệu tự học miễn phí và dễ tiếp cận nhất trên internet. Người mới có thể bắt đầu từ các trang web phổ biến cho phép tra cứu và chạy thử mã ngay trên trình duyệt, sau đó chuyển sang các khóa tính toán khoa học và tài liệu riêng cho từng ngôn ngữ:</p>
+            <ul>
+              <li><strong><a href="https://www.w3schools.com/">W3Schools</a>:</strong> Trang web rất quen thuộc với người mới, chia bài học ngắn gọn, dễ tra cứu cú pháp và chạy thử trực tiếp trên trình duyệt cho Python, C, C++, R, SQL và nhiều ngôn ngữ khác.</li>
+              <li><strong><a href="https://www.freecodecamp.org/">freeCodeCamp</a>:</strong> Nền tảng học lập trình miễn phí qua bài tập thực hành và dự án nhỏ, có các lộ trình về Python, phân tích dữ liệu và học máy.</li>
+              <li><strong><a href="https://cs50.harvard.edu/python/">Harvard CS50's Introduction to Programming with Python (CS50P)</a>:</strong> Khóa nhập môn lập trình miễn phí của Đại học Harvard với bài giảng dễ theo dõi và hệ thống bài tập rõ ràng.</li>
+              <li><strong><a href="https://docs.python.org/3/tutorial/">Python Official Tutorial</a>:</strong> Tài liệu hướng dẫn chính thức của Python, phù hợp để tra cứu cú pháp chuẩn khi đã làm quen cơ bản.</li>
+              <li><strong><a href="https://missing.csail.mit.edu/">MIT — The Missing Semester of Your CS Education</a>:</strong> Chuỗi bài giảng ngắn về Unix shell, Git, trình soạn thảo, gỡ lỗi và tự động hóa — rất hữu ích cho mọi sinh viên làm nghiên cứu tính toán.</li>
+              <li><strong><a href="https://software-carpentry.org/lessons/">Software Carpentry Lessons</a>:</strong> Bộ bài học thực hành miễn phí dành riêng cho nhà nghiên cứu về Unix shell, Git, Python và R.</li>
+              <li><strong><a href="https://www.cl.cam.ac.uk/teaching/2425/SciComp/">Scientific Computing — University of Cambridge</a>:</strong> Khóa tính toán khoa học về phương pháp số, tối ưu hóa và phân tích dữ liệu nghiên cứu.</li>
+              <li><strong><a href="https://prappleizer.github.io/">Python for Astronomers</a>:</strong> Tài liệu thực hành dành cho sinh viên thiên văn và vật lý (từ cú pháp cơ bản đến NumPy, Matplotlib và xử lý dữ liệu FITS/Astropy).</li>
+              <li><strong><a href="https://www.learncpp.com/">Learn C++</a>:</strong> Hướng dẫn C++ hiện đại đầy đủ và miễn phí cho người tự học.</li>
+              <li><strong><a href="https://fortran-lang.org/learn/">Fortran-lang — Learn</a>:</strong> Tài liệu nhập môn và thực hành chuẩn Fortran hiện đại.</li>
+              <li><strong><a href="https://r4ds.hadley.nz/">R for Data Science</a>:</strong> Sách trực tuyến miễn phí cho phân tích dữ liệu và trực quan hóa với R.</li>
+              <li><strong><a href="https://julialang.org/learning/">Julia Learning</a></strong> và <strong><a href="https://doc.rust-lang.org/book/">The Rust Programming Language</a>:</strong> Tài liệu học chính thức miễn phí cho Julia và Rust.</li>
+              <li><strong><a href="https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/">Machine Learning — Oxford (Nando de Freitas)</a>:</strong> Chuỗi bài giảng nhập môn học máy chú trọng nền tảng toán học của các mô hình.</li>
+            </ul>
+          </article>
         </section>
       </div>
     </div>
   </main>
 
   <div id="site-footer"></div>
-  <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/resource-catalog.js?v=20260928-compact-sidebar" defer></script>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
 </body>
 </html>

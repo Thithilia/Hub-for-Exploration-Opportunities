@@ -86,7 +86,10 @@ test.describe("site smoke checks", () => {
     const panel = page.locator(".site-menu-panel");
     await expect(panel).toBeVisible();
     await expect(panel.locator('a[href$="/vi/news.html"]')).toBeVisible();
+
+    await panel.locator(".nav-item.has-submenu").filter({ has: page.locator('a[href$="/vi/resources/software-astrophysics.html"]') }).locator("button").click();
     await expect(panel.locator('a[href$="/vi/resources.html"]')).toBeVisible();
+    await expect(panel.locator('a[href$="/vi/resources/software-astrophysics.html"]')).toBeVisible();
 
     await panel.locator(".nav-item.has-submenu").filter({ has: page.locator('a[href$="/vi/fields/space-physics.html"]') }).locator("button").click();
     await expect(panel.locator('a[href$="/vi/fields/astrophysics-and-cosmology.html"]')).toBeVisible();

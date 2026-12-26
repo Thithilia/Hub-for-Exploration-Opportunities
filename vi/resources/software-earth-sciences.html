@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261226-black-strong">
+  <title>Guide to Software — Khoa học Trái Đất | Tài nguyên</title>
+  <meta name="description" content="Tổng hợp các mô hình khí hậu – thời tiết, phần mềm địa chấn, công cụ trực quan hóa NetCDF/HDF và kho dữ liệu phổ biến trong khoa học Trái Đất.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-earth-sciences.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Guide to Software — Khoa học Trái Đất | Tài nguyên">
+  <meta property="og:description" content="Tổng hợp các mô hình khí hậu – thời tiết, phần mềm địa chấn, công cụ trực quan hóa NetCDF/HDF và kho dữ liệu phổ biến trong khoa học Trái Đất.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-earth-sciences.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="vi" data-page="resources/software-earth-sciences.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../vi/">Trang chủ</a>
+      <span>/</span>
+      <a href="../../vi/resources.html">Tài nguyên</a>
+      <span>/</span>
+      <span data-resource-current>Khoa học Trái Đất</span>
+    </div>
+  </nav>
+
+  <main class="site-main">
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="resource-sidebar"></aside>
+        <section class="content-stack">
+          <article class="resource-detail rich-text">
+            <h1>Guide to Software — Khoa học Trái Đất</h1>
+            <p>Dưới đây là các mô hình số, phần mềm phân tích địa chấn – bản đồ và cổng dữ liệu thường dùng trong khí tượng, khí hậu, hải dương học và địa chất – địa vật lý.</p>
+
+            <h2>Mô hình thời tiết, khí hậu &amp; đại dương</h2>
+            <ul>
+              <li><strong><a href="https://www.mmm.ucar.edu/models/wrf">WRF (Weather Research and Forecasting Model)</a>:</strong> Mô hình dự báo thời tiết khu vực mã nguồn mở phổ biến nhất, dùng rộng rãi trong nghiên cứu bão, mưa cực đoan, gió mùa và khí hậu địa phương.</li>
+              <li><strong><a href="https://www.cesm.ucar.edu/">CESM (Community Earth System Model)</a>:</strong> Mô hình hệ thống Trái Đất toàn cầu mã nguồn mở mô phỏng tương tác giữa khí quyển, đại dương, băng biển và lục địa (thường chạy trên máy chủ HPC).</li>
+              <li><strong>MITgcm:</strong> Mô hình số dùng chung cho cả hoàn lưu đại dương lẫn khí quyển trên quy mô khu vực và toàn cầu.</li>
+            </ul>
+
+            <h2>Địa chấn, bản đồ &amp; trực quan hóa</h2>
+            <ul>
+              <li><strong><a href="https://docs.obspy.org/">ObsPy</a>:</strong> Thư viện Python tiêu chuẩn cho địa chấn học, hỗ trợ tải dạng sóng từ các mạng trạm quốc tế, lọc tín hiệu và định vị động đất.</li>
+              <li><strong><a href="https://www.generic-mapping-tools.org/">GMT (Generic Mapping Tools)</a>:</strong> Bộ công cụ dòng lệnh quen thuộc trong địa vật lý và địa chất để vẽ bản đồ địa hình, đứt gãy, tâm chấn động đất và trường trọng lực với chất lượng xuất bản bài báo.</li>
+              <li><strong>ParaView:</strong> Phần mềm mã nguồn mở trực quan hóa 3D dữ liệu mô phỏng lớn (như đối lưu manti, dòng chảy khí quyển hay đại dương).</li>
+            </ul>
+
+            <h2>Xem dữ liệu &amp; Webtools</h2>
+            <ul>
+              <li><strong><a href="https://www.giss.nasa.gov/tools/panoply/">NASA Panoply</a>:</strong> Phần mềm gọn nhẹ để mở, xem nhanh bản đồ và vẽ đồ thị cho các tệp dữ liệu khoa học định dạng NetCDF, HDF và GRIB mà không cần viết code.</li>
+              <li><strong>CDO / NCO:</strong> Hai bộ công cụ dòng lệnh dùng để cắt, ghép, tính trung bình theo mùa và đổi lưới các tệp NetCDF khí hậu rất nhanh.</li>
+              <li><strong><a href="https://cds.climate.copernicus.eu/">Copernicus Climate Data Store (CDS)</a>:</strong> Cổng tải dữ liệu tái phân tích khí hậu toàn cầu nổi tiếng ERA5 cùng nhiều sản phẩm khí tượng – thủy văn miễn phí.</li>
+              <li><strong>USGS Earthquake Catalog:</strong> Cơ sở dữ liệu mở cho phép tra cứu và tải danh mục động đất toàn cầu theo thời gian, độ sâu và độ lớn.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
+</body>
+</html>

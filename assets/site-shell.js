@@ -46,7 +46,13 @@
       "resources/atomic-physics.html",
       "resources/astro-cosmo.html",
       "resources/particle-physics.html",
-      "resources/general-relativity.html"
+      "resources/general-relativity.html",
+      "resources/software-astrophysics.html",
+      "resources/software-remote-sensing.html",
+      "resources/software-earth-sciences.html",
+      "resources/software-satellite-technology.html",
+      "resources/software-space-physics.html",
+      "resources/software-particle-physics.html"
     ])
   };
 
@@ -110,7 +116,15 @@
             { label: "Các cuộc thi", href: "opportunities/competitions.html" }
           ]
         },
-        { type: "link", label: "Tài nguyên", href: "resources.html" }
+        {
+          type: "submenu",
+          label: "Tài nguyên",
+          href: "resources.html",
+          items: [
+            { label: "Tài liệu tự học", href: "resources.html" },
+            { label: "Hướng dẫn phần mềm", href: "resources/software-astrophysics.html" }
+          ]
+        }
       ]
     },
     en: {
@@ -265,7 +279,7 @@
           return `<a href="${href}"${current}>${subItem.label}</a>`;
         }).join("");
         const href = item.href ? ` data-href="${localeHref(locale, item.href)}"` : "";
-        const active = item.href === page || (item.href === "fields/astrophysics-and-cosmology.html" && page.startsWith("fields/")) || (["opportunities.html", "opportunities/graduate-programs.html"].includes(item.href) && page.startsWith("opportunities/"));
+        const active = item.href === page || (item.href === "fields/astrophysics-and-cosmology.html" && page.startsWith("fields/")) || (["opportunities.html", "opportunities/graduate-programs.html"].includes(item.href) && page.startsWith("opportunities/")) || (item.href === "resources.html" && page.startsWith("resources/"));
         return `<div class="nav-item has-submenu" data-active="${active}"><button type="button" aria-expanded="false"${href}>${item.label}</button><div class="submenu">${submenu}</div></div>`;
       }
       const href = localeHref(locale, item.href);
@@ -348,7 +362,11 @@
           { label: "Trường hè / Hội thảo / Hội nghị", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
           { label: "Các cuộc thi", href: localeHref("vi", "opportunities/competitions.html") }
         ],
-        resourcesHeading: "Tài nguyên"
+        resourcesHeading: "Tài nguyên",
+        resourcesItems: [
+          { label: "Tài liệu tự học", href: localeHref("vi", "resources.html") },
+          { label: "Hướng dẫn phần mềm", href: localeHref("vi", "resources/software-astrophysics.html") }
+        ]
       },
       en: {
         mascotAlt: "HEO wearing sunglasses",
@@ -376,7 +394,11 @@
           { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
           { label: "Competitions", href: localeHref("vi", "opportunities/competitions.html") }
         ],
-        resourcesHeading: "Resources"
+        resourcesHeading: "Resources",
+        resourcesItems: [
+          { label: "Study Resources", href: localeHref("vi", "resources.html") },
+          { label: "Guide to Software", href: localeHref("vi", "resources/software-astrophysics.html") }
+        ]
       },
       fr: {
         mascotAlt: "HEO avec des lunettes de soleil",
@@ -404,7 +426,11 @@
           { label: "Écoles d’été et conférences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
           { label: "Concours", href: localeHref("vi", "opportunities/competitions.html") }
         ],
-        resourcesHeading: "Ressources"
+        resourcesHeading: "Ressources",
+        resourcesItems: [
+          { label: "Ressources d’étude", href: localeHref("vi", "resources.html") },
+          { label: "Guide des logiciels", href: localeHref("vi", "resources/software-astrophysics.html") }
+        ]
       }
     }[locale] || {
       mascotAlt: "HEO wearing sunglasses",
@@ -432,7 +458,11 @@
         { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
         { label: "Competitions", href: localeHref("vi", "opportunities/competitions.html") }
       ],
-      resourcesHeading: "Resources"
+      resourcesHeading: "Resources",
+      resourcesItems: [
+        { label: "Study Resources", href: localeHref("vi", "resources.html") },
+        { label: "Guide to Software", href: localeHref("vi", "resources/software-astrophysics.html") }
+      ]
     };
 
     const renderList = (items) =>
@@ -475,6 +505,7 @@
 
             <div class="site-footer__col">
               <h2 class="site-footer__col-heading"><a href="${resourcesHref}">${footerContent.resourcesHeading}</a></h2>
+              <ul class="site-footer__list">${renderList(footerContent.resourcesItems)}</ul>
             </div>
           </nav>
         </div>

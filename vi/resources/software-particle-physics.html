@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261226-black-strong">
+  <title>Guide to Software — Vật lý hạt | Tài nguyên</title>
+  <meta name="description" content="Tổng hợp các khung phân tích dữ liệu, bộ mô phỏng đầu dò, mô phỏng va chạm và cơ sở dữ liệu thường dùng trong vật lý hạt.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-particle-physics.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Guide to Software — Vật lý hạt | Tài nguyên">
+  <meta property="og:description" content="Tổng hợp các khung phân tích dữ liệu, bộ mô phỏng đầu dò, mô phỏng va chạm và cơ sở dữ liệu thường dùng trong vật lý hạt.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-particle-physics.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="vi" data-page="resources/software-particle-physics.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../vi/">Trang chủ</a>
+      <span>/</span>
+      <a href="../../vi/resources.html">Tài nguyên</a>
+      <span>/</span>
+      <span data-resource-current>Vật lý hạt</span>
+    </div>
+  </nav>
+
+  <main class="site-main">
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="resource-sidebar"></aside>
+        <section class="content-stack">
+          <article class="resource-detail rich-text">
+            <h1>Guide to Software — Vật lý hạt</h1>
+            <p>Dưới đây là các công cụ phân tích dữ liệu, mô phỏng đầu dò, mô phỏng sự kiện va chạm và cổng dữ liệu tiêu chuẩn trong vật lý hạt và vật lý năng lượng cao.</p>
+
+            <h2>Phân tích dữ liệu &amp; Mô phỏng đầu dò</h2>
+            <ul>
+              <li><strong><a href="https://root.cern/">CERN ROOT</a>:</strong> Khung phần mềm chuẩn của vật lý hạt (C++ và PyROOT) để lưu trữ dữ liệu khối lượng lớn, dựng histogram, khớp hàm thống kê và phân tích sự kiện va chạm.</li>
+              <li><strong><a href="https://geant4.web.cern.ch/">Geant4</a>:</strong> Bộ công cụ mô phỏng Monte Carlo cho phép theo dõi hạt đi qua vật chất và thiết kế đáp ứng của đầu dò trong vật lý hạt, vật lý thiên văn tia gamma và y vật lý.</li>
+              <li><strong>Scikit-HEP (uproot, awkward):</strong> Hệ sinh thái Python giúp đọc tệp dữ liệu <code>.root</code> và phân tích bằng NumPy/pandas mà không cần cài toàn bộ bộ ROOT nặng nề.</li>
+            </ul>
+
+            <h2>Mô phỏng sự kiện va chạm (Event Generators)</h2>
+            <ul>
+              <li><strong>MadGraph5_aMC@NLO:</strong> Công cụ tính tiết diện phản ứng và sinh sự kiện va chạm ở mức parton từ Lagrangian của Mô hình Chuẩn hoặc mô hình vật lý mới.</li>
+              <li><strong>Pythia:</strong> Trình mô phỏng quá trình tạo chùm hạt (parton shower), hadron hóa và phân rã trong các thí nghiệm va chạm năng lượng cao.</li>
+              <li><strong>Delphes:</strong> Công cụ mô phỏng nhanh đáp ứng đầu dò (như ATLAS, CMS) để đánh giá sơ bộ khả năng quan sát tín hiệu vật lý mới.</li>
+            </ul>
+
+            <h2>Cơ sở dữ liệu &amp; Webtools</h2>
+            <ul>
+              <li><strong><a href="https://pdg.lbl.gov/">Particle Data Group (PDG)</a>:</strong> Nguồn tra cứu chính thức cập nhật thông số khối lượng, kênh phân rã và các bài tổng quan về hạt cơ bản.</li>
+              <li><strong><a href="https://opendata.cern.ch/">CERN Open Data Portal</a>:</strong> Cổng tải miễn phí dữ liệu thật và dữ liệu mô phỏng từ các thí nghiệm tại máy gia tốc LHC (CMS, ATLAS, ALICE, LHCb) để tự thực hành phân tích.</li>
+              <li><strong>INSPIRE-HEP:</strong> Hệ thống tìm kiếm bài báo, luận văn tiến sĩ và thông tin nhóm nghiên cứu chính trong vật lý năng lượng cao.</li>
+              <li><strong>HEPData:</strong> Kho lưu trữ các bảng số liệu gốc (điểm dữ liệu đồ thị, tiết diện đo được) đi kèm các công bố thực nghiệm vật lý hạt.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
+</body>
+</html>

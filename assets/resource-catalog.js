@@ -3,7 +3,7 @@
     { slug: "skills", href: "resources/skills.html", title: "Liêm chính Học thuật và Khoa học", level: "foundation", tags: ["liem-chinh", "hoc-thuat", "khoa-hoc"], summary: "Nguyên tắc liêm chính, trích dẫn, chống đạo văn, sử dụng AI có trách nhiệm và đạo đức khoa học." },
     { slug: "scientific-writing-communication", href: "resources/scientific-writing-communication.html", title: "Scientific writing and communication", level: "foundation", tags: ["viet-khoa-hoc", "giao-tiep", "hoc-thuat"], summary: "Nguồn hướng dẫn viết học thuật, truyền đạt khoa học và phát triển kỹ năng học tập." },
     { slug: "profile-building", href: "resources/profile-building.html", title: "Xây dựng hồ sơ", level: "foundation", tags: ["ho-so", "cv", "thu", "email"], summary: "Hướng dẫn chuẩn bị CV, motivation letter, cover letter và email liên hệ giáo sư." },
-    { slug: "scientific-programming", href: "resources/scientific-programming.html", title: "Lập trình khoa học với Python", level: "foundation", tags: ["lap-trinh", "python", "du-lieu"], summary: "Chuỗi tài nguyên cho Python, notebook, mô phỏng số và xử lý dữ liệu khoa học." },
+    { slug: "scientific-programming", href: "resources/scientific-programming.html", title: "Lập trình khoa học", level: "foundation", tags: ["lap-trinh", "python", "cpp", "fortran", "du-lieu"], summary: "Tổng quan ngôn ngữ và tài nguyên cho lập trình khoa học: Python, C/C++, Fortran, R, Julia, Rust và công cụ tính toán." },
     { slug: "maths", href: "resources/maths.html", title: "Toán nền tảng", level: "foundation", tags: ["toan", "phan-tich", "dai-so"], summary: "Các môn toán cần thiết để theo học vật lý, thiên văn và kỹ thuật không gian." },
     { slug: "classical-mechanics-special-relativity", href: "resources/classical-mechanics-special-relativity.html", title: "Cơ học cổ điển và thuyết tương đối hẹp", level: "foundation", tags: ["vat-ly", "co-hoc"], summary: "Nhập môn động lực học, Lagrangian, Hamiltonian và nền tảng của thuyết tương đối hẹp." },
     { slug: "thermostat", href: "resources/thermostat.html", title: "Nhiệt động lực học và cơ học thống kê", level: "foundation", tags: ["vat-ly", "nhiet-dong"], summary: "Các chủ đề về entropy, hàm phân bố và mô tả vi mô của hệ nhiều hạt." },
@@ -20,6 +20,15 @@
     { slug: "astro-cosmo", href: "resources/astro-cosmo.html", title: "Thiên văn học, vật lý thiên văn và vũ trụ học", level: "advanced", tags: ["thien-van", "vu-tru"], summary: "Tổng quan tài nguyên để học từ quan sát bầu trời đến cấu trúc và tiến hóa của vũ trụ." },
     { slug: "particle-physics", href: "resources/particle-physics.html", title: "Vật lý hạt", level: "advanced", tags: ["vat-ly", "hat"], summary: "Mô hình chuẩn, detector và mối liên hệ với vật lý thiên văn năng lượng cao." },
     { slug: "general-relativity", href: "resources/general-relativity.html", title: "Thuyết tương đối rộng", level: "advanced", tags: ["vat-ly", "hap-dan"], summary: "Không-thời gian cong, hình học vi phân và ứng dụng trong thiên văn, vũ trụ học." }
+  ];
+
+  const softwareCatalog = [
+    { slug: "software-astrophysics", href: "resources/software-astrophysics.html", title: "Vật lý thiên văn & Vũ trụ học", level: "software", tags: ["phan-mem", "thien-van"], summary: "DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA và công cụ mô phỏng thiên văn." },
+    { slug: "software-remote-sensing", href: "resources/software-remote-sensing.html", title: "Viễn thám", level: "software", tags: ["phan-mem", "vien-tham", "gis"], summary: "QGIS, ArcGIS Pro, ESA SNAP, Google Earth Engine, CloudCompare và công cụ ảnh vệ tinh." },
+    { slug: "software-earth-sciences", href: "resources/software-earth-sciences.html", title: "Khoa học Trái Đất", level: "software", tags: ["phan-mem", "trai-dat"], summary: "WRF, CESM, ObsPy, GMT, Panoply và cổng dữ liệu khí hậu." },
+    { slug: "software-satellite-technology", href: "resources/software-satellite-technology.html", title: "Công nghệ vệ tinh", level: "software", tags: ["phan-mem", "ve-tinh"], summary: "GMAT, STK, Orekit, KiCad, FreeCAD, CelesTrak và SPENVIS." },
+    { slug: "software-space-physics", href: "resources/software-space-physics.html", title: "Vật lý không gian", level: "software", tags: ["phan-mem", "khong-gian"], summary: "SunPy, JHelioviewer, PySPEDAS, NASA CCMC, CDAWeb và NOAA SWPC." },
+    { slug: "software-particle-physics", href: "resources/software-particle-physics.html", title: "Vật lý hạt", level: "software", tags: ["phan-mem", "vat-ly-hat"], summary: "ROOT, Geant4, Pythia, MadGraph5, PDG và CERN Open Data." }
   ];
 
   const body = document.body;
@@ -61,7 +70,9 @@
 
   function renderSidebar() {
     const filtered = filterResources();
-    const currentItem = catalog.find((item) => item.slug === currentSlug);
+    const allItems = catalog.concat(softwareCatalog);
+    const currentItem = allItems.find((item) => item.slug === currentSlug);
+    const isSoftwarePage = softwareCatalog.some((item) => item.slug === currentSlug);
     const groupsHtml = groupedResources(filtered).map((group) => {
       if (!group.items.length) return "";
       const links = group.items.map((item) => {
@@ -72,8 +83,28 @@
       return `<div class="resource-list__group">${links}</div>`;
     }).join("");
 
-    sidebarTarget.innerHTML = `
-      <div class="resource-sidebar">
+    const softwareLinks = softwareCatalog.map((item) => {
+      const activeClass = item.slug === currentSlug ? " is-active" : "";
+      const currentAttr = item.slug === currentSlug ? ' aria-current="page"' : "";
+      return `<a class="resource-link${activeClass}" href="${root}vi/${item.href}"${currentAttr}><span>${item.title}</span><span aria-hidden="true">›</span></a>`;
+    }).join("");
+
+    const sidebarBlock = isSoftwarePage
+      ? `
+        <details class="resource-sidebar__disclosure"${compactNavigation.matches ? "" : " open"}>
+          <summary class="resource-sidebar__heading">
+            <h2>Guide to Software</h2>
+            <span class="resource-sidebar__mobile-label">
+              <span class="resource-sidebar__prompt">Chọn lĩnh vực</span>
+              <span class="resource-sidebar__current">${currentItem ? currentItem.title : "Tất cả lĩnh vực"}</span>
+            </span>
+          </summary>
+          <nav class="resource-list" aria-label="Guide to software">
+            <div class="resource-list__group">${softwareLinks}</div>
+          </nav>
+        </details>
+      `
+      : `
         <details class="resource-sidebar__disclosure"${compactNavigation.matches ? "" : " open"}>
           <summary class="resource-sidebar__heading">
             <h2>Study Resources</h2>
@@ -86,24 +117,30 @@
             ${groupsHtml || '<div class="resource-empty">Không có mục nào khớp bộ lọc hiện tại.</div>'}
           </nav>
         </details>
-      </div>
-    `;
+      `;
 
-    const disclosure = sidebarTarget.querySelector("details");
-    const summary = disclosure.querySelector("summary");
+    sidebarTarget.innerHTML = `<div class="resource-sidebar">${sidebarBlock}</div>`;
+
+    const disclosures = Array.from(sidebarTarget.querySelectorAll("details"));
     function syncSidebar() {
-      disclosure.open = !compactNavigation.matches;
-      summary.tabIndex = compactNavigation.matches ? 0 : -1;
+      disclosures.forEach((disclosure) => {
+        const summary = disclosure.querySelector("summary");
+        disclosure.open = !compactNavigation.matches;
+        summary.tabIndex = compactNavigation.matches ? 0 : -1;
+      });
     }
-    summary.addEventListener("click", (event) => {
-      if (!compactNavigation.matches) event.preventDefault();
-    });
-    disclosure.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && compactNavigation.matches && disclosure.open) {
-        disclosure.open = false;
-        summary.focus();
-        event.preventDefault();
-      }
+    disclosures.forEach((disclosure) => {
+      const summary = disclosure.querySelector("summary");
+      summary.addEventListener("click", (event) => {
+        if (!compactNavigation.matches) event.preventDefault();
+      });
+      disclosure.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && compactNavigation.matches && disclosure.open) {
+          disclosure.open = false;
+          summary.focus();
+          event.preventDefault();
+        }
+      });
     });
     compactNavigation.addEventListener("change", syncSidebar);
     syncSidebar();
@@ -126,7 +163,7 @@
 
   function enhanceDetailPage() {
     if (!currentSlug) return;
-    const currentItem = catalog.find((item) => item.slug === currentSlug);
+    const currentItem = catalog.concat(softwareCatalog).find((item) => item.slug === currentSlug);
     if (!currentItem) return;
     const title = document.querySelector(".hero-banner h1");
     if (title) title.textContent = currentItem.title;

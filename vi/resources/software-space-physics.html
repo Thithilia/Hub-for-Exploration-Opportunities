@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261226-black-strong">
+  <title>Guide to Software — Vật lý không gian | Tài nguyên</title>
+  <meta name="description" content="Tổng hợp các phần mềm phân tích dữ liệu tàu vũ trụ, quan sát Mặt Trời, mô phỏng plasma và cổng dữ liệu thời tiết không gian.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-space-physics.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Guide to Software — Vật lý không gian | Tài nguyên">
+  <meta property="og:description" content="Tổng hợp các phần mềm phân tích dữ liệu tàu vũ trụ, quan sát Mặt Trời, mô phỏng plasma và cổng dữ liệu thời tiết không gian.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-space-physics.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="vi" data-page="resources/software-space-physics.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../vi/">Trang chủ</a>
+      <span>/</span>
+      <a href="../../vi/resources.html">Tài nguyên</a>
+      <span>/</span>
+      <span data-resource-current>Vật lý không gian</span>
+    </div>
+  </nav>
+
+  <main class="site-main">
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="resource-sidebar"></aside>
+        <section class="content-stack">
+          <article class="resource-detail rich-text">
+            <h1>Guide to Software — Vật lý không gian</h1>
+            <p>Dưới đây là các thư viện phân tích dữ liệu đo tại chỗ, công cụ xem ảnh Mặt Trời, mô hình plasma và cổng dữ liệu thời tiết không gian thường dùng.</p>
+
+            <h2>Phân tích dữ liệu tàu vũ trụ &amp; Mặt Trời</h2>
+            <ul>
+              <li><strong>PySPEDAS / SPEDAS:</strong> Bộ công cụ tải và vẽ chuỗi thời gian dữ liệu đo trực tiếp (từ trường, plasma, sóng) từ nhiều sứ mệnh như THEMIS, MMS, Van Allen Probes và Parker Solar Probe.</li>
+              <li><strong><a href="https://sunpy.org/">SunPy</a>:</strong> Thư viện Python mã nguồn mở hỗ trợ tìm kiếm, tải và phân tích dữ liệu ảnh, quang phổ Mặt Trời từ SDO, SOHO, STEREO và Solar Orbiter.</li>
+              <li><strong><a href="https://www.jhelioviewer.org/">JHelioviewer</a>:</strong> Phần mềm trực quan hóa miễn phí giúp xem nhanh video và chồng lớp ảnh cực tím của Mặt Trời theo thời gian thực hoặc theo sự kiện bão cũ.</li>
+            </ul>
+
+            <h2>Công cụ mô phỏng plasma &amp; Thời tiết không gian</h2>
+            <ul>
+              <li><strong><a href="https://ccmc.gsfc.nasa.gov/">NASA CCMC (Community Coordinated Modeling Center)</a>:</strong> Trung tâm cho phép người dùng chạy thử trực tuyến nhiều mô hình gió Mặt Trời, vành nhật hoa (như ENLIL) và từ quyển mà không cần tự cài trên siêu máy tính.</li>
+              <li><strong>SWMF (Space Weather Modeling Framework):</strong> Khung mô phỏng từ thủy động lực học (MHD) ghép nối nhiều vùng từ Mặt Trời tới từ quyển và tầng điện ly Trái Đất.</li>
+              <li><strong>EPOCH / Smilei:</strong> Các bộ mã nguồn mở mô phỏng plasma theo phương pháp hạt-trong-ô (PIC), dùng để nghiên cứu tái nối từ và gia tốc hạt ở thang vi mô.</li>
+            </ul>
+
+            <h2>Cổng dữ liệu &amp; Webtools</h2>
+            <ul>
+              <li><strong><a href="https://cdaweb.gsfc.nasa.gov/">NASA CDAWeb</a>:</strong> Kho dữ liệu công khai lớn nhất của NASA cho các phép đo từ trường, gió Mặt Trời và hạt năng lượng cao trong không gian gần Trái Đất.</li>
+              <li><strong><a href="https://www.spaceweather.gov/">NOAA SWPC</a>:</strong> Trang theo dõi và dự báo thời tiết không gian thời gian thực (chỉ số Kp, luồng tia X Mặt Trời, cảnh báo bão địa từ).</li>
+              <li><strong>SuperDARN:</strong> Cổng dữ liệu của mạng lưới radar mặt đất dùng để nghiên cứu đối lưu plasma trong tầng điện ly vùng cực.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
+</body>
+</html>

@@ -226,6 +226,10 @@
   line-height: 1.7;
 }
 
+.resource-detail.rich-text strong {
+  color: #111111;
+}
+
 .resource-detail h1,
 .resource-detail h2,
 .resource-detail h3,

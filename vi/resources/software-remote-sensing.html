@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261226-black-strong">
+  <title>Guide to Software — Viễn thám | Tài nguyên</title>
+  <meta name="description" content="Tổng hợp các phần mềm GIS, xử lý ảnh vệ tinh, radar SAR/InSAR, LiDAR và nền tảng điện toán đám mây phổ biến trong viễn thám.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-remote-sensing.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Guide to Software — Viễn thám | Tài nguyên">
+  <meta property="og:description" content="Tổng hợp các phần mềm GIS, xử lý ảnh vệ tinh, radar SAR/InSAR, LiDAR và nền tảng điện toán đám mây phổ biến trong viễn thám.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-remote-sensing.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="vi" data-page="resources/software-remote-sensing.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../vi/">Trang chủ</a>
+      <span>/</span>
+      <a href="../../vi/resources.html">Tài nguyên</a>
+      <span>/</span>
+      <span data-resource-current>Viễn thám</span>
+    </div>
+  </nav>
+
+  <main class="site-main">
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="resource-sidebar"></aside>
+        <section class="content-stack">
+          <article class="resource-detail rich-text">
+            <h1>Guide to Software — Viễn thám</h1>
+            <p>Dưới đây là các phần mềm máy tính, công cụ xử lý radar/LiDAR và nền tảng web phổ biến khi làm việc với ảnh vệ tinh và dữ liệu không gian.</p>
+
+            <h2>GIS &amp; Xử lý ảnh quang học / đa phổ</h2>
+            <ul>
+              <li><strong><a href="https://qgis.org/">QGIS</a>:</strong> Phần mềm GIS mã nguồn mở miễn phí phổ biến nhất cho xem bản đồ, xử lý raster/vector, chồng lớp dữ liệu và trình bày bản đồ. Có nhiều plugin hỗ trợ tải và phân loại ảnh vệ tinh.</li>
+              <li><strong>ArcGIS Pro:</strong> Phần mềm GIS thương mại mạnh của Esri, thường dùng trong cơ quan nhà nước, doanh nghiệp và các phòng lab có bản quyền trường đại học.</li>
+              <li><strong>ENVI:</strong> Phần mềm thương mại chuyên sâu cho phân tích ảnh đa phổ và siêu phổ (hiệu chỉnh khí quyển, tách phổ khoáng vật, phân loại lớp phủ).</li>
+              <li><strong>GDAL / Rasterio:</strong> Bộ công cụ dòng lệnh và thư viện Python nền tảng để chuyển đổi định dạng, cắt ghép, chiếu lại hệ tọa độ và tự động hóa xử lý ảnh GeoTIFF quy mô lớn.</li>
+            </ul>
+
+            <h2>Radar SAR &amp; InSAR</h2>
+            <ul>
+              <li><strong><a href="https://step.esa.int/main/toolboxes/snap/">ESA SNAP</a>:</strong> Bộ công cụ miễn phí chính thức của Cơ quan Vũ trụ châu Âu (ESA), dùng nhiều nhất để hiệu chỉnh, lọc nhiễu và xử lý ảnh Copernicus Sentinel-1 (SAR), Sentinel-2 và Sentinel-3.</li>
+              <li><strong>MintPy / ISCE2:</strong> Các gói mã nguồn mở bằng Python chạy chuỗi thời gian giao thoa radar (InSAR) để đo sụt lún mặt đất, biến dạng núi lửa và đứt gãy động đất.</li>
+            </ul>
+
+            <h2>Nền tảng đám mây &amp; Webtools</h2>
+            <ul>
+              <li><strong><a href="https://earthengine.google.com/">Google Earth Engine (GEE)</a>:</strong> Nền tảng điện toán đám mây cho phép lọc và phân tích hàng petabyte ảnh Landsat, Sentinel, MODIS ngay trên trình duyệt bằng JavaScript hoặc Python mà không cần tải ảnh về máy.</li>
+              <li><strong><a href="https://browser.dataspace.copernicus.eu/">Copernicus Browser</a>:</strong> Webtool xem nhanh, tính chỉ số phổ cơ bản (NDVI, NDWI) và tải dữ liệu miễn phí từ các vệ tinh Sentinel của châu Âu.</li>
+              <li><strong><a href="https://www.earthdata.nasa.gov/">NASA Earthdata / Worldview</a>:</strong> Cổng tìm kiếm, tải dữ liệu và xem trực quan chuỗi ảnh quan sát Trái Đất toàn cầu từ các sứ mệnh NASA.</li>
+              <li><strong><a href="https://earthexplorer.usgs.gov/">USGS EarthExplorer</a>:</strong> Kho tải dữ liệu lịch sử miễn phí nổi tiếng, đặc biệt là chuỗi ảnh Landsat từ thập niên 1970 và dữ liệu độ cao số (DEM).</li>
+            </ul>
+
+            <h2>LiDAR &amp; Đám mây điểm 3D</h2>
+            <ul>
+              <li><strong><a href="https://www.cloudcompare.org/">CloudCompare</a>:</strong> Phần mềm mã nguồn mở trực quan để mở, lọc nhiễu, căn chỉnh và đo khoảng cách trên đám mây điểm 3D (LiDAR, ảnh bay UAV).</li>
+              <li><strong>PDAL / LAStools:</strong> Bộ công cụ dòng lệnh dùng để xử lý hàng loạt, phân loại mặt đất và tạo mô hình địa hình số (DTM/DSM) từ các tệp LiDAR dung lượng lớn.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
+</body>
+</html>

@@ -40,6 +40,28 @@
         <section class="content-stack">
           <article class="resource-detail rich-text">
             <h1>Scientific writing and communication</h1>
+            <h2>Sử dụng LaTeX trong viết học thuật</h2>
+            <p>LaTeX là chuẩn mực soạn thảo học thuật trong vật lý, thiên văn học, khoa học vũ trụ và nhiều ngành STEM nhờ khả năng trình bày công thức toán sắc nét, đánh số và tham chiếu chéo tự động (phương trình, hình, bảng), quản lý trích dẫn chuẩn hóa với BibTeX/BibLaTeX và tương thích trực tiếp với mẫu (template) của hầu hết các tạp chí quốc tế. Người mới có thể bắt đầu nhanh qua tài liệu <a href="https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes">Learn LaTeX in 30 minutes (Overleaf)</a> hoặc khóa học tương tác <a href="https://www.learnlatex.org/">learnlatex.org</a>.</p>
+
+            <h3>1. Soạn thảo trực tuyến miễn phí trên Overleaf</h3>
+            <p><a href="https://www.overleaf.com/">Overleaf</a> là trình soạn thảo LaTeX trực tuyến phổ biến nhất cho sinh viên và nhà nghiên cứu, cho phép bắt đầu ngay trên trình duyệt mà không cần cài đặt bộ gõ TeX cục bộ. Gói miễn phí cung cấp sẵn kho mẫu bài báo/luận văn chính thức của các tạp chí và trường đại học, xem trước PDF tức thời và hỗ trợ cộng tác cơ bản. Tuy nhiên, với các luận văn dài hoặc chứa nhiều hình độ phân giải cao, gói miễn phí có giới hạn thời gian biên dịch (compile timeout) và số lượng cộng tác viên.</p>
+
+            <h3>2. Soạn thảo ngoại tuyến (Offline) không giới hạn thời gian biên dịch với Visual Studio Code</h3>
+            <p>Khi cần xử lý bản thảo lớn, làm việc khi không có mạng hoặc tránh giới hạn compile của nền tảng đám mây, bạn có thể cài đặt môi trường LaTeX trực tiếp trên máy tính cá nhân:</p>
+            <ul>
+              <li><strong>Cài đặt bộ phân phối TeX:</strong> Chọn <a href="https://tug.org/texlive/">TeX Live</a> (phổ biến trên Windows và Linux; trên macOS có thể dùng bản MacTeX) hoặc <a href="https://miktex.org/">MiKTeX</a> (nhẹ, tự động tải gói bổ sung khi cần).</li>
+              <li><strong>Cài đặt Visual Studio Code và tiện ích mở rộng:</strong> Tải <a href="https://code.visualstudio.com/">Visual Studio Code</a> rồi cài thêm tiện ích <strong>LaTeX Workshop</strong> từ kho Extensions của VS Code. Cấu hình này hỗ trợ tự động biên dịch qua <code>latexmk</code>, xem trước PDF đồng bộ hai chiều (SyncTeX), gợi ý lệnh/trích dẫn BibTeX, báo lỗi cú pháp trực tiếp và quản lý phiên bản bằng Git/GitHub.</li>
+              <li><strong>Ưu điểm nổi bật:</strong> Không bị giới hạn thời gian biên dịch, hoạt động hoàn toàn ngoại tuyến và giữ trọn vẹn dữ liệu bản thảo chưa công bố trên máy cá nhân.</li>
+            </ul>
+
+            <h3>3. Các công cụ soạn thảo LaTeX tích hợp AI</h3>
+            <p>Ngoài Overleaf và thiết lập offline truyền thống, một số nền tảng mới tích hợp AI trực tiếp vào quy trình soạn thảo và sửa lỗi LaTeX:</p>
+            <ul>
+              <li><strong><a href="https://murfy.ai/">Murfy (murfy.ai)</a>:</strong> Do <strong>Murple Inc.</strong> (Hàn Quốc) phát triển — trình soạn thảo LaTeX trực tuyến cộng tác thời gian thực tích hợp sẵn tác tử AI (AI agents) giúp soạn thảo theo ngữ cảnh, tự động phát hiện và sửa lỗi biên dịch, rà soát tài liệu tham khảo, tạo slide Beamer và tốc độ biên dịch nhanh hơn.</li>
+              <li><strong><a href="https://www.underleaf.ai/">Underleaf (underleaf.ai)</a>:</strong> Do lập trình viên độc lập <strong>Sam R.</strong> phát triển — trợ lý AI cho LaTeX hỗ trợ chuyển đổi ảnh chụp màn hình, PDF, bảng biểu và chữ viết tay sang mã LaTeX sạch, sinh mã từ mô tả ngôn ngữ tự nhiên và có tiện ích trình duyệt tích hợp vào quy trình làm việc với Overleaf hoặc arXiv.</li>
+            </ul>
+            <p><em>Lưu ý:</em> Khi dùng công cụ tích hợp AI trong viết học thuật, luôn kiểm tra lại tính chính xác của công thức toán học, số liệu và trích dẫn do AI sinh ra, đồng thời tuân thủ quy định về minh bạch và khai báo sử dụng AI của trường đại học hoặc tạp chí nộp bài.</p>
+
             <h2>Recommended resources</h2>
             <ul>
               <li><a href="https://libguides.cam.ac.uk/ugcamguides/skills/">CamGuides</a></li>
@@ -63,7 +85,7 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="../../assets/site-shell.js?v=seo-1" defer></script>
-  <script src="../../assets/resource-catalog.js?v=20260928-compact-sidebar" defer></script>
+  <script src="../../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261226-split-sidebar" defer></script>
 </body>
 </html>
