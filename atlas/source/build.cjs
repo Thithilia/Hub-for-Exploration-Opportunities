@@ -178,6 +178,15 @@ const withIslands = (f, radius) => ({...f, geometry:{type:'MultiPolygon', coordi
  ...vietnamIslands.groups.flatMap(g => g.islands.map(i => d3.geoCircle().center(i.coordinates).radius(radius).precision(20)().coordinates))
 ]}});
 let vietnamLabels = [];
+// Chế độ "Chương trình thạc sĩ": dữ liệu riêng, không trộn vào countryData (thống kê và danh sách nhà nghiên cứu giữ nguyên).
+const progData = require('./programmes.cjs').loadProgrammes(countryData);
+// Khung nhìn bám sát hình nước + các chấm thành phố; trả về undefined nếu khung quá ngang (dùng khung mặc định).
+function autoViewBox(detailProjection, detailFeature, cities){
+ const [[x0,y0],[x1,y1]]=d3.geoPath(detailProjection).bounds(detailFeature); const pad=20;
+ const xs=[x0,x1,...cities.map(c=>c.point[0])], ys=[y0,y1,...cities.map(c=>c.point[1])];
+ const L=Math.min(...xs)-pad, T=Math.min(...ys)-pad, W=Math.max(...xs)-L+pad, H=Math.max(...ys)-T+pad;
+ return W/H<1.25 ? [L,T,W,H].map(v=>+v.toFixed(1)).join(' ') : undefined;
+}
 const countries = data.features.map(f0 => {
  const isVietnam = f0.properties.ADM0_A3==='VNM';
  const f = isVietnam ? withIslands(f0, 0.4) : f0;
@@ -197,15 +206,19 @@ const countries = data.features.map(f0 => {
  const cd = countryData[f.properties.ADM0_A3];
  for(const cd of cds){ cd.cities.forEach(city => {city.point=detailProjection(city.coordinates).map(v=>+v.toFixed(1));});
  if(cd && cd.autoView){ // khung nhìn bám sát hình nước + các chấm thành phố
-  const [[x0,y0],[x1,y1]]=d3.geoPath(detailProjection).bounds(detailFeature); const pad=20;
-  const xs=[x0,x1,...cd.cities.map(c=>c.point[0])], ys=[y0,y1,...cd.cities.map(c=>c.point[1])];
-  const L=Math.min(...xs)-pad, T=Math.min(...ys)-pad, W=Math.max(...xs)-L+pad, H=Math.max(...ys)-T+pad;
-  if(W/H<1.25) cd.viewBox=[L,T,W,H].map(v=>+v.toFixed(1)).join(' ');
+  const viewBox=autoViewBox(detailProjection, detailFeature, cd.cities);
+  if(viewBox) cd.viewBox=viewBox;
   delete cd.autoView;
  }
  }
- const worldD = path(f); if(!worldD) return ''; const LPO={RUS:[44,57]}; const lp = cds.length ? (LPO[f.properties.ADM0_A3] ? [...projection(LPO[f.properties.ADM0_A3]).map(v=>+v.toFixed(1)),40] : labelPoint(f)) : null;
- return `<path class="country${cd?' has-data':''}" d="${worldD}" data-code="${f.properties.ADM0_A3}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lp?` data-lp="${lp.join(',')}"`:''}><title>${esc(name)}</title></path>`;
+ const pc = progData.countries[f.properties.ADM0_A3];
+ if(pc){
+  pc.cities.forEach(city => {city.point=detailProjection(city.coordinates).map(v=>+v.toFixed(1));});
+  const viewBox=autoViewBox(detailProjection, detailFeature, pc.cities);
+  if(viewBox) pc.viewBox=viewBox;
+ }
+ const worldD = path(f); if(!worldD) return ''; const LPO={RUS:[44,57]}; const lp = cds.length||pc ? (LPO[f.properties.ADM0_A3] ? [...projection(LPO[f.properties.ADM0_A3]).map(v=>+v.toFixed(1)),40] : labelPoint(f)) : null;
+ return `<path class="country${cd?' has-data':''}${pc?' has-prog':''}" d="${worldD}" data-code="${f.properties.ADM0_A3}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lp?` data-lp="${lp.join(',')}"`:''}><title>${esc(name)}</title></path>`;
 }).join('\n');
 const template = fs.readFileSync('template.html','utf8');
 const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en.json','utf8')) : {};
@@ -217,8 +230,9 @@ const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en
  if(process.env.I18N_MISSING) fs.writeFileSync(process.env.I18N_MISSING, JSON.stringify([...miss].sort(),null,1));
 }
 for(const F of Object.values(FIELDS)) for(const [code,cd] of Object.entries(F)) if(!cd.cities.every(city => city.point?.every(Number.isFinite))) throw new Error('Missing map coordinates: '+code);
+for(const [code,pc] of Object.entries(progData.countries)) if(!pc.cities.every(city => city.point?.every(Number.isFinite))) throw new Error('Missing programme map coordinates: '+code);
 if(process.env.DUMP_DATA) fs.writeFileSync(process.env.DUMP_DATA, JSON.stringify(countryData)); if(process.env.DUMP_FIELDS) fs.writeFileSync(process.env.DUMP_FIELDS, JSON.stringify(FIELDS));
-fs.writeFileSync('dist/index.html',template.replace('/* VIETNAM LABELS */',JSON.stringify(vietnamLabels)).replace('/* I18N */',JSON.stringify(I18N).replaceAll('<','\\u003c')).replace('/* COUNTRY DATA */',JSON.stringify(FIELDS).replaceAll('<','\\u003c')).replace('<!-- MAP -->',`<path class="ocean" d="${path({type:'Sphere'})}"/><path class="grid" d="${path(d3.geoGraticule10())}"/>${countries}`));
+fs.writeFileSync('dist/index.html',template.replace('/* VIETNAM LABELS */',JSON.stringify(vietnamLabels)).replace('/* I18N */',JSON.stringify(I18N).replaceAll('<','\\u003c')).replace('/* COUNTRY DATA */',JSON.stringify(FIELDS).replaceAll('<','\\u003c')).replace('/* PROGRAMME DATA */',JSON.stringify(progData).replaceAll('<','\\u003c')).replace('<!-- MAP -->',`<path class="ocean" d="${path({type:'Sphere'})}"/><path class="grid" d="${path(d3.geoGraticule10())}"/>${countries}`));
 console.log(`Built ${data.features.length} country/territory shapes.`);
 const report=['# Các đơn vị nghiên cứu tại 7 cơ quan ở Phần Lan',`\nKiểm tra nguồn chính thức: ${unitData.checked}. Các mục phân biệt nhóm, phòng nghiên cứu, đài và trung tâm; không phải số nhóm độc lập để cộng gộp.\n`];
 for(const city of finland.cities) for(const institution of city.institutions){
