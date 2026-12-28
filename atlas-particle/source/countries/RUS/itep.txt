@@ -1,0 +1,45 @@
+@inst NRC "Kurchatov Institute" — ITEP (Alikhanov Institute for Theoretical and Experimental Physics)
+city: moscow
+type: institute
+url: https://itep.ru/
+research: LHCb, PHENIX/ALICE, STAR, double-beta decay (LEGEND, CUPID), DarkSide, mathematical physics (knot theory, matrix models, integrability).
+coverage: limited
+structure: Alikhanov Institute for Theoretical and Experimental Physics (ITEP), NRC "Kurchatov Institute" (Moscow).
+structureUrl: https://itep.ru/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Moscow, ITEP" / "Kurchatov Inst., Moscow" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit LHCb
+parent: NRC KI — ITEP
+topics: LHCb
+url: https://itep.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20ITEP%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Kurchatov%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vladimir Obraztsov; Mikhail Shapkin; Vladimir Shevchenko; Alexander Artamonov; Konstantin Belous; Shakhzod Dadabaev; Igor Diachkov; Sergey Didenko; Artem Egorychev; Victor Egorychev; Dmitry Golubkov; Sergey Gromov; Artur Ishteev; Anastasiia Kharisova; Sergey Legotin; Alexander Malinin; Viacheslav Matiunin; Evgeniia Nekrasova; Artem Okhotnikov; Dmitrii Pereima; Natalia Polukhina; Stanislav Poslavskii; Danila Saranin; Darya Savrina; Alexander Semennikov; Ivan Shchemerov; Roman Shorkin; Daria Strekalina; Aleksandr Terentev
+
+#unit PHENIX và ALICE
+parent: NRC KI — ITEP
+topics: PHENIX và ALICE
+url: https://itep.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20ITEP%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Kurchatov%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dmitry Blau; D.Yu. Peressounko; S.L. Fokin; A.V. Kazantsev; V.I. Manko; T.V. Moukhanova; A.S. Nyanin; I.E. Yushmanov; Vladislav Andreevich Kuskov; A.V. Stavinskiy
+
+#unit Dark matter và double-beta decay (DarkSide, LEGEND, CUPID)
+parent: NRC KI — ITEP
+topics: Dark matter và double-beta decay (DarkSide, LEGEND, CUPID)
+url: https://itep.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20ITEP%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Kurchatov%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A.S. Barabash; V. Yumatov; V. Umatov; Yury Suvorov; G. Dolganov; A.V. Grobov; A.O. Nozdrina
+
+#unit STAR
+parent: NRC KI — ITEP
+topics: STAR
+url: https://itep.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20ITEP%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Kurchatov%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | I. G. Alekseev; Dmitry Svirida; I.G. Bordyuzhin; Edward Samigullin
+
+#unit Theoretical particle physics
+parent: NRC KI — ITEP
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://itep.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20ITEP%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Kurchatov%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexei Morozov; Andrei Mironov; Yuri Makeenko; E.T. Akhmedov; Oleg V. Teryaev; Hasib Sifat; Egor Shestopalov; Shubham Sharma; Dmitry Galakhov; Ya. Kononov; Elena Lanina; Artem Novokhatnii; Alexey Sleptsov; Radomir Stepanov; K. Pushkin; M. Reva; A. Anokhina; Sergey Mironov; Dmitry Khromov; J. Zamora-Saa; Nikita Tselousov; A. Popolitov; O.V. Zenin; Georgy Yu. Prokhorov; Sergei Semenov; Sergey Khlebtsov; Armen Oganesian; M. S. Lukashov; Viacheslav V. Khruschov
+

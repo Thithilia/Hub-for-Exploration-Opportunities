@@ -1,0 +1,32 @@
+@city harbin | Harbin | 126.63, 45.75 | state=Heilongjiang
+@inst Harbin Institute of Technology — School of Physics
+city: harbin
+type: university
+url: https://en.hit.edu.cn/
+research: JUNO, Theoretical particle physics, CEPC.
+coverage: limited
+structure: Harbin Institute of Technology — School of Physics.
+structureUrl: https://en.hit.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Harbin Inst. Tech. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit JUNO
+parent: HIT
+topics: JUNO
+url: https://en.hit.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Harbin%20Inst.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tianhong Wang; Yong-Yuan Jiang; Guo-Li Wang; Jing-Bo Zhang; Qi-Chun Feng; Lei Huo; Jianli Liu
+
+#unit Theoretical particle physics
+parent: HIT
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.hit.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Harbin%20Inst.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yue-Kai Zhou; Farruh Atamurotov; Jian-Hua Gao; Yan-Yu Ren
+
+#unit CEPC
+parent: HIT
+topics: CEPC
+url: https://en.hit.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Harbin%20Inst.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Min Luo; Chenxu Wang
+

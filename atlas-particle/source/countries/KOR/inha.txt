@@ -1,0 +1,25 @@
+@city incheon | Incheon | 126.65, 37.45 | state=Incheon
+@inst Inha University — Department of Physics
+city: incheon
+type: university
+url: https://physics.inha.ac.kr/
+research: ALICE, Theoretical particle physics.
+coverage: limited
+structure: Inha University — Department of Physics.
+structureUrl: https://physics.inha.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Inha U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: Inha University
+topics: ALICE
+url: https://physics.inha.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Min Jung Kweon; Jin Hee Yoon; Hyun-Chul Kim; Jaeyoon Cho; Soyeon Cho; Younghoo Hong; Giyeong Kim; June-Young Kim; Vit Kucera; Seungju Lee; Hyeong-Woo Noh; Seunghwan Yang
+
+#unit Theoretical particle physics
+parent: Inha University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.inha.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nurmukhammad Rakhimov; Ki-Hoon Hong; Hyeon-Dong Son; Hui-Jae Lee; Yongwoo Choi
+

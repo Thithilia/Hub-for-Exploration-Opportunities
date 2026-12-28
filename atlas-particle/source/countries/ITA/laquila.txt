@@ -1,0 +1,27 @@
+@inst Università dell'Aquila — Khoa Khoa học Vật lý và Hoá học (DSFC), nhóm vật lý hạt thực nghiệm
+city: laquila
+type: university
+url: https://www.dsfc.univaq.it/en/research/physics/elementary-particle-experimental-physics.html
+research: Tìm dark matter trực tiếp với XENONnT, COSINUS và DarkSide-20k, relic neutrinos (PTOLEMY), Đài quan sát Pierre Auger; lý thuyết: physics beyond the Standard Model, neutrino và mirror matter. Nhóm XENONnT làm việc tại Phòng thí nghiệm ngầm Gran Sasso (cách khoa vài km): Monte Carlo simulation, data analysis, detector operation.
+coverage: partial
+structure: Nhóm XENON của DSFC, Đại học L'Aquila, làm việc cùng nhà nghiên cứu của LNGS.
+structureUrl: https://www.dsfc.univaq.it/en/research/physics/elementary-particle-experimental-physics.html
+scope: Trang nhóm chỉ ghi tên người liên hệ (12/2026). Các thành viên khác và nhóm lý thuyết dựng lại từ INSPIRE-HEP (12/2026): người ghi Đại học L'Aquila làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Bỏ nhà nghiên cứu của LNGS cùng ghi L'Aquila và nhóm vật liệu tham gia PTOLEMY.
+
+#unit Nhóm XENON (UnivAq – LNGS)
+parent: DSFC, Đại học L'Aquila
+topics: Dark matter bằng liquid xenon (XENONnT), mô phỏng và data analysis.
+url: https://www.dsfc.univaq.it/en/research/physics/elementary-particle-experimental-physics.html
+src: https://www.dsfc.univaq.it/en/research/physics/elementary-particle-experimental-physics.html
+pp: Người liên hệ nhóm | Carla Macolino; Alfredo Davide Ferella
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Chiara Di Donato; Riccardo Elleboro; Atul Prajapati; Andrea Melchiorre; Federico Giannessi; Kaori Kondo
+p: Alfiero Leoni | PD
+p: M. Di Giambattista | NCS
+
+#unit Elementary particle theory
+parent: DSFC, Đại học L'Aquila
+topics: Physics beyond the Standard Model, neutrino, mirror matter, astroparticle physics.
+url: https://www.dsfc.univaq.it/
+src: https://inspirehep.net/literature?q=aff%20%22L%27Aquila%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Fabrizio Nesti; Zurab Berezhiani; Francesco Capozzi
+p: Alessio Maiezza | PD

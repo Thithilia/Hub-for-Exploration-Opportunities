@@ -1,0 +1,55 @@
+@city mainz | Mainz | 8.24, 50.00
+
+@inst Johannes Gutenberg-Universität Mainz (Institut für Physik, PRISMA++)
+city: mainz
+type: university
+url: https://www.iph.uni-mainz.de/en/
+research: High-energy theory (THEP): flavour physics, effective field theory, precision calculations và tích phân Feynman, physics beyond the Standard Model, particle cosmology, neutrino, string theory; thực nghiệm (ETAP): ATLAS, IceCube, NA62, Belle II; cụm xuất sắc PRISMA++ và Institute for Theoretical Physics Mainz (MITP).
+coverage: partial
+structure: Viện Vật lý gồm các nhóm High-energy theory (THEP) và Experimental particle and astroparticle physics (ETAP); cụm xuất sắc PRISMA++ và MITP do Matthias Neubert sáng lập.
+structureUrl: https://thep.physics.uni-mainz.de/
+scope: Nhóm THEP được liệt kê đầy đủ theo trang "Meet the team" (12/2026), bỏ hành chính và học viên thạc sĩ. Nhóm thực nghiệm ETAP: ghi giáo sư, nhà khoa học biên chế và kỹ thuật viên theo trang ETAP; postdoc và nghiên cứu sinh của từng thí nghiệm không được công bố danh sách.
+
+#unit High-energy theory (THEP)
+parent: Institut für Physik
+topics: Phenomenology vị (Bordone, Hurth, Neubert), physics beyond the Standard Model và particle cosmology (Harz, Schwaller, Tamarit, Yu), neutrino và astroparticle physics (Kopp), precision calculations và biên độ nhiều vòng (Weinzierl, Sotnikov), string theory và mathematical physics (Jockers).
+url: https://thep.physics.uni-mainz.de/
+src: https://thep.physics.uni-mainz.de/
+p: Marzia Bordone | GS | https://thep.physics.uni-mainz.de/marzia-bordone/
+p: Julia Harz | GS | https://thep.physics.uni-mainz.de/ag-julia-harz/
+p: Hans Jockers | GS | https://strings.uni-mainz.de/
+p: Joachim Kopp | GS | https://thep.physics.uni-mainz.de/ag-joachim-kopp/
+p: Matthias Neubert | Giáo sư; giám đốc sáng lập MITP | https://thep.physics.uni-mainz.de/matthias-neubert/
+p: Pedro Schwaller | GS | https://thep.physics.uni-mainz.de/ag-pedro-schwaller/
+p: Stefan Weinzierl | GS | https://thep.physics.uni-mainz.de/ag-stefan-weinzierl/
+p: Tobias Hurth | GS ngoài biên chế (apl. Professor) | https://cms.zdv.uni-mainz.de/fb08-thep/ag-tobias-hurth/
+p: Vasily Sotnikov | Trưởng nhóm ERC Starting Grant | https://thep.physics.uni-mainz.de/group-of-vasily-sotnikov/
+p: Carlos Tamarit Degenhardt | Nhà khoa học biên chế cao cấp | https://thep.physics.uni-mainz.de/ag-carlos-tamarit/
+p: Felix Yu | Nhà khoa học biên chế cao cấp | https://cms.zdv.uni-mainz.de/fb08-thep/ag-felix-yu/
+p: Christian Bogner | Privatdozent, nhà khoa học biên chế
+pp: PD | Upalaparna Banerjee; Nirmalya Brahma; Kevin Brune; Martina Cataldi; Peng Cheng; Lorenzo De Ros; Fatemeh Elahi; Victor Enguita; Marco Fedele; Louis Hamaide; Qianyu Hao; Max Jaarsma; Xuhang Jiang; Matthias König; Tim Robin Kretz; Giorgio Laverda; Yibei Li; Antonela Matijasic; Sourav Pal; Peter Stangl; Fengwei Yang; Zehao Zhu
+pp: NCS | Lorin Armbruster; Katarina Bleau; Iris Brée de Medeiros e Silva; María José Fernández Lozano; Max Ferré; Christopher Gerlach; Romy Grünhofer; Nicholas Leister; Dmytro Melnichenko; Alessia Menale; Martin Münzenberg; Martin Napetschnig; Elena Nitsche; Guilherme Nogueira; Zay Nyi Nyi; Cristina Puchades-Ibañez; Sahar Safari; Lukas Christopher Schmitz; Josua Scholze; Toni Teschke; Anna Testa; Pietro Vallicelli
+pp: EM | Nikolaos A. Papadopoulos; Hubert Spiesberger
+
+#unit Experimental particle and astroparticle physics (ETAP)
+parent: Institut für Physik
+topics: ATLAS (trigger L1, liquid argon calorimeter, HGTD), SHiP, NA62; neutrino: DUNE, T2K, JUNO, ANNIE, NuDoubt++, IceCube, Project 8; dark matter XENONnT/XLZD; kính gamma COSI; detector R&D (PRISMA Detector Lab).
+url: https://www.etap.physik.uni-mainz.de/
+src: https://www.etap.physik.uni-mainz.de/
+p: Sebastian Böser | Giáo sư (IceCube, astroparticle physics)
+p: Volker Büscher | Giáo sư (ATLAS)
+p: Livia Ludhova | Giáo sư (JUNO)
+p: Lucia Masetti | Giáo sư (ATLAS)
+p: Uwe Oberlack | Giáo sư (XENON, COSI)
+p: Stefan Tapprogge | Giáo sư (ATLAS)
+p: Alfons Weber | Giáo sư (DUNE, T2K, SHiP; detector R&D) | https://www.etap.physik.uni-mainz.de/profile-page-alfons-weber/
+p: Michael Wurm | Giáo sư (JUNO, ANNIE, NuDoubt++)
+p: Frank Fiedler | Nhà khoa học biên chế
+p: Ulrich Schäfer | Nhà khoa học biên chế
+p: Christian Schmitt | Nhà khoa học biên chế
+p: Stefan Schoppmann | Nhà khoa học biên chế
+p: Frank Steeg | Nhà khoa học biên chế (Detector Lab)
+p: Duc Bao Ta | Nhà khoa học biên chế (ATLAS)
+p: Rainer Wanke | Nhà khoa học biên chế (NA62)
+pp: Kỹ thuật viên | Bruno Bauß; Reinhold Degele; Karl-Heinrich Geib; Rainer Othegraven
+pp: EM | Konrad Kleinknecht; Lutz Köpke; Heinz-Georg Sander

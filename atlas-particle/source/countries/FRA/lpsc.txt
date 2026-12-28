@@ -1,0 +1,46 @@
+@city grenoble | Grenoble | 5.72, 45.19
+
+@inst LPSC — Laboratoire de Physique Subatomique et de Cosmologie (CNRS/IN2P3, Université Grenoble Alpes, Grenoble INP)
+city: grenoble
+type: institute
+url: https://lpsc.in2p3.fr/
+research: ATLAS (cặp Higgs, long-lived particles, detector ITk), neutrino (DUNE, RICOCHET), cosmology quan sát, theoretical physics (phenomenology BSM và diễn giải kết quả LHC, axion, parton distribution functions, lattice QCD, quantum cosmology vòng), reactor physics và medical applications.
+coverage: partial
+structure: Phòng thí nghiệm hỗn hợp của CNRS/IN2P3, Đại học Grenoble Alpes và Grenoble INP, chia theo các nhóm nghiên cứu.
+structureUrl: https://lpsc.in2p3.fr/?page_id=354
+scope: Danh bạ IN2P3 chỉ mở cho nhân viên CNRS. Nhóm Lý thuyết và nhóm Neutrino đủ theo trang của nhóm (12/2026); nhóm ATLAS: người phụ trách theo trang nhóm, các thành viên khác bổ sung từ INSPIRE-HEP (người ghi LPSC làm nơi công tác trên ít nhất 2 bài báo từ 06/2025). Danh sách nghiên cứu sinh nhóm Neutrino có thể đã cũ (một số khoá ghi kết thúc 2024–2025).
+
+#unit Nhóm Theoretical physics
+parent: LPSC
+topics: Phenomenology beyond the Standard Model và diễn giải lại kết quả LHC, axion, parton distribution functions, lattice QCD và quantum computing, quantum cosmology vòng và gravitational waves tần số cực cao.
+url: https://lpsc.in2p3.fr/?page_id=269
+src: https://lpsc.in2p3.fr/?page_id=269
+p: Christopher Smith | Nghiên cứu viên biên chế; trưởng nhóm lý thuyết
+pp: Nghiên cứu viên / giảng viên biên chế | Aurélien Barrau; Sabine Kraml; Mariane Mangin-Brinet; Killian Martineau; Ingo Schienbein
+pp: PD | Mohamad Altakach; Rafal Maselek
+p: Pierre Jamet | Trợ giảng – nghiên cứu (ATER)
+pp: NCS | Théo Brugeat; Léo Constantin; Maxime Desousa; Thomas Guerandel; Cypris Plantier; Diego Saviot; Martin Teuscher
+
+#unit Nhóm Neutrino
+parent: LPSC
+topics: Neutrino oscillations và CP violation với DUNE; coherent elastic neutrino–nucleus scattering (CEvNS) ở reactor với RICOCHET; bolometric detectors và TESSERACT.
+url: https://lpsc.in2p3.fr/?page_id=286
+src: https://lpsc.in2p3.fr/?page_id=286
+p: Jean-Sébastien Réal | Giám đốc nghiên cứu CNRS; trưởng nhóm, phụ trách DUNE
+p: Corinne Goy | Giám đốc nghiên cứu CNRS
+p: Silvia Scorza | Giám đốc nghiên cứu CNRS
+pp: Nghiên cứu viên CNRS (chargé de recherche) | Steven Clavez; Valentina Novati; Jean-Stéphane Ricol; Anne Stutz
+p: Jacob Lamblin | Giảng viên (maître de conférences); phụ trách RICOCHET
+p: Arnaud Robert | Giảng viên (maître de conférences)
+pp: Nghiên cứu sinh (trang có thể chưa cập nhật) | Guillaume Chemin; Joël Dai; Joshua Pinchault; Renaud Serra; Juliette Blé
+
+#unit Nhóm ATLAS
+parent: LPSC
+topics: Di-Higgs production, long-lived particle searches, tracker ITk cho HL-LHC, metadata software AMI.
+url: https://lpsc.in2p3.fr/?page_id=143
+src: https://lpsc.in2p3.fr/?page_id=143
+p: Jean-Baptiste de Vivie | Trưởng nhóm ATLAS
+p: Fabienne Ledroit | Điều phối nhóm ATLAS
+p: Yoann Sallaz-Damaz | Kỹ sư; điều phối kỹ thuật
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Johann Collot; Pierre Antoine Delsart; Fairouz Malek
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Maggie Chen; Sabine Chrystel Crepe-Renaudin; Marie-Helene Genest; Carlo Pandini; Thomas Wojtkowski; Annick Lleres; Arnaud Lucotte; Thomas Meideck; Benjamin Trocme; Guillaume Lucas Albouy; Luka Selem

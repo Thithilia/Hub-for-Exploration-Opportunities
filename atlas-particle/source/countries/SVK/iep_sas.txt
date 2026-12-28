@@ -1,0 +1,32 @@
+@city kosice | Košice | 21.26, 48.72
+@inst Institute of Experimental Physics, Slovak Academy of Sciences (IEP SAS)
+city: kosice
+type: institute
+url: https://uef.saske.sk/en/
+research: ATLAS (tile calorimeter, trigger), ALICE (central trigger processor), QCD phenomenology.
+coverage: limited
+structure: Department of Subnuclear Physics, IEP SAS (Košice).
+structureUrl: https://uef.saske.sk/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Kosice, IEF" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: IEP SAS
+topics: ATLAS
+url: https://uef.saske.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dominik Babal; Olena Mezhenska; Filomena Sopkova; Pavol Strizenec; Josef Urban
+
+#unit ALICE
+parent: IEP SAS
+topics: ALICE
+url: https://uef.saske.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Peter Kalinak; Ivan Kralik; Jan Musinsky; Marian Krivda
+
+#unit Theoretical particle physics
+parent: IEP SAS
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://uef.saske.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | J. Nemchik
+

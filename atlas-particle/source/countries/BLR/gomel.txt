@@ -1,0 +1,18 @@
+@city gomel | Gomel | 30.98, 52.44
+@inst Gomel State University và Gomel State Technical University — Theoretical Physics
+city: gomel
+type: university
+url: https://gsu.by/
+research: Perturbative QCD, analytic perturbation theory, radiative corrections.
+coverage: limited
+structure: International Laboratory of High Energy Physics / Department of Theoretical Physics, Gomel.
+structureUrl: https://gsu.by/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Gomel State Tech. U." / "Gomel State U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Gomel universities
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://gsu.by/
+src: https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | O.P. Solovtsova; V.I. Lashkevich; Aliaksandr Sadouski; Vladimir Zykunov
+

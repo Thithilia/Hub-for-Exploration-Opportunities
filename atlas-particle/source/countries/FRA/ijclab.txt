@@ -1,0 +1,116 @@
+@city orsay | Orsay | 2.18, 48.70 | 6, 26
+
+@inst IJCLab — Laboratoire de Physique des 2 Infinis Irène Joliot-Curie (CNRS/IN2P3, Université Paris-Saclay, Université Paris Cité)
+city: orsay
+type: institute
+url: https://www.ijclab.in2p3.fr/
+research: Một trong những phòng thí nghiệm particle physics và hạt nhân lớn nhất châu Âu (~730 người): ATLAS, LHCb, ALICE, Belle II, neutrino, ILC, JLab/EIC; flavour theory, Higgs và new physics, QCD, gravity và cosmology; astroparticle physics và dark matter.
+coverage: partial
+structure: Bảy mảng khoa học, trong đó High energy physics (PHE, trưởng mảng Nikola Makovec) và Theoretical physics (trưởng mảng Samuel Wallon, phó Michael Urban). Hình thành năm 2020 từ việc sáp nhập LAL, IPNO, LPT, CSNSM và IMNC.
+structureUrl: https://indico.ijclab.in2p3.fr/event/11481/attachments/25683/37866/ijclab-orga-general-A3-6-6-25.pdf
+scope: Mảng Lý thuyết đủ danh sách theo trang thành viên của mảng (bỏ nhóm nuclear physics, statistical physics và mathematical physics). Mảng High energy: trưởng nhóm theo sơ đồ tổ chức 06/2025 (danh bạ IN2P3 chỉ mở cho nhân viên CNRS, website IJCLab không mở được trong trình duyệt 12/2026); thành viên các nhóm ATLAS, LHCb, neutrino và rare events dựng lại từ INSPIRE-HEP: người ghi IJCLab làm nơi công tác trên ít nhất 2 bài báo từ 06/2025. Nhóm Belle II, ILC và DeLLight chưa có thành viên; các nhóm nuclear physics (ALICE, HADES, JLab/EIC) không đưa vào.
+
+#unit Mảng High energy physics (trưởng nhóm)
+parent: IJCLab
+topics: ALICE, ATLAS, Belle II, DeLLight (light-by-light scattering), HADES, ILC, JLab/EIC, LHCb, neutrino.
+url: https://phe.ijclab.in2p3.fr/
+src: https://indico.ijclab.in2p3.fr/event/11481/attachments/25683/37866/ijclab-orga-general-A3-6-6-25.pdf
+p: Nikola Makovec | Trưởng mảng High energy physics
+p: Cynthia Hadjidakis | Trưởng nhóm ALICE
+p: Marc Escalier | Trưởng nhóm ATLAS
+p: Laurent Duflot | Phó trưởng nhóm ATLAS
+p: Xavier Sarazin | Trưởng nhóm DeLLight
+p: Béatrice Ramstein | Trưởng nhóm HADES
+p: Roman Pöschl | Trưởng nhóm ILC
+p: Silvia Niccolai | Trưởng nhóm JLab/EIC
+p: Raphaël Dupré | Phó trưởng nhóm JLab/EIC
+p: Yasmine Amhis | Trưởng nhóm LHCb
+p: Patrick Robbe | Phó trưởng nhóm LHCb
+p: Fabien Cavalier | Trưởng nhóm Neutrino
+
+#unit High energy — nhóm ATLAS
+parent: Mảng Vật lý năng lượng cao, IJCLab
+topics: ATLAS: Higgs, top, searches for new physics, liquid argon calorimeter, timing detector HGTD, phần mềm và machine learning.
+url: https://phe.ijclab.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22IJCLab%2C%20Orsay%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Nicolas Morange; David Rousseau
+pp: PD | Zhuoran Feng; Zuchen Huang; Giacomo Magni
+pp: NCS | Ragansu Chakkappai; Zirui Liu
+pp: Chưa rõ chức danh (nguồn không phân loại) | Corentin Allaire; Ahmed Bassalat; Luca Cadamuro; Ines Combes; Giulia Di Gregorio; Salah El Dine Hammoud; Tao Hsu; Omar Istaitia; Robert Les; Miaoran Lu; Vera Maiboroda; Marko Mihovilovic; Olivier Salin; Laurent Serin; Stefan Simion; Rei Tanaka; Dimitris Varouchas; Louis Fayard; Lydia Iconomidou-Fayard; R.D. Schaffer; Zhiqing Philippe Zhang; Daniel Fournier; Jean-Francois Grivaz; Dmytro Hohov; Abdenour Lounis; Grigori Rybkin; Dirk Zerwas; Arnaud Jean Maury
+
+#unit High energy — nhóm LHCb
+parent: Mảng Vật lý năng lượng cao, IJCLab
+topics: LHCb: CP violation, rare decays, detector upgrade.
+url: https://phe.ijclab.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22IJCLab%2C%20Orsay%22%20and%20de%20%3E%202025-06
+p: Federica Fabiano | PD
+pp: NCS | Chiara Mancuso; Yuya Shimizu
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christina Agapopoulou; Sergey Barsuk; Piera Battista; Nicolas Crepet; Jurgen Francis Diverchy; Marie Hartmann; Nathan Barry Heatley; Raoul Henderson; Adrien Henrot; Gaelle Khreich; Fatma Zulal Kiraz; Jiayi Lyu; Frederic Machefert; Marie Helene Schune; Zhenzi Wang; Guy Wormser; Vsevolod Yeroshenko; Fabian Christoph Glaser; Guillaume Pietrzyk
+
+#unit High energy — neutrino (DUNE, JUNO, LiquidO, SHiP)
+parent: Mảng Vật lý năng lượng cao, IJCLab
+topics: DUNE, JUNO, công nghệ LiquidO, thí nghiệm hidden sector SHiP.
+url: https://phe.ijclab.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22IJCLab%2C%20Orsay%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Anatael Cabrera; T. Houdy; Y. Kermaidic
+p: Christopher Magueur | Nhà khoa học (staff, theo INSPIRE)
+p: J.P. Marquez Hernandez | PD
+p: N. Puthumana Meleppattu | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | P. Loaiza; D. Breton; J. Maalmi; G. Ferry; Salvador Rosauro-Alcaraz; P. Rosier; L. Simard; J. Quelin-Lechevranton; Yang Han; C. Bourgeois
+
+#unit Rare events và bolometers (CUPID, CUORE, TESSERACT, GBAR)
+parent: IJCLab
+topics: Neutrinoless double beta decay (CUORE, CUPID), light dark matter bằng bolometers (TESSERACT), antihydrogen trong trường gravity (GBAR).
+url: https://www.ijclab.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22IJCLab%2C%20Orsay%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Laurent Bergé; Pierre de Marcillac; Louis Dumoulin; A. Giuliani; Stefanos Marnieros; Emiliano Olivieri; Denys Poda; R. Serino; S. Geffroy; D. Lunney; C. Roumegou; Alec Cochard; Ion Cojocari; Claire Marrache-Kikuchi
+
+#unit Lý thuyết — Flavour physics (Flavour)
+parent: Mảng Vật lý lý thuyết, IJCLab
+topics: Flavour physics quark và lepton, lattice field theory cho heavy hadrons, dị thường vị.
+url: https://theorie.ijclab.in2p3.fr/
+src: https://theorie.ijclab.in2p3.fr/?p=41
+p: Olcyr De Lima Sumensari | Nghiên cứu viên CNRS (chargé de recherche); trưởng nhóm
+p: Damir Becirevic | Giám đốc nghiên cứu CNRS (directeur de recherche)
+p: Emi Kou | Giám đốc nghiên cứu CNRS (directrice de recherche)
+p: Benoit Blossier | Nghiên cứu viên CNRS (chargé de recherche)
+p: Miguel Teseo San Jose Perez | PD
+pp: NCS | Tejhas Kapoor; Ioannis Plakias
+p: Alain Le Yaouanc | Nghiên cứu viên danh dự (émérite)
+
+#unit Lý thuyết — Higgs và physics beyond the Standard Model
+parent: Mảng Vật lý lý thuyết, IJCLab
+topics: Higgs, effective field theory SMEFT, neutrino, dark matter, supersymmetry.
+url: https://theorie.ijclab.in2p3.fr/
+src: https://theorie.ijclab.in2p3.fr/?p=41
+p: Adam Falkowski | Giám đốc nghiên cứu CNRS; trưởng nhóm
+p: Yann Mambrini | Giám đốc nghiên cứu CNRS
+p: Asmaa Abada-Zeghal | GS
+p: Gregory Moreau | Giảng viên (maître de conférences)
+pp: PD | Essodjolo Kpatcha; Salvador Rosauro-Alcaraz; Jong-Hyun Yoon
+pp: NCS | Simon Clery; Panagiotis Marinellis; Gioacchino Piazza
+p: Ulrich Ellwanger | Giáo sư danh dự (émérite)
+
+#unit Lý thuyết — QCD
+parent: Mảng Vật lý lý thuyết, IJCLab
+topics: perturbative QCD, hadron structure và quarkonium, heavy particle production, vật lý tại LHC và EIC.
+url: https://theorie.ijclab.in2p3.fr/
+src: https://theorie.ijclab.in2p3.fr/?p=41
+p: Jean-Philippe Lansberg | Giám đốc nghiên cứu CNRS; trưởng nhóm
+p: Samuel Wallon | Giáo sư; trưởng mảng lý thuyết
+p: Melih Ozcelik | Nghiên cứu viên CNRS (chargé de recherche)
+pp: PD | Christopher Flett; Saad Nabeebaccus; Maxim Nefedov
+pp: NCS | Jelle Bor; Michael Fucilla; Emilie Li; Kate Lynch; Yelyzaveta Yedelkina
+pp: Nghiên cứu viên danh dự (émérite) | Veronique Bernard; Michel Fontannaz; Bachir Moussallam; Hagop Sazdjian
+
+#unit Lý thuyết — Gravity và cosmology
+parent: Mảng Vật lý lý thuyết, IJCLab
+topics: Gravitational theory biến đổi, lỗ đen, early-universe cosmology và lạm phát.
+url: https://theorie.ijclab.in2p3.fr/
+src: https://theorie.ijclab.in2p3.fr/?p=41
+p: Christos Charmousis | Giám đốc nghiên cứu CNRS; trưởng nhóm
+p: Eugeny Babichev | Giám đốc nghiên cứu CNRS
+p: Karim Noui | GS
+p: Bartjan Van Tent | Giảng viên (maître de conférences)
+p: Scott Robertson | PD
+pp: NCS | Nicolas Lecoeur; Amaury Micheli

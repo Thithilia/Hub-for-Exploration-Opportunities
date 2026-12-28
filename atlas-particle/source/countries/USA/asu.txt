@@ -1,0 +1,25 @@
+@city tempe_az | Tempe, AZ | -111.94, 33.43 | state=AZ
+@inst Arizona State University — Department of Physics
+city: tempe_az
+type: university
+url: https://physics.asu.edu/
+research: theoretical particle physics, Hadron physics (GlueX, CLAS) và DET.
+coverage: limited
+structure: Arizona State University — Department of Physics.
+structureUrl: https://physics.asu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Arizona State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: Arizona State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.asu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Arizona%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tanmay Vachaspati; Richard F. Lebed; Andrei V. Belitsky; Igor A. Shovkovy; Matthew Baumgart; Damien A. Easson; Bruno Bucciotti; Jude Pereira; Carlos Pérez-Pardavila; Anja Wachowitz; Harish Hemming; Shahriyar Jafarzade; Ritesh Ghosh
+
+#unit Hadron physics (GlueX, CLAS) và DET
+parent: Arizona State
+topics: Hadron physics (GlueX, CLAS) và DET
+url: https://physics.asu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Arizona%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M. Dugger; Alan Gardner; E. Pasyuk; Philip D. Mauskopf; Talia Saeid; Glenn Randall
+

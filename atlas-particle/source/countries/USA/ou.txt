@@ -1,0 +1,25 @@
+@city norman_ok | Norman, OK | -97.44, 35.22 | state=OK
+@inst University of Oklahoma — Homer L. Dodge Department of Physics and Astronomy
+city: norman_ok
+type: university
+url: https://www.ou.edu/cas/nhn
+research: ATLAS, theoretical particle physics.
+coverage: limited
+structure: University of Oklahoma — Homer L. Dodge Department of Physics and Astronomy.
+structureUrl: https://www.ou.edu/cas/nhn
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Oklahoma (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Oklahoma
+topics: ATLAS
+url: https://www.ou.edu/cas/nhn
+src: https://inspirehep.net/literature?q=aff%20%22Oklahoma%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Patrick Skubic; Phillip Gutierrez; Braden Keim Abbott; Horst Severini; Mike Strauss; John Stupak; Veena Balakrishnan; Jackson Carl Burzynski; Achmad Aditya Gerwin; Mayuri Prabhakar Kawale; Marija Marjanovic; Timothy Thankachen Mathew; J.D. Nichols; Elena Pompa Pacchi; Burhani Taher Saifuddin; Lubos Vozdecky; Connor Hilton Waits; Bijay Shrestha; Daniel John Wilbern
+
+#unit Theoretical particle physics
+parent: Oklahoma
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.ou.edu/cas/nhn
+src: https://inspirehep.net/literature?q=aff%20%22Oklahoma%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Howard Baer; Kuver Sinha; Michael K. Wilkinson; Tao Xu; Sidhartha Samtani; Jessica Bolich; Fazlollah Hajkarim; Kun-Feng Lyu; Kairui Zhang
+

@@ -1,0 +1,39 @@
+@city shenzhen | Shenzhen | 114.06, 22.54 | state=Guangdong
+@inst Southern University of Science and Technology (SUSTech) — Department of Physics
+city: shenzhen
+type: university
+url: https://www.sustech.edu.cn/en/
+research: JUNO, Theoretical particle physics, XENON, CEPC.
+coverage: limited
+structure: Southern University of Science and Technology (SUSTech) — Department of Physics.
+structureUrl: https://www.sustech.edu.cn/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SUSTech, Shenzhen (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit JUNO
+parent: SUSTech
+topics: JUNO
+url: https://www.sustech.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22SUSTech%2C%20Shenzhen%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhongchang Chen; Shaoting Feng; Kedong Wang; Dikun Yang; Lishui Zhou
+
+#unit Theoretical particle physics
+parent: SUSTech
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.sustech.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22SUSTech%2C%20Shenzhen%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sebastian Garcia-Saenz; Ying Zuo; Xue Zhou
+
+#unit XENON
+parent: SUSTech
+topics: XENON
+url: https://www.sustech.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22SUSTech%2C%20Shenzhen%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhaowei Song; Jingqiang Ye
+
+#unit CEPC
+parent: SUSTech
+topics: CEPC
+url: https://www.sustech.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22SUSTech%2C%20Shenzhen%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christina Gao
+

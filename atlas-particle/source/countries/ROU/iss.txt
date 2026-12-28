@@ -1,0 +1,38 @@
+@inst Institute of Space Science (ISS) — Subsidiary of INFLPR, Măgurele
+city: magurele
+type: institute
+url: https://www.spacescience.ro/
+research: ALICE (computing, heavy-ion physics), FASER, KM3NeT, MoEDAL, LUXE.
+coverage: limited
+structure: Laboratory of Space Research — Particle Physics và Astroparticle groups, Institute of Space Science (Măgurele).
+structureUrl: https://www.spacescience.ro/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Bucharest, Inst. Space Science" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: Institute of Space Science
+topics: ALICE
+url: https://www.spacescience.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Catalin-Lucian Ristea; Alexandru Florin Dobrin; Madalin Ilie Cherciu; Andrea Danu; Alexandru Manea; Adrian Sevcenco; Ionel Stan; Diana Catalina Brandibur
+
+#unit FASER
+parent: Institute of Space Science
+topics: FASER
+url: https://www.spacescience.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elena Firu; Radu Dobre; Titi Preda
+
+#unit KM3NeT
+parent: Institute of Space Science
+topics: KM3NeT
+url: https://www.spacescience.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Horea Brânzaș; G.E. Păvălaş; A.M. Păun
+
+#unit MoEDAL và LUXE
+parent: Institute of Space Science
+topics: MoEDAL và LUXE
+url: https://www.spacescience.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vlad Constantinescu; Veta Ghenescu
+

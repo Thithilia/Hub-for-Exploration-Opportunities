@@ -1,0 +1,32 @@
+@city kashiwa | Kashiwa | 139.94, 35.90 | state=Chiba
+@inst Institute for Cosmic Ray Research, University of Tokyo (ICRR) — incl. Kamioka Observatory
+city: kashiwa
+type: institute
+url: https://www.icrr.u-tokyo.ac.jp/en/
+research: Super-Kamiokande / Hyper-Kamiokande (Kamioka Observatory), XENON, Theoretical particle physics.
+coverage: limited
+structure: Institute for Cosmic Ray Research (ICRR), University of Tokyo — incl. Kamioka Observatory.
+structureUrl: https://www.icrr.u-tokyo.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation ICRR (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Super-Kamiokande / Hyper-Kamiokande (Kamioka Observatory)
+parent: ICRR
+topics: Super-Kamiokande / Hyper-Kamiokande (Kamioka Observatory)
+url: https://www.icrr.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22ICRR%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masayuki Nakahata; M. Shiozawa; Yoshinari Hayato; Shigetaka Moriyama; Hiroyuki Sekiya; K. Abe; Y. Asaoka; K. Hiraide; K. Hosokawa; K. Ieki; Motoyasu Ikeda; J. Kameda; Y. Kataoka; S. Miki; S. Mine; M. Miura; K. Nakagiri; S. Nakayama; Y. Noguchi; K. Okumura; Atsushi Takeda; H.K. Tanaka; Takatomi Yano; M. Harada; T.H. Hung; G. Pronost; Kazufumi Sato; R. Shinoda; Y. Suzuki; Y. Takemoto; Shotaro Abe; S. Chen; Yoshitaka Itow; R. Nishijima; T. Tashiro; T. Tomiya; X. Wang; Y. Kanemura; K. Shimizu; R. Kaneshima; Y. Kashiwagi; K. Okamoto; H. Shiba; Y. Sonoda; A. Takenaka; S. Yoshida
+
+#unit XENON
+parent: ICRR
+topics: XENON
+url: https://www.icrr.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22ICRR%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kai Martens; Yoshino Kaminaga; Caio Takanori Oba Ishikawa; Kotaro Otsuzuki; Masashi Yoshida; Tianyu Zhu; M. Yamashita
+
+#unit Theoretical particle physics
+parent: ICRR
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.icrr.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22ICRR%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masahiro Ibe; Satoshi Shirai; Keisuke Harigaya; Shinji Mukohyama; Koichi Hamaguchi; Yuji Tachikawa; Yasunori Nomura; Volodymyr Takhistov; Akifumi Chitose; Jun Miyamoto; Yukihiro Kanda; Ippo Orii; Kento Asai
+

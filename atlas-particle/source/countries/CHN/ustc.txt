@@ -1,0 +1,88 @@
+@city hefei | Hefei | 117.27, 31.84 | state=Anhui
+@inst University of Science and Technology of China (USTC) — Department of Modern Physics và NSRL
+city: hefei
+type: university
+url: https://en.ustc.edu.cn/
+research: ATLAS, Theoretical particle physics, BESIII, CEPC, LHCb, ALICE, STAR, Detector R&D và instrumentation, ACC (NSRL), PandaX, JUNO.
+coverage: limited
+structure: University of Science and Technology of China (USTC) — Department of Modern Physics và NSRL.
+structureUrl: https://en.ustc.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation USTC, Hefei (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: USTC
+topics: ATLAS
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Antonio Giannini; Yangyang Yu; Toni Baroncelli; Yuexin Ding; Yassine El Ghazali; Kuo Ma; Wenhao Ma; Ehsan Mushajiang; Francisco Sili; Chunhao Tian; Aonan Wang; Lailin Xu; Siqi Yang; Mohamed Zaazoua; Wenxiao Zhan; Xiangxuan Zheng; Chuyuan Chen; Dongshuo Du; Rustem Ospanov; Shixiang Su; Xiaowen Su; Chuanshun Wei; Mingzhe Xie; Yanyi Jiang; Rongkun Wang
+
+#unit Theoretical particle physics
+parent: USTC
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gui-Jun Ding; Shuang-Yong Zhou; Min-xin Huang; Shi Pu; Zhen-Biao Yang; Guan-Wen Yuan; Jialiang Shao; Andrea Addazi; Bu-Yao Qu; Shi-Lin Wan; Ratul Mahanta; Bo-Hao Zhang; Amir Subba; Yu Shi; Jiajun Gao; Bheemsehan Gurjar; Yuezhang Tang; Shuo Fang; Xianghui Cao; Srijan Kumar
+
+#unit BESIII
+parent: USTC
+topics: BESIII
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haiping Peng; Changqing Feng; Guangshun Huang; Jianbei Liu; Ming Shao; Xin Shi; Wenbiao Yan; Zhengguo Zhao; Yingchun Zhu; Yunpeng Lu; Yuanhong Wang; Q. An; Yuanbo Chen; Yutong Feng; Yang Gao; Jingyi Han; X. Han; K.D. Hao; Xiaolu Ji; Tiantian Lei; Weimin Liu; Teng Ma; Yupeng Pei; Gaole Peng; LongYu Qin; Xinyu Shan; Hua Shi; Hailin Song; Rui Sun; Yongjie Sun; Jiaxiu Teng; Jiyuan Tian; Kaiyang Wang; Mengqi Wang; Huiliang Xia; Lei Xia; Zhipeng Xie; Mei Ye; L.Z. Zhao; Yangming Zhao; Wenzhong Wang; Zekun Jia; Jian Zu
+
+#unit CEPC
+parent: USTC
+topics: CEPC
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaolian Wang; Dongdong Hu; François Sylvain René Lagarde
+
+#unit LHCb
+parent: USTC
+topics: LHCb
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bo Fang; Zizong Xu
+
+#unit ALICE
+parent: USTC
+topics: ALICE
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaozhi Bai; Pengzhong Lu; Zhenjun Xiong; Ruiyang Zhang; Zheng Liang
+
+#unit STAR
+parent: USTC
+topics: STAR
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wangmei Zha; Yang Su; Huda Nasrulloh
+
+#unit Detector R&D và instrumentation
+parent: USTC
+topics: Detector development, instrumentation
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Runqi Kang; Xing Rong; Dongdong Zhang; Xuesen Lin; Haoying Pang; R. Shen; C. Wen; Y. Yi; G. Zheng; Xiaoran Guo
+
+#unit ACC (NSRL)
+parent: USTC
+topics: ACC (NSRL)
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ye Zou; Hang Zhou; Tianle Liu; Qing Luo; Ze Yu; Chengming Liu
+
+#unit PandaX
+parent: USTC
+topics: PandaX
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qing Lin; Yunyang Luo
+
+#unit JUNO
+parent: USTC
+topics: JUNO
+url: https://en.ustc.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22USTC%2C%20Hefei%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cheng Guo
+

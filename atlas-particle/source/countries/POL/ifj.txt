@@ -1,0 +1,115 @@
+@city krakow | Kraków | 19.94, 50.06
+@inst Henryk Niewodniczański Institute of Nuclear Physics PAN (IFJ PAN)
+city: krakow
+type: institute
+url: https://www.ifj.edu.pl/en/
+research: ATLAS (incl. AFP forward physics), LHCb, Belle II, ALICE và NA61/SHINE, cosmic rays và neutrinos (Pierre Auger, CREDO, DUNE, Hyper-Kamiokande), gamma-ray astrophysics, particle theory (precision QCD, Monte Carlo generators, nuclear PDFs, BSM), theory of strong interactions (exclusive processes, small-x, heavy-ion theory).
+coverage: full
+structure: Viện của Polish Academy of Sciences, Bronowice (Kraków); gồm Division of Particle and Astroparticle Physics (NO1), Division of Nuclear Physics and Strong Interactions (NO2), Division of Theoretical Physics (NO4) và các division khác.
+structureUrl: https://www.ifj.edu.pl/en/institute/departments.php
+scope: Theo trang "Team" của từng department (12/2026): NZ11, NZ12, NZ13, NZ14, NZ15, NZ17 (NO1), NZ21, NZ23 (NO2), NZ41, NZ42 (NO4); bỏ nuclear structure/reactions (NZ22, NZ24), complex systems, thư ký và kỹ thuật viên không có học vị. Trang NZ12 không liệt kê thành viên. Người ghi "M.Sc." có thể là nghiên cứu sinh hoặc kỹ sư.
+
+#unit The Belle II Experiment Department (NZ11)
+parent: IFJ PAN
+topics: Belle II, flavour physics, B physics, tau physics
+url: https://www.ifj.edu.pl/en/divisions/no1/nz11.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz11.php
+pp: Trưởng department (head) | Andrzej Bożek
+pp: Dr. (nhà khoa học tiến sĩ) | Karol Adamczyk; Devender Kumar; Jarosław Wiechczyński
+pp: M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách) | Mateusz Kaleta; Oliwia Krasowska
+pp: GS | Maria Różańska
+
+#unit Department of Gamma-Ray Astrophysics (NZ12)
+parent: IFJ PAN
+topics: H.E.S.S., CTAO, particle acceleration, relativistic shocks
+url: https://www.ifj.edu.pl/en/divisions/no1/nz12.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz12.php
+pp: Trưởng department (head) | Jacek Niemiec
+
+#unit Department of Diffractive Processes (NZ13)
+parent: IFJ PAN
+topics: ATLAS forward physics (AFP), diffraction, forward proton tagging
+url: https://www.ifj.edu.pl/en/divisions/no1/nz13.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz13.php
+pp: Trưởng department (head) | Janusz Chwastowski
+pp: M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách) | Sergio Javier Arbiol Val; Tomasz Mróz; Ferhat Öztürk; Fasih Zareef
+pp: Dr. (nhà khoa học tiến sĩ) | Elżbieta Banaś; Bartosz Dziedzic; Daniel Ernani Martins Neto; Maciej Lewicki; Uzair Shah; Rafał Staszewski; Maciej Trzebiński
+pp: GS | Krzysztof Korcyl
+
+#unit The ATLAS Experiment Department (NZ14)
+parent: IFJ PAN
+topics: ATLAS, Higgs, heavy-ion physics, inner tracker, machine learning
+url: https://www.ifj.edu.pl/en/divisions/no1/nz14.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz14.php
+pp: Trưởng department (head) | Ewa Stanecka
+pp: PGS | Paweł Brückman de Renstrom; Anna Kaczmarska; Paweł Malecki; Marcin Wolter; Krzysztof Woźniak
+pp: Dr. (nhà khoa học tiến sĩ) | Dominik Derendarz; Monika Juzek; Agnieszka Ogrodnik; Magdalena Sławińska; Bartłomiej Żabiński
+pp: M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách) | Maria Dudek; Julia Leszczyńska; Zuzanna Żak
+pp: GS | Piotr Malecki; Adam Trzupek; Michał Turała; Barbara Wosiek
+
+#unit Department of Cosmic Ray Research and Neutrino Studies (NZ15)
+parent: IFJ PAN
+topics: Pierre Auger Observatory, CREDO, DUNE, T2K/Hyper-Kamiokande, neutrino astronomy
+url: https://www.ifj.edu.pl/en/divisions/no1/nz15.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz15.php
+pp: Trưởng department (head) | Dariusz Góra
+pp: Dr. hab. (habilitated researcher) | David Alvarez Castillo; Tomasz Wąchała
+pp: Dr. (nhà khoa học tiến sĩ) | Marcela Batkiewicz-Kwaśniak; Nataliia Borodai; Jan Broulim; Swathi Karanth; Andreas Mantziris; Syed Naqvi; Chaitanya Priyadarshi; Adrian Saina; Grzegorz Żarnecki
+pp: M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách) | Ayush Fotedar; Bartosz Izydorczyk; Megha Mogarkar; Wojciech Noga; Shreya Sharma; Sławomir Stuglik; Rafał Wroński
+pp: PGS | Piotr Homola; Jan Pękala; Jarosław Stasielak
+pp: GS | Henryk Wilczyński; Agnieszka Zalewska
+
+#unit The LHCb Experiment Department (NZ17)
+parent: IFJ PAN
+topics: LHCb, flavour physics, CP violation, Upgrade II
+url: https://www.ifj.edu.pl/en/divisions/no1/nz17.php
+src: https://www.ifj.edu.pl/en/divisions/no1/nz17.php
+pp: Dr. (nhà khoa học tiến sĩ) | Jolanta Brodzicka; Agnieszka Dziurda; Mateusz Goncerz; Miłosz Zdybał; Tianwen Zhou
+pp: M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách) | Maciej Giza; Izabela Juszczak; Damian Mizera; Michał Kazanecki; Tomasz Wojtoń
+pp: GS | Marcin Kucharczyk; Mariusz Witek
+
+#unit Department of the Theory of Strong Interactions and Many Body Systems (NZ21)
+parent: IFJ PAN
+topics: QCD phenomenology, exclusive và diffractive processes, ultraperipheral collisions, heavy quarks
+url: https://www.ifj.edu.pl/en/divisions/no2/nz21.php
+src: https://www.ifj.edu.pl/en/divisions/no2/nz21.php
+pp: Trưởng department (head) | Antoni Szczurek
+pp: Dr. (nhà khoa học tiến sĩ) | Izabela Babiarz; Mariola Kłusek-Gawenda
+pp: Dr. hab. (habilitated researcher) | Piotr Lebiedowicz; Rafał Maciuła; Katarzyna Mazurek; Wolfgang Schäfer
+pp: NCS | Longjie Chen; Nikhil Krishna
+
+#unit Department of the Ultrarelativistic Nuclear Physics and Hadron Interactions (NZ23)
+parent: IFJ PAN
+topics: ALICE, NA61/SHINE, heavy-ion physics, quark-gluon plasma
+url: https://www.ifj.edu.pl/en/divisions/no2/nz23.php
+src: https://www.ifj.edu.pl/en/divisions/no2/nz23.php
+pp: Trưởng department (head) | Marek Kowalski
+pp: Dr. (nhà khoa học tiến sĩ) | Maria Barlou; Nikolaos Davis; Sándor Lökös; Antoni Marcinek; Vitalii Ozvenchuk; Oleksandra Panova; Rutuparna Rath; Harsh Shah; Iwona Sputowska; Sahil Upadhyaya
+pp: EM | Jan Figiel; Lidia Görlich
+pp: Dr. hab. (habilitated researcher) | Adam Matyja
+pp: GS | Jacek Otwinowski; Andrzej Rybicki
+pp: NCS | Łukasz Rozpłochowski
+
+#unit Department of Theory of Structure of Matter (NZ41)
+parent: IFJ PAN
+topics: Small-x QCD, parton distributions, heavy-ion theory, relativistic hydrodynamics, spin polarization
+url: https://www.ifj.edu.pl/en/divisions/no4/nz41.php
+src: https://www.ifj.edu.pl/en/divisions/no4/nz41.php
+pp: Trưởng department (head) | Krzysztof Golec-Biernat
+pp: GS | Wojciech Broniowski; Robert Kamiński
+pp: EM | Leonard Leśniak
+pp: PGS | Radosław Ryblewski
+pp: Dr. (nhà khoa học tiến sĩ) | Matteo Buzzegoli; Michael Fucilla
+
+#unit Department of Particle Theory (NZ42)
+parent: IFJ PAN
+topics: Precision QCD, Monte Carlo generators (KKMC, TAUOLA), nuclear PDFs, NNLO computations, BSM phenomenology, heavy neutrinos
+url: https://www.ifj.edu.pl/en/divisions/no4/nz42.php
+src: https://www.ifj.edu.pl/en/divisions/no4/nz42.php
+pp: Trưởng department (head) | Aleksander Kusina
+pp: EM | Marek Jeżabek
+pp: GS | Krzysztof Kutak; Maciej Skrzypek; Zbigniew Wąs
+pp: PGS | Andreas Maier; Rene Poncelet; Richard Ruiz; Sebastian Sapeta; Andreas van Hameren
+pp: Dr. (nhà khoa học tiến sĩ) | Mohammed Boukidi; Filippo Delcarro; Nivedita Ghosh; Giovanni Limatola; Jim M. John; Giulia Marinelli; Camila Pereira Ramos; Minos Reinartz; Federico Silvetti
+pp: NCS | Trina Basu; Dimitrios Daskalas; Buddhadeb Dey; Jose Maria Escario Blanco; Manuel Lopez Fuentes
+

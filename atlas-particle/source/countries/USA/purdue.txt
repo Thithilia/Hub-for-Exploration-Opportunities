@@ -1,0 +1,32 @@
+@city west_lafayette_in | West Lafayette, IN | -86.91, 40.43 | state=IN
+@inst Purdue University — Department of Physics and Astronomy
+city: west_lafayette_in
+type: university
+url: https://www.physics.purdue.edu/
+research: CMS, Dark matter (XENON, LZ) và STAR, theoretical particle physics.
+coverage: limited
+structure: Purdue University — Department of Physics and Astronomy.
+structureUrl: https://www.physics.purdue.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Purdue (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Purdue
+topics: CMS
+url: https://www.physics.purdue.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Purdue%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Norbert Neumeister; Andreas Werner Jung; Matthew Jones; Miaoyuan Liu; Laszlo Gutay; Fuqiang Wang; Wei Xie; Aurore Savoy-Navarro; Soumik Chandra; Lingqiang He; Marc Huwiler; Isik Gokcen Karslioglu; Dmitry Kondratyev; Jingyan Li; Matheus Macedo; Giulia Negro; Garyfallia Paspalaki; Stefcho Piperov; Nihar Ranjan Saha; Jan-Frederik Schulte; Ram Krishna Sharma; Abigail Leigh Wesolek; Andrew James Wildridge; Yao Yao; Yibo Zhong; An Gu; Amandeep Singh Bakshi; Ridhi Chawla; Amandeep Kaur; Milan Stojanovic; Abraham Mathew Koshy; Valerie Scheurer; Jason Thieman
+
+#unit Dark matter (XENON, LZ) và STAR
+parent: Purdue
+topics: Dark matter (XENON, LZ) và STAR
+url: https://www.physics.purdue.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Purdue%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rafael Lang; Husheng Guan; Riya Singh; N. Fieldhouse; Qing Xia; Han-Sheng Li; Yu-Shan Chang; Charles Robertson; Michael Skoby; J.T. Bertaux
+
+#unit Theoretical particle physics
+parent: Purdue
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.purdue.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Purdue%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Kruczenski; Nima Lashkari; Jignesh Mohanty
+

@@ -1,0 +1,37 @@
+@city bern | Bern | 7.45, 46.95
+
+@inst Universität Bern — Albert Einstein Center for Fundamental Physics (LHEP và ITP)
+city: bern
+type: university
+url: https://www.lhep.unibe.ch/
+research: Thực nghiệm: ATLAS, FASER/FASERν (nuclear emulsion), neutrino (DUNE, T2K, liquid argon TPC), fundamental neutron physics và precision measurements, detector R&D, medical applications với cyclotron Bern. Lý thuyết: QCD và effective field theory, flavour physics, muon g-2, lattice field theory, particle cosmology.
+coverage: full
+structure: Trung tâm Albert Einstein (AEC) gồm Laboratory for High Energy Physics (LHEP, thuộc Viện Vật lý; trưởng phòng Michele Weber) và Institute for Theoretical Physics (ITP; giám đốc Gilberto Colangelo).
+structureUrl: https://www.physik.unibe.ch/research/index_eng.html
+scope: LHEP và ITP liệt kê đầy đủ theo trang People của từng viện (12/2026; trang tải bằng JavaScript, đọc bằng trình duyệt). Bỏ thư ký, học viên thạc sĩ, xưởng cơ khí, điện tử và quản trị IT.
+
+#unit Laboratory for High Energy Physics (LHEP)
+parent: Viện Vật lý, Đại học Bern
+topics: Năm mảng: collider physics (ATLAS, FASER), neutrino, fundamental neutron physics và precision physics, novel detector development, medical applications of particle physics.
+url: https://www.lhep.unibe.ch/
+src: https://www.lhep.unibe.ch/about_us/people/index_eng.html
+p: Michele Weber | Giáo sư; giám đốc LHEP (neutrino)
+p: Florian Piegsa | Giáo sư; phó giám đốc (fundamental neutron physics và precision measurements)
+pp: GS | Hanspeter Beck; Saverio Braccini; Federico Meloni; Paola Scampoli
+pp: Nhà khoa học cấp cao (senior staff) | Yacine Haddad; Ciro Pistillo; Serhan Tufanli
+pp: EM | Antonio Ereditato; Stefan Janos; Urs Moser; Klaus Pretzl; Jürg Schacher; Jean-Luc Vuilleumier
+pp: PD | Mykhailo Dalchenko; Stefano Franchellucci; Joseph Patrick Mariano; Isidro Mateu; Jakob Micko; Silke Möbius; Alejandro Oranday; Saba Parsa; Luca Povolo; Sara Ruiz Daza
+pp: NCS | Una Alberti; Lars Eggimann; Gréta Gajdan; Marianna Glazewska; Julian Haas; Samuel Dominique Juillerat; Gjon Markaj; Seraphine Marti; Lucas Mollier; Nicolas Sallin; Dominik Lukas Wermelinger; Rebekka Wittwer; Simon Jonas Zehnder
+
+#unit Institute for Theoretical Physics (ITP)
+parent: Khoa Khoa học, Đại học Bern
+topics: Effective field theory và QCD, B flavour physics, hadronic contributions to muon g-2, lattice field theory, QCD thermodynamics và early-universe cosmology, gravity và string theory.
+url: https://www.itp.unibe.ch/
+src: https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html
+p: Gilberto Colangelo | Giáo sư; giám đốc ITP
+pp: GS | Thomas Becher; Matthias Blau; Valentin Hirschi; Martin Hoferichter; Mikko Laine; Susanne Reffert; Fernando Romero-López; Urs Wenger
+pp: Nhà khoa học (scientific staff) | Luca Buonocore; Domenico Orlando
+p: Martin Lüscher | Giáo sư danh dự; nhà khoa học (scientific staff)
+pp: EM | Jean-Pierre Derendinger; Jürg Gasser; Viktor Gorgé; Christoph Greub; Petr Hajicek; Heinrich Leutwyler; Uwe-Jens Wiese
+pp: PD | Jahmall Bersini; Claudio Bonanno; Christiane Gross; Roman Gruber; Jürg Haag; Sebastian Jaskiewicz; Gabriele Levati; Simone Romiti; Miguel Salg; Maximilian Schwick; Hannah Schäfer; Kaapo Seppänen; Anders Eller Thomsen; Rebecca von Kuk; Haobo Yan
+pp: NCS | Fabio Arz; Liane Backfried; Lukas Born; Julian Eicher; Juan Fernandez de la Garza; Leo Filipovic; Mathijs Fraaije; Nikolaos Geralis; Michael Gerber; Joël Gogniat; Victor Granados Pinto; Jingzhi (Lucy) Hu; Lucien Huber; Athanasios Kotarelas; Adèle Le Borgne; JingJing Li; Maxime Mikluha; Kyrill Schafflützel; Jesse Woods

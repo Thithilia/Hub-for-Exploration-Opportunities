@@ -1,0 +1,802 @@
+{
+ "cities": [
+  {
+   "id": "bucharest",
+   "city": "Bucharest",
+   "coordinates": [
+    26.1,
+    44.43
+   ],
+   "institutions": [
+    {
+     "name": "University of Bucharest — Faculty of Physics",
+     "type": "university",
+     "research": "DUNE, ATLAS, theoretical particle physics.",
+     "url": "https://fizica.unibuc.ro/",
+     "coverage": "limited",
+     "structure": "Department of Nuclear Physics và Department of Theoretical Physics, Faculty of Physics, University of Bucharest (Măgurele campus).",
+     "structureUrl": "https://fizica.unibuc.ro/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bucharest U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên LHCb cũng ghi \"Bucharest U.\" — chỉ đặt ở IFIN-HH.",
+     "units": [
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Bucharest",
+       "topics": "DUNE",
+       "url": "https://fizica.unibuc.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandru Jipa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ionel Lazanu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Denis Barbu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mihaela Parvu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioana Lalău",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Bucharest",
+       "topics": "ATLAS",
+       "url": "https://fizica.unibuc.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ioana Duminica",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Bucharest",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://fizica.unibuc.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anca M. Dinu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel-Cristian Costache",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gabriel C. Majeri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National University of Science and Technology POLITEHNICA Bucharest — Faculty of Automatic Control and Computers",
+     "type": "university",
+     "research": "ALICE, ATLAS.",
+     "url": "https://upb.ro/en/",
+     "coverage": "limited",
+     "structure": "Faculty of Automatic Control and Computers (ALICE O2 computing, ATLAS).",
+     "structureUrl": "https://upb.ro/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bucharest, Polytechnic Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "POLITEHNICA Bucharest",
+       "topics": "ALICE",
+       "url": "https://upb.ro/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolae Tapus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mihai Carabas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Darius Mihai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vlad-Iulius Nastase",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alice-Florenta Suiu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "POLITEHNICA Bucharest",
+       "topics": "ATLAS",
+       "url": "https://upb.ro/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Radu Hobincu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    14.0,
+    -12.0
+   ]
+  },
+  {
+   "id": "cluj",
+   "city": "Cluj-Napoca",
+   "coordinates": [
+    23.59,
+    46.77
+   ],
+   "institutions": [
+    {
+     "name": "National Institute for R&D of Isotopic and Molecular Technologies (INCDTIM), Cluj-Napoca",
+     "type": "institute",
+     "research": "ATLAS.",
+     "url": "https://www.itim-cj.ro/",
+     "coverage": "limited",
+     "structure": "Data Center (ATLAS Tier-2 grid site), INCDTIM.",
+     "structureUrl": "https://www.itim-cj.ro/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"INCDTIM, Cluj Napoca\" / \"Babes-Bolyai U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INCDTIM",
+       "topics": "ATLAS",
+       "url": "https://www.itim-cj.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gabriel Popeneciu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22INCDTIM%2C%20Cluj%20Napoca%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioan Bogdan Belean",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22INCDTIM%2C%20Cluj%20Napoca%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iuliu Adrian Nadas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22INCDTIM%2C%20Cluj%20Napoca%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22INCDTIM%2C%20Cluj%20Napoca%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Babes-Bolyai%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "magurele",
+   "city": "Măgurele (Bucharest)",
+   "coordinates": [
+    26.03,
+    44.35
+   ],
+   "institutions": [
+    {
+     "name": "Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering (IFIN-HH) — Department of Elementary Particle Physics",
+     "type": "institute",
+     "research": "ATLAS (Micromegas NSW, Tier-2 grid), LHCb (computing, upgrade), ALICE (TRD, CBM), NA62, CMS.",
+     "url": "https://www.nipne.ro/",
+     "coverage": "limited",
+     "structure": "Department of Elementary Particle Physics (DFPE) và Department of Hadron Physics (DFH), IFIN-HH (Măgurele).",
+     "structureUrl": "https://www.nipne.ro/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bucharest, IFIN-HH\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ nuclear physics (n_TOF, ISOLDE, ELI-NP).",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIN-HH",
+       "topics": "ATLAS",
+       "url": "https://www.nipne.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Calin Alexa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gabriel Stoicea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sorin Martoiu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dorel Pietreanu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Otilia Anamaria Ducu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Julien Maurer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adrian Chitan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matei Stefan Filip",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Jinaru",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hammad Rasheed",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marina Rotaru",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandra Tudorache",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Valentina Tudorache",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matei Vasile",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dan Andrei Ciubotaru",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioan-Mihail Dinu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ana Elena Dumitriu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michele Renda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monica Dobre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIN-HH",
+       "topics": "LHCb",
+       "url": "https://www.nipne.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florin Maciuc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lucian Cojocariu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandru Ene",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandru Tudor Grecu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roxana Maria Mocanu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vlad-Mihai Placinta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIN-HH",
+       "topics": "ALICE",
+       "url": "https://www.nipne.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mihai Petrovici",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Cristian Andrei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iosif-Charles Legrand",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Amalia Pop",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Claudiu Cornel Schiaua",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Madalina-Gabriela Tarzila",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "NA62",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIN-HH",
+       "topics": "NA62",
+       "url": "https://www.nipne.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandru Mario Bragadireanu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petre Boboc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefan Alexandru Ghinescu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ovidiu Emanuel Hutanu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIN-HH",
+       "topics": "CMS",
+       "url": "https://www.nipne.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sorina Popescu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Space Science (ISS) — Subsidiary of INFLPR, Măgurele",
+     "type": "institute",
+     "research": "ALICE (computing, heavy-ion physics), FASER, KM3NeT, MoEDAL, LUXE.",
+     "url": "https://www.spacescience.ro/",
+     "coverage": "limited",
+     "structure": "Laboratory of Space Research — Particle Physics và Astroparticle groups, Institute of Space Science (Măgurele).",
+     "structureUrl": "https://www.spacescience.ro/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bucharest, Inst. Space Science\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Space Science",
+       "topics": "ALICE",
+       "url": "https://www.spacescience.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Catalin-Lucian Ristea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandru Florin Dobrin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Madalin Ilie Cherciu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrea Danu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandru Manea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adrian Sevcenco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ionel Stan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Diana Catalina Brandibur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "FASER",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Space Science",
+       "topics": "FASER",
+       "url": "https://www.spacescience.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elena Firu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Radu Dobre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Titi Preda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "KM3NeT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Space Science",
+       "topics": "KM3NeT",
+       "url": "https://www.spacescience.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Horea Brânzaș",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G.E. Păvălaş",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A.M. Păun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "MoEDAL và LUXE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Space Science",
+       "topics": "MoEDAL và LUXE",
+       "url": "https://www.spacescience.ro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vlad Constantinescu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Veta Ghenescu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20Inst.%20Space%20Science%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "timisoara",
+   "city": "Timișoara",
+   "coordinates": [
+    21.23,
+    45.75
+   ],
+   "institutions": [
+    {
+     "name": "West University of Timișoara — Faculty of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics (QCD in strong fields, chiral effects, lattice Boltzmann), ATLAS.",
+     "url": "https://www.uvt.ro/en/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Physics, West University of Timișoara (incl. ELI-NP theory collaborations).",
+     "structureUrl": "https://www.uvt.ro/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"West Timisoara U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "West University of Timișoara",
+       "topics": "ATLAS",
+       "url": "https://www.uvt.ro/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul Gravila",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "West University of Timișoara",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.uvt.ro/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maxim N. Chernodub",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Moulindu Kundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aritra Bandyopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matteo Buzzegoli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sergiu Busuioc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22West%20Timisoara%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ROU",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

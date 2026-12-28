@@ -1,0 +1,39 @@
+@city amherst_ma | Amherst, MA | -72.52, 42.38 | state=MA
+@inst University of Massachusetts Amherst — Department of Physics
+city: amherst_ma
+type: university
+url: https://www.umass.edu/physics/
+research: ATLAS, Neutrino và dark matter (nEXO, DarkSide, LZ, TESSERACT), Nuclear physics (GlueX, MOLLER), TH (ACFI).
+coverage: limited
+structure: University of Massachusetts Amherst — Department of Physics.
+structureUrl: https://www.umass.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UMass Amherst (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UMass Amherst
+topics: ATLAS
+url: https://www.umass.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UMass%20Amherst%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stephane Willocq; Carlo Dallapiccola; Benjamin Paul Brau; Verena Ingrid Martinez Outschoorn; Rafael Coelho Lopes De Sa; Nivedaa Dhandapani; Matthew Leary Harris; Daniel Lewis Humphreys; Martina Javurkova; Attila Krasznahorkay; Audrey Katherine Kvam; William Axel Leight; Matthew Kenneth Maroun; Edward Moyse; G. Shani Nimeshika Perera; Priyanka Priyanka; Andrew Toler; Michiel Jan Veen; Zhen Yan
+
+#unit Neutrino và dark matter (nEXO, DarkSide, LZ, TESSERACT)
+parent: UMass Amherst
+topics: Neutrino và dark matter (nEXO, DarkSide, LZ, TESSERACT)
+url: https://www.umass.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UMass%20Amherst%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Krishna S. Kumar; Andrea Pietro Pocar; Scott Hertel; S. Thibado; H. Peltz Smalley; S. Feyzbakhsh; M. Tarka; Abdulrahman Morsy; James Runge; M. Murdy; Luke Chaplinsky; Henry Su; Ronald Vaughn; Joanna Wuko; David Kessler; A. Amy; D. Cesmecioglu; W. Gillis; A. Nolan; E. van Bruggen; J. Bane
+
+#unit Nuclear physics (GlueX, MOLLER)
+parent: UMass Amherst
+topics: Nuclear physics (GlueX, MOLLER)
+url: https://www.umass.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UMass%20Amherst%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Miskimen; A. Fabrizi; M. Stepanov
+
+#unit TH (ACFI)
+parent: UMass Amherst
+topics: TH (ACFI)
+url: https://www.umass.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UMass%20Amherst%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ben Heidenreich; Andrea Thamm; Michael J. Baker; Joaquim Iguaz Juan; Aidan Symons; Francesca Acanfora
+

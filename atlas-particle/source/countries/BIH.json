@@ -1,0 +1,60 @@
+{
+ "cities": [
+  {
+   "id": "sarajevo",
+   "city": "Sarajevo",
+   "coordinates": [
+    18.41,
+    43.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Sarajevo — Faculty of Science",
+     "type": "university",
+     "research": "Theoretical physics.",
+     "url": "https://www.pmf.unsa.ba/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Science, University of Sarajevo.",
+     "structureUrl": "https://www.pmf.unsa.ba/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Sarajevo U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên CMS ghi \"Sarajevo U.\" là người của Split (Croatia) → không ghi.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Sarajevo",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.pmf.unsa.ba/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Amel Durakovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sarajevo%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mirsad Tunja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sarajevo%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sarajevo%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BIH",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

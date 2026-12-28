@@ -1,0 +1,32 @@
+@city syracuse_ny | Syracuse, NY | -76.15, 43.05 | state=NY
+@inst Syracuse University — Department of Physics
+city: syracuse_ny
+type: university
+url: https://physics.syr.edu/
+research: LHCb, Neutrino physics (DUNE, NOvA, ICARUS), theoretical particle physics.
+coverage: limited
+structure: Syracuse University — Department of Physics.
+structureUrl: https://physics.syr.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Syracuse (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit LHCb
+parent: Syracuse
+topics: LHCb
+url: https://physics.syr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Syracuse%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marina Artuso; Steven Blusk; Tomasz Skwarnicki; Raymond Mountain; Matthew Scott Rudolph; Mohammed Abdelfatah; Ayomide Matthew Adefisoye; Zaratsyan Areg; Justin Bartz; Shuchong Ding; Andrew Jay Dowling; Basem Khanji; Xixin Liang; Bridget Mack; Lauren Grace Mackey; Clara Matteuzzi; Luke Davis Matzner; Antara Paul; Hang Thi Thuy Pham; Rashi Sharma; Wren Vetens; Hangyi Wu; Constantinos Vrahas; Jonas Nathanael Eschle; Wojciech Krupa; Joseph David Shupperd; Dimitra Andreou; Rafael Silva Coutinho; Felipe Luan Souza De Almeida; Ibrahim Chahrour; Dillon Scott Fitzgerald; Esteban Felipe Molina Cardenas; Manuel Ramírez García; Desmond Mzamo Shangase
+
+#unit Neutrino physics (DUNE, NOvA, ICARUS)
+parent: Syracuse
+topics: Neutrino physics (DUNE, NOvA, ICARUS)
+url: https://physics.syr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Syracuse%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mitch Soderberg; Denver Whittington; Edgar Mao; Zae Moore; Marina Reggiani-Guzzo; Sierra Thomas; Luis Zazueta; Amy Filkins; A. Khanam; R. Rajagopalan; Caleb Fink
+
+#unit Theoretical particle physics
+parent: Syracuse
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.syr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Syracuse%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Simon Catterall; Jay Hubisz; Scott Watson; Alexander Maloney; Jack Laiho; Scott Collier; Kenny Ratliff; Luis Rufino; Greg Kaplanek
+

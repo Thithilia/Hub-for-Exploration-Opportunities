@@ -1,0 +1,18 @@
+@city irkutsk | Irkutsk | 104.28, 52.29
+@inst Irkutsk State University — Applied Physics Institute
+city: irkutsk
+type: university
+url: https://isu.ru/en/
+research: TAIGA (gamma/cosmic rays), Baikal-GVD, theoretical physics.
+coverage: limited
+structure: Applied Physics Institute, ISU (TAIGA, Baikal-GVD).
+structureUrl: https://isu.ru/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Irkutsk State U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TAIGA và TH
+parent: Irkutsk State University
+topics: TAIGA và TH
+url: https://isu.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Irkutsk%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. L. Ivanova; M. Yu. Ternovoy; N. Yu. Markov
+

@@ -1,0 +1,39 @@
+@city new_york_ny | New York, NY | -73.97, 40.78 | state=NY
+@inst Columbia University — Department of Physics và Nevis Laboratories
+city: new_york_ny
+type: university
+url: https://www.physics.columbia.edu/
+research: Neutrino physics (MicroBooNE, DUNE, ICARUS), XENON, theoretical particle physics, IceCube và sPHENIX.
+coverage: limited
+structure: Columbia University — Department of Physics và Nevis Laboratories.
+structureUrl: https://www.physics.columbia.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Columbia (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino physics (MicroBooNE, DUNE, ICARUS)
+parent: Columbia
+topics: Neutrino physics (MicroBooNE, DUNE, ICARUS)
+url: https://www.physics.columbia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Columbia%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Michael H. Shaevitz; Georgia Karagiorgi; L. Camilleri; W. Seligman; Cheng-Yi Chi; Daisy Kalra; Mark Ross-Lonergan; Jack Cleeve; Guanqun Ge; Akshay Malige; Pooi Chong; L. Hagaman; N. Oza; K. Kumar; Ibrahim Safa; S. Chung
+
+#unit XENON
+parent: Columbia
+topics: XENON
+url: https://www.physics.columbia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Columbia%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elena Aprile; Guillaume Plante; Minghao Liu; Michael Murra; Shenyang Shi; Pueh-Leng Tan; Dacheng Xu; Zihao Xu; K. Morå
+
+#unit Theoretical particle physics
+parent: Columbia
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.columbia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Columbia%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Norman H. Christ; Alfred H. Mueller; Alberto Nicolis; Gustavo Burdman; Mathieu Giroux; Sebastian Mizera; Ryan Abbott; Sarah Fields; Ameya Chavda; John Staunton; Daniel C. McLoughlin; Erik Lundstrum; Varun Lochab; Roman Berens
+
+#unit IceCube và sPHENIX
+parent: Columbia
+topics: IceCube và sPHENIX
+url: https://www.physics.columbia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Columbia%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | S. Marka; Z. Marka; L. Marten; Doga Veske; Shuhang Li; Emma McLaughlin; A. Casale
+

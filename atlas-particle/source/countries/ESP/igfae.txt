@@ -1,0 +1,61 @@
+@city santiago | Santiago de Compostela | -8.54, 42.88
+@inst Instituto Galego de Física de Altas Enerxías (IGFAE) — Universidade de Santiago de Compostela
+city: santiago
+type: institute
+url: https://igfae.usc.es/igfae/en/
+research: LHCb (BSM searches, rare decays, VELO/Upgrade II), Belle II detector R&D, NEXT và DUNE, ultra-high-energy cosmic rays và neutrinos (Pierre Auger, PUEO, TAMBO), gravitational waves (LIGO-Virgo-KAGRA), hot and dense QCD (heavy-ion phenomenology), string theory và holography.
+coverage: partial
+structure: Viện nghiên cứu của Universidade de Santiago de Compostela và Xunta de Galicia (María de Maeztu Unit of Excellence); các strategic research areas: The Standard Model to the Limits, Cosmic Particles and Fundamental Physics, Nuclear Physics.
+structureUrl: https://igfae.usc.es/igfae/en/staff/
+scope: Theo trang Staff của IGFAE (12/2026), ghi tên và nhóm chức danh (senior staff, junior staff, emeritus, postdocs, students, visitors) nhưng không ghi research programme. Nhóm của từng người được xác định từ INSPIRE-HEP (collaboration/lĩnh vực arXiv của bài ghi Santiago de Compostela U. từ 06/2025) và trang research programme. Bỏ nuclear physics, laser lab (L2A2), nhân viên kỹ thuật và người không xác định được lĩnh vực.
+
+#unit LHCb và Belle II
+parent: IGFAE
+topics: LHCb, BSM searches, rare decays, VELO, Upgrade II, Belle II VTX.
+url: https://igfae.usc.es/igfae/en/
+src: https://igfae.usc.es/igfae/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Santiago%20de%20Compostela%20U.%2C%20IGFAE%22%20and%20de%20%3E%202025-06
+pp: Senior staff | Paula Álvarez Cartelle; Xabier Cid Vidal; Abraham Antonio Gallas Torreira; Antonio Romero Vidal; Juan José Saborido Silva; Cibrán Santamarina Ríos; Pablo Vázquez Regueiro
+p: María Vieites Díaz | Junior staff
+pp: EM | Bernardo Adeva Andany; Máximo Tomás Pló Casasús
+pp: PD | Emilio Xosé Rodríguez Fernández; Camille Ann Normand; Richard Morgan Williams; Antonio Fernández Prieto
+pp: NCS | José Iván Cambón Bouzas; Lidia Carcedo Salgado; Javier Dorta Moreno; María José Gómez Calero; Cristina López Iribarnegaray; Alberto Martínez Armas; Pablo Eduardo Menéndez-Valdés Pérez; Ángel Morcillo Gómez; Alejandro Novo Cal; Julio Nóvoa Fernández; María Pereira Martínez; Efrén Rodríguez Rodríguez; Adrián Romero González; Juan Adrián Teijeiro Jiménez; Victoria Valcarce Cadenas
+p: Sara Sellam | KM
+
+#unit Neutrino physics (NEXT, DUNE, TAMBO)
+parent: IGFAE
+topics: NEXT, neutrinoless double beta decay, DUNE, TAMBO.
+url: https://igfae.usc.es/igfae/en/
+src: https://igfae.usc.es/igfae/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Santiago%20de%20Compostela%20U.%2C%20IGFAE%22%20and%20de%20%3E%202025-06
+p: José Angel Hernando Morata | Senior staff
+p: Pablo Fernández Menéndez | Junior staff
+p: Cristina Cabo Landeira | PD
+pp: NCS | Carlos Hervés Carrete; Martín Pérez Maneiro; Diego Costas Rodríguez; María Cid Laso
+
+#unit Cosmic rays và ultra-high-energy neutrinos (Pierre Auger)
+parent: IGFAE
+topics: Pierre Auger Observatory, PUEO, radio detection, extensive air showers.
+url: https://igfae.usc.es/igfae/en/
+src: https://igfae.usc.es/igfae/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Santiago%20de%20Compostela%20U.%2C%20IGFAE%22%20and%20de%20%3E%202025-06
+pp: Senior staff | Jaime Álvarez Muñiz; Lorenzo Cazón Boado; Gonzalo Parente Bermúdez; Enrique Zas Arregui
+pp: PD | Joaquín de Jesús; Fernando Daniel Gollán Scilipotti; Carmina Pérez Bertolli; Marina Andrea Scornavacche
+pp: NCS | Sergio Cabana Freire; Yago Lema Capeáns; Brais Rocha Moldes; Francisco Manuel Sánchez Rodríguez
+
+#unit Gravitational waves
+parent: IGFAE
+topics: LIGO-Virgo-KAGRA, gravitational-wave data analysis.
+url: https://igfae.usc.es/igfae/en/
+src: https://igfae.usc.es/igfae/en/staff/
+p: Thomas Dent | Senior staff
+p: Juan Calderón Bustillo | Junior staff
+p: Ana Lorenzo Medina | NCS
+
+#unit Theoretical physics (hot and dense QCD, string theory)
+parent: IGFAE
+topics: Heavy-ion phenomenology, small-x QCD, jet quenching, string theory, holography, integrability, BSM.
+url: https://igfae.usc.es/igfae/en/
+src: https://igfae.usc.es/igfae/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Santiago%20de%20Compostela%20U.%2C%20IGFAE%22%20and%20de%20%3E%202025-06
+pp: Senior staff | Christoph Adam; Néstor Armesto Pérez; José Daniel Edelstein Glaubach; Elena González Ferreiro; Javier Mas Solé; Carlos Miguel Merino Gayoso; José Luis Miramontes Antas; Carlos Alberto Salgado López; Alfonso Vázquez Ramallo
+pp: Junior staff | Gonzalo Alonso Álvarez; Riccardo Borsato; Luca Buoninfante; Anxo Fariña Biasi; Bin Wu
+pp: EM | Carlos Pajares Vales; José Joaquín Sánchez Guillén
+pp: PD | Lin Chen; Óscar Jesús García Montero; Víctor López Pardo; Tim Meier; Marcelo Andrés Oyarzo Catalán
+pp: NCS | Iván Cuntín Broullón; Miguel García Fernández; Carlos Lamas Rodríguez; Juan Santos Suárez; Rosalía Soto Rey

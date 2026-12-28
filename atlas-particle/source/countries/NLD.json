@@ -1,0 +1,2511 @@
+{
+ "cities": [
+  {
+   "id": "groningen",
+   "city": "Groningen",
+   "coordinates": [
+    6.57,
+    53.22
+   ],
+   "institutions": [
+    {
+     "name": "Rijksuniversiteit Groningen — Van Swinderen Institute for Particle Physics and Gravity (VSI)",
+     "type": "university",
+     "research": "Ba hướng nghiên cứu: High Energy Frontier (LHCb, flavour physics, lattice QCD, QCD và hadron structure), Cosmic Frontier (cosmology, inflation, CMB, gravitational waves, dark matter với XENONnT/XLZD, string theory và supergravity), Precision Frontier (electric dipole moment của electron với phân tử BaF, fundamental symmetries, relativistic quantum chemistry cho tìm kiếm new physics).",
+     "url": "https://www.rug.nl/research/vsi/",
+     "coverage": "full",
+     "structure": "Viện thuộc Faculty of Science and Engineering; giám đốc khoa học Diederik Roest; các nhóm thực nghiệm LHCb và eEDM là thành viên Nikhef.",
+     "structureUrl": "https://www.rug.nl/research/vsi/people/?lang=en",
+     "scopeNote": "Theo trang People của VSI (12/2026): các mục Staff, Postdocs, PhD Students hiện tại và Visiting Scientists và Emeriti; bỏ nhân viên hỗ trợ và mục \"Former members\". Hướng nghiên cứu (research line) theo cột của trang.",
+     "units": [
+      {
+       "name": "High Energy Frontier",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Van Swinderen Institute",
+       "topics": "LHCb, flavour physics, lattice QCD, QCD và hadron structure.",
+       "url": "https://www.rug.nl/research/vsi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Boer",
+          "role": "Giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Elisabetta Pallante",
+          "role": "Giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Antonio Pellegrino",
+          "role": "Giáo sư danh dự (honorary professor)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Kristof De Bruyn",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Ann-Kathrin Perrevoort",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "David Atkinson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Mees de Roo",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Floris Fassin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Daniel Guillermo Martinez Gomez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Sophia Pennuttis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Andrej Sarnatskiy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.rug.nl/research/vsi/people/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Cosmic Frontier",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Van Swinderen Institute",
+       "topics": "Cosmology và inflation, CMB, gravitational waves, dark matter (XENONnT, XLZD), string theory và supergravity.",
+       "url": "https://www.rug.nl/research/vsi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Diederik Roest",
+          "role": "Giáo sư; giám đốc khoa học VSI",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Ema Dimastrogiovanni",
+          "role": "Phó giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Daan Meerburg",
+          "role": "Phó giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Jelle Aalbers",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Eric A. Bergshoeff",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Dionysios Karagiannis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Nadine Nussbaumer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Margherita Putti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Agya Alam",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Matteo Barbon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Keyi Ding",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Kwanit Gangopadhyay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Ramy Izzah",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Lena Janssen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Ryan Rizaldy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Diogo Severino Gorgulho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Tian Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Qian (Kein) Xiang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Xunliang Yang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Shipeng Yin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Tian Zhou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Anupam Mazumdar",
+          "role": "Khách mời",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.rug.nl/research/vsi/people/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Precision Frontier",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Van Swinderen Institute",
+       "topics": "Electric dipole moment của electron (eEDM, phân tử BaF), fundamental symmetries, relativistic quantum chemistry cho tìm kiếm new physics, nuclear và atomic physics chính xác.",
+       "url": "https://www.rug.nl/research/vsi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Steven Hoekstra",
+          "role": "Giáo sư; giám đốc đào tạo VSI",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Anastasia Borschevsky",
+          "role": "Giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Rob Timmermans",
+          "role": "Giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Rick Bethlem",
+          "role": "Giáo sư (professor by special appointment)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Julia Even",
+          "role": "Phó giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Lorenz Willmann",
+          "role": "Phó giáo sư",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Steve Jones",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Adam McCarter",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "William Miyahira",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Jan Richter",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Nithesh Balasubramanian",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Jennifer Cipagauta Mora",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Nikolaos Efthymiadis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Ties Fikkers",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Briain Hartigan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Felix Hermsen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Jelmer Levenga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Heleen Mulder",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Bastiaan Nijman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Isabella Pham",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Eifion Prinsen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Bart Schellenberg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Lucas van Sloten",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Arif Soylu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Izabella Thompson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Jasper Westbroek",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Marianne Westerhof",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Daan van Eijk",
+          "role": "Khách mời",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Klaus Jungmann",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Alexander Lande",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         },
+         {
+          "name": "Hans Wilschut",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.rug.nl/research/vsi/people/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.rug.nl/research/vsi/people/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leiden",
+   "city": "Leiden",
+   "coordinates": [
+    4.49,
+    52.16
+   ],
+   "institutions": [
+    {
+     "name": "Universiteit Leiden — Instituut-Lorentz (Particle physics & cosmology)",
+     "type": "university",
+     "research": "Particle và astroparticle physics: dark matter (sterile neutrinos), neutrino masses, matter–antimatter asymmetry, hidden sector tại SHiP; early universe: inflation trong supergravity và string theory, cosmic strings; particle cosmology: CMB spectral distortions, gravitational wave backgrounds; late universe: dark energy và modified gravity.",
+     "url": "https://ilorentz.org/research/research.html",
+     "coverage": "partial",
+     "structure": "Instituut-Lorentz là viện lý thuyết của Leiden Institute of Physics (LION); mảng \"Particle physics & cosmology\" gồm các nhóm Achúcarro, Boiarskyi, Patil, Silvestri; hợp tác với Utrecht và Amsterdam trong Delta Institute for Theoretical Physics.",
+     "structureUrl": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter",
+     "scopeNote": "Theo trang Members của từng nhóm (12/2026). Trang nhóm Boiarskyi chỉ ghi trưởng nhóm, nên postdoc của nhóm này bổ sung từ INSPIRE-HEP (người ghi Leiden làm nơi công tác trên ít nhất 2 bài hep/gr-qc từ 06/2025).",
+     "units": [
+      {
+       "name": "Particle and Astroparticle Physics (nhóm Boiarskyi)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituut-Lorentz, LION",
+       "topics": "Dark matter, sterile neutrinos, neutrino masses, baryogenesis, SHiP, cosmic magnetic fields, X-ray và gamma-ray data.",
+       "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexey Boiarskyi",
+          "role": "Giáo sư",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/alexey-boiarskyi"
+         },
+         {
+          "name": "Vincent Alexander Croft",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members",
+         "https://inspirehep.net/literature?q=aff%20%22Leiden%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "The Early Universe (nhóm Achúcarro)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituut-Lorentz, LION",
+       "topics": "Inflation trong supergravity và string theory, cosmic strings, quantum field theory.",
+       "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Achúcarro",
+          "role": "Giáo sư (astroparticle physics và quantum field theory)",
+          "url": "https://universiteitleiden.nl/en/staffmembers/ana-achucarro"
+         },
+         {
+          "name": "Filipe da Lopes Costa Freire",
+          "role": "Postdoc / khách mời",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group/members"
+         },
+         {
+          "name": "Oksana Iarygina",
+          "role": "Khách mời",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group/members"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Particle Cosmology (nhóm Patil)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituut-Lorentz, LION",
+       "topics": "CMB spectral distortions, gravitational wave backgrounds và early universe.",
+       "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Subodh Patil",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group/members"
+         },
+         {
+          "name": "Tom Daman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group/members"
+         },
+         {
+          "name": "Fiammetta Rosenblatt",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group/members"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "The Late Universe (nhóm Silvestri)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituut-Lorentz, LION",
+       "topics": "Dark energy, modified gravity, cosmological surveys.",
+       "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandra Silvestri",
+          "role": "Giáo sư",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         },
+         {
+          "name": "Dani de Boe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         },
+         {
+          "name": "Maria Luisa Gallavotti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         },
+         {
+          "name": "Mattia Pantiri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         },
+         {
+          "name": "Stan Verhoeve",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         },
+         {
+          "name": "Jan-Willem van Holten",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "nijmegen",
+   "city": "Nijmegen",
+   "coordinates": [
+    5.86,
+    51.84
+   ],
+   "institutions": [
+    {
+     "name": "Radboud Universiteit Nijmegen — High Energy Physics department (IMAPP)",
+     "type": "university",
+     "research": "ATLAS (Higgs physics, b-jet tagging, dark matter searches, muon detector readout), ultra-high-energy cosmic rays tại Pierre Auger (radio detection), neutrino (PTOLEMY, DUNE); lý thuyết: supersymmetry, dark matter, resummation, effective field theory, long-lived particles; quantum gravity (causal dynamical triangulations, asymptotic safety) và strong gravity.",
+     "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics",
+     "coverage": "full",
+     "structure": "Department High Energy Physics thuộc Institute for Mathematics, Astrophysics and Particle Physics (IMAPP), Faculty of Science; trưởng department Badri Krishnan. Các nhóm thực nghiệm là thành viên Nikhef.",
+     "structureUrl": "https://www.ru.nl/en/imapp/about",
+     "scopeNote": "Theo mục \"Members\" trên trang của bốn nhóm Collider Physics, Cosmic Rays, Particle Physics Theory và Quantum & Strong Gravity (12/2026). Trang nhóm thực nghiệm chỉ ghi cán bộ; postdoc và nghiên cứu sinh thực nghiệm có trong danh sách Nikhef.",
+     "units": [
+      {
+       "name": "Collider Physics (ATLAS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "High Energy Physics department, IMAPP",
+       "topics": "Higgs physics, lepton flavour violation, b-jet tagging, dark matter searches, ATLAS muon detector upgrade.",
+       "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frank Filthaut",
+          "role": "Đồng trưởng phần ATLAS của chương trình LHC Hà Lan",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+         },
+         {
+          "name": "Nicolo de Groot",
+          "role": "Phó trưởng khoa phụ trách đào tạo (vice dean of education)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+         },
+         {
+          "name": "Pamela Ferrari",
+          "role": "Giáo sư (extraordinary professor, instrumentation)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+         },
+         {
+          "name": "Sascha Caron",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+         },
+         {
+          "name": "Mengqing Wu",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Cosmic Rays (Pierre Auger)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "High Energy Physics department, IMAPP",
+       "topics": "Radio detection của cosmic rays, UHECR composition, calibration và analysis tại Pierre Auger Observatory.",
+       "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sijbrand de Jong",
+          "role": "Giáo sư; trưởng khoa (dean)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays"
+         },
+         {
+          "name": "Cristina Galea",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays"
+         },
+         {
+          "name": "Harm Schoorlemmer",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays"
+         },
+         {
+          "name": "Charles Timmermans",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays",
+         "https://www.ru.nl/en/education/masters/particle-and-astrophysics/about-our-research"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Particle Physics Theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "High Energy Physics department, IMAPP",
+       "topics": "Supersymmetry, dark matter, resummation và renormalisation, effective field theories, long-lived particles.",
+       "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wim Beenakker",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         },
+         {
+          "name": "Susanne Westhoff",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         },
+         {
+          "name": "Henning Bröker",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         },
+         {
+          "name": "Mila Keijer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         },
+         {
+          "name": "David Venhoek",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         },
+         {
+          "name": "Anh Vu Phan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Quantum & Strong Gravity",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "High Energy Physics department, IMAPP",
+       "topics": "Quantum gravity (causal dynamical triangulations, asymptotic safety), strong gravity và gravitational waves.",
+       "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity",
+       "researchers": {
+        "people": [
+         {
+          "name": "Badri Krishnan",
+          "role": "Trưởng department High Energy Physics (strong gravity)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Renate Loll",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Frank Saueressig",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Timothy Budd",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Béatrice Bonga",
+          "role": "Cán bộ (staff member)",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Luca Buoninfante",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Pawan Kumar Gupta",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Dániel Németh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Jesse Daas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Agustín Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Stamatis Vretinaris",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Jian Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         },
+         {
+          "name": "Bart Zonneveld",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "city": "Amsterdam",
+   "coordinates": [
+    4.9,
+    52.37
+   ],
+   "institutions": [
+    {
+     "name": "Nikhef — Dutch National Institute for Subatomic Physics",
+     "type": "institute",
+     "research": "ATLAS, LHCb và ALICE tại LHC; neutrino telescope KM3NeT; dark matter (XENONnT, DARWIN/XLZD); cosmic rays (Pierre Auger Observatory); electric dipole moment của electron (eEDM); detector R&D; scientific computing (grid, Physics Data Processing); theoretical physics (QCD, flavour physics, Higgs, effective field theory, cosmology). Nhóm gravitational waves (Virgo, Einstein Telescope) không đưa vào danh sách thành viên.",
+     "url": "https://www.nikhef.nl/en/",
+     "coverage": "full",
+     "structure": "Viện quốc gia (NWO-I) đặt tại Amsterdam Science Park, hợp tác với sáu trường đại học: UvA, VU Amsterdam, Radboud Universiteit Nijmegen, Universiteit Utrecht, Rijksuniversiteit Groningen và Universiteit Maastricht; giám đốc Jorgen D'Hondt. Mỗi chương trình nghiên cứu có trưởng chương trình (programme leadership).",
+     "structureUrl": "https://www.nikhef.nl/en/research/research-themes-nikhef/",
+     "scopeNote": "Theo danh bạ \"Find an employee\" của Nikhef, lọc theo từng department (12/2026). Danh bạ không ghi chức danh nên chỉ trưởng chương trình (theo trang từng chương trình nghiên cứu) có vai trò riêng; nhiều thành viên đồng thời là cán bộ của các trường đối tác. Bỏ các bộ phận hành chính, kỹ thuật cơ khí, điện tử, IT và nhóm gravitational waves.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "ATLAS: Higgs, top quark, searches for new physics, muon spectrometer, ITk, machine learning.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/atlas-known-and-unknown-particles/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Flavia de Almeida Dias",
+          "role": "Trưởng chương trình ATLAS",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Frank Filthaut",
+          "role": "Trưởng chương trình ATLAS",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Ivo van Vulpen",
+          "role": "Trưởng chương trình ATLAS",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Dylan van Arneman",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Marten Barel",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Jurjan Bootsma",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Lydia Brenner",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Greta Brianti",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Sascha Caron",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Elizaveta Cherepanova",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Kobe Degeetere",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Vincenzo Del Piano",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Nadia Dobreva",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Mark Donszelmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Luke van Duren Watak",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Caspar van Eck",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Marta Fernandes da Silva",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Pamela Ferrari",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Andrea Garcia Alonso",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Lieke Gijsen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Nicolo de Groot",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Oussama Hajji",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Robin Hayes",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Maria Hernandez Sanz",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Malin Horstmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Samuel Jankovych",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Osama Karkout",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Lisa Marie Lehmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Walter Leinonen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Siang-Yuan Lin",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Niels ter Linden",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Andrea Maria",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Polina Moskvitina",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Clara Nellist",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Antonio Pellegrino",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Inge van Rens",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Sebastien Rettie",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Oliver Rieger",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Varsha Senthilkumar",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Eugene Shalugin",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Sukanya Sinha",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Petja Skomina",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Hella Snoek",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Mattia Stefanelli",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Wouter Verkerke",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Andrea Visibile",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Ambre Visive",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Marcel Vreeswijk",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Karel de Vries",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Tao Wang",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Mengqing Wu",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         },
+         {
+          "name": "Tristan du Pree",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "LHCb: CP violation, rare decays, flavour anomalies, VELO và scintillating fibre tracker, real-time analysis.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/lhcb-matter-and-antimatter/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mara Senghi Soares",
+          "role": "Trưởng chương trình LHCb",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Niels Tuning",
+          "role": "Trưởng chương trình LHCb",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Suzan Basegmez-du Pree",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Kristof de Bruijn",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Marta Burgos",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Kazu Carvalho Akiba",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Xenofon Chiotopoulos",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Pierfrancesco Cifra",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Koen Denekamp",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Tim Evans",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Floris Fassin",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Wouter Hulsbergen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Patrick Koppenburg",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Daniel Magdalinski",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Daniel Guillermo Martinez Gomez",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Marcel Merk",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Wouter Morren",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Mick Mulder",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Davide Nicotra",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Ella Noomen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Chris Pawley",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Sophia Pennuttis",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Ann-Kathrin Perrevoort",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Gerhard Raven",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Joan Ruiz Vidal",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Andrej Sarnatskiy",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "George Scriven",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Zhihong Shen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Andrii Usachov",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Maarten van Veghel",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Rens Verkade",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Keri Vos",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Jacco de Vries",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Mark Waterlaat",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         },
+         {
+          "name": "Max Wiegertjes",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "ALICE: quark–gluon plasma, heavy-ion collisions, ITS3 và FoCal.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco van Leeuwen",
+          "role": "Trưởng chương trình ALICE",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Raimond Snellings",
+          "role": "Trưởng chương trình ALICE",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Somadutta Bhatta",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Pierfrancesco Butti",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Panos Christakoglou",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Elena Dall Occo",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Preeti Dhankher",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Alica Enderich",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Alessandro Grelli",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Isis Hobus",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Noor Koster",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Johanna Lomker",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Olaf Massen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Thomas Peitzmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Justus Rudolph",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Mike Sas",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Sergei Solokhin",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Jory Sonneveld",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Rik Spijkers",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Nick Sundstrom",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Marta Verweij",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Gijs van Weelden",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         },
+         {
+          "name": "Hakan Wennlof",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (KM3NeT)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "Neutrino telescope KM3NeT (ARCA và ORCA) dưới Địa Trung Hải: neutrino astronomy và neutrino oscillations.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dorothea Samtleben",
+          "role": "Trưởng chương trình Neutrino physics",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Aart Heijboer",
+          "role": "Trưởng chương trình Neutrino physics",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Caroline van Bergen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Ronald Bruijn",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Frederiek de Bruine",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Ernst-Jan Buis",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Emanuel van Campenhout",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Victor Carretero Cuenca",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Daan van Eijk",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Bouke Jisse Jung",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Paul de Jong",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Maarten de Jong",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Vincent Kueviakoe",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         },
+         {
+          "name": "Luc Voorend",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Dark Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "Dark matter direct detection bằng liquid xenon (XENONnT, DARWIN/XLZD).",
+       "url": "https://www.nikhef.nl/en/research/research-themes/dark-matter-the-invisible-universe/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jelle Aalbers",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Auke-Pieter Colijn",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Michal Patrick Decowski",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Saad El Morabit",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Carlo Fuselli",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Pravita Hallur",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Anna Hurhina",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Pranati Kharbanda",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Marjolein van Nuland-Troost",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Maxime Pierre",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Tina Pollmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Jose Soto",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         },
+         {
+          "name": "Kelly Weerman",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Cosmic Rays (Pierre Auger)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "Ultra-high-energy cosmic rays tại Pierre Auger Observatory, radio detection.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/auger-cosmic-particle-accelerators/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Charles Timmermans",
+          "role": "Trưởng chương trình Cosmic Rays",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Juan Ammerman Yebra",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Teresa Bister",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Lorenzo Casata",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Liya Charlaganova",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Kevin Cheminant",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Pim van Dillen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Cristina Galea",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Sijbrand de Jong",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Katharine Mulrey",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Bjarni Pont",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Mohit Saharan",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         },
+         {
+          "name": "Harm Schoorlemmer",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "eEDM",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef (cùng Rijksuniversiteit Groningen)",
+       "topics": "Đo electric dipole moment của electron bằng phân tử BaF lạnh.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/eedm-asymmetry-in-the-electron/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Steven Hoekstra",
+          "role": "Trưởng chương trình eEDM",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Jason Arzinos",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Nithesh Balasubramanian",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Rick Bethlem",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Nikolaos Efthymiadis",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Ties Fikkers",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Steven Jones",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Jelmer Levenga",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "William Miyahira",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Heleen Mulder",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Bastiaan Nijman",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Eifion Prinsen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Bart Schellenberg",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Lucas van Sloten",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Izabella Thompson",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Marianne Westerhof",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         },
+         {
+          "name": "Lorenz Willmann",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "QCD và parton distribution functions, flavour physics, Higgs và effective field theory, jet physics, cosmology và particle physics.",
+       "url": "https://www.nikhef.nl/en/research/research-themes/theory-a-better-standard-model/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marieke Postma",
+          "role": "Trưởng chương trình Theoretical Physics",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Wouter Waalewijn",
+          "role": "Trưởng chương trình Theoretical Physics",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Maximilian Attems",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Maaike Bakker",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Melissa van Beekveld",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Robin van Bijleveld",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Daniel Boer",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Henning Bröker",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Ankita Budhraja",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Juan Fernandez Molinero",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Robert Fleischer",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Lemonia Gialidi",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Tommaso Giani",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Jelle Groot",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Elie Hammou",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Mila Keijer",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Philipp Klose",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Jelle Koorn",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Peter Krack",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Eric Laenen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Kamil Laurent",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Coenraad Marinissen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Daan Meerburg",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Johannes Michel",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Maryam Mourad",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Pavlos Oikonomou",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Martijn Pellegrom",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Vu Phan",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Vaisakh Plakkot",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Radonirina Rabemananjara",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Diederik Roest",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Juan Rojo",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Tommaso Saracco",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Marvin Schnubel",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Alessio Vorona",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Jordy de Vries",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Susanne Westhoff",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         },
+         {
+          "name": "Yagmur Zubaroglu",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Detector R&D và Physics Data Processing",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "Detector R&D (pixel detectors, Timepix, gaseous detectors, spin-off ASI), scientific computing và grid (Physics Data Processing).",
+       "url": "https://www.nikhef.nl/en/research/research-themes/detector-rd-faster-and-more-accurate-detectors/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Niels van Bakel",
+          "role": "Trưởng chương trình Detector R&D",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Martin van Beuzekom",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Tjip Bischoff",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Evridiki Chatzianagnostou",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Chun Cheng",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Martin Fransen",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Joshua Gray",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Kevin Heijhoff",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Daan Oppenhuis",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Matteo Tacca",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Roel Aaij",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "David Groep",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         },
+         {
+          "name": "Jeff Templon",
+          "role": "Thành viên (danh bạ Nikhef không ghi chức danh)",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d",
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=physics-data-processing"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nikhef",
+       "topics": "Điều hành viện.",
+       "url": "https://www.nikhef.nl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorgen D'Hondt",
+          "role": "Giám đốc Nikhef",
+          "url": "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=directie-nikhef"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=directie-nikhef"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universiteit van Amsterdam — Institute for Theoretical Physics Amsterdam (ITFA) và GRAPPA",
+     "type": "university",
+     "research": "String theory và holography, quantum gravity và black holes, quantum field theory, mathematical physics (moonshine, topological strings), theoretical particle physics (QCD, jet physics, effective field theory), cosmology; astroparticle physics tại GRAPPA (dark matter theory, gamma-ray astronomy, gravitational waves). Thực nghiệm của UvA (ATLAS, dark matter, KM3NeT) thuộc Institute for High Energy Physics (IHEF), làm việc tại Nikhef và đã ghi trong mục Nikhef.",
+     "url": "https://iop.uva.nl/itfa",
+     "coverage": "partial",
+     "structure": "ITFA (trưởng Jan de Boer) và IHEF là hai division của Institute of Physics (IoP), Faculty of Science; GRAPPA (GRavitation AstroParticle Physics Amsterdam) là trung tâm liên viện.",
+     "structureUrl": "https://iop.uva.nl/itfa/staff",
+     "scopeNote": "Cán bộ ITFA theo trang \"Staff at IoP-ITFA\" (12/2026), chỉ giữ người làm high-energy theory, cosmology và astroparticle physics; bỏ nhóm condensed matter theory, history and philosophy of physics. Trang theme của ITFA không hiện danh sách thành viên, nên postdoc, nghiên cứu sinh và một số cán bộ khác (kể cả GRAPPA) dựng lại từ INSPIRE-HEP: người ghi UvA làm nơi công tác trên ít nhất 2 bài hep/gr-qc/astro-ph từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Người đã có trong nhóm lý thuyết Nikhef không ghi lại, trừ cán bộ chính thức của ITFA.",
+     "units": [
+      {
+       "name": "ITFA — string theory, quantum gravity và theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, Universiteit van Amsterdam",
+       "topics": "String theory và holography, black holes và quantum gravity, quantum field theory, mathematical physics, QCD và jet physics.",
+       "url": "https://iop.uva.nl/itfa/themes",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan de Boer",
+          "role": "Giáo sư; trưởng ITFA",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Erik Verlinde",
+          "role": "Giáo sư",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Eric Laenen",
+          "role": "Giáo sư",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Jácome Armas",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Lorenz Eberhardt",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Tamara Kohler",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Marcel Vonk",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Wouter Waalewijn",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Andrea Puhm",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Sebastian De Haro",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Jan Pieter van der Schaar",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Diego M. Hofman",
+          "role": "Cán bộ trẻ (junior, theo INSPIRE)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Sander Bais",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Richard M. Myers",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Andrzej Pokraka",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Brandon Robinson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Nat Levine",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Upamanyu Moitra",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Jiajie Mei",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Kamran Salehi Vaziri",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Jingxin Tu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Pim van den Heuvel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Filip Herček",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Alessandro Fumagalli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Ameya Kadhe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Luka Vinck",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Nathan Meurrens",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Mattia Arundine",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Marco Maria Baccianti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Theophanes Karydas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Miranda C.N. Cheng",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Ben Freivogel",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Sangmin Choi",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Gianbattista-Piero Nicosia",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Juraj Klarić",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Max Jaarsma",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Marija Tomašević",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iop.uva.nl/itfa/staff",
+         "https://inspirehep.net/literature?q=aff%20%22Amsterdam%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "GRAPPA — astroparticle physics và cosmology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universiteit van Amsterdam",
+       "topics": "Dark matter theory và indirect detection, gamma-ray astronomy, cosmology và inflation, gravitational waves và black holes.",
+       "url": "https://iop.uva.nl/itfa/themes/app",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gianfranco Bertone",
+          "role": "Giáo sư",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Christoph Weniger",
+          "role": "Cán bộ (Dr; trang ITFA không ghi chức danh)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Daniel Baumann",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Antony Speranza",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Francisco Duque",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Angelo Caravano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Rodrigo Vicente",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Fabian Zimmer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Yves Kini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Oscar Macias",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Guillermo Franco Abellán",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         },
+         {
+          "name": "Laura Olivera-Nieto",
+          "role": "Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)",
+          "url": "https://iop.uva.nl/itfa/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iop.uva.nl/itfa/staff",
+         "https://inspirehep.net/literature?q=aff%20%22U.%20Amsterdam%2C%20GRAPPA%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "utrecht",
+   "city": "Utrecht",
+   "coordinates": [
+    5.12,
+    52.09
+   ],
+   "institutions": [
+    {
+     "name": "Universiteit Utrecht — Institute for Theoretical Physics (ITP)",
+     "type": "university",
+     "research": "String theory và string compactifications, quantum gravity và black holes, cosmology (inflation, quantum fields trong curved spacetime, large-scale structure), gravitational waves từ neutron stars, QCD và precision collider physics, holography, machine learning trong theoretical physics.",
+     "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics",
+     "coverage": "partial",
+     "structure": "Viện thuộc Department of Physics, Faculty of Science; mảng \"String Theory, Cosmology and Elementary Particles\" (trưởng chương trình Thomas Grimm) bên cạnh mảng Condensed-Matter Theory. Thực nghiệm heavy-ion (ALICE) của Utrecht thuộc Institute for Gravitational and Subatomic Physics, đã ghi trong mục Nikhef.",
+     "structureUrl": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0",
+     "scopeNote": "Cán bộ mảng String Theory, Cosmology and Elementary Particles theo trang People của ITP (12/2026). Danh sách postdoc và nghiên cứu sinh của viện không ghi mảng, nên chỉ giữ người có bài hep-th/hep-ph/gr-qc trên INSPIRE-HEP hoặc đã có tên trong nhóm lý thuyết Nikhef; có thể thiếu.",
+     "units": [
+      {
+       "name": "String Theory, Cosmology and Elementary Particles",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Theoretical Physics, Universiteit Utrecht",
+       "topics": "String theory, quantum gravity, cosmology, QCD và collider physics, gravitational waves.",
+       "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Grimm",
+          "role": "Giáo sư; trưởng chương trình (programme director)",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Eric Laenen",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Stefan Vandoren",
+          "role": "Giáo sư",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Elisa Chisari",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Tanja Hinderer",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Tom Prokopec",
+          "role": "Phó giáo sư",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Ro Jefferson",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Wilke van der Schee",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Gerard 't Hooft",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Bernard de Wit",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Drazen Glavan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Nava Gaddam",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Tuna Demircik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Thorsten Schimannek",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Pedro Vicente Marto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Mick van Vliet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Shradha Ramakrishnan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         },
+         {
+          "name": "Maaike Bakker",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NLD",
+ "checked": "2026-12-19",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.nikhef.nl/en/contact/find-an-employee/"
+}

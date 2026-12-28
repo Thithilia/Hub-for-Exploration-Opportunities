@@ -1,0 +1,32 @@
+@city shenyang | Shenyang | 123.43, 41.80 | state=Liaoning
+@inst Liaoning University — School of Physics
+city: shenyang
+type: university
+url: https://en.lnu.edu.cn/
+research: BESIII, Theoretical particle physics, CEPC.
+coverage: limited
+structure: Liaoning University — School of Physics.
+structureUrl: https://en.lnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Liaoning U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Liaoning University
+topics: BESIII
+url: https://en.lnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Liaoning%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaoshen Kang; Kui-Yong Liu; Fengcai Ma; Yong Ding; Li Gong; Shanshan Su; Yue Xu; Meichen Yu
+
+#unit Theoretical particle physics
+parent: Liaoning University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.lnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Liaoning%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Meng-Kun Jia; Yi-Jie Li; Guang-Zhi Xu; Shuai Gui; Shi-Xing Liu; Yong-Xin Guo; Xu-Yang Liu; Sheng-Juan Jiang; Sai Cui; Asif Ali; Xiao-Peng Wang
+
+#unit CEPC
+parent: Liaoning University
+topics: CEPC
+url: https://en.lnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Liaoning%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fei Huang; Dongyu Yuan
+

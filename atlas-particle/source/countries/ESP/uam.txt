@@ -1,0 +1,16 @@
+@inst Universidad Autónoma de Madrid — Experimental High Energy Physics (Departamento de Física Teórica)
+city: madrid
+type: university
+url: https://www.uam.es/
+research: ATLAS (QCD, jets, photons, Tile Calorimeter), CMS, neutrino physics (Super-Kamiokande, Hyper-Kamiokande), dark matter (SuperCDMS).
+coverage: limited
+structure: Nhóm experimental particle physics thuộc Departamento de Física Teórica, Facultad de Ciencias, UAM (campus Cantoblanco); nhóm lý thuyết của UAM nằm trong IFT UAM-CSIC (mục riêng).
+structureUrl: https://www.uam.es/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "Madrid, Autonoma U." từ 06/2025, chỉ giữ người trong các collaboration thực nghiệm; người lý thuyết đã ghi ở mục IFT. Không có chức danh.
+
+#unit Experimental High Energy Physics
+parent: Departamento de Física Teórica, UAM
+topics: ATLAS, CMS, Super-Kamiokande, Hyper-Kamiokande, SuperCDMS.
+url: https://www.uam.es/
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%2C%20Autonoma%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fernando Barreiro; Claudia Glasman; Juan Terrón Cuadrado; José del Peso; Pablo Collado Soto; Ana Rosario Cueto Gómez; Luis Pascual Domínguez; Miguel Ángel Príncipe Martín; Souad Batlamous; Jorge Fernández de Trocóniz; Luis Labarga; F. J. de Garay Arcones; P. Fernández; D. Samudio

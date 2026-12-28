@@ -1,0 +1,18 @@
+@city patras | Patras | 21.73, 38.25
+@inst University of Patras — Department of Physics
+city: patras
+type: university
+url: https://www.physics.upatras.gr/
+research: Theoretical physics: holography, entanglement, extra dimensions.
+coverage: limited
+structure: Division of Theoretical and Mathematical Physics, Department of Physics, University of Patras.
+structureUrl: https://www.physics.upatras.gr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Patras U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical physics
+parent: University of Patras
+topics: Holography, entanglement, extra dimensions
+url: https://www.physics.upatras.gr/
+src: https://inspirehep.net/literature?q=aff%20%22Patras%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dimitrios Zoakos; Kenji Nishiwaki
+

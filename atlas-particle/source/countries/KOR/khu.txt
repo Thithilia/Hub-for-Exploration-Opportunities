@@ -1,0 +1,31 @@
+@inst Kyung Hee University — Department of Physics
+city: seoul
+type: university
+url: https://physics.khu.ac.kr/
+research: CMS, Theoretical particle physics, Detector R&D và instrumentation.
+coverage: limited
+structure: Kyung Hee University — Department of Physics.
+structureUrl: https://physics.khu.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyung Hee U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Kyung Hee University
+topics: CMS
+url: https://physics.khu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junghwan Goh; Jeonghyeon Shin; Seungjin Yang
+
+#unit Theoretical particle physics
+parent: Kyung Hee University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.khu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nakwoo Kim; Ioannis Papadimitriou; Junggi Yoon; Euihun Joung; Tung Tran; Vatsal Garg; Edoardo Colombo; Enrico Turetta; Himanshu Parihar; J.A. Rosabal; Vinay Malvimat; Yena Suk; Sinong Liu; Hyundong Shin; Byoungjoon Ahn
+
+#unit Detector R&D và instrumentation
+parent: Kyung Hee University
+topics: Detector development, instrumentation
+url: https://physics.khu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hyunho Hwang; Wonsang Hwang
+

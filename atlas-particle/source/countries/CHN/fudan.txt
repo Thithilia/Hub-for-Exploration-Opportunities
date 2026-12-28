@@ -1,0 +1,45 @@
+@inst Fudan University — Department of Physics và Institute of Modern Physics
+city: shanghai
+type: university
+url: https://phys.fudan.edu.cn/
+research: BESIII, Theoretical particle physics, Heavy-ion physics (ALICE, STAR, sPHENIX), CMS, PandaX.
+coverage: limited
+structure: Fudan University — Department of Physics và Institute of Modern Physics.
+structureUrl: https://phys.fudan.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Fudan U., Shanghai (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Fudan University
+topics: BESIII
+url: https://phys.fudan.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xinyu Chen; Xiao Chu; Shaoxu Du; Xiaolong Du; Jianing Guo; Yuping Guo; Shengliang Hu; Xinxiang Liu; Tao Luo; WenDi Niu; Cheng-Ping Shen; Xiaolong Wang; Zheng-Qing Wang; YunLong Xiao; Yiming Xu; Liang Yan; Xueqiang Yan; Ying Yang; Liwen Yu; Mingkuan Yuan; Jiyuan Zhang; Kangshuai Zhu; Wending Zhu; Xiangdong Zeng; Ting Wang; Jing-Zong Zhang; Tengjiao Zhu; Jian-Hao Shi; Suxian Li; X.W. Wu; Ming-Jun Liu; Keyu Shan
+
+#unit Theoretical particle physics
+parent: Fudan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://phys.fudan.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rong-Jun Fu; Yu Xuan Sun; Antonino Marciano; Yi-Yu Lin; Satoshi Nawata; Wenlong Li; Fang Xu; Yuan-Hao Zheng; Tomoki Nosaka; Jingxuan Bu; Runqing Wang; Yermek Aldabergenov; L.Y. Wu; Shen Fang; Mykola Dedushenko; Hamed Adami; Hongliang Jiang; Xin-Li Sheng; Yuan Xin; Hao Zou
+
+#unit Heavy-ion physics (ALICE, STAR, sPHENIX)
+parent: Fudan University
+topics: Heavy-ion physics (ALICE, STAR, sPHENIX)
+url: https://phys.fudan.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Gang Ma; Jin-Hui Chen; Song Zhang; Qi-Ye Shou; Long Ma; Chunjian Zhang; Shuai-Chun Wang; Liuyao Zhang; Zichun Zhou; Jianhui Zhu; Meiyi Chen; Wang Liao; Jiaqi Luo; Ran Tu; Jie Wan; Chunzheng Wang; Yuanzhe Wang; Kegang Xiong; Ruiqi Yin; Dongfang Wang; Wenya Wu; Sameer Aslam; Z. Chen; Prabhupada Dixit; Yu-Han Gao; Jiayin Gu; Yiming Huang; Lu-Meng Liu; Zijian Liu; N. Magdy; Siyuan Ping; Tianhao Shao; M. Wu; Baoshan Xi; Junwen Zhao; G. Zheng; Xiaozhou Yu; Wan-Bing He; Wen-Jie Ma
+
+#unit CMS
+parent: Fudan University
+topics: CMS
+url: https://phys.fudan.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yingzhou Li; Yuntong Zhou; Lourdes Urda Gomez
+
+#unit PandaX
+parent: Fudan University
+topics: PandaX
+url: https://phys.fudan.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Fudan%20U.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dong-Yu Fang; Qiuhong Wang; Zhe Yuan
+

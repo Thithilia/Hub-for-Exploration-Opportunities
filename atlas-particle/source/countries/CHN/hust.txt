@@ -1,0 +1,38 @@
+@inst Huazhong University of Science and Technology (HUST) — School of Physics
+city: wuhan
+type: university
+url: https://english.hust.edu.cn/
+research: Theoretical particle physics, Accelerator physics, JUNO, CEPC.
+coverage: limited
+structure: Huazhong University of Science and Technology (HUST) — School of Physics.
+structureUrl: https://english.hust.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hua-Zhong U. Sci. Tech. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: HUST
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.hust.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20U.%20Sci.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wu-zhong Guo; Zhen-Yu Heng; Chengxue Gao; Bo Feng; Meijian Li; Yan-Jie Zhang; Wen-Bin Liu; Hao-yu Wang; Jiang Long; Qianke Wang; Peng-Shun Luo; Xin-Hao Zhou; Hui-Qiang Shang; Jing-Long Yang; Tao Liu; Kang-Kang Shao; Kai-Wei Huang
+
+#unit Accelerator physics
+parent: HUST
+topics: Accelerator science
+url: https://english.hust.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20U.%20Sci.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kuan-Jun Fan; Qu-Shan Chen; Hao Hu; Tong-Ning Hu; Yi-Feng Zeng; Jia-Lian Zhang; Kai-Wen Hou; Bing Zhu
+
+#unit JUNO
+parent: HUST
+topics: JUNO
+url: https://english.hust.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20U.%20Sci.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu Gu; Junlin Huang; Fanrong Xu; Hao-Xiang Liu; Weirong Zhong; Dongqin Zheng
+
+#unit CEPC
+parent: HUST
+topics: CEPC
+url: https://english.hust.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20U.%20Sci.%20Tech.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qin Qin
+

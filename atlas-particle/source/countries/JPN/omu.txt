@@ -1,0 +1,25 @@
+@city osaka | Osaka | 135.50, 34.59 | state=Osaka
+@inst Osaka Metropolitan University — Department of Physics và NITEP
+city: osaka
+type: university
+url: https://www.omu.ac.jp/en/
+research: TH (NITEP), T2K và ATLAS.
+coverage: limited
+structure: Osaka Metropolitan University — Department of Physics và NITEP.
+structureUrl: https://www.omu.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Osaka Metropolitan University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TH (NITEP)
+parent: Osaka Metropolitan University
+topics: TH (NITEP)
+url: https://www.omu.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Osaka%20Metropolitan%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hiroshi Itoyama; Naoyuki Haba; Sanefumi Moriyama; Takahiro Nishinaka; Kazunobu Maruyoshi; Hikaru Kawai; Nobuhito Maru; Junpei Ikemoto; Keisuke Nagano; Yasuhiro Shimizu; Ryo Hamachika; Shou Tanigawa; Akira Matsumoto; Taiga Miyachi; Akio Nago; Kento Akamatsu; Hikaru Sasaki
+
+#unit T2K và ATLAS
+parent: Osaka Metropolitan University
+topics: T2K và ATLAS
+url: https://www.omu.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Osaka%20Metropolitan%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Seiya; K. Yamamoto; T. Honjo; Y. Kawamura; T. Okusawa; T. Yamamoto; N. Funayama; R. Kawabe; Masako Iwasaki; K. Qiao
+

@@ -1,0 +1,31 @@
+@inst Northeastern University — Department of Physics
+city: boston_ma
+type: university
+url: https://physics.sites.northeastern.edu/
+research: CMS, theoretical particle physics, SuperCDMS.
+coverage: limited
+structure: Northeastern University — Department of Physics.
+structureUrl: https://physics.sites.northeastern.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Northeastern (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Northeastern
+topics: CMS
+url: https://physics.sites.northeastern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northeastern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Emanuela Barberis; Toyoko Orimoto; Louise Skinnari; Darien Wood; George Alverson; Aarif Aarif; Samuel Louis Bein; Johan Bonilla; Benjamin Glenn Bylsma; Mattia Campana; Riley Coltrane Clark; Yixiao Han; Israr Israr; Miaoran Lu; Nicholas Manganelli; Ryan Edward Mccarthy; David Michael Morse; Cort Stewart Thoreson; Emily Tsai; John Dervan; Yacine Haddad; Amrutha Krishna; Petr Levchenko; Jinzheng Li; Ashley Marie Parker; Bingran Wang; Gabriel Madigan; Vivan Nguyen
+
+#unit Theoretical particle physics
+parent: Northeastern
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.sites.northeastern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northeastern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomasz R. Taylor; Fabian Ruehle; James Halverson; Christian Ferko; Ziming Ji; Rafael Álvarez-García; Joydeep Naskar; Ning Bao; Jacob March; Keiichiro Furuya; Vishnu Jejjala
+
+#unit SuperCDMS
+parent: Northeastern
+topics: SuperCDMS
+url: https://physics.sites.northeastern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northeastern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tsuguo Aramaki; Jonathan LeyVa; J. Zheng
+

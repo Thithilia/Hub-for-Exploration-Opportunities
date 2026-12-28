@@ -1,0 +1,31 @@
+@inst Jagiellonian University — Institute of Physics
+city: krakow
+type: university
+url: https://fais.uj.edu.pl/en/
+research: ATLAS, hadron và heavy-ion experiments (NA61/SHINE, HADES), theoretical high energy physics (holography, AdS/CFT, QCD, Monte Carlo event generators, solitons và Skyrmions, random matrices, heavy-ion theory, lattice).
+coverage: limited
+structure: Marian Smoluchowski Institute of Physics và Institute of Theoretical Physics, Faculty of Physics, Astronomy and Applied Computer Science, Jagiellonian University.
+structureUrl: https://fais.uj.edu.pl/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Jagiellonian U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Jagiellonian University
+topics: ATLAS, tau physics, Higgs, trigger
+url: https://fais.uj.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elzbieta Richter-Was; Witold Wojciech Przygoda; Damian Gil; Tomasz Procter; Yuriy Volkotrub
+
+#unit Hadron và heavy-ion experiments (NA61/SHINE)
+parent: Jagiellonian University
+topics: NA61/SHINE, hadron production
+url: https://fais.uj.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Roman Płaneta; J. Brzychczyk; M. Bajda; P. Lasko; P. Staszel
+
+#unit Theoretical high energy physics
+parent: Jagiellonian University
+topics: Holography, QCD, heavy-ion theory, event generators, solitons, lattice, random matrices
+url: https://fais.uj.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Romuald A. Janik; Wojciech Florkowski; Maciej A. Nowak; Michał Praszałowicz; Andrzej Wereszczyński; Leszek Hadasz; Mariusz Sadzikowski; Andrzej Siódmok; Zbigniew Drogosz; Piotr Korcyl; Tomasz Stebel; Katarzyna Sławińska; Tomasz Romańczukiewicz; Michal P. Heller; Yizhuang Liu; Aranya Bhattacharya; Mario Flory; Florian Cougoulic; James Whitehead; Nicola Bortolotti; Lavish Chawla; Wojciech Flieger; Alberto García Martín-Caro; Omkar Shetye; Sudip Kumar Kar; Valeriya Mykhaylova; Samapan Bhadury; Pratixan Sarmah; A. Yu. Korchin; Patryk Mach; Bartosz Grygielski
+

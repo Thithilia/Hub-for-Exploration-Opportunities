@@ -1,0 +1,18 @@
+@city pohang | Pohang | 129.36, 36.02 | state=North Gyeongsang
+@inst Pohang University of Science and Technology (POSTECH) — Department of Physics
+city: pohang
+type: university
+url: https://physics.postech.ac.kr/
+research: Theoretical particle physics.
+coverage: limited
+structure: Pohang University of Science and Technology (POSTECH) — Department of Physics.
+structureUrl: https://physics.postech.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation POSTECH (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: POSTECH
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.postech.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22POSTECH%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ki-Seok Kim; Seung-il Nam; Hyeon Jung Kim; Hyun-Sik Jeong; Jin Mo Bok; Debangshu Mukherjee; Heribertus Bayu Hartanto; Samson Clymton; Daniele Bielli; Yoon-Seok Choun; Shohei Okawa; Matti Järvinen; Seung-Jong Yoo
+

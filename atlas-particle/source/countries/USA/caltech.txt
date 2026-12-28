@@ -1,0 +1,39 @@
+@city pasadena_ca | Pasadena, CA | -118.14, 34.15 | state=CA
+@inst California Institute of Technology — Division of Physics, Mathematics and Astronomy
+city: pasadena_ca
+type: university
+url: https://pma.caltech.edu/
+research: CMS, NOvA và DUNE, SuperCDMS, theoretical particle physics.
+coverage: limited
+structure: California Institute of Technology — Division of Physics, Mathematics and Astronomy.
+structureUrl: https://pma.caltech.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Caltech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Caltech
+topics: CMS
+url: https://pma.caltech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Harvey Newman; Maria Spiropulu; Ren-Yuan Zhu; Adolf Bornheim; Si Xie; Jean-Roch Vlimant; Alexander Mayanka Albert; Soham Bhattacharya; Olmo Cerri; Zichun Hao; Raghav Kansal; Ludovico Mori; Guillermo Reales Gutierrez; Thomas Coulter Sievert; Paul William Simmerling; Elise Juliette Sledge; Chang Sun; Raymond Wynne; Jiajing Mao
+
+#unit NOvA và DUNE
+parent: Caltech
+topics: NOvA và DUNE
+url: https://pma.caltech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ryan Patterson; Leon Mualem; K. Sutton; Alejandro Diaz; Scott Schwartz
+
+#unit SuperCDMS
+parent: Caltech
+topics: SuperCDMS
+url: https://pma.caltech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.R. Golwala; J.R. Xiong
+
+#unit Theoretical particle physics
+parent: Caltech
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://pma.caltech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Caltech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kathryn M. Zurek; David Simmons-Duffin; Vasiliy Dommes; Austin Batz; Marc S. Klinger; Alexandre Homrich; Jaewon Song; George Yuzhe Zhou
+

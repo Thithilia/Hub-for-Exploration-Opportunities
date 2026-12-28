@@ -1,0 +1,108 @@
+@city vienna | Vienna (Wien) | 16.37, 48.21
+@inst Marietta Blau Institute for Particle Physics (MBI) — Austrian Academy of Sciences
+city: vienna
+type: institute
+url: https://www.oeaw.ac.at/mbi/
+research: CMS (BSM searches, top quark, EFT, Outer Tracker upgrade), Belle II (flavour physics, SVD), ALICE (strangeness, ITS), rare event searches (CRESST, COSINUS, NUCLEUS), precision experiments với antimatter và exotic atoms (ASACUSA, antihydrogen, kaonic atoms), detector development (silicon sensors, timing detectors), gravitational waves, machine learning cho HEP, theory of new physics (dark matter, BSM).
+coverage: full
+structure: Viện của Austrian Academy of Sciences (ÖAW), hình thành từ việc hợp nhất Institute of High Energy Physics (HEPHY) và Stefan Meyer Institute for Subatomic Physics (SMI); các research group: CMS, Belle, ALICE, Detector Development, Exotic Atoms/Precision Experiments, Gravitational Waves, Machine Learning, Rare Event Searches, Theoretical Physics.
+structureUrl: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+scope: Danh bạ MitarbeiterInnen của MBI (12/2026) có tên và chức danh nhưng không ghi nhóm; nhóm được xác định theo chức danh "Gruppenleiter" và theo INSPIRE-HEP (collaboration/arXiv). Người không xác định được nhóm để ở mục riêng. Bỏ kỹ thuật viên, hành chính, thực tập sinh và sinh viên Diplom.
+
+#unit Ban giám đốc
+parent: MBI
+topics: Institute leadership.
+url: https://www.oeaw.ac.at/mbi/
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+pp: Direktor | Jochen Schieck; Eberhard Widmann
+p: Christoph Schwanda | Stellvertretender Direktor
+p: Olha Drozd | Scientific Coordinator
+
+#unit CMS
+parent: MBI
+topics: CMS, BSM searches, top quark, EFT, Outer Tracker, reinterpretation (SModelS).
+url: https://www.oeaw.ac.at/mbi/forschung/cms-experiment-am-lhc
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen ; https://inspirehep.net/literature?q=aff%20%22Marietta%20Blau%20Inst.%2C%20Vienna%22%20and%20de%20%3E%202025-06
+p: Robert Schöfbeck | Gruppenleiter CMS
+pp: Senior research associate | Wolfgang Adam; Wolfgang Waltenberger
+pp: Wissenschaftler (scientist) | Lisa Benato; Marko Dragicevic; Dietrich Liko; Manfred Krammer; Natascha Krammer
+p: Ang Li | Chưa rõ chức danh (nguồn không phân loại)
+pp: PD | Stefan Gundacker; Niels Jonas Van den Bossche
+
+#unit Belle II
+parent: MBI
+topics: Belle II, flavour physics, silicon vertex detector (SVD).
+url: https://www.oeaw.ac.at/mbi/forschung/belle-experiment-am-kek
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Christoph Schwanda | Gruppenleiter Belle
+pp: PD | Michel Bertemes; Rajesh Kumar Maiti
+
+#unit ALICE
+parent: MBI
+topics: ALICE, strangeness production, ITS.
+url: https://www.oeaw.ac.at/mbi/forschung/alice-experiment-at-lhc
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: David Dobrigkeit Chinellato | Juniorgruppenleiter ALICE
+p: Romain Schotter | PD
+pp: NCS | Oussama Benchikhi; Jesper Jan Walter Karlsson Gumprecht
+
+#unit Rare Event Searches (CRESST, COSINUS, NUCLEUS)
+parent: MBI
+topics: Dark matter direct detection, CRESST, COSINUS, NUCLEUS, cryogenic detectors, coherent neutrino scattering.
+url: https://www.oeaw.ac.at/mbi/forschung/rare-event-searches-experimente
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Jochen Schieck | Gruppenleiter Rare Event Searches
+pp: Wissenschaftler (scientist) | Florian Reindl; Vasile Mihai Ghete
+pp: PD | Holger Kluck; Samir Banik; Mariano Cababie; Dominik Fuchs; Janina Dorin Hakenmüller; Vanessa Zema; Moritz Kellermann
+pp: NCS | Alexander Böhmer; Philipp Schreiner; Felix Wagner; Lorenzo Valla
+
+#unit Precision Experiments (antimatter, exotic atoms)
+parent: MBI
+topics: ASACUSA, antihydrogen hyperfine structure, kaonic atoms, exotic atoms.
+url: https://www.oeaw.ac.at/mbi/forschung/precision-experiments
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Eberhard Widmann | Gruppenleiter Precision Experiments
+p: Martin Simon | Senior Academy Scientist
+p: Katharina Schreiner | NCS
+
+#unit Detector Development
+parent: MBI
+topics: Silicon sensors, timing detectors, HL-LHC upgrades.
+url: https://www.oeaw.ac.at/mbi/forschung/detektorentwicklung
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Thomas Bergauer | Gruppenleiter Detektorentwicklung
+p: Simon-Emanuel Waid | PD
+pp: NCS | Sebastian Alexander Onder; Daniel Radmanovac
+
+#unit Gravitational Waves
+parent: MBI
+topics: Gravitational waves, LIGO-Virgo-KAGRA, Einstein Telescope.
+url: https://www.oeaw.ac.at/mbi/forschung/gravitational-waves
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Gianluca Inguglia | Gruppenleiter Gravitational Waves
+pp: PD | Huw John Macdougall Haigh; Ulyana Dupletsa
+
+#unit Machine Learning
+parent: MBI
+topics: Machine learning cho HEP, generative models, fast simulation.
+url: https://www.oeaw.ac.at/mbi/forschung/machine-learning
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Claudius Krause | Gruppenleiter Machine Learning
+
+#unit Theoretical Physics (Theorie Neue Physik)
+parent: MBI
+topics: Dark matter, BSM physics, astroparticle phenomenology.
+url: https://www.oeaw.ac.at/mbi/forschung/theoretische-physik
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+p: Josef Pradler | Gruppenleiter Theorie Neue Physik
+pp: PD | Shaoping Li; Mukul Sholapurkar; Daohan Wang; Ricardo Filipe Coelho Barrue; Florian Hechenberger
+pp: NCS | Maximilian Fahrecker; Stefan Daniel Nellen Mondragon; Garance Lankester-Broche
+
+#unit Thành viên chưa xác định nhóm
+parent: MBI
+topics: Danh bạ MBI không ghi nhóm; INSPIRE không đủ dữ liệu để xếp nhóm.
+url: https://www.oeaw.ac.at/mbi/
+src: https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen
+pp: PD | Roberto Russo; Ross Sheldon; Wolfgang Treberer-Treberspurg; Luigi Dello Stritto; Victoria Kletzl-Teuffenbach
+pp: NCS | Sarah Braun; Cristhian Xavier Brito Ricaurte; Marcus Bumbar; Matti Cerwenka; Peter Fischer; Juraj Habala; Zofia Juda; Viktoria Kraxberger; Arastu Pandey; Felix Ulrich-Pur; Danaé Valdenaire; Alina Weiser; Niels Wernicke; Fabian Zierler
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander Boeschoten; Andreea Pavel

@@ -1,0 +1,35 @@
+@city clermont | Clermont-Ferrand | 3.08, 45.78
+
+@inst LPCA — Laboratoire de Physique de Clermont Auvergne (CNRS/IN2P3, Université Clermont Auvergne)
+city: clermont
+type: institute
+url: https://lpca.in2p3.fr/
+research: ATLAS, ALICE, LHCb và CKMFitter, COMET (muon), cosmology (LSST/ZTF, FINK); lý thuyết: lepton flavour và neutrino, dark matter, physics beyond the Standard Model.
+coverage: partial
+structure: Phòng thí nghiệm hỗn hợp của CNRS và Đại học Clermont Auvergne ở Aubière, gồm pôle Lý thuyết và pôle Hạt và Vũ trụ, cùng các nhóm môi trường và y tế.
+structureUrl: https://lpc-clermont.in2p3.fr/IMG/pdf/organigramme-2026-06.pdf
+scope: Nhóm Lý thuyết đủ theo trang của nhóm (12/2026); các nhóm thực nghiệm mới có trưởng nhóm theo sơ đồ tổ chức 06/2026.
+
+#unit Nhóm Lý thuyết
+parent: LPCA
+topics: Lepton flavour violation và neutrino nặng, dark matter, phenomenology vị, hadron structure.
+url: https://lpc-clermont.in2p3.fr/-Theorie-
+src: https://lpc-clermont.in2p3.fr/-Theorie-
+p: Ana M. Teixeira | Giám đốc nghiên cứu CNRS; trưởng nhóm lý thuyết
+pp: Nghiên cứu viên CNRS | Andreas Goudelis; Salvador Rosauro-Alcaraz
+pp: GS | Vincent Morénas; Jean Orloff
+p: Jean-François Mathiot | Giám đốc nghiên cứu danh dự (émérite)
+pp: NCS | Adrian Darricau; Thomas Reggio
+x: Ana Martin | Khách mời dài hạn (IFIC Valencia)
+
+#unit Trưởng các nhóm thực nghiệm
+parent: Pôle Hạt và Vũ trụ, LPCA
+topics: ATLAS, ALICE, LHCb, COMET, LSST/ZTF và FINK.
+url: https://lpc-clermont.in2p3.fr/IMG/pdf/organigramme-2026-06.pdf
+src: https://lpc-clermont.in2p3.fr/IMG/pdf/organigramme-2026-06.pdf
+p: Djamel Boumediene | Trưởng nhóm ATLAS
+p: Xavier Lopez | Trưởng nhóm ALICE
+p: Stéphane Monteil | Trưởng nhóm LHCb
+p: Cristina Cârloganu | Trưởng nhóm COMET
+p: Philippe Gris | Trưởng nhóm LSST/ZTF
+p: Emille Ishida | Trưởng nhóm FINK

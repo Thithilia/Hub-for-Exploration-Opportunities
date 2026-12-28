@@ -1,0 +1,25 @@
+@city kent_oh | Kent, OH | -81.36, 41.15 | state=OH
+@inst Kent State University — Department of Physics
+city: kent_oh
+type: university
+url: https://www.kent.edu/physics
+research: STAR, theoretical particle physics.
+coverage: limited
+structure: Kent State University — Department of Physics.
+structureUrl: https://www.kent.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kent State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit STAR
+parent: Kent State
+topics: STAR
+url: https://www.kent.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Kent%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Declan Keane; Spyridon Margetis; Zhangbu Xu; Albandry Alshammri; Emilie Duckworth; Maci Kesler; Sooraj Radhakrishnan; Daniel Samuel; Ashik Ikbal Sheikh; Shilpa; Chun Yuen Tsang
+
+#unit Theoretical particle physics
+parent: Kent State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.kent.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Kent%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew D. Hanlon; Ricardo L.S. Farias; Qi Shi; Bruno S. Lopes
+

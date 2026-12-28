@@ -1,0 +1,32 @@
+@city piscataway_nj | Piscataway, NJ | -74.46, 40.55 | state=NJ
+@inst Rutgers University — NHETC và Department of Physics and Astronomy
+city: piscataway_nj
+type: university
+url: https://www.physics.rutgers.edu/
+research: CMS, TH (NHETC), Neutrino và heavy-ion (DUNE, MicroBooNE, STAR).
+coverage: limited
+structure: Rutgers University — NHETC và Department of Physics and Astronomy.
+structureUrl: https://www.physics.rutgers.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rutgers (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Rutgers
+topics: CMS
+url: https://www.physics.rutgers.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rutgers%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuri Gershtein; Eva Halkiadakis; Amitabh Lath; Sunil Somalwar; Scott David Thomas; John Paul Chou; Stephen Richard Schnetzer; Robert Stone; Brandon Chiarito; Sean Michael Donnelly; Divya Gadkari; Connor Houghton; David Adam Jaroslawski; Amandeep Kaur; Adam Albert Kobert; Jordan Martins; Philip Jason Meltzer; Khovesh Anthony Ramdin; Benjamin Rand; Joseph Reichert; Prafulla Saha; Steffie Ann Thayil; Jay Vora; Maximilian Dieter Perez Prada; Steven Vincent Clark; Sotiroulla Konstantinou; Ian Laflotte; Roy Joaquin Montalvo; Kevin Connor Nash; Olena Karacheban; Hardik Routray; Hui Wang; M. Heindl
+
+#unit TH (NHETC)
+parent: Rutgers
+topics: TH (NHETC)
+url: https://www.physics.rutgers.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rutgers%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tom Banks; David Shih; Matthew R. Buckley; Elias Furrer; Ananda Roy; Sofia Palacios Schweitzer; Ranveer Kumar Singh; Willy Fischler
+
+#unit Neutrino và heavy-ion (DUNE, MicroBooNE, STAR)
+parent: Rutgers
+topics: Neutrino và heavy-ion (DUNE, MicroBooNE, STAR)
+url: https://www.physics.rutgers.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rutgers%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew Mastbaum; Sevil Salur; Panagiotis Englezos; Anthony Zummo; K. Lin; C. Nguyen; Winston Li; Tanmay Pani; Diptanil Roy
+

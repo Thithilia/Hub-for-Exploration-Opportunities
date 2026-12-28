@@ -1,0 +1,23 @@
+@city graz | Graz | 15.44, 47.07
+@inst University of Graz — Theoretical Elementary Particle Physics (Institute of Physics)
+city: graz
+type: university
+url: https://particle.uni-graz.at/
+research: Non-perturbative QFT, lattice QCD (complex Langevin, finite density), functional methods (Dyson-Schwinger, Bethe-Salpeter), hadron structure và exotic hadrons, gauge-invariant Higgs physics, dark matter và neutrinos, quantum gravity (asymptotic safety), collider phenomenology và parton showers.
+coverage: full
+structure: Research group Theoretical Elementary Particle Physics trong Fachbereich Theoretische Physik, Institute of Physics (NAWI Graz); Doctoral Academy Consortium Theoretical Particle Physics.
+structureUrl: https://particle.uni-graz.at/en/team/
+scope: Theo trang Team của nhóm (12/2026); bỏ nhân viên IT và văn phòng. Suchita Kulkarni và Simon Plätzer có bài ghi Graz trên INSPIRE-HEP nhưng không có trên trang Team; ghi riêng.
+
+#unit Theoretical Elementary Particle Physics
+parent: Institute of Physics, University of Graz
+topics: Lattice QCD, functional methods, hadron physics, Higgs physics, dark matter, quantum gravity, parton showers.
+url: https://particle.uni-graz.at/
+src: https://particle.uni-graz.at/en/team/ ; https://particle-phd.uni-graz.at/en/principal-investigators/
+p: Axel Maas | Univ.-Prof., Fachbereichsleiter
+pp: GS | Reinhard Alkofer; Alessia Platania; Christof Gattringer
+p: Leonid Glozman | Assoz. Prof.
+pp: Ass. Prof. | Dénes Sexty; Gernot Eichmann
+pp: Chưa rõ chức danh (nguồn không phân loại) | Suchita Kulkarni; Simon Plätzer
+pp: PD | Michael Mandl; Gabriel Assant
+pp: NCS | Enno Carstensen; Elizabeth Dobson; Eduardo Ferreira; Joshua Lockyer; Tomas Leistrum; Luigi de Gennaro

@@ -1,0 +1,39 @@
+@city victoria_bc | Victoria, BC | -123.31, 48.46 | state=BC
+@inst University of Victoria — Department of Physics and Astronomy
+city: victoria_bc
+type: university
+url: https://www.uvic.ca/science/physics/
+research: ATLAS, Belle II và LHCb, P-ONE (Ocean Networks Canada), Theoretical particle physics.
+coverage: limited
+structure: University of Victoria — Department of Physics and Astronomy.
+structureUrl: https://www.uvic.ca/science/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UVic (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: UVic
+topics: ATLAS
+url: https://www.uvic.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UVic%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Randall Sobie; Michel Lefebvre; R.A. McPherson; Richard Keeler; Justin Albert; Heather Russell; Kees Benkendorfer; Leesa Brown; Maxwell Cui; Mitch Kelly; Ho Chun Lau; Juliette Martin; John Patrick Mc Gowan; Robert Paul McGovern; Jose Pretel; Juan Cristobal Rivera Vergara; Dominique Trischuk; Evan Michael Carlson; Joseph Earl Lambert; Kenji Hamano; Clement Camincher; Charlie Chen; Maheyer Jamshed Shroff; Margaret Lutz; Boping Chen
+
+#unit Belle II và LHCb
+parent: UVic
+topics: Belle II và LHCb
+url: https://www.uvic.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UVic%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Kowalewski; John Michael Roney; Caleb Miller; Philipp Horak; Alexandre Beaubien; Thomas Blake
+
+#unit P-ONE (Ocean Networks Canada)
+parent: UVic
+topics: P-ONE (Ocean Networks Canada)
+url: https://www.uvic.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UVic%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | N. Baily; A.J. Baron; P. Bunton; D. Hembroff; M. Herle; S. Kerschtien; A. Lam; T. Lavallee; C. Magee; B. Pirenne; E. Price; B. Winnicky-Lewis
+
+#unit Theoretical particle physics
+parent: UVic
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.uvic.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22UVic%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Ritz; Pavel K. Kovtun; Kristan Jensen; Prateksh Dhivakar; Javier F. Acevedo; Afif Omar; Raphael E. Hoult; Peter Reimitz
+

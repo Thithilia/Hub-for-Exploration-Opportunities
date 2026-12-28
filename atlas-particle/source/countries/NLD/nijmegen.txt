@@ -1,0 +1,47 @@
+@city nijmegen | Nijmegen | 5.86, 51.84
+
+@inst Radboud Universiteit Nijmegen — High Energy Physics department (IMAPP)
+city: nijmegen
+type: university
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics
+research: ATLAS (Higgs physics, b-jet tagging, dark matter searches, muon detector readout), ultra-high-energy cosmic rays tại Pierre Auger (radio detection), neutrino (PTOLEMY, DUNE); lý thuyết: supersymmetry, dark matter, resummation, effective field theory, long-lived particles; quantum gravity (causal dynamical triangulations, asymptotic safety) và strong gravity.
+coverage: full
+structure: Department High Energy Physics thuộc Institute for Mathematics, Astrophysics and Particle Physics (IMAPP), Faculty of Science; trưởng department Badri Krishnan. Các nhóm thực nghiệm là thành viên Nikhef.
+structureUrl: https://www.ru.nl/en/imapp/about
+scope: Theo mục "Members" trên trang của bốn nhóm Collider Physics, Cosmic Rays, Particle Physics Theory và Quantum & Strong Gravity (12/2026). Trang nhóm thực nghiệm chỉ ghi cán bộ; postdoc và nghiên cứu sinh thực nghiệm có trong danh sách Nikhef.
+
+#unit Collider Physics (ATLAS)
+parent: High Energy Physics department, IMAPP
+topics: Higgs physics, lepton flavour violation, b-jet tagging, dark matter searches, ATLAS muon detector upgrade.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics
+src: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/collider-physics
+p: Frank Filthaut | Đồng trưởng phần ATLAS của chương trình LHC Hà Lan
+p: Nicolo de Groot | Phó trưởng khoa phụ trách đào tạo (vice dean of education)
+p: Pamela Ferrari | Giáo sư (extraordinary professor, instrumentation)
+pp: Cán bộ (staff member) | Sascha Caron; Mengqing Wu
+
+#unit Cosmic Rays (Pierre Auger)
+parent: High Energy Physics department, IMAPP
+topics: Radio detection của cosmic rays, UHECR composition, calibration và analysis tại Pierre Auger Observatory.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays
+src: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/cosmic-rays ; https://www.ru.nl/en/education/masters/particle-and-astrophysics/about-our-research
+p: Sijbrand de Jong | Giáo sư; trưởng khoa (dean)
+pp: Cán bộ (staff member) | Cristina Galea; Harm Schoorlemmer; Charles Timmermans
+
+#unit Particle Physics Theory
+parent: High Energy Physics department, IMAPP
+topics: Supersymmetry, dark matter, resummation và renormalisation, effective field theories, long-lived particles.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory
+src: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/particle-physics-theory
+pp: Cán bộ (staff member) | Wim Beenakker; Susanne Westhoff
+pp: NCS | Henning Bröker; Mila Keijer; David Venhoek; Anh Vu Phan
+
+#unit Quantum & Strong Gravity
+parent: High Energy Physics department, IMAPP
+topics: Quantum gravity (causal dynamical triangulations, asymptotic safety), strong gravity và gravitational waves.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity
+src: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/high-energy-physics/gravity
+p: Badri Krishnan | Trưởng department High Energy Physics (strong gravity)
+pp: Cán bộ (staff member) | Renate Loll; Frank Saueressig; Timothy Budd; Béatrice Bonga
+pp: PD | Luca Buoninfante; Pawan Kumar Gupta; Dániel Németh
+pp: NCS | Jesse Daas; Agustín Silva; Stamatis Vretinaris; Jian Wang; Bart Zonneveld

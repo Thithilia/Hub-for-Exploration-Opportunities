@@ -1,0 +1,135 @@
+@city villigen | Villigen | 8.22, 47.54
+
+@inst Paul Scherrer Institut (PSI) — Laboratory for Particle Physics (LTP)
+city: villigen
+type: institute
+url: https://www.psi.ch/en/ltp
+research: Low-energy precision particle physics với chùm muon, pion và ultracold neutrons cường độ cao nhất thế giới (MEG II, Mu3e, muonic atoms, n2EDM); pixel detector cho CMS; precision theory QED/QCD và effective field theory.
+coverage: full
+structure: Laboratory for Particle Physics (LTP) thuộc Trung tâm Khoa học Neutron và Muon của PSI, gồm các nhóm High energy physics, Muon physics, Ultracold neutron physics và Lý thuyết.
+structureUrl: https://www.psi.ch/en/ltp
+scope: Danh sách đầy đủ theo trang People của từng nhóm (12/2026), mỗi người có trang riêng ở PSI. Trang nhóm Muon, Lý thuyết và UCN không ghi chức danh cho phần lớn thành viên, nên vai trò để là "nguồn không phân loại". Bỏ trợ lý hành chính.
+
+#unit Nhóm High energy physics (High Energy Physics)
+parent: LTP, PSI
+topics: Silicon pixel detector cho CMS (Phase-2), phân tích B-physics tại CMS, vi mạch đọc tín hiệu.
+url: https://www.psi.ch/en/ltp-high-energy-physics
+src: https://www.psi.ch/en/ltp-high-energy-physics/people
+p: Lea Michaela Caminada | Giáo sư; trưởng nhóm | https://www.psi.ch/de/ltp-high-energy-physics/people/lea-michaela-caminada
+p: Shreyas Sunil Bakare | Nghiên cứu sinh (UZH) | https://www.psi.ch/en/people/shreyas-sunil-bakare
+p: Aliakbar Ebrahimi | Nhà khoa học (PSI Founder Fellow) | https://www.psi.ch/de/people/aliakbar-ebrahimi
+p: Wolfram Erdmann | Nhà khoa học cao cấp | https://www.psi.ch/en/ltp-high-energy-physics/people/wolfram-erdmann
+p: Abderrahmane Ghimouz | PD | https://www.psi.ch/de/people/abderrahmane-ghimouz
+p: Roland Paul Horisberger | Nhà khoa học cao cấp (emeritus) | https://www.psi.ch/en/ltp-high-energy-physics/people/roland-paul-horisberger
+p: Ho-Ya Huang | Nghiên cứu sinh (UZH) | https://www.psi.ch/de/people/ho-ya-huang
+p: Quentin Ingram | Nhà khoa học cao cấp (emeritus) | https://www.psi.ch/en/ltp-high-energy-physics/people/quentin-ingram
+p: Hans-Christian Kästli | Nhà khoa học cao cấp | https://www.psi.ch/en/ltp-high-energy-physics/people/hans-christian-kastli
+p: Bohdan Kotlinski | Nhà khoa học cao cấp (emeritus) | https://www.psi.ch/en/ltp-high-energy-physics/people/bohdan-kotlinski
+p: Clemens Gregor Lange | Nhà khoa học cao cấp | https://www.psi.ch/de/people/clemens-gregor-lange
+p: Urs Langenegger | Nhà khoa học cao cấp | https://www.psi.ch/en/ltp-high-energy-physics/people/urs-langenegger
+p: Ennio Monteil | Kỹ sư thiết kế chip | https://www.psi.ch/de/people/ennio-monteil
+p: Aliya Nigamova | PD | https://www.psi.ch/de/people/aliya-nigamova
+p: Lars Noehte | Nghiên cứu sinh (UZH)
+p: Noah Piqué | Electronics technician | https://www.psi.ch/de/people/noah-pique
+p: Livio Redard-Jacot | Nghiên cứu sinh (UZH) | https://www.psi.ch/de/people/livio-redard-jacot
+p: Tilman Volker Rohe | Nhà khoa học cao cấp | https://www.psi.ch/en/ltp-high-energy-physics/people/tilman-volker-rohe
+p: Paul Martin Sander | Nghiên cứu sinh (ETH Zurich) | https://www.psi.ch/de/people/paul-martin-sander
+p: Katharina Sophia Schäuble | Nghiên cứu sinh (UZH) | https://www.psi.ch/de/people/katharina-sophia-schaeuble
+p: Silvan Streuli | Kỹ thuật viên | https://www.psi.ch/en/ltp-high-energy-physics/people/silvan-streuli
+p: Mathilde Lodovica Witt | Nghiên cứu sinh (UZH) | https://www.psi.ch/de/people/mathilde-lodovica-witt
+
+#unit Nhóm Muon physics (Muon Physics)
+parent: LTP, PSI
+topics: Tìm lepton-flavour-violating decays (MEG II, Mu3e), laser spectroscopy muonic atoms, electric dipole moment của muon, chùm muon cường độ cao (HIMB).
+url: https://www.psi.ch/en/ltp-muon-physics
+src: https://www.psi.ch/en/ltp-muon-physics/people
+p: Aldo Sady Antognini | Giáo sư (nguồn không phân loại chức danh) | https://www.psi.ch/en/ltp-muon-physics/people/aldo-sady-antognini
+p: Catherine Binu | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/catherine-binu
+p: Miguel Carmona Oliveira Dos Santos Ferro | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/miguel-carmona-oliveira-dos-santos-ferro
+p: Daniele D'Ignazio | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/daniele-dignazio
+p: Lapo Dispoto | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/lapo-dispoto
+p: Alexander Golossanov | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/alexander-golossanov
+p: Michael Heines | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/michael-heines
+p: David Höhl | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/david-hoehl
+p: Johannes Alexander Jäger | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/johannes-alexander-jaeger
+p: Pranas Juknevicius | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/lsm/people/pranas-juknevicius
+p: Peter-Raymond Kettle | Thành viên (nguồn không phân loại) | https://www.psi.ch/en/ltp-muon-physics/people/peter-raymond-kettle
+p: Muharrem Kilinc | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/muharrem-kilinc
+p: Andreas Knecht | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-muon-physics/people/andreas-knecht
+p: Antonios Kontopoulos | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/antonios-kontopoulos
+p: Simone Mariottini | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/simone-mariottini
+p: Amit Nanda | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/amit-nanda
+p: Angela Papa | Giáo sư (nguồn không phân loại chức danh) | https://www.psi.ch/en/ltp-muon-physics/people/angela-papa
+p: Claude Charles Petitjean | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-muon-physics/people/claude-charles-petitjean
+p: Fabian Raab | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/fabian-raab
+p: Stefan Ritt | Trưởng nhóm | https://www.psi.ch/en/ltp-muon-physics/people/stefan-ritt
+p: Thomas Theodor Rudzki | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/thomas-theodor-rudzki
+p: Simon Emanuel Scheidegger | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/simon-emanuel-scheidegger
+p: Philipp Schmidt-Wellenburg | Giáo sư (nguồn không phân loại chức danh) | https://www.psi.ch/en/ltp-muon-physics/people/philipp-schmidt-wellenburg
+p: Ivan Solovyev | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/ivan-solovyev
+p: Antoine Venturini | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/antoine-venturini
+p: Carlo Veo | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/carlo-veo
+p: Simone Johanna Wenger | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/simone-johanna-wenger
+p: Aziza Zendour | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/aziza-zendour
+
+#unit Nhóm Lý thuyết (Theory)
+parent: LTP, PSI
+topics: Tính toán QED/QCD bậc cao cho thí nghiệm chính xác, effective field theory, Higgs physics, scattering amplitudes và gravitational waves.
+url: https://www.psi.ch/en/ltp-theory
+src: https://www.psi.ch/en/ltp-theory/people
+p: Adrian Signer | Giáo sư; trưởng nhóm | https://www.psi.ch/en/ltp-theory/people/adrian-signer
+p: Sebastian Eike Pögel | PD | https://www.psi.ch/en/people/sebastian-eike-pogel
+p: Jason Aebischer | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/jason-aebischer
+p: Emma Julie Bianchi | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/emma-julie-bianchi
+p: Lisa Biermann | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/lisa-biermann
+p: Fausto Boniotti | Thành viên (nguồn không phân loại) | https://www.psi.ch/it/people/fausto-boniotti
+p: Jamie Mark Chang | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/jamie-mark-chang
+p: Sudeepan Datta | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/sudeepan-datta
+p: Yizhou Fang | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/yizhou-fang
+p: Sara Gündogdu | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/sara-guendogdu
+p: Franziska Hagelstein | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/franziska-hagelstein
+p: Luis Hourtz | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/luis-hourtz
+p: Dominic Nadim Huber | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/dominic-nadim-huber
+p: Harald Ita | Giáo sư (nguồn không phân loại chức danh) | https://www.psi.ch/de/people/harald-ita
+p: Gregor Willy Kälin | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/gregor-willy-kaelin
+p: Viktor Leander Kuschke | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/viktor-leander-kuschke
+p: Fabian Lange | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/fabian-lange
+p: Òscar Lara Crosas | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/oscar-lara-crosas
+p: Eirini Lymperiadou | Thành viên (nguồn không phân loại) | https://www.psi.ch/en/people/eirini-lymperiadou
+p: Tunay Oruc | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/tunay-oruc
+p: Zachary Alex Polonsky | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/node/75077
+p: David Radic | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/david-radic
+p: Nemi Liv Schär | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/nemi-liv-schaer
+p: Dominic Noel Schwenkreis | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/dominic-noel-schwenkreis
+p: Vladyslava Sharkovska | Thành viên (nguồn không phân loại) | https://www.psi.ch/en/people/vladyslava-sharkovska
+p: Emre Sitti | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/emre-sitti
+p: Eleftheria Solomonidi | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/eleftheria-solomonidi
+p: Michael Jens Spira | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-theory/people/michael-jens-spira
+p: Peter Matthias Stoffer | Giáo sư (nguồn không phân loại chức danh) | https://www.psi.ch/de/people/peter-matthias-stoffer
+p: Jan-Niklas Toelstede | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/jan-niklas-toelstede
+p: Shi Xu | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/shi-xu
+p: Yelyzaveta Yedelkina | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/yelyzaveta-yedelkina
+p: Silvia Zanoli | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/silvia-zanoli
+p: Max Frederik Zoller | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/max-frederik-zoller
+
+#unit Nhóm Ultracold neutrons (UCN Physics)
+parent: LTP, PSI
+topics: Nguồn ultracold neutrons của PSI, đo electric dipole moment của neutron (n2EDM), fundamental neutron physics.
+url: https://www.psi.ch/en/ltp-ucn-physics
+src: https://www.psi.ch/en/ltp-ucn-physics/people
+p: Bernhard Lauss | Trưởng nhóm | https://www.psi.ch/en/ltp-ucn-physics/people/bernhard-lauss
+p: Georg Bison | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-ucn-physics/people/georg-bison
+p: Gian Luca Caratsch | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/gian-luca-caratsch
+p: Esther Louise Chauvel | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/esther-louise-chauvel
+p: Wenting Chen | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/ltp-ucn-physics/people/wenting-chen
+p: Valentin Jan Czamler | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/valentin-jan-czamler
+p: Manfred Daum | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-ucn-physics/people/manfred-daum
+p: Cameron Blake Erickson | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/cameron-blake-erickson
+p: Jake David Johnson | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/people/jake-david-johnson
+p: Rolf José Koch | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/rolf-jose-koch
+p: Michael Basil Meier | Thành viên (nguồn không phân loại) | https://www.psi.ch/en/ltp-ucn-physics/people/michael-basil-meier
+p: Dieter Achim Ries | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/de/people/dieter-achim-ries
+p: Michélle Schärer | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/michelle-schaerer
+p: Nikolaus Stephan Edler von Schickh | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/people/nikolaus-stephan-edler-von-schickh
+p: Vincent van de Vijfeijken | Thành viên (nguồn không phân loại) | https://www.psi.ch/de/lin/people/vincent-van-de-vijfeijken
+p: Geza Zsigmond | Thành viên có bằng TS (nguồn không phân loại) | https://www.psi.ch/en/ltp-ucn-physics/people/geza-zsigmond

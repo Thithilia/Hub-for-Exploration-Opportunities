@@ -1,0 +1,45 @@
+@inst University of California, Berkeley — Department of Physics
+city: berkeley_ca
+type: university
+url: https://physics.berkeley.edu/
+research: theoretical particle physics, ALICE và STAR, ATLAS, Dark matter (LZ, TESSERACT), Neutrino physics (DUNE, CUORE, IceCube).
+coverage: limited
+structure: University of California, Berkeley — Department of Physics.
+structureUrl: https://physics.berkeley.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Berkeley (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: UC Berkeley
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.berkeley.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Berkeley%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hitoshi Murayama; Lawrence J. Hall; Yasunori Nomura; Christian W. Bauer; André Walker-Loud; Raúl A. Briceño; Simon Knapen; Nicholas L. Rodd; Bea Noether; Stefania Gori; Katherine Fraser; Erwin H. Tanin; Dawid Maskalaniec; Bowen Shi; Zhiquan Sun; Elisa Todarello; Malcolm Lazarow; Gabriele Di Ubaldo; Luca V. Iliesiu; Andrea Shindler; Jan Antoni Boruch; Digvijay Roy Varier; Christiane Scherb; Joey Takach; Kevin Zhou; Felipe G. Ortega-Gama; Jeevan Chandra; Wyatt A. Smith; Marius D. Thomas; Anirudh Prabhu; Neel S. Modi; Kyle James Ritchie
+
+#unit ALICE và STAR
+parent: UC Berkeley
+topics: ALICE và STAR
+url: https://physics.berkeley.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Berkeley%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Barbara Jacak; Yuntai Song; Vassu Doomra; Minyoung Chris Hwang; Beatrice Eva Liang-Gilman; Anjali Ila Nambrath; Esha Rao; Emma Rose Yeats; Minjung Kim; H.J. Crawford; J. Engelage; E.G. Judd; J.M. Nelson; C. Perkins
+
+#unit ATLAS
+parent: UC Berkeley
+topics: ATLAS
+url: https://physics.berkeley.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Berkeley%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dario Barberis; Luc Tomas Le Pottier; Luke Hayden Grossman; Dong Won Kim; Hadley Santana Queiroz; Beomki Yeo; Carlo Varni
+
+#unit Dark matter (LZ, TESSERACT)
+parent: UC Berkeley
+topics: Dark matter (LZ, TESSERACT)
+url: https://physics.berkeley.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Berkeley%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Daniel McKinsey; Bernard Sadoulet; Matt Pyle; R. Gibbons; Junsong Lin; I. Olcina; J. Soria; Y. Wang; Yen-Yung Chang; Ivar Rydstrom; Bruno Serfass; Charlie Veihmeyer
+
+#unit Neutrino physics (DUNE, CUORE, IceCube)
+parent: UC Berkeley
+topics: Neutrino physics (DUNE, CUORE, IceCube)
+url: https://physics.berkeley.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Berkeley%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kam-Biu Luk; Gabriel Orebi Gann; Yu. G. Kolomensky; Amy Flather; Stephen Greenberg; B. Welliver; R. Bay; S.R. Klein; Y. Lyu; B. Skrzypek
+

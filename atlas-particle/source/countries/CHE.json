@@ -1,0 +1,4149 @@
+{
+ "cities": [
+  {
+   "id": "bern",
+   "city": "Bern",
+   "coordinates": [
+    7.45,
+    46.95
+   ],
+   "institutions": [
+    {
+     "name": "Universität Bern — Albert Einstein Center for Fundamental Physics (LHEP và ITP)",
+     "type": "university",
+     "research": "Thực nghiệm: ATLAS, FASER/FASERν (nuclear emulsion), neutrino (DUNE, T2K, liquid argon TPC), fundamental neutron physics và precision measurements, detector R&D, medical applications với cyclotron Bern. Lý thuyết: QCD và effective field theory, flavour physics, muon g-2, lattice field theory, particle cosmology.",
+     "url": "https://www.lhep.unibe.ch/",
+     "coverage": "full",
+     "structure": "Trung tâm Albert Einstein (AEC) gồm Laboratory for High Energy Physics (LHEP, thuộc Viện Vật lý; trưởng phòng Michele Weber) và Institute for Theoretical Physics (ITP; giám đốc Gilberto Colangelo).",
+     "structureUrl": "https://www.physik.unibe.ch/research/index_eng.html",
+     "scopeNote": "LHEP và ITP liệt kê đầy đủ theo trang People của từng viện (12/2026; trang tải bằng JavaScript, đọc bằng trình duyệt). Bỏ thư ký, học viên thạc sĩ, xưởng cơ khí, điện tử và quản trị IT.",
+     "units": [
+      {
+       "name": "Laboratory for High Energy Physics (LHEP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Viện Vật lý, Đại học Bern",
+       "topics": "Năm mảng: collider physics (ATLAS, FASER), neutrino, fundamental neutron physics và precision physics, novel detector development, medical applications of particle physics.",
+       "url": "https://www.lhep.unibe.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Weber",
+          "role": "Giáo sư; giám đốc LHEP (neutrino)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Florian Piegsa",
+          "role": "Giáo sư; phó giám đốc (fundamental neutron physics và precision measurements)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Hanspeter Beck",
+          "role": "Giáo sư",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Saverio Braccini",
+          "role": "Giáo sư",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Federico Meloni",
+          "role": "Giáo sư",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Paola Scampoli",
+          "role": "Giáo sư",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Yacine Haddad",
+          "role": "Nhà khoa học cấp cao (senior staff)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Ciro Pistillo",
+          "role": "Nhà khoa học cấp cao (senior staff)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Serhan Tufanli",
+          "role": "Nhà khoa học cấp cao (senior staff)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Antonio Ereditato",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Stefan Janos",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Urs Moser",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Klaus Pretzl",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Jürg Schacher",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Jean-Luc Vuilleumier",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Mykhailo Dalchenko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Stefano Franchellucci",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Joseph Patrick Mariano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Isidro Mateu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Jakob Micko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Silke Möbius",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Alejandro Oranday",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Saba Parsa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Luca Povolo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Sara Ruiz Daza",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Una Alberti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Lars Eggimann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Gréta Gajdan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Marianna Glazewska",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Julian Haas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Samuel Dominique Juillerat",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Gjon Markaj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Seraphine Marti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Lucas Mollier",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Nicolas Sallin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Dominik Lukas Wermelinger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Rebekka Wittwer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         },
+         {
+          "name": "Simon Jonas Zehnder",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lhep.unibe.ch/about_us/people/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Institute for Theoretical Physics (ITP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Khoa học, Đại học Bern",
+       "topics": "Effective field theory và QCD, B flavour physics, hadronic contributions to muon g-2, lattice field theory, QCD thermodynamics và early-universe cosmology, gravity và string theory.",
+       "url": "https://www.itp.unibe.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gilberto Colangelo",
+          "role": "Giáo sư; giám đốc ITP",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Thomas Becher",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Matthias Blau",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Valentin Hirschi",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Martin Hoferichter",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Mikko Laine",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Susanne Reffert",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Fernando Romero-López",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Urs Wenger",
+          "role": "Giáo sư",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Luca Buonocore",
+          "role": "Nhà khoa học (scientific staff)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Domenico Orlando",
+          "role": "Nhà khoa học (scientific staff)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Martin Lüscher",
+          "role": "Giáo sư danh dự; nhà khoa học (scientific staff)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jean-Pierre Derendinger",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jürg Gasser",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Viktor Gorgé",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Christoph Greub",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Petr Hajicek",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Heinrich Leutwyler",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Uwe-Jens Wiese",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jahmall Bersini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Claudio Bonanno",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Christiane Gross",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Roman Gruber",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jürg Haag",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Sebastian Jaskiewicz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Gabriele Levati",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Simone Romiti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Miguel Salg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Maximilian Schwick",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Hannah Schäfer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Kaapo Seppänen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Anders Eller Thomsen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Rebecca von Kuk",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Haobo Yan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Fabio Arz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Liane Backfried",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Lukas Born",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Julian Eicher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Juan Fernandez de la Garza",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Leo Filipovic",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Mathijs Fraaije",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Nikolaos Geralis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Michael Gerber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Joël Gogniat",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Victor Granados Pinto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jingzhi (Lucy) Hu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Lucien Huber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Athanasios Kotarelas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Adèle Le Borgne",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "JingJing Li",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Maxime Mikluha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Kyrill Schafflützel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         },
+         {
+          "name": "Jesse Woods",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.itp.unibe.ch/about_us/people/sort_alphabetically/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "geneve",
+   "city": "Genève (Meyrin)",
+   "coordinates": [
+    6.05,
+    46.23
+   ],
+   "institutions": [
+    {
+     "name": "CERN — Department of Theoretical Physics (TH)",
+     "type": "institute",
+     "research": "Theoretical physics elementary particles: collider phenomenology (precision QCD, Higgs), physics beyond the Standard Model, vị (flavour), lattice field theory, heavy ions, particle cosmology, string theory và quantum gravity.",
+     "url": "https://theory.cern/",
+     "coverage": "full",
+     "structure": "Theoretical Physics Department (TH) thuộc CERN, phòng thí nghiệm particle physics lớn nhất thế giới. CERN còn có Khoa Vật lý Thực nghiệm (EP) với hàng nghìn người, chưa đưa vào đây.",
+     "structureUrl": "https://theory.cern/people",
+     "scopeNote": "Danh sách đầy đủ theo trang People của CERN TH (12/2026), mỗi người có trang riêng. Bỏ nhân viên hành chính. Ghi chú trong ngoặc là nguồn tài trợ hoặc vị trí kiêm nhiệm (MSCA, ERC, CERN/UNIGE…).",
+     "units": [
+      {
+       "name": "Theoretical Physics Department",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CERN",
+       "topics": "QCD và phenomenology LHC, Higgs và electroweak, flavour và CP, neutrino physics, lattice field theory, quark–gluon plasma, dark matter và early-universe cosmology, gravitational waves, string theory và holography.",
+       "url": "https://theory.cern/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chiara Caprini",
+          "role": "Nhà khoa học biên chế (CERN/UNIGE)",
+          "url": "https://theory.cern/caprini-chiara-cern-unige/"
+         },
+         {
+          "name": "Valerie Domcke",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/domcke-valerie-2/"
+         },
+         {
+          "name": "Miguel Escudero Abenza",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/escudero-abenza-miguel-3/"
+         },
+         {
+          "name": "Monica Guica",
+          "role": "Nhà khoa học biên chế (CERN/EPFL)",
+          "url": "https://theory.cern/guica-monica-cern-epfl-2/"
+         },
+         {
+          "name": "Gudrun Hiller",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/hiller-gudrun-3/"
+         },
+         {
+          "name": "Andreas Juttner",
+          "role": "Nhà khoa học biên chế (Next-Gen Triggers)",
+          "url": "https://theory.cern/juttner-andreas-next-gen-triggers/"
+         },
+         {
+          "name": "Matthew Lewandowski",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/lewandowski-matthew/"
+         },
+         {
+          "name": "Matthew McCullough",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/mccullough-matthew-2/"
+         },
+         {
+          "name": "Harvey Meyer",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/meyer-harvey-2/"
+         },
+         {
+          "name": "Pier Francesco Monni",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/monni-pier-francesco-2/"
+         },
+         {
+          "name": "Miguel Montero Muñoz",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/montero-munoz-miguel-3/"
+         },
+         {
+          "name": "Clara Murgui Gálvez",
+          "role": "Nhà khoa học biên chế (QTI)",
+          "url": "https://theory.cern/murgui-galvez-clara-qti/"
+         },
+         {
+          "name": "Kyriakos Papadodimas",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/papadodimas-kyriakos-2/"
+         },
+         {
+          "name": "René Poncelet",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/poncelet-rene-2/"
+         },
+         {
+          "name": "Enrique Rico Ortega",
+          "role": "Nhà khoa học biên chế (Next-Gen Triggers)",
+          "url": "https://theory.cern/rico-ortega-enrique-next-gen-triggers/"
+         },
+         {
+          "name": "Marc Riembau",
+          "role": "Nhà khoa học biên chế (CERN/EPFL)",
+          "url": "https://theory.cern/riembau-marc-cern-epfl/"
+         },
+         {
+          "name": "Irene Valenzuela",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/valenzuela-irene-3/"
+         },
+         {
+          "name": "Wilke van der Schee",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/van-der-schee-wilke-3/"
+         },
+         {
+          "name": "Gherardo Vita",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/vita-gherardo-3/"
+         },
+         {
+          "name": "Urs Achim Wiedemann",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/wiedemann-urs-achim-2/"
+         },
+         {
+          "name": "Alexander Zhiboedov",
+          "role": "Nhà khoa học biên chế",
+          "url": "https://theory.cern/zhiboedov-alexander-2/"
+         },
+         {
+          "name": "Thomas Bakx",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/bakx-thomas-2/"
+         },
+         {
+          "name": "Suzanne Bintanja",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/bintanja-suzanne-2/"
+         },
+         {
+          "name": "Philipp Boeer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/boeer-philipp/"
+         },
+         {
+          "name": "Matteo Braglia",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/braglia-matteo-msca/"
+         },
+         {
+          "name": "Federico Buccioni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/buccioni-federico-2/"
+         },
+         {
+          "name": "Zeno Capatti",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/capatti-zeno-msca-2/"
+         },
+         {
+          "name": "Carissa Joyce Cesarotti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/cesarotti-carissa-joyce-2/"
+         },
+         {
+          "name": "Aleksandr Chatrchyan",
+          "role": "Nghiên cứu sau tiến sĩ (ERC)",
+          "url": "https://theory.cern/chatrchyan-aleksandr-erc/"
+         },
+         {
+          "name": "Sean Colin-Ellerin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/colin-ellerin-sean-2/"
+         },
+         {
+          "name": "Marina David",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/david-marina-msca/"
+         },
+         {
+          "name": "Giuseppe De Laurentis",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/de-laurentis-giuseppe-msca/"
+         },
+         {
+          "name": "Maximilian Delto",
+          "role": "Nghiên cứu sau tiến sĩ (ERC)",
+          "url": "https://theory.cern/delto-maximilian-erc/"
+         },
+         {
+          "name": "Avital Dery",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/dery-avital-2/"
+         },
+         {
+          "name": "June-Haak Ee",
+          "role": "Nghiên cứu sau tiến sĩ (CKC)",
+          "url": "https://theory.cern/ee-june-haak-ckc/"
+         },
+         {
+          "name": "Silvia Gasparotto",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/gasparotto-silvia-2/"
+         },
+         {
+          "name": "Giuliano Giacalone",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/giacalone-giuliano-3/"
+         },
+         {
+          "name": "Guilherme Guedes",
+          "role": "Nghiên cứu sau tiến sĩ (Next-Gen Triggers)",
+          "url": "https://theory.cern/guedes-guilherme-next-gen-triggers/"
+         },
+         {
+          "name": "Patrick Hager",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/hager-patrick-2/"
+         },
+         {
+          "name": "Johan Henriksson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/henriksson-johan-2/"
+         },
+         {
+          "name": "Laura Herold",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/herold-laura/"
+         },
+         {
+          "name": "Florian Herren",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/herren-florian-2/"
+         },
+         {
+          "name": "Jack Holguin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/holguin-jack/"
+         },
+         {
+          "name": "Nikolai Husung",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/husung-nikolai-2/"
+         },
+         {
+          "name": "James Allan Ingoldby",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/ingoldby-james-allan-2/"
+         },
+         {
+          "name": "Keisuke Inomata",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/inomata-keisuke-2/"
+         },
+         {
+          "name": "Jung-Wook Kim",
+          "role": "Nghiên cứu sau tiến sĩ (CKC)",
+          "url": "https://theory.cern/kim-jung-wook-ckc/"
+         },
+         {
+          "name": "Robert Knighton",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/knighton-robert-msca/"
+         },
+         {
+          "name": "Seth Koren",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/koren-seth-2/"
+         },
+         {
+          "name": "Dimitrios Kosmopoulos",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/kosmopoulos-dimitrios-msca/"
+         },
+         {
+          "name": "Eunwoo Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/lee-eunwoo-2/"
+         },
+         {
+          "name": "Sung Mook Lee",
+          "role": "Nghiên cứu sau tiến sĩ (CKC)",
+          "url": "https://theory.cern/lee-sung-mook-ckc/"
+         },
+         {
+          "name": "Alessandro Lupo",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/lupo-alessandro-msca/"
+         },
+         {
+          "name": "Vitaly Magerya",
+          "role": "Nghiên cứu sau tiến sĩ (ERC)",
+          "url": "https://theory.cern/magerya-vitaly-erc/"
+         },
+         {
+          "name": "Matteo Marcoli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/marcoli-matteo-2/"
+         },
+         {
+          "name": "Tomas Mari Surkau",
+          "role": "Nghiên cứu sau tiến sĩ (ERC)",
+          "url": "https://theory.cern/mari-surkau-tomas-erc-2/"
+         },
+         {
+          "name": "Gregoire Mathys",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/mathys-gregoire-2/"
+         },
+         {
+          "name": "Cristina Mondino",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/mondino-cristina-msca/"
+         },
+         {
+          "name": "Maksym Ovchynnikov",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/ovchynnikov-maksym-msca/"
+         },
+         {
+          "name": "Petja Paakkinen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/paakkinen-petja-3/"
+         },
+         {
+          "name": "Maria Laura Piscopo",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/piscopo-maria-laura-msca/"
+         },
+         {
+          "name": "Ryan Plestid",
+          "role": "Nghiên cứu sau tiến sĩ (Neutrino Platform)",
+          "url": "https://theory.cern/plestid-ryan-neutrino-platform/"
+         },
+         {
+          "name": "Pablo Quilez Lasanta",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/quilez-lasanta-pablo-msca/"
+         },
+         {
+          "name": "Maria Ramos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/ramos-maria-2/"
+         },
+         {
+          "name": "Daniel Reichelt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/reichelt-daniel-2/"
+         },
+         {
+          "name": "Tom Reichert",
+          "role": "Nghiên cứu sau tiến sĩ (Branco Weiss)",
+          "url": "https://theory.cern/reichert-tom-branco-weiss/"
+         },
+         {
+          "name": "Mario Reig Lopez",
+          "role": "Nghiên cứu sau tiến sĩ (Physics Beyond Colliders)",
+          "url": "https://theory.cern/reig-lopez-mario-physics-beyond-collider/"
+         },
+         {
+          "name": "Tomas Reis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/reis-tomas-2/"
+         },
+         {
+          "name": "Lorenzo Ricci",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/ricci-lorenzo-2/"
+         },
+         {
+          "name": "Ignacio Ruiz Garcia",
+          "role": "Nghiên cứu sau tiến sĩ (ERC)",
+          "url": "https://theory.cern/ruiz-garcia-ignacio-erc/"
+         },
+         {
+          "name": "Christiane Scherb",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/scherb-christiane-2/"
+         },
+         {
+          "name": "Kay Schönwald",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/schonwald-kay-msca/"
+         },
+         {
+          "name": "Nudzeim Selimovic",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/selimovic-nudzeim-2/"
+         },
+         {
+          "name": "Chiara Signorile-Signorile",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/signorile-signorile-chiara-2/"
+         },
+         {
+          "name": "Adam Takacs",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/takacs-adam-2/"
+         },
+         {
+          "name": "Luigi Tizzano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/tizzano-luigi-2/"
+         },
+         {
+          "name": "Marija Tomasevic",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/tomasevic-marija-2/"
+         },
+         {
+          "name": "Damian van de Heisteeg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/van-de-heisteeg-damian-2/"
+         },
+         {
+          "name": "Jorinde van de Vis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/van-de-vis-jorinde-2/"
+         },
+         {
+          "name": "Christopher Waddell",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/waddell-christopher-2/"
+         },
+         {
+          "name": "Hantian Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA)",
+          "url": "https://theory.cern/zhang-hantian-msca/"
+         },
+         {
+          "name": "Yu Jiao Zhu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://theory.cern/zhu-yu-jiao-2/"
+         },
+         {
+          "name": "Elisabetta Armanini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://theory.cern/armanini-elisabetta/"
+         },
+         {
+          "name": "Anders Wallberg Heide",
+          "role": "Nghiên cứu sinh",
+          "url": "https://theory.cern/wallberg-heide-anders-3/"
+         },
+         {
+          "name": "Jeong-Myeong Bae",
+          "role": "Nghiên cứu sinh",
+          "url": "https://theory.cern/bae-jeong-myeong-3/"
+         },
+         {
+          "name": "Luis Alvarez-Gaumé",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/alvarez-gaume-luis/"
+         },
+         {
+          "name": "Álvaro De Rújula",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/de-rujula-alvaro/"
+         },
+         {
+          "name": "John R. Ellis",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/ellis-jonathan-r-2/"
+         },
+         {
+          "name": "Torleif Ericson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/ericson-torleif-2/"
+         },
+         {
+          "name": "Sergio Ferrara",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/ferrara-sergio-2/"
+         },
+         {
+          "name": "Gian Francesco Giudice",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/giudice-gian-francesco/"
+         },
+         {
+          "name": "Wolfgang Lerche",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/lerche-wolfgang-2/"
+         },
+         {
+          "name": "Martin Lüscher",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/luescher-martin-2/"
+         },
+         {
+          "name": "Michelangelo Mangano",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/mangano-michelangelo-2/"
+         },
+         {
+          "name": "Gabriele Veneziano",
+          "role": "Danh dự (emeritus)",
+          "url": "https://theory.cern/veneziano-gabriele-2/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Guillermo Ballesteros Martinez",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/ballesteros-martinez-guillermo/"
+         },
+         {
+          "name": "Nils Per Gustav Berglund",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/berglund-nils-per-gustav-2/"
+         },
+         {
+          "name": "Luca Buonocore",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/buonocore-luca-2/"
+         },
+         {
+          "name": "Andrea Caputo",
+          "role": "Cộng tác viên khoa học / khách mời (ERC)",
+          "url": "https://theory.cern/caputo-andrea-2/"
+         },
+         {
+          "name": "Philippe de Forcrand",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/de-forcrand-philippe-2/"
+         },
+         {
+          "name": "Vittorio Del Duca",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/del-duca-vittorio/"
+         },
+         {
+          "name": "Stefano Frixione",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/frixione-stefano-2/"
+         },
+         {
+          "name": "Einan Gardi",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/gardi-einan-3/"
+         },
+         {
+          "name": "David Elazzar Kaplan",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/kaplan-david-elazzar-2/"
+         },
+         {
+          "name": "Leif Lönnblad",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/lonnblad-leif-2/"
+         },
+         {
+          "name": "Vivian Poulin",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/poulin-vivian-2/"
+         },
+         {
+          "name": "Eliezer Z. Rabinovici",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/rabinovici-eliezer-z-2/"
+         },
+         {
+          "name": "Emeri Sokatchev",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/sokatchev-emeri-2/"
+         },
+         {
+          "name": "José Guilherme Milhano",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/teixeira-de-almeida-milhano-jose-guilherme-2/"
+         },
+         {
+          "name": "David Tong",
+          "role": "Cộng tác viên khoa học / khách mời",
+          "url": "https://theory.cern/tong-david-2/"
+         }
+        ],
+        "sources": [
+         "https://theory.cern/people"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Université de Genève — Département de Physique Nucléaire et Corpusculaire (DPNC)",
+     "type": "university",
+     "research": "Thực nghiệm ATLAS và FASER tại CERN; neutrino (T2K, Hyper-Kamiokande); astroparticle physics (IceCube, CTA); astroparticle physics trong không gian (DAMPE, HERD, AMS, POLAR-2, PAN); detector R&D và microelectronics.",
+     "url": "https://www.unige.ch/dpnc/en/",
+     "coverage": "full",
+     "structure": "Department of Nuclear and Particle Physics (DPNC), Khoa Khoa học, Đại học Genève; trưởng khoa Federico Sánchez Nieto. Chia nhóm theo thí nghiệm.",
+     "structureUrl": "https://www.unige.ch/dpnc/en/members/",
+     "scopeNote": "Danh sách đầy đủ theo trang Members của DPNC (12/2026), xếp vào nhóm theo ghi chú trên trang. Bỏ thư ký. Người không ghi nhóm được xếp vào mục kỹ thuật hoặc mục chung. Trang không có link riêng cho từng người nên tên dẫn tới danh sách chung.",
+     "units": [
+      {
+       "name": "Nhóm ATLAS và FASER",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DPNC, UNIGE",
+       "topics": "Data analysis ATLAS (Higgs, searches for new physics), machine learning cho particle physics, semiconductor detectors ITk và pixel đơn khối, thí nghiệm FASER light particle searches tương tác yếu.",
+       "url": "https://www.unige.ch/dpnc/en/groups/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tobias Golling",
+          "role": "Giáo sư (professeur ordinaire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Anna Sfyrla",
+          "role": "Phó giáo sư (professeure associée)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Steven Schramm",
+          "role": "Trợ lý giáo sư (assistant professor)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Marzio Nessi",
+          "role": "Giáo sư thay thế (professeur titulaire suppléant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Sergio Gonzalez Sevilla",
+          "role": "Giảng viên – nghiên cứu viên (MER)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Didier Ferrere",
+          "role": "Nghiên cứu viên (adjoint scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Roberto Cardella",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Johnny Raine",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Stefano Zambito",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Claire Antel",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Carlo Alberto Fenoglio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Luca Iodice",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Matteo Milanesio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Théo Moretti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Chiara Rizzi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Shohei Shirabe",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Kinga Anna Wozniak",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Malte Algren",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Mariia Drozdova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Lukas Ehrke",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Stefano Franchellucci",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Daigo Harada",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Samuel Klein",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Pantelis Kontaxakis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Matthew Leigh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Bálint Máté",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Ivan Oleksiyuk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Antti Pietari Pirttikoski",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Andrea Pizarro Medina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Guillaume Quétant",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Tomke Schröer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Debajyoti Sengupta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Noshin Tarammum",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Ondrej Theiner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Sébastien Michal",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Roberto Cardarelli",
+          "role": "Nhà nghiên cứu khách mời",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Allan Geoffrey Clark",
+          "role": "Giáo sư danh dự (honoraire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "sources": [
+         "https://www.unige.ch/dpnc/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm Neutrino",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DPNC, UNIGE",
+       "topics": "Neutrino oscillations với T2K và Hyper-Kamiokande, near detector ND280, cross-sections tương tác neutrino; Mu3e.",
+       "url": "https://www.unige.ch/dpnc/en/groups/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Federico Sanchez Nieto",
+          "role": "Giáo sư; trưởng khoa",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Alessandro Bravar",
+          "role": "Giảng viên – nghiên cứu viên (MER)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Stefania Bordoni",
+          "role": "Giảng viên trợ lý (maître-assistante)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Adrien Blanchet",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Robert-Mihai Amarinei",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Dana Douqa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Lorenzo Giannessi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Thanh Nguyen Hoang Duy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Alain Blondel",
+          "role": "Giáo sư danh dự (honoraire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "sources": [
+         "https://www.unige.ch/dpnc/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm IceCube và CTA",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DPNC, UNIGE",
+       "topics": "Neutrino astronomy với IceCube, very-high-energy gamma-ray astronomy với CTA, camera SiPM; dự án POSICS.",
+       "url": "https://www.unige.ch/dpnc/en/groups/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Teresa Montaruli",
+          "role": "Giáo sư (professeure ordinaire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Domenico Della Volpe",
+          "role": "Phó giáo sư (professeur associé)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Leonid Burmistrov",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Mykhailo Dalchenko",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Georgios Voutsinas",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Matthieu Heller",
+          "role": "Nhà khoa học (collaborateur scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Gabriel Emery",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Cyril Alispach",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Francesco Lucarelli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Luis David Medina Miranda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Grégoire Uhlrich",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Magdalena Stodulska",
+          "role": "Kỹ sư nghiên cứu (CTA)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unige.ch/dpnc/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm astroparticle physics trong không gian (DAMPE, HERD, AMS, POLAR-2, PAN)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DPNC, UNIGE",
+       "topics": "Cosmic rays và dark matter với DAMPE, HERD và AMS-02 trên International Space Station; gamma-ray polarimetry (POLAR-2); compact particle detectors cho không gian (PAN).",
+       "url": "https://www.unige.ch/dpnc/en/groups/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xin Wu",
+          "role": "Giáo sư (professeur ordinaire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Andrii Tykhonov",
+          "role": "Phó giáo sư (ERC PeVSPACE)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Johannes Hulsman",
+          "role": "Giảng viên trợ lý (maître-assistant)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Philipp Azzarello",
+          "role": "Nhà khoa học (collaborateur scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Paul Coppin",
+          "role": "Nhà khoa học (collaborateur scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Mercedes Paniccia",
+          "role": "Nhà khoa học (collaborateur scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "David Droz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Vishal Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Manbing Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Pengwei Xie",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Hugo Boutin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Jindrich Jelinek",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Andrii Kotenko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Erwan Robyn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Ivan Semendyaev",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Andrea Serpolla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Yao Chen",
+          "role": "Nghiên cứu sau tiến sĩ khách mời (Shandong)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Chiara Perrina",
+          "role": "Khách mời từ EPFL",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Martin Pohl",
+          "role": "Giáo sư danh dự (honoraire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Maurice Bourquin",
+          "role": "Giáo sư danh dự (honoraire)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Divic Jean Rapin",
+          "role": "Giáo sư (đã nghỉ hưu)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Catherine Leluc",
+          "role": "Giáo sư (đã nghỉ hưu)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "sources": [
+         "https://www.unige.ch/dpnc/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Các thành viên khác và bộ phận kỹ thuật",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DPNC, UNIGE",
+       "topics": "Nhóm microelectronics và semiconductor detectors (Iacobucci: pixel đơn khối SiGe), electronics infrastructure và cơ khí của khoa, dự án FCC và QUASAR.",
+       "url": "https://www.unige.ch/dpnc/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giuseppe Iacobucci",
+          "role": "Giáo sư",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Thanushan Kugathasan",
+          "role": "Nghiên cứu viên (adjoint scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Viros Sriskaran",
+          "role": "Nghiên cứu viên (adjoint scientifique)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Aramis Raiola",
+          "role": "Nghiên cứu sinh (dự án QUASAR)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Franck Cadoux",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Terry Baltus",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Stéphane Débieux",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Philippe Favre",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Yannick Favre",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Daniel La Marra",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Adrien Stil",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Sébastien Cap",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Yann Meunier",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Laurent Nicola",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Javier Mesa",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Gabriel Pelleriti",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Sylvain Pampaloni",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Coralie Husi",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Leonid Rivkin",
+          "role": "Giáo sư khách mời",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Katsunobu Oide",
+          "role": "Nhà nghiên cứu khách mời (FCC)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Karolina Kulesz",
+          "role": "Học giả Swiss Government Excellence",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         },
+         {
+          "name": "Maria Novella Kienzle-Focacci",
+          "role": "Giáo sư (đã nghỉ hưu)",
+          "url": "https://www.unige.ch/dpnc/en/members/"
+         }
+        ],
+        "sources": [
+         "https://www.unige.ch/dpnc/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lausanne",
+   "city": "Lausanne",
+   "coordinates": [
+    6.63,
+    46.52
+   ],
+   "institutions": [
+    {
+     "name": "EPFL — Laboratoire de Physique des Hautes Énergies (LPHE)",
+     "type": "university",
+     "research": "Thực nghiệm LHCb (CP violation, rare decays, detector SciFi), rare kaon decays NA62/HIKE, SND@LHC và Forward Physics Facility, light particle searches (SHiP), astroparticle physics trong không gian (LCP).",
+     "url": "https://www.epfl.ch/labs/lphe/en/",
+     "coverage": "full",
+     "structure": "Laboratory for High Energy Physics (LPHE) thuộc Viện Vật lý (IPHYS), Trường Khoa học Cơ bản, EPFL; gồm các đơn vị LCP (Perrina), LPHE-LD (Dufour), LPHE-RM (Marchevski), LPHE-LS (Shchutska) và SCI-SB-FB (Blanc).",
+     "structureUrl": "https://www.epfl.ch/labs/lphe/en/members/",
+     "scopeNote": "Danh sách đầy đủ theo trang Members (12/2026), mỗi người có trang people.epfl.ch. Bỏ trợ lý hành chính. \"Scientist\" ở EPFL phần lớn là vị trí sau tiến sĩ. Người thuộc hai đơn vị chỉ ghi ở đơn vị đầu.",
+     "units": [
+      {
+       "name": "LPHE-LS (Shchutska)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPHE, EPFL",
+       "topics": "Tìm hidden sector và neutrino nặng (SHiP, SND@LHC), LHCb, detector R&D scintillating fibres.",
+       "url": "https://www.epfl.ch/labs/lphe/en/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lesya Shchutska",
+          "role": "Trợ lý giáo sư (tenure track)",
+          "url": "https://people.epfl.ch/lesya.shchutska"
+         },
+         {
+          "name": "Andrea Merli",
+          "role": "Nhà khoa học (SNSF Ambizione)",
+          "url": "https://people.epfl.ch/andrea.merli"
+         },
+         {
+          "name": "Irene Bachiller Perea",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/irene.bachillerperea"
+         },
+         {
+          "name": "Xiaoxuan Ding",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/xiaoxuan.ding"
+         },
+         {
+          "name": "Federico Ronchetti",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/federico.ronchetti"
+         },
+         {
+          "name": "Ettore Zaffaroni",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/ettore.zaffaroni"
+         },
+         {
+          "name": "Xunwu Zuo",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/xunwu.zuo"
+         },
+         {
+          "name": "Spencer Collaviti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/spencer.collaviti"
+         },
+         {
+          "name": "Yiyang Ding",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/yiyang.ding"
+         },
+         {
+          "name": "Vasilisa Guliaeva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/vasilisa.guliaeva"
+         },
+         {
+          "name": "Valerii Kholoimov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/valerii.kholoimov"
+         },
+         {
+          "name": "Pierre Mayencourt",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/pierre.mayencourt"
+         },
+         {
+          "name": "Elena De Santis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/elena.desantis"
+         },
+         {
+          "name": "Zhibin Yang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/zhibin.yang"
+         },
+         {
+          "name": "Guido Haefeli",
+          "role": "Kỹ sư",
+          "url": "https://people.epfl.ch/guido.haefeli"
+         },
+         {
+          "name": "Joanna Liberadzka-Porret",
+          "role": "Kỹ sư",
+          "url": "https://people.epfl.ch/joanna.liberadzka-porret"
+         },
+         {
+          "name": "Jason Fontana",
+          "role": "Kỹ thuật viên cơ khí (polymécanicien)",
+          "url": "https://people.epfl.ch/jason.fontana"
+         },
+         {
+          "name": "Koen Denekamp",
+          "role": "Sinh viên dự án",
+          "url": "https://people.epfl.ch/koen.denekamp"
+         },
+         {
+          "name": "Paolo Fossati",
+          "role": "Sinh viên dự án",
+          "url": "https://people.epfl.ch/paolo.fossati"
+         },
+         {
+          "name": "Aurelio Bay",
+          "role": "Danh dự (emeritus)",
+          "url": "https://people.epfl.ch/aurelio.bay"
+         },
+         {
+          "name": "Tatsuya Nakada",
+          "role": "Danh dự (emeritus)",
+          "url": "https://people.epfl.ch/tatsuya.nakada"
+         },
+         {
+          "name": "Olivier Schneider",
+          "role": "Danh dự (emeritus)",
+          "url": "https://people.epfl.ch/olivier.schneider"
+         },
+         {
+          "name": "Claude Joseph",
+          "role": "Danh dự (emeritus, UNIL)",
+          "url": "https://people.epfl.ch/claude.joseph"
+         }
+        ],
+        "external": [
+         {
+          "name": "Alexey Boyarsky",
+          "role": "Giáo sư khách mời (host professor)",
+          "url": "https://people.epfl.ch/alexey.boyarsky"
+         },
+         {
+          "name": "Konstantin Androsov",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/konstantin.androsov"
+         },
+         {
+          "name": "Elena Graverini",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/elena.graverini"
+         },
+         {
+          "name": "Anni Kauniskangas",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/anni.kauniskangas"
+         },
+         {
+          "name": "Raphaël van Laak",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/raphael.vanlaak"
+         },
+         {
+          "name": "Vitalii Lisovskyi",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/vitalii.lisovskyi"
+         },
+         {
+          "name": "Yunxuan Song",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/yunxuan.song"
+         }
+        ],
+        "sources": [
+         "https://www.epfl.ch/labs/lphe/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "LPHE-RM (Marchevski)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPHE, EPFL",
+       "topics": "Kiểm tra chính xác Standard Model bằng ultra-rare kaon decays (NA62, HIKE), LHCb, R&D công nghệ SciFi.",
+       "url": "https://www.epfl.ch/labs/lphe/en/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Radoslav Marchevski",
+          "role": "Trợ lý giáo sư (tenure track)",
+          "url": "https://people.epfl.ch/radoslav.marchevski"
+         },
+         {
+          "name": "Miguel Fernandez Gomez",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/miguel.fernandezgomez"
+         },
+         {
+          "name": "Luis Miguel Garcia Martin",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/luis.garciamartin"
+         },
+         {
+          "name": "Alina Kleimenova",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/alina.kleimenova"
+         },
+         {
+          "name": "Shuqi Sheng",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/shuqi.sheng"
+         },
+         {
+          "name": "Ismet Siral",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/ismet.siral"
+         },
+         {
+          "name": "Giacomo Belleri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/giacomo.belleri"
+         },
+         {
+          "name": "Xiafei Chang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/xiafei.chang"
+         },
+         {
+          "name": "Noémie Duc",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/noemie.duc"
+         },
+         {
+          "name": "Kerim Guseinov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/kerim.guseinov"
+         },
+         {
+          "name": "Tobias Alexandre Monnard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/tobias.monnard"
+         },
+         {
+          "name": "Gauri Napoletano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/gauri.napoletano"
+         }
+        ],
+        "external": [
+         {
+          "name": "Mireya Pando Poblador",
+          "role": "Nghiên cứu sinh khách mời",
+          "url": "https://people.epfl.ch/mireya.pandopoblador"
+         }
+        ],
+        "sources": [
+         "https://www.epfl.ch/labs/lphe/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "LPHE-LD (Dufour)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPHE, EPFL",
+       "topics": "Hadron physics nặng và CP violation tại LHCb, luminosity measurement (luminosity), detector operation.",
+       "url": "https://www.epfl.ch/labs/lphe/en/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laurent Dufour",
+          "role": "Trợ lý giáo sư",
+          "url": "https://people.epfl.ch/laurent.dufour"
+         },
+         {
+          "name": "Paula Herrero Gascón",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/paula.herrerogascon"
+         },
+         {
+          "name": "Roberto Ribatti",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/roberto.ribatti"
+         },
+         {
+          "name": "Andrea Villa",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/andrea.villa"
+         },
+         {
+          "name": "Luca Hartman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/luca.hartman"
+         },
+         {
+          "name": "Sofia Miano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/sofia.miano"
+         },
+         {
+          "name": "Samuel Morand",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/samuel.morand"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.epfl.ch/labs/lphe/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "LCP (Perrina)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPHE, EPFL",
+       "topics": "Astroparticle physics trong không gian: cosmic rays và dark matter (DAMPE, HERD).",
+       "url": "https://www.epfl.ch/labs/lphe/en/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chiara Perrina",
+          "role": "Trợ lý giáo sư",
+          "url": "https://people.epfl.ch/chiara.perrina"
+         },
+         {
+          "name": "Claudio Brugnoni",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/claudio.brugnoni"
+         },
+         {
+          "name": "Kimberly Sarah Keyser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/kimberly.keyser"
+         },
+         {
+          "name": "Irwin Khai Cheng Tay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/irwin.tay"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.epfl.ch/labs/lphe/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "SCI-SB-FB (Blanc)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPHE, EPFL",
+       "topics": "LHCb, detector scintillating fibres và ứng dụng trong medical physics.",
+       "url": "https://www.epfl.ch/labs/lphe/en/members/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frédéric Blanc",
+          "role": "Giáo sư thỉnh giảng (adjunct professor)",
+          "url": "https://people.epfl.ch/fred.blanc"
+         },
+         {
+          "name": "Alexandre Brea Rodriguez",
+          "role": "Nhà khoa học (scientist, thường là postdoc)",
+          "url": "https://people.epfl.ch/alexandre.brearodriguez"
+         },
+         {
+          "name": "Dimitrios Kaminaris",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/dimitrios.kaminaris"
+         },
+         {
+          "name": "Rita De Sousa Ataíde Da Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://people.epfl.ch/rita.silva"
+         }
+        ],
+        "external": [
+         {
+          "name": "Maria Carolina Feliciano Faria",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/maria.faria"
+         },
+         {
+          "name": "Aravindhan Venkateswaran",
+          "role": "Khách mời",
+          "url": "https://people.epfl.ch/aravindhan.venkateswaran"
+         }
+        ],
+        "sources": [
+         "https://www.epfl.ch/labs/lphe/en/members/"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "villigen",
+   "city": "Villigen",
+   "coordinates": [
+    8.22,
+    47.54
+   ],
+   "institutions": [
+    {
+     "name": "Paul Scherrer Institut (PSI) — Laboratory for Particle Physics (LTP)",
+     "type": "institute",
+     "research": "Low-energy precision particle physics với chùm muon, pion và ultracold neutrons cường độ cao nhất thế giới (MEG II, Mu3e, muonic atoms, n2EDM); pixel detector cho CMS; precision theory QED/QCD và effective field theory.",
+     "url": "https://www.psi.ch/en/ltp",
+     "coverage": "full",
+     "structure": "Laboratory for Particle Physics (LTP) thuộc Trung tâm Khoa học Neutron và Muon của PSI, gồm các nhóm High energy physics, Muon physics, Ultracold neutron physics và Lý thuyết.",
+     "structureUrl": "https://www.psi.ch/en/ltp",
+     "scopeNote": "Danh sách đầy đủ theo trang People của từng nhóm (12/2026), mỗi người có trang riêng ở PSI. Trang nhóm Muon, Lý thuyết và UCN không ghi chức danh cho phần lớn thành viên, nên vai trò để là \"nguồn không phân loại\". Bỏ trợ lý hành chính.",
+     "units": [
+      {
+       "name": "Nhóm High energy physics (High Energy Physics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LTP, PSI",
+       "topics": "Silicon pixel detector cho CMS (Phase-2), phân tích B-physics tại CMS, vi mạch đọc tín hiệu.",
+       "url": "https://www.psi.ch/en/ltp-high-energy-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lea Michaela Caminada",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.psi.ch/de/ltp-high-energy-physics/people/lea-michaela-caminada"
+         },
+         {
+          "name": "Shreyas Sunil Bakare",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/en/people/shreyas-sunil-bakare"
+         },
+         {
+          "name": "Aliakbar Ebrahimi",
+          "role": "Nhà khoa học (PSI Founder Fellow)",
+          "url": "https://www.psi.ch/de/people/aliakbar-ebrahimi"
+         },
+         {
+          "name": "Wolfram Erdmann",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/wolfram-erdmann"
+         },
+         {
+          "name": "Abderrahmane Ghimouz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.psi.ch/de/people/abderrahmane-ghimouz"
+         },
+         {
+          "name": "Roland Paul Horisberger",
+          "role": "Nhà khoa học cao cấp (emeritus)",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/roland-paul-horisberger"
+         },
+         {
+          "name": "Ho-Ya Huang",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/de/people/ho-ya-huang"
+         },
+         {
+          "name": "Quentin Ingram",
+          "role": "Nhà khoa học cao cấp (emeritus)",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/quentin-ingram"
+         },
+         {
+          "name": "Hans-Christian Kästli",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/hans-christian-kastli"
+         },
+         {
+          "name": "Bohdan Kotlinski",
+          "role": "Nhà khoa học cao cấp (emeritus)",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/bohdan-kotlinski"
+         },
+         {
+          "name": "Clemens Gregor Lange",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.psi.ch/de/people/clemens-gregor-lange"
+         },
+         {
+          "name": "Urs Langenegger",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/urs-langenegger"
+         },
+         {
+          "name": "Ennio Monteil",
+          "role": "Kỹ sư thiết kế chip",
+          "url": "https://www.psi.ch/de/people/ennio-monteil"
+         },
+         {
+          "name": "Aliya Nigamova",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.psi.ch/de/people/aliya-nigamova"
+         },
+         {
+          "name": "Lars Noehte",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people"
+         },
+         {
+          "name": "Noah Piqué",
+          "role": "Electronics technician",
+          "url": "https://www.psi.ch/de/people/noah-pique"
+         },
+         {
+          "name": "Livio Redard-Jacot",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/de/people/livio-redard-jacot"
+         },
+         {
+          "name": "Tilman Volker Rohe",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/tilman-volker-rohe"
+         },
+         {
+          "name": "Paul Martin Sander",
+          "role": "Nghiên cứu sinh (ETH Zurich)",
+          "url": "https://www.psi.ch/de/people/paul-martin-sander"
+         },
+         {
+          "name": "Katharina Sophia Schäuble",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/de/people/katharina-sophia-schaeuble"
+         },
+         {
+          "name": "Silvan Streuli",
+          "role": "Kỹ thuật viên",
+          "url": "https://www.psi.ch/en/ltp-high-energy-physics/people/silvan-streuli"
+         },
+         {
+          "name": "Mathilde Lodovica Witt",
+          "role": "Nghiên cứu sinh (UZH)",
+          "url": "https://www.psi.ch/de/people/mathilde-lodovica-witt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.psi.ch/en/ltp-high-energy-physics/people"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm Muon physics (Muon Physics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LTP, PSI",
+       "topics": "Tìm lepton-flavour-violating decays (MEG II, Mu3e), laser spectroscopy muonic atoms, electric dipole moment của muon, chùm muon cường độ cao (HIMB).",
+       "url": "https://www.psi.ch/en/ltp-muon-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aldo Sady Antognini",
+          "role": "Giáo sư (nguồn không phân loại chức danh)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/aldo-sady-antognini"
+         },
+         {
+          "name": "Catherine Binu",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/catherine-binu"
+         },
+         {
+          "name": "Miguel Carmona Oliveira Dos Santos Ferro",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/miguel-carmona-oliveira-dos-santos-ferro"
+         },
+         {
+          "name": "Daniele D'Ignazio",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/daniele-dignazio"
+         },
+         {
+          "name": "Lapo Dispoto",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/lapo-dispoto"
+         },
+         {
+          "name": "Alexander Golossanov",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/alexander-golossanov"
+         },
+         {
+          "name": "Michael Heines",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/michael-heines"
+         },
+         {
+          "name": "David Höhl",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/david-hoehl"
+         },
+         {
+          "name": "Johannes Alexander Jäger",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/johannes-alexander-jaeger"
+         },
+         {
+          "name": "Pranas Juknevicius",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/lsm/people/pranas-juknevicius"
+         },
+         {
+          "name": "Peter-Raymond Kettle",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/peter-raymond-kettle"
+         },
+         {
+          "name": "Muharrem Kilinc",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/muharrem-kilinc"
+         },
+         {
+          "name": "Andreas Knecht",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/andreas-knecht"
+         },
+         {
+          "name": "Antonios Kontopoulos",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/antonios-kontopoulos"
+         },
+         {
+          "name": "Simone Mariottini",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/simone-mariottini"
+         },
+         {
+          "name": "Amit Nanda",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/amit-nanda"
+         },
+         {
+          "name": "Angela Papa",
+          "role": "Giáo sư (nguồn không phân loại chức danh)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/angela-papa"
+         },
+         {
+          "name": "Claude Charles Petitjean",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/claude-charles-petitjean"
+         },
+         {
+          "name": "Fabian Raab",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/fabian-raab"
+         },
+         {
+          "name": "Stefan Ritt",
+          "role": "Trưởng nhóm",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/stefan-ritt"
+         },
+         {
+          "name": "Thomas Theodor Rudzki",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/thomas-theodor-rudzki"
+         },
+         {
+          "name": "Simon Emanuel Scheidegger",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/simon-emanuel-scheidegger"
+         },
+         {
+          "name": "Philipp Schmidt-Wellenburg",
+          "role": "Giáo sư (nguồn không phân loại chức danh)",
+          "url": "https://www.psi.ch/en/ltp-muon-physics/people/philipp-schmidt-wellenburg"
+         },
+         {
+          "name": "Ivan Solovyev",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/ivan-solovyev"
+         },
+         {
+          "name": "Antoine Venturini",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/antoine-venturini"
+         },
+         {
+          "name": "Carlo Veo",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/carlo-veo"
+         },
+         {
+          "name": "Simone Johanna Wenger",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/simone-johanna-wenger"
+         },
+         {
+          "name": "Aziza Zendour",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/aziza-zendour"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.psi.ch/en/ltp-muon-physics/people"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm Lý thuyết (Theory)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LTP, PSI",
+       "topics": "Tính toán QED/QCD bậc cao cho thí nghiệm chính xác, effective field theory, Higgs physics, scattering amplitudes và gravitational waves.",
+       "url": "https://www.psi.ch/en/ltp-theory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrian Signer",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.psi.ch/en/ltp-theory/people/adrian-signer"
+         },
+         {
+          "name": "Sebastian Eike Pögel",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.psi.ch/en/people/sebastian-eike-pogel"
+         },
+         {
+          "name": "Jason Aebischer",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/jason-aebischer"
+         },
+         {
+          "name": "Emma Julie Bianchi",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/emma-julie-bianchi"
+         },
+         {
+          "name": "Lisa Biermann",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/lisa-biermann"
+         },
+         {
+          "name": "Fausto Boniotti",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/it/people/fausto-boniotti"
+         },
+         {
+          "name": "Jamie Mark Chang",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/jamie-mark-chang"
+         },
+         {
+          "name": "Sudeepan Datta",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/sudeepan-datta"
+         },
+         {
+          "name": "Yizhou Fang",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/yizhou-fang"
+         },
+         {
+          "name": "Sara Gündogdu",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/sara-guendogdu"
+         },
+         {
+          "name": "Franziska Hagelstein",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/franziska-hagelstein"
+         },
+         {
+          "name": "Luis Hourtz",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/luis-hourtz"
+         },
+         {
+          "name": "Dominic Nadim Huber",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/dominic-nadim-huber"
+         },
+         {
+          "name": "Harald Ita",
+          "role": "Giáo sư (nguồn không phân loại chức danh)",
+          "url": "https://www.psi.ch/de/people/harald-ita"
+         },
+         {
+          "name": "Gregor Willy Kälin",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/gregor-willy-kaelin"
+         },
+         {
+          "name": "Viktor Leander Kuschke",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/viktor-leander-kuschke"
+         },
+         {
+          "name": "Fabian Lange",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/fabian-lange"
+         },
+         {
+          "name": "Òscar Lara Crosas",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/oscar-lara-crosas"
+         },
+         {
+          "name": "Eirini Lymperiadou",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/people/eirini-lymperiadou"
+         },
+         {
+          "name": "Tunay Oruc",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/tunay-oruc"
+         },
+         {
+          "name": "Zachary Alex Polonsky",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/node/75077"
+         },
+         {
+          "name": "David Radic",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/david-radic"
+         },
+         {
+          "name": "Nemi Liv Schär",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/nemi-liv-schaer"
+         },
+         {
+          "name": "Dominic Noel Schwenkreis",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/dominic-noel-schwenkreis"
+         },
+         {
+          "name": "Vladyslava Sharkovska",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/people/vladyslava-sharkovska"
+         },
+         {
+          "name": "Emre Sitti",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/emre-sitti"
+         },
+         {
+          "name": "Eleftheria Solomonidi",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/eleftheria-solomonidi"
+         },
+         {
+          "name": "Michael Jens Spira",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-theory/people/michael-jens-spira"
+         },
+         {
+          "name": "Peter Matthias Stoffer",
+          "role": "Giáo sư (nguồn không phân loại chức danh)",
+          "url": "https://www.psi.ch/de/people/peter-matthias-stoffer"
+         },
+         {
+          "name": "Jan-Niklas Toelstede",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/jan-niklas-toelstede"
+         },
+         {
+          "name": "Shi Xu",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/shi-xu"
+         },
+         {
+          "name": "Yelyzaveta Yedelkina",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/yelyzaveta-yedelkina"
+         },
+         {
+          "name": "Silvia Zanoli",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/silvia-zanoli"
+         },
+         {
+          "name": "Max Frederik Zoller",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/max-frederik-zoller"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.psi.ch/en/ltp-theory/people"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm Ultracold neutrons (UCN Physics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LTP, PSI",
+       "topics": "Nguồn ultracold neutrons của PSI, đo electric dipole moment của neutron (n2EDM), fundamental neutron physics.",
+       "url": "https://www.psi.ch/en/ltp-ucn-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bernhard Lauss",
+          "role": "Trưởng nhóm",
+          "url": "https://www.psi.ch/en/ltp-ucn-physics/people/bernhard-lauss"
+         },
+         {
+          "name": "Georg Bison",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-ucn-physics/people/georg-bison"
+         },
+         {
+          "name": "Gian Luca Caratsch",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/gian-luca-caratsch"
+         },
+         {
+          "name": "Esther Louise Chauvel",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/esther-louise-chauvel"
+         },
+         {
+          "name": "Wenting Chen",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/ltp-ucn-physics/people/wenting-chen"
+         },
+         {
+          "name": "Valentin Jan Czamler",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/valentin-jan-czamler"
+         },
+         {
+          "name": "Manfred Daum",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-ucn-physics/people/manfred-daum"
+         },
+         {
+          "name": "Cameron Blake Erickson",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/cameron-blake-erickson"
+         },
+         {
+          "name": "Jake David Johnson",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/people/jake-david-johnson"
+         },
+         {
+          "name": "Rolf José Koch",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/rolf-jose-koch"
+         },
+         {
+          "name": "Michael Basil Meier",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-ucn-physics/people/michael-basil-meier"
+         },
+         {
+          "name": "Dieter Achim Ries",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/dieter-achim-ries"
+         },
+         {
+          "name": "Michélle Schärer",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/michelle-schaerer"
+         },
+         {
+          "name": "Nikolaus Stephan Edler von Schickh",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/people/nikolaus-stephan-edler-von-schickh"
+         },
+         {
+          "name": "Vincent van de Vijfeijken",
+          "role": "Thành viên (nguồn không phân loại)",
+          "url": "https://www.psi.ch/de/lin/people/vincent-van-de-vijfeijken"
+         },
+         {
+          "name": "Geza Zsigmond",
+          "role": "Thành viên có bằng TS (nguồn không phân loại)",
+          "url": "https://www.psi.ch/en/ltp-ucn-physics/people/geza-zsigmond"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.psi.ch/en/ltp-ucn-physics/people"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "zurich",
+   "city": "Zürich",
+   "coordinates": [
+    8.54,
+    47.37
+   ],
+   "institutions": [
+    {
+     "name": "ETH Zürich — Institute for Particle Physics and Astrophysics (IPA) và Institute for Theoretical Physics (ITP)",
+     "type": "university",
+     "research": "Thực nghiệm CMS tại LHC (kể cả real-time machine learning trên FPGA), neutrino và detector dark matter (liquid argon, T2K/Hyper-K, DUNE), low-energy precision particle physics tại PSI (neutron, muon, muonium, positronium), gamma-ray astronomy (CTA). Lý thuyết: precision QCD và Higgs, scattering amplitudes, quantum field theory và string theory, lattice, cosmology.",
+     "url": "https://ipa.phys.ethz.ch/",
+     "coverage": "partial",
+     "structure": "Khoa Vật lý ETH Zürich; experimental particle physics ở Institute for Particle Physics and Astrophysics (IPA, 18 nhóm nghiên cứu, gồm cả thiên văn), lý thuyết ở Institute for Theoretical Physics (ITP). Günther Dissertori là hiệu trưởng (rector) ETH và được bổ nhiệm làm chủ tịch ETH từ 01/2027.",
+     "structureUrl": "https://ipa.phys.ethz.ch/research-groups.html",
+     "scopeNote": "IPA: thành viên theo trang People của từng nhóm particle physics (12/2026; trang tải bằng JavaScript, đọc bằng trình duyệt). Trang nhóm chỉ ghi học vị, nên người có \"Dr.\" được ghi là nhà khoa học (không tách biên chế/postdoc), người không có học vị để \"nguồn không phân loại\" (phần lớn là nghiên cứu sinh, có thể lẫn nhân viên kỹ thuật); bỏ Anna Yaneva (có tên ở nhiều nhóm, nhiều khả năng là nhân viên hành chính). Nhóm gamma-ray astronomy chỉ ghi trưởng nhóm. ITP: danh sách cả viện không ghi nhóm, nên ngoài giáo sư particle physics chỉ giữ những người có bài hep-ph/hep-th/hep-lat ghi ETH trên INSPIRE-HEP từ 06/2025, có thể thiếu.",
+     "units": [
+      {
+       "name": "IPA — CMS (nhóm Dissertori)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "CMS: Higgs, calorimeter, Detector R&D và ứng dụng biomedical imaging.",
+       "url": "https://dissertori-group.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Günther Dissertori",
+          "role": "Giáo sư (CMS); hiệu trưởng ETH",
+          "url": "https://www.sbfi.admin.ch/en/newnsb/lXTTfRWKsOlKKhsnilrbB"
+         },
+         {
+          "name": "Marina Béguin",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Matthew Lewis Franks",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Berkan Kaynak",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Werner Lustermann",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Riccardo Andrea Manzoni",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Luigi Marchese",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Alessandro Tarabini",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Nico Härringer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Raúl Jiménez Estupiñán",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Patrick Odagiu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Patricia Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Jennifer Zollinger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://dissertori-group.ethz.ch/the-group/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dissertori-group.ethz.ch/the-group/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — CMS (nhóm Wallny)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "CMS: tracker pixel, precision measurements và searches for new physics.",
+       "url": "https://wallny-group.phys.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rainer Wallny",
+          "role": "Giáo sư (CMS)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Mauro Donegà",
+          "role": "Giáo sư (CMS)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Malte Backhaus",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Alberto Belvedere",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Tiziano Bevilacqua",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Mark Grimes",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Christian Regenfus",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Amrutha Samalan",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Roberto Seidita",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Marius Snella Köppel",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Davide Valsecchi",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Giorgia Bonomelli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Esther Christen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Artur Geist",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Lai Gui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Thierry Guillaume Harte",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Theresa Heinz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Joanna Jelenik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Franca Maat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Matteo Malucchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Antonio Petre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Sophie Rohletter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Paul Martin Sander",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Chin Zhe Tee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Yifeng Wang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Chen Xie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Zhiheng Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wallny-group.phys.ethz.ch/the-group/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wallny-group.phys.ethz.ch/the-group/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — LEAP Lab (real-time machine learning cho CMS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Mạng nơ-ron trên FPGA cho trigger và data acquisition CMS.",
+       "url": "https://leap-lab.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thea Aarrestad",
+          "role": "Giáo sư",
+          "url": "https://leap-lab.ethz.ch/about-us/people.html"
+         },
+         {
+          "name": "Marie Louise Hein",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://leap-lab.ethz.ch/about-us/people.html"
+         },
+         {
+          "name": "Lorenzo Asfour",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://leap-lab.ethz.ch/about-us/people.html"
+         },
+         {
+          "name": "Philip Ploner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://leap-lab.ethz.ch/about-us/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://leap-lab.ethz.ch/about-us/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — neutrino và dark matter (nhóm Rubbia, nhóm Sgalaberna)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Detector liquid argon, DUNE, T2K/Hyper-K, next-generation near detector.",
+       "url": "https://rubbia-group.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "André Rubbia",
+          "role": "Giáo sư (neutrino, detector dark matter)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Davide Sgalaberna",
+          "role": "Giáo sư (neutrino)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Saul Alonso Monsalve",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Charlotte Cavanagh",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Umut Kose",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Anna Mascellani",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Emanuele Villa",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Katharina Lachner",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Botao Li",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Tim Weber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Fabio Cufino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Bettina Lareida",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Simon Thor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Till Dieminger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://rubbia-group.ethz.ch/the-group/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rubbia-group.ethz.ch/the-group/people.html",
+         "https://sgalaberna-group.ethz.ch/the-group/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — exotic matter (nhóm Crivelli)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Positronium và muonium, light particle searches và dark matter (NA64), matter–antimatter asymmetry.",
+       "url": "https://ppp.phys.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paolo Crivelli",
+          "role": "Giáo sư",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Benjamin Banto Oberhauser",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Edward Thorpe-Woods",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Carlos Vigo Hernandez",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Evans Javary",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Marcus Mähring",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Martina Mongillo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Valentin Schmidt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Keerthana Umesh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://ppp.phys.ethz.ch/the-group/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ppp.phys.ethz.ch/the-group/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — low-energy precision physics (nhóm Kirch–Antognini, nhóm Soter)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Electric dipole moment của neutron, muonic atoms và laser spectroscopy, muonium (LEMING), pion decay (PIONEER), antimatter (BASE).",
+       "url": "https://edm.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Klaus Kirch",
+          "role": "Giáo sư",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Aldo Sady Antognini",
+          "role": "Giáo sư",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Anna Soter",
+          "role": "Giáo sư",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Vira Bondar",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Madalina Enciu",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Martin Engler",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Elmer Gründeman",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Katharina von Schoeler",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Damian Göldi",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Francesco Lancellotti",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Patrick Schwendimann",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Muharrem Kilinc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Antonios Kontopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Giuseppe Lospalluto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Francesca Meuli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Siddharth Rajamohanan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Luz Sanchez-Real Zielniewicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Michélle Schärer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Lea Segner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Ivan Solovyev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Vincent van de Vijfeijken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Elizaveta Dourassova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Kolja Frahm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Timon Frank",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Rebecca Gartner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Stefan Hochrein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Paul Wegmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         },
+         {
+          "name": "Siegfried Werlen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://edm.ethz.ch/the-group/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://edm.ethz.ch/the-group/people.html",
+         "https://lepp.ethz.ch/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "IPA — gamma-ray astronomy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Very-high-energy gamma-ray astronomy (MAGIC, FACT, CTA).",
+       "url": "https://biland-group.ethz.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrian Biland",
+          "role": "Trưởng nhóm (gamma-ray astronomy)",
+          "url": "https://ipa.phys.ethz.ch/research-groups.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ipa.phys.ethz.ch/research-groups.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "ITP — theoretical particle physics, quantum fields và string theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Khoa Vật lý, ETH Zürich",
+       "topics": "Precision calculations QCD cho Higgs và collider, scattering amplitudes, integrability trong gauge theory, conformal field theory và string theory, lattice, cosmology.",
+       "url": "https://itp.phys.ethz.ch/people/professors.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Charalampos Anastasiou",
+          "role": "Giáo sư (particle physics)",
+          "url": "https://itp.phys.ethz.ch/people/professors/anastasiou.html"
+         },
+         {
+          "name": "Aude Gehrmann-De Ridder",
+          "role": "Giáo sư (particle physics)",
+          "url": "https://itp.phys.ethz.ch/people/professors/gehrmannderidder.html"
+         },
+         {
+          "name": "Niklas Beisert",
+          "role": "Giáo sư (QFT và string theory)",
+          "url": "https://itp.phys.ethz.ch/people/professors/beisert.html"
+         },
+         {
+          "name": "Matthias Gaberdiel",
+          "role": "Giáo sư (QFT và string theory)",
+          "url": "https://itp.phys.ethz.ch/people/professors/gaberdiel.html"
+         },
+         {
+          "name": "Leonardo Senatore",
+          "role": "Giáo sư (cosmology)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Marina Krstic Marinkovic",
+          "role": "Giáo sư (lattice)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Achillefs Lazopoulos",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Christian Biello",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Gabriele Fiore",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Giulio Gambuti",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Ji Hoon Lee",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Yao Ma",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Edward Mazenc",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Tong Ou",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Joao Carlos Pinto Barros",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Giovanni Tambalo",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Dario Kermanschah",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Borna Salehian",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Anian Altherr",
+          "role": "Nghiên cứu sinh",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Francesco Merlotti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Vera Paroutiadou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Paola Tavella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         },
+         {
+          "name": "Marco Marinucci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://itp.phys.ethz.ch/people/professors.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://itp.phys.ethz.ch/people/professors.html",
+         "https://itp.phys.ethz.ch/people/alph.html",
+         "https://inspirehep.net/literature?q=aff%20%22Zurich%2C%20ETH%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universität Zürich — Physik-Institut (Vật lý hạt)",
+     "type": "university",
+     "research": "Thực nghiệm CMS và LHCb tại CERN, Mu3e tại PSI, SHiP, FCC; tìm dark matter (XENON/DARWIN, LEGEND); lý thuyết: precision calculations QCD, Higgs, physics beyond the Standard Model và vị, QED cho thí nghiệm muon.",
+     "url": "https://www.physik.uzh.ch/en/research/reports/Annual-Report-2025/Particle-Physics.html",
+     "coverage": "full",
+     "structure": "Viện Vật lý, Khoa Toán và Khoa học tự nhiên, Đại học Zürich; các nhóm experimental particle physics (Canelli, Kilminster, Caminada, Serra, Steinkamp, Baudis) và lý thuyết (Gehrmann, Grazzini, Isidori, Pozzorini, Signer, Stoffer, Crivellin).",
+     "structureUrl": "https://www.physik.uzh.ch/en/study/Study-Degree-Programmes/Master/Elementary-Particle-Physics.html",
+     "scopeNote": "Danh sách theo trang thành viên của từng nhóm (cập nhật 10/2026). Nhóm Signer và Crivellin không đăng thành viên ngoài trưởng nhóm. Trang nhóm Pozzorini có thể chưa cập nhật. Bỏ thành viên cũ.",
+     "units": [
+      {
+       "name": "Nhóm CMS (Canelli, Kilminster, Caminada)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Higgs, QCD và heavy ions tại CMS; chế tạo silicon pixel detector cho nâng cấp CMS (TEPX, LGAD); nghiên cứu cho FCC-ee.",
+       "url": "https://www.physik.uzh.ch/en/researcharea/cms.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florencia Canelli",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Ben Kilminster",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Lea Michaela Caminada",
+          "role": "Giáo sư (SNF)",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Cristina Botta",
+          "role": "Giáo sư thỉnh giảng (adjunct)",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms.html"
+         },
+         {
+          "name": "Anna Macchiolo",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Peter Robmann",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Stefanos Leontsinis",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Armin Ilg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Jona Motta",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Vagelis Gkougkousis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Valeriia Lukashenko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Valentina Guglielmi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Raffaella Tramontano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Anson Kwok",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Eslam Shokr",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Fabian Stäger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Fanqiang Meng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Filip Bilandzija",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Giovanni Celotto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Lars Noehte",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Piero Viscone",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Zobeyer Ghafoor",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Theresa Alexandra Goldschmidt",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         },
+         {
+          "name": "Livio Redard-Jacot",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/researcharea/cms/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm LHCb và SHiP (Serra, Steinkamp)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Flavour physics tại LHCb, thiết kế lá chắn muon cho SHiP bằng AI, thí nghiệm Mu3e.",
+       "url": "https://www.physik.uzh.ch/en/groups/serra.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicola Serra",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Olaf Steinkamp",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Katharina Mueller",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Patrick Kooij",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Roland Bernet",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Carlos Abellan Beteta",
+          "role": "Kỹ sư",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Daniel Craik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "William Sutcliffe",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Shah Rukh Qasim",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Martin Andersson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Martina Ferrillo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Luis Felipe Cattelan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Sara Zoccheddu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Olivia Jullian Parra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Pasquale Andreola",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Guillermo Hijano Mendizabal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         },
+         {
+          "name": "Thomas Senger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/serra/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/serra/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Nhóm astroparticle physics (Baudis)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Tìm dark matter bằng liquid xenon (XENONnT, DARWIN/XLZD), neutrinoless double beta decay (LEGEND).",
+       "url": "https://www.physik.uzh.ch/en/groups/baudis.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laura Baudis",
+          "role": "GS; trưởng khoa",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Jose Cuenca García",
+          "role": "Trợ lý nghiên cứu cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Francesco Piastra",
+          "role": "Trưởng nhóm kỹ thuật",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Sebastian George",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Marta Babicz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Sofia Calgaro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Luisa Hötzsch",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Florian Jörg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Margherita Noia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Sana Ouahada",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Aravind Remesan Sreekala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Giovanna Saleh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Gloria Senatore",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Noah Rowe",
+          "role": "Nghiên cứu sinh khách mời",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         },
+         {
+          "name": "Esteban Tapia Peñas",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+         }
+        ],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/baudis/Group.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Precision calculations (Gehrmann)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Higher-order calculations QCD cho quan sát tại collider, scattering amplitudes nhiều vòng.",
+       "url": "https://www.physik.uzh.ch/en/groups/gehrmann.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Gehrmann",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Vasily Sotnikov",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Simone Zoia",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Florian Lorkowski",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Peter Meinzinger",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Marco Niggetiedt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Leonardo Bonino",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Weijie Feng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Gaia Fontana",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Max Schneider",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Giovanni Luca Ferro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         },
+         {
+          "name": "Samuël Bakker",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/gehrmann/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Standard Model và Higgs tại collider (Grazzini)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Phenomenology và công cụ số (MATRIX) cho quá trình high energy tại collider.",
+       "url": "https://www.physik.uzh.ch/en/groups/grazzini.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Massimiliano Grazzini",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Stefan Kallweit",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Xiang Chen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Michele Dradi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Prasanna Dhani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Fazila Ahmadova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Giovanbattista Favorito",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Paolo Garbarino",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         },
+         {
+          "name": "Jiahao Miao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/grazzini/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Physics beyond the Standard Model (Isidori)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Mở rộng Standard Model, flavour physics, dark matter.",
+       "url": "https://www.physik.uzh.ch/en/groups/isidori.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gino Isidori",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Mario Fernandez Navarro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Gioacchino Piazza",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Emanuelle Pinsard",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Sebastiano Covone",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Noemi Fabri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Christiane Mayer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         },
+         {
+          "name": "Arianna Tinari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/isidori/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Mô phỏng tự động cho collider (Pozzorini, Zoller)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Phương pháp scattering amplitudes tự động, công cụ OpenLoops, rút gọn tích phân.",
+       "url": "https://www.physik.uzh.ch/en/groups/pozzorini.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefano Pozzorini",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/pozzorini/team.html"
+         },
+         {
+          "name": "Max Frederik Zoller",
+          "role": "Giáo sư (theo báo cáo thường niên 2025)",
+          "url": "https://www.physik.uzh.ch/en/groups/zoller.html"
+         },
+         {
+          "name": "Tomas Jezo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/pozzorini/team.html"
+         },
+         {
+          "name": "Jean-Nicolas Lang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/pozzorini/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/pozzorini/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Low-energy high-intensity particle physics (Signer)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH và PSI",
+       "topics": "Tính toán QED bậc cao cho thí nghiệm muon (MUonE, Mu3e), khung McMule.",
+       "url": "https://www.physik.uzh.ch/en/groups/signer.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrian Signer",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/signer/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/signer/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Effective field theory (Stoffer)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH và PSI",
+       "topics": "Low-energy effective field theory, tái chuẩn hoá, mômen từ dị thường của muon.",
+       "url": "https://www.physik.uzh.ch/en/groups/stoffer.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter Matthias Stoffer",
+          "role": "Giáo sư (SNSF Eccellenza)",
+          "url": "https://www.physik.uzh.ch/en/groups/stoffer/people/Peter-Stoffer.html"
+         },
+         {
+          "name": "Eleftheria Solomonidi",
+          "role": "Nghiên cứu sau tiến sĩ (PSI)",
+          "url": "https://www.physik.uzh.ch/en/groups/stoffer/people.html"
+         },
+         {
+          "name": "Jan-Niklas Toelstede",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.physik.uzh.ch/en/groups/stoffer/people.html"
+         },
+         {
+          "name": "Òscar Lara Crosas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/stoffer/people.html"
+         },
+         {
+          "name": "Eirini Lymperiadou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.physik.uzh.ch/en/groups/stoffer/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/stoffer/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      },
+      {
+       "name": "Flavour beyond the Standard Model (Crivellin)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physik-Institut, UZH",
+       "topics": "Flavour physics và dị thường, mô hình mới cho physics beyond the Standard Model.",
+       "url": "https://www.physik.uzh.ch/en/groups/crivellin.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Crivellin",
+          "role": "Giáo sư",
+          "url": "https://www.physik.uzh.ch/en/groups/crivellin.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physik.uzh.ch/en/groups/crivellin.html"
+        ],
+        "note": "",
+        "checked": "2026-12-16"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CHE",
+ "checked": "2026-12-16",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://chipp.ch/"
+}

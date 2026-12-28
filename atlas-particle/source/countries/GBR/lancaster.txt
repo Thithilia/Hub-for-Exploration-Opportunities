@@ -1,0 +1,78 @@
+@city lancaster | Lancaster | -2.80, 54.05
+
+@inst Lancaster University — Experimental Particle Physics và Theoretical Particle Cosmology
+city: lancaster
+type: university
+url: https://www.lancaster.ac.uk/physics/
+research: ATLAS (collider), neutrino (T2K, Hyper-K, DUNE, SBND, MicroBooNE), rare kaon decays (NA62), dark matter bằng detector superfluid (QUEST-DMC); lý thuyết particle cosmology.
+coverage: partial
+structure: Các nhóm thuộc Khoa Vật lý (trưởng khoa Jim Wild). Nhóm accelerator (Viện Cockcroft) không đưa vào.
+structureUrl: https://www.lancaster.ac.uk/physics/about-us/people/index.php
+scope: Danh bạ Khoa Vật lý (12/2026, đọc bằng trình duyệt) có chức danh nhưng không ghi nhóm; thành viên particle physics được xác định bằng cách đối chiếu với tác giả ghi Lancaster trên các bài báo INSPIRE-HEP từ 06/2025 và mô tả chức danh trong danh bạ. Nghiên cứu sinh chưa có bài báo nào trên INSPIRE nên có thể bị thiếu. Laura Kormos có trên các bài T2K gần đây nhưng không còn trong danh bạ nên không đưa vào.
+
+#unit Experimental Particle Physics — ATLAS
+parent: Department of Physics
+topics: ATLAS, nâng cấp tracker ITk, phần mềm và tính toán.
+url: https://www.lancaster.ac.uk/physics/
+src: https://www.lancaster.ac.uk/physics/about-us/people/index.php ; https://inspirehep.net/literature?q=aff%20%22Lancaster%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Roger William Lewis Jones; Guennadi Borissov; Vakhtang Kartvelishvili
+p: James Ferrando | Reader (particle physics collider)
+p: Harald Fox | Giảng viên cao cấp (senior lecturer)
+pp: Nghiên cứu viên cao cấp (senior research fellow) | Peter Love; Maria Smizanska
+pp: Nghiên cứu viên (research fellow) | Adam Barton; Lingxin Meng
+p: Brinick Simmons | Nghiên cứu viên sau tiến sĩ cấp cao (phần mềm và tính toán ATLAS)
+pp: PD | Conor McPartland; Toni Mlinarevic
+p: Ian Mercer | Nhà nghiên cứu (researcher; ITk)
+pp: NCS | Beltran Fernandez Barbadillo; Luke McElhinney
+pp: KM | Hanadi Ali; Evelina Bouhova-Thacker; Robert Henderson
+pp: EM | Iain Bertram; Terence Sloan
+
+#unit Experimental Particle Physics — neutrino
+parent: Department of Physics
+topics: T2K, Hyper-K, DUNE, SBND, MicroBooNE.
+url: https://www.lancaster.ac.uk/physics/
+src: https://www.lancaster.ac.uk/physics/about-us/people/index.php ; https://inspirehep.net/literature?q=aff%20%22Lancaster%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Jaroslaw Nowak; Helen O'Keeffe
+p: Andrew Blake | Giảng viên (neutrino thực nghiệm)
+p: Dominic Brailsford | Nghiên cứu viên (research fellow)
+p: Thomas Dealtry | Nghiên cứu viên sau tiến sĩ cấp cao (senior research associate)
+pp: PD | Thomas Jones; Matthew Lawe; Isobel Mawby
+p: Agnieszka Nowak | Nghiên cứu sau tiến sĩ (DUNE)
+pp: NCS | Krittika Adhikari; Rachel Coackley; Beth McCusker; Rebecca Harris
+p: Niam Patel | Nhà nghiên cứu (researcher)
+pp: KM | Alex Finch; Paolo Franchini
+p: Peter Ratoff | Danh dự (emeritus)
+
+#unit Experimental Particle Physics — rare kaon decays (NA62)
+parent: Department of Physics
+topics: Rare kaon decays tại NA62 (CERN).
+url: https://www.lancaster.ac.uk/physics/
+src: https://www.lancaster.ac.uk/physics/about-us/people/index.php ; https://inspirehep.net/literature?q=aff%20%22Lancaster%20U.%22%20and%20de%20%3E%202025-06
+p: Karim Massri | Giảng viên (rare kaon decays)
+p: Artur Shaikhiev | Nghiên cứu viên sau tiến sĩ cấp cao (NA62)
+p: Maria Domenica Galati | Nghiên cứu sau tiến sĩ (particle physics)
+pp: NCS | Jamimah Cook; Max Thompson-Walker
+pp: KM | John Dainton; Lau Gatignon
+
+#unit QUEST-DMC — tìm dark matter bằng superfluid helium-3
+parent: Department of Physics
+topics: Detector superfluid helium-3 ở ultra-low temperatures để tìm light dark matter (cộng tác với nhóm low-temperature physics).
+url: https://www.lancaster.ac.uk/physics/
+src: https://www.lancaster.ac.uk/physics/about-us/people/index.php ; https://inspirehep.net/literature?q=aff%20%22Lancaster%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Richard Haley; Jonathan Prance; Viktor Tsepelin
+pp: Giảng viên cao cấp (senior lecturer) | Michael Thompson; Dmitry Zmeev
+p: Samuli Autti | Nghiên cứu viên / giảng viên (research fellow/lecturer)
+p: Theo Noble | Nghiên cứu sau tiến sĩ
+pp: NCS | Tineke Salmon; Alex Thomson
+p: Luke Whitehead | Nhà nghiên cứu (researcher)
+
+#unit Theoretical Particle Cosmology
+parent: Department of Physics
+topics: Cosmic inflation, dark matter, quantum cosmology.
+url: https://www.lancaster.ac.uk/physics/
+src: https://www.lancaster.ac.uk/physics/about-us/people/index.php
+p: Konstantinos Dimopoulos | Giáo sư (cosmology lý thuyết)
+p: John McDonald | Reader (particle cosmology lý thuyết)
+p: David Sloan | Reader
+p: Callum Bell | NCS
+p: David Lyth | Danh dự (emeritus)

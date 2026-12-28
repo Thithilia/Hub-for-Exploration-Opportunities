@@ -1,0 +1,25 @@
+@city tallinn | Tallinn | 24.75, 59.44
+@inst National Institute of Chemical Physics and Biophysics (NICPB) — Laboratory of High Energy and Computational Physics
+city: tallinn
+type: institute
+url: https://kbfi.ee/?lang=en
+research: CMS (Higgs, tau, machine learning, Tier-2), BSM phenomenology, dark matter, cosmological phase transitions.
+coverage: limited
+structure: Laboratory of High Energy and Computational Physics, NICPB (Tallinn).
+structureUrl: https://kbfi.ee/?lang=en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "NICPB, Tallinn" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: NICPB
+topics: CMS
+url: https://kbfi.ee/?lang=en
+src: https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martti Raidal; Mario Kadastik; Christian Veelken; Joosep Pata; Laurits Tani; Khawla Jaffel; Torben Lange; Christine Nielsen; Nalong-Norman Seeba; Matheus Macedo; Karl Ehataht
+
+#unit Theoretical particle physics
+parent: NICPB
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://kbfi.ee/?lang=en
+src: https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kristjan Kannike; Luca Marzola; Emidio Gabrielli; Enrico Nardi; Carlo Marzo; Clelia Altomonte; Niko Koivunen; Daniele Rizzo; Ioannis D. Gialamas; Kristjan Müürsepp; Aleksei Kubarski
+

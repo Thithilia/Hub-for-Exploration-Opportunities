@@ -1,0 +1,45 @@
+@inst Lomonosov Moscow State University — Skobeltsyn Institute of Nuclear Physics (SINP MSU) và Faculty of Physics
+city: moscow
+type: university
+url: https://www.sinp.msu.ru/en
+research: LHCb, collider phenomenology (CompHEP, top/Higgs), neutrino physics (electromagnetic properties, JUNO, Baikal-GVD), BM@N, perturbative QCD, multi-loop calculations.
+coverage: limited
+structure: Skobeltsyn Institute of Nuclear Physics và Faculty of Physics, Lomonosov Moscow State University.
+structureUrl: https://www.sinp.msu.ru/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "SINP, Moscow" / "Lomonosov Moscow State U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ danh sách ALICE (người Czech, gán nhầm ICN) và SND (người BINP Novosibirsk).
+
+#unit Neutrino physics (JUNO, Baikal-GVD)
+parent: SINP MSU
+topics: Neutrino physics (JUNO, Baikal-GVD)
+url: https://www.sinp.msu.ru/en
+src: https://inspirehep.net/literature?q=aff%20%22SINP%2C%20Moscow%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Lomonosov%20Moscow%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander I. Studenikin; Alexey Nikolaev; Artyom Popov; Konstantin Kouzakov; Konstantin Stankevich; Maxim Vialkov; Fedor Lazarev; V.A. Kozhin; A.V. Skurikhin; V.Y. Shishkin; S. Chashin
+
+#unit Collider phenomenology và future colliders
+parent: SINP MSU
+topics: Collider phenomenology và future colliders
+url: https://www.sinp.msu.ru/en
+src: https://inspirehep.net/literature?q=aff%20%22SINP%2C%20Moscow%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Lomonosov%20Moscow%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eduard Boos; L. V. Dudko; Viacheslav Bunichev; Leonid Gladilin; Kirill Haritonov; Boris Levchenko; Nadezhda Savkova; S.V. Petrushanko
+
+#unit BM@N và nuclear-heavy-ion
+parent: SINP MSU
+topics: BM@N và nuclear-heavy-ion
+url: https://www.sinp.msu.ru/en
+src: https://inspirehep.net/literature?q=aff%20%22SINP%2C%20Moscow%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Lomonosov%20Moscow%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mikhail Merkin; M.N. Platonova; D.E. Lanskoy; T.Yu. Tretyakova; D. E. Karmanov; I. M. Kovalev; A. A. Kurganov
+
+#unit LHCb
+parent: SINP MSU
+topics: LHCb
+url: https://www.sinp.msu.ru/en
+src: https://inspirehep.net/literature?q=aff%20%22SINP%2C%20Moscow%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Lomonosov%20Moscow%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nikolay Nikitin; Alexander Berezhnoy; Mikhail Korolev; Igor Vladimirovich Gorelov; Anastasiia Kozachuk; Alexander Leflat
+
+#unit Theoretical particle physics
+parent: SINP MSU
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.sinp.msu.ru/en
+src: https://inspirehep.net/literature?q=aff%20%22SINP%2C%20Moscow%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Lomonosov%20Moscow%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrei O. Barvinsky; Alexander Pukhov; I. P. Lokhtin; Alexander Snigirev; Artem Lipatov; Vladimir A. Smirnov; Alexander V. Smirnov; M.N. Dubinin; Maxim Malyshev; A. Zaborenko; Emil Abasov; A. Markina; M. Perfilov; P. Volkov; G. Vorotnikov; Elena Fedotova; S.I. Manukhov; D.M. Kazarkin; Aleksei Nikolskii; E. Iudin; Alexander Mettalinovich Tishin
+

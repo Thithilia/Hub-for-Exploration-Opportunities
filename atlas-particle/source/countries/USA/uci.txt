@@ -1,0 +1,39 @@
+@city irvine_ca | Irvine, CA | -117.83, 33.68 | state=CA
+@inst University of California, Irvine — Department of Physics and Astronomy
+city: irvine_ca
+type: university
+url: https://www.physics.uci.edu/
+research: ATLAS, Neutrino physics (Super-K, Hyper-K, NOvA, DUNE, JUNO, IceCube), FASER, theoretical particle physics.
+coverage: limited
+structure: University of California, Irvine — Department of Physics and Astronomy.
+structureUrl: https://www.physics.uci.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Irvine (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UC Irvine
+topics: ATLAS
+url: https://www.physics.uci.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Irvine%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew James Lankford; Anyes Taffard; Daniel Whiteson; Gokhan Unel; L.H.J. Condren; Riley Matthew Gleason; Kevin Thomas Greif; Roxani Lazaridou; Eric Thong Thai Le; Iacopo Longarini; Makayla Vessella; Eleanor Luise Woodward; Rose Atashi; Aishik Ghosh; Kostas Ntekas; Michael James Fenton; Dylan Ronald Smith
+
+#unit Neutrino physics (Super-K, Hyper-K, NOvA, DUNE, JUNO, IceCube)
+parent: UC Irvine
+topics: Neutrino physics (Super-K, Hyper-K, NOvA, DUNE, JUNO, IceCube)
+url: https://www.physics.uci.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Irvine%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henry Sobel; Michael Smy; Mark Vagins; Jianming Bian; Juan Pedro Ochoa-Ricoux; Shirley Weishi Li; Mu-Chun Chen; S.W. Barwick; S. Mine; Y. Jiang; B. Cortez; N.J. Griskevich; V. Takhistov; Pierre Baldi; Dikshant Sagar; Yiwen Xiao; Alejandro Yankelevich; Larry Zhao; Zhengyang Chen; Adrienne Jacobi; Junze Liu; Yuechen Liu; AJ Nielsen; Boyang Pan; Edgar Robles; Alexander Shmakov; Zhongyi Wu; Kaiwen Yu; Katherine Dugas; Sindhujha Kumaran; Roberto Carlos Mandujano
+
+#unit FASER
+parent: UC Irvine
+topics: FASER
+url: https://www.physics.uci.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Irvine%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jonathan L. Feng; David W. Casper; Toni Mäkelä; Lawson McCoy; Eli Welch; Roshan Mammen Abraham
+
+#unit Theoretical particle physics
+parent: UC Irvine
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.uci.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Irvine%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tim M.P. Tait; Arvind Rajaraman; Michael Ratz; Yu-Dai Tsai; Cameron Moffett-Smith; Xiang-Gan Liu; Alexander Stewart; Chao-Hsiang Sheu; Jinbo Zhang
+

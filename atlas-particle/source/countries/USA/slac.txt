@@ -1,0 +1,81 @@
+@city menlo_park_ca | Menlo Park, CA | -122.20, 37.42 | state=CA
+@inst SLAC National Accelerator Laboratory
+city: menlo_park_ca
+type: institute
+url: https://www6.slac.stanford.edu/
+research: theoretical particle physics, MicroBooNE, DUNE, ATLAS, accelerator physics, EXO-200, LZ, SuperCDMS, detector R&D, Other experiments (T2K).
+coverage: limited
+structure: SLAC National Accelerator Laboratory.
+structureUrl: https://www6.slac.stanford.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation SLAC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: SLAC
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lance J. Dixon; Rebecca K. Leane; Michael S. Ruf; Gowri Sundaresan; Samuel Klein; Sumit Banik; Xin Guan; Bernhard Mistlberger; Giuseppe Lucente; Federica Devoto; Thomas G. Rizzo; Umar Sohail Qureshi
+
+#unit MicroBooNE
+parent: SLAC
+topics: MicroBooNE
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.R. Convery; Kazuhiro Terao; Yun-Tse Tsai; Tracy Usher; Yifan Chen
+
+#unit DUNE
+parent: SLAC
+topics: DUNE
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Francois Drielsma; Zachary Hulcher; Yeon-jae Jwa; D.-H. Koh; Miriam Moore; Gianluca Petrillo; Hirohisa Tanaka; Ka Vang Tsang; Daniel Douglas; Alexander Friedland; Thomas Markiewicz; James Sinclair; Knut Skarpaas
+
+#unit ATLAS
+parent: SLAC
+topics: ATLAS
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sagar Addepalli; Timothy L. Barklow; Rainer Bartoldus; Catrin Bernius; Prajita Bhattarai; Brendon Bullard; Alkaid Cheng; Sanha Cheong; Louis-Guillaume Gagnon; Rocky Bala Garg; Julia Lynne Gonski; Philippe Grenier; Kenny Jia; Sadaf Aliah Kadir; Michael Kagan; Martin Kocian; Jeffrey Krupa; Qibin Liu; Eric Haynes Miller; Benjamin Nachman; Dennis Daniel Nick Noll; Dimitrios Ntounis; Andrei Salnikov; Ariel Gustavo Schwartzman; Rachel Emma Clarke Smith; Dong Su; Lauren Alexandra Tompkins; Evan Richard Van De Wall; Mirella Dimitrova Vassilev; Caterina Vernieri; Cooper Wagner; Tanvi Wamorkar; Matthias Wittgen; Charlie Young; Zhi Zheng; Laura Pereira Sanchez; Chi Lung Cheng; Bastian Schlag
+
+#unit Accelerator physics
+parent: SLAC
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Spencer Gessner; Emilio Nanni; Auralee Edelen; Alexander Knetsch
+
+#unit EXO-200
+parent: SLAC
+topics: EXO-200
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Breidenbach; B. Mong; A. Odian
+
+#unit LZ
+parent: SLAC
+topics: LZ
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | D.S. Akerib; A. Ames; T.J. Anderson; M. Arthurs; T.P. Biesiadzinski; R. Coronel; P.W. Gaemers; S. Ghosh; Zenghai Li; S. Luitz; E. Mizrachi; M.E. Monzani; F.H. O'Shea; L. Sherman; T. Shutt; A. Wang; J. Winnicki; H.D. Zenger
+
+#unit SuperCDMS
+parent: SLAC
+topics: SuperCDMS
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aditi Pradeep; Aviv Simchony; James L. Ryan; Taylor Aralis; Jadyn Anczarski; Z.J. Smith; Noah Kurinsky; Kelly Stifter; Blas Cabrera
+
+#unit Detector R&D và instrumentation
+parent: SLAC
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Miao Yu; Brian G. Lenardo
+
+#unit Other experiments (T2K)
+parent: SLAC
+topics: T2K
+url: https://www6.slac.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22SLAC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junjie Xia
+

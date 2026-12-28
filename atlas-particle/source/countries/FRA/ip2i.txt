@@ -1,0 +1,43 @@
+@city lyon | Lyon (Villeurbanne) | 4.87, 45.78
+
+@inst IP2I — Institut de Physique des 2 Infinis de Lyon (CNRS/IN2P3, Université Claude Bernard Lyon 1)
+city: lyon
+type: institute
+url: https://www.ip2i.in2p3.fr/
+research: CMS tại LHC, neutrino (DUNE), dark matter bằng bolometers (EDELWEISS, TESSERACT) và neutrino scattering (RICOCHET), ALICE, gravitational waves (Virgo, phòng thí nghiệm gương LMA), cosmology; lý thuyết "hai vô cùng" (particles and fields, astroparticle physics, string theory).
+coverage: partial
+structure: Phòng thí nghiệm hỗn hợp của CNRS/IN2P3 và Đại học Lyon 1 ở Villeurbanne, gồm nhiều nhóm thực nghiệm và pôle lý thuyết (đại diện Aldo Deandrea, phó Stefan Hohenegger).
+structureUrl: https://www.ip2i.in2p3.fr/thematiques/
+scope: Nhóm Particules, Neutrinos và MANOIR theo mục "Membres" trên trang nhóm (12/2026): danh sách đầu là nhân viên biên chế, các danh sách sau không ghi tiêu đề (thường là nghiên cứu sinh và postdoc). Pôle lý thuyết mới có người đại diện. Danh bạ IN2P3 chỉ mở cho nhân viên CNRS.
+
+#unit Nhóm Particules (CMS)
+parent: IP2I
+topics: Thí nghiệm CMS tại LHC (Higgs, top, searches for new physics), highly granular calorimeter cho future colliders, hiệu chỉnh và detector operation.
+url: https://www.ip2i.in2p3.fr/equipes/particules/
+src: https://www.ip2i.in2p3.fr/equipes/particules/
+pp: Nhân viên biên chế (permanent) | Gaelle Boudoul; Nicolas Chanon; Didier Contardo; Pierre Depasse; Houmani El Mamouni; Jean Fay; Susan Gascon; Maxime Gouzevitch; Gerald Grenier; Imad Laktineh; Kenneth Long; Laurent Mirabito; Muriel Vander Donckt
+pp: NCS hoặc postdoc (nguồn không ghi tiêu đề) | Eva Didier-Esteve; Enzo Fillaudeau; Giorgio Mauceri; Adrien Sabard; William Vaginay; Christian Verollet; Henso Javier Abreu Aguilar; Jessy Daniel; Arnab Purohit
+
+#unit Nhóm Neutrinos
+parent: IP2I
+topics: Neutrino oscillations và CP violation với DUNE, liquid argon TPC hai pha, detector R&D.
+url: https://www.ip2i.in2p3.fr/equipes/neutrinos/
+src: https://www.ip2i.in2p3.fr/equipes/neutrinos/
+pp: Nhân viên biên chế (permanent) | Corinne Augier; Dario Autiero; Quentin David; Vyacheslav Galymov; Jacques Marteau; Elisabetta Pennacchio Autiero
+pp: NCS hoặc postdoc (nguồn không ghi tiêu đề) | Issam Eddehmani; Remi Lautier; Karishma Dhanmeher; Matias Tramontini; Benjamin Bouaziz
+
+#unit Nhóm MANOIR (dark matter và coherent neutrino scattering)
+parent: IP2I
+topics: Tìm light dark matter bằng bolometers ở ultra-low temperatures (EDELWEISS, TESSERACT), coherent elastic neutrino–nucleus scattering (CEvNS) (RICOCHET).
+url: https://www.ip2i.in2p3.fr/equipes/manoir/
+src: https://www.ip2i.in2p3.fr/equipes/manoir/
+pp: Nhân viên biên chế (permanent) | Antoine Armatol; Corinne Augier; Julien Billard; Antoine Cazes; Maryvonne De Jesus; Jules Gascon; Leïla Haegel; Véronique Sanglard
+pp: NCS hoặc postdoc (nguồn không ghi tiêu đề) | Romain Faure; Tatiana Le Bellec; Gabrielle Soum-Sidikov
+
+#unit Pôle Théorie des 2 infinis
+parent: IP2I
+topics: Hạt nhân, sao và hadron; particles and fields; astroparticle physics, gravity, cosmology và string theory; phương pháp số liên ngành.
+url: https://www.ip2i.in2p3.fr/equipes/theorie/
+src: https://www.ip2i.in2p3.fr/equipes/theorie/
+p: Aldo Deandrea | Đại diện pôle lý thuyết
+p: Stefan Hohenegger | Phó đại diện pôle lý thuyết

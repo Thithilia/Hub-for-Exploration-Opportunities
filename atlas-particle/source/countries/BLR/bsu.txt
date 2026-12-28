@@ -1,0 +1,18 @@
+@city minsk | Minsk | 27.56, 53.90
+@inst Belarusian State University — Research Institute for Nuclear Problems (INP BSU)
+city: minsk
+type: university
+url: https://inp.bsu.by/
+research: Channeling radiation và crystal-based beam physics (CERN crystal experiments, CEPC studies).
+coverage: limited
+structure: Research Institute for Nuclear Problems, Belarusian State University.
+structureUrl: https://inp.bsu.by/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Belarus State U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Nhóm CMS/ATLAS Belarus (NC PHEP) không có bài trên INSPIRE từ 06/2025 dưới ICN "Minsk, High Energy Phys. Ctr." (hợp tác CERN bị đình chỉ từ 2024).
+
+#unit Channeling và crystal physics (CEPC, CERN crystal experiments)
+parent: INP BSU
+topics: Channeling và crystal physics (CEPC, CERN crystal experiments)
+url: https://inp.bsu.by/
+src: https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Victor Tikhomirov; Alexander Lobko; Irina Dubovskaya; Vladimir Makarenko; Andrey Timoshchenko
+

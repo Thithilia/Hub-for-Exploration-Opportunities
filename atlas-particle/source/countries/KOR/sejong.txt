@@ -1,0 +1,45 @@
+@inst Sejong University — Department of Physics and Astronomy
+city: seoul
+type: university
+url: https://www.sejong.ac.kr/eng/
+research: CMS, ALICE, Theoretical particle physics, ePIC, STAR.
+coverage: limited
+structure: Sejong University — Department of Physics and Astronomy.
+structureUrl: https://www.sejong.ac.kr/eng/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sejong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Sejong University
+topics: CMS
+url: https://www.sejong.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lida Kalipoliti; Yechan Kang; Hyunchul Kim; Yeonjoon Kim; Byeonghak Ko; Seunghwan Lee; Jeongho Kim
+
+#unit ALICE
+parent: Sejong University
+topics: ALICE
+url: https://www.sejong.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Saehanseul Oh; Naseem Bouchhar; Seung-Han Kim; Adrian Fereydon Nassirpour; Geunyoung Yang
+
+#unit Theoretical particle physics
+parent: Sejong University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.sejong.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Daekyoung Kang
+
+#unit ePIC
+parent: Sejong University
+topics: ePIC
+url: https://www.sejong.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gunn Kim
+
+#unit STAR
+parent: Sejong University
+topics: STAR
+url: https://www.sejong.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jeongmyung Kang
+

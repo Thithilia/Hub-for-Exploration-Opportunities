@@ -1,0 +1,24 @@
+@inst Beijing Normal University — School of Physics and Astronomy
+city: beijing
+type: university
+url: https://english.bnu.edu.cn/
+research: Theoretical particle physics, CDEX.
+coverage: limited
+structure: Beijing Normal University — School of Physics and Astronomy.
+structureUrl: https://english.bnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beijing Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Beijing Normal University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.bnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaohui Liu; Wei Chao; Bai-Song Xie; Chang-Jie Dai; Lin-Yun He; Yonghua Wang; Xian-Wei Kang; Qi-Rong Wang; Musajan Kadir; Fang-jing Cheng
+
+#unit CDEX
+parent: Beijing Normal University
+topics: CDEX
+url: https://english.bnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Ping Cheng; Yuan-Yuan Liu; Li Wang; F.S. Zhang; B. Liao
+

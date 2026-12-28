@@ -1,0 +1,18 @@
+@city chernogolovka | Chernogolovka | 38.38, 56.01
+@inst Landau Institute for Theoretical Physics, Russian Academy of Sciences
+city: chernogolovka
+type: institute
+url: https://www.itp.ac.ru/en/
+research: Conformal field theory, integrable systems, QCD.
+coverage: limited
+structure: Landau ITP (Chernogolovka và Moscow).
+structureUrl: https://www.itp.ac.ru/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Landau Inst." / "Landau ITP, Chernogolovka" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Landau ITP
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.itp.ac.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Landau%20Inst.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Landau%20ITP%2C%20Chernogolovka%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander Belavin; Bronislav Zakharov; Yuri N. Obukhov; Dmitry Khromov
+

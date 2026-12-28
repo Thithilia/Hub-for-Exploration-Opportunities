@@ -1,0 +1,75 @@
+@city marseille | Marseille | 5.37, 43.30
+
+@inst CPPM — Centre de Physique des Particules de Marseille (CNRS/IN2P3, Aix-Marseille Université)
+city: marseille
+type: institute
+url: https://www.cppm.in2p3.fr/
+research: ATLAS (cặp Higgs boson, pixel detector ITk, liquid argon calorimeter), Belle II, LHCb; dark matter (DarkSide, MADMAX); neutrino telescope dưới biển KM3NeT, SVOM, SuperNEMO; gamma-ray astronomy (CTAO); cosmology.
+coverage: full
+structure: Phòng thí nghiệm hỗn hợp CNRS/IN2P3 và Đại học Aix-Marseille ở Luminy; các mảng Particle physics, Astroparticle physics, Cosmology và các dịch vụ kỹ thuật.
+structureUrl: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+scope: Danh sách đầy đủ theo mục "Membres" của từng nhóm trên trang Particle and astroparticle physics (12/2026), gồm nhà nghiên cứu, postdoc, nghiên cứu sinh và kỹ sư, kỹ thuật viên của nhóm. Nhóm Cosmology chưa đưa vào. Trang không có link riêng cho từng người.
+
+#unit Nhóm ATLAS
+parent: Mảng Vật lý hạt, CPPM
+topics: Cặp Higgs boson (bbγγ, bbττ) và tự tương tác Higgs, searches for new physics; pixel detector ITk và liquid argon calorimeter readout electronics cho HL-LHC.
+url: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+p: Arnaud Duperrin | Nhà nghiên cứu; trưởng nhóm
+pp: Nhà nghiên cứu / giảng viên – nghiên cứu viên | Georges Aad; Marlon Barbero; Emmanuel Monnier; Elemer Nagy; Elisabeth Petit; Alexandre Rozanov; Thomas Strebler; Mossadek Talby; Timothée Theveneaux-Pelzer; Laurent Vacavant
+p: Zhibo Wu | Nghiên cứu sau tiến sĩ (2025–2027)
+pp: NCS | Raphaël Bertrand; Christian Mavungu Tsava; Leonardo Splendori; Grigorii Tolkachev; Vincenzo Triglione; Katarina Kazakova; Alena Chekhonina
+pp: Kỹ sư / kỹ thuật viên | Myriam Ahmaidi; Kevin Arnaud; Pierre Barrillon; Patrick Breugnon; Laurence Caillat; Bernard Dinkespiler; Farès Djama; Etienne Fortin; Denis Fougeron; Fabrice Gallo; Fabrice Gensolen; Sarra Hamaizi; Pierre Karst; Edith Knoops; Danièle Laugier; Jean-Philippe Logier; Léo Martin; Mohsine Menouni; Mathieu Niclas; Patrick Pangaud; Françoise Rivière; Franck Salomon; Léa Trouillet; Felipe Vaccari; Eric Vigeolas; Téo Weicherding
+
+#unit Nhóm Belle II
+parent: Mảng Vật lý hạt, CPPM
+topics: Flavour physics và CP violation với collider e+e− SuperKEKB (Nhật Bản).
+url: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+p: Justine Serrano | Nhà nghiên cứu; trưởng nhóm
+pp: Nhà nghiên cứu / giảng viên – nghiên cứu viên | Vitalii Lisovskyi; Giampiero Mancinelli; Karim Trabelsi; Vidya Sagar Vobbilisetti
+pp: NCS hoặc postdoc (nguồn gộp chung) | Isaac Consigny; Mattia Marfoli; Léonard Polat
+
+#unit Nhóm LHCb
+parent: Mảng Vật lý hạt, CPPM
+topics: Rare decays và CP violation tại LHCb, trigger toàn phần bằng GPU (Allen).
+url: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/physique_particules/
+p: Olivier Leroy | Nhà nghiên cứu; trưởng nhóm
+pp: Nhà nghiên cứu / giảng viên – nghiên cứu viên | Julien Cogan; Renaud Le Gac; Anton Poluektov; Dorothea Vom Bruch
+pp: NCS hoặc postdoc (nguồn gộp chung) | Léa Dreyfus; Tommaso Fulghesu; Anna Heyn; Lukas Calefice
+pp: Kỹ sư / kỹ thuật viên | Andrew Morris; Kevin Arnaud; Fredéric Hachon; Costy Nassif; Julien Langouët; Andreï Tsaregorodtsev
+
+#unit Nhóm Dark matter (DarkSide, MADMAX)
+parent: Mảng Hạt thiên văn, CPPM
+topics: Tìm WIMP bằng liquid argon (DarkSide-20k) và axion bằng dielectric resonators (MADMAX).
+url: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+p: Pascal Pralavorio | Nhà nghiên cứu; phụ trách khoa học DarkSide và MADMAX
+pp: Nhà nghiên cứu / giảng viên – nghiên cứu viên | José Busto; Yann Coadou; Jean-Pierre Ernenwein
+pp: PD | Katharine Dixon; Timothée Hessel
+pp: NCS | Manuel Pronesti; Aidan Smith
+pp: Kỹ sư / kỹ thuật viên | Pierre Barrillon; Fabrice Gallo; Pierre Karst; Emmanuel Le Guirriec; Samuel Roset; Jérome Royon
+
+#unit Nhóm Neutrino (KM3NeT, SVOM, SuperNEMO)
+parent: Mảng Hạt thiên văn, CPPM
+topics: Neutrino telescope dưới biển Địa Trung Hải (ANTARES, KM3NeT), multi-messenger astronomy với vệ tinh SVOM, double beta decay (SuperNEMO).
+url: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+p: Vincent Bertin | Nhà nghiên cứu; trưởng nhóm
+p: Paschal Coyle | Nhà nghiên cứu; người phát ngôn KM3NeT
+pp: Nhà nghiên cứu / giảng viên – nghiên cứu viên | Damien Dornic; Massimiliano Lincetto
+pp: PD | Mohammed Bouta; Jean-Grégoire Ducoin; Antoine Foisseau; Marion Guelfand; Camille Sironneau; Hichem Tedjditi
+pp: NCS | Diane Joly; Francesco Magnani; Lucie Petit; Paul Deguire; Sharif El Mentawi; Odhongo Schephatia
+pp: Kỹ sư / kỹ thuật viên | Thomas Auphan; Stéphan Beurthey; Abou Cisse; Marie-Ange Cordier; Alain Cosquer; Christian Curtil; Feifei Huang; Evelyne Garçon; Sylvain Henry; Pascale Keller; Philippe Lagier; Jérôme Laurence; Pierre Lebon; Christophe Lerouvillois; Nick Lumb; Aurélien Marini; Stéphane Théraube; Jean Villerd
+
+#unit Nhóm Photon (gamma-ray astronomy)
+parent: Mảng Hạt thiên văn, CPPM
+topics: Very-high-energy gamma-ray astronomy với đài CTAO.
+url: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+src: https://www.cppm.in2p3.fr/web/fr/recherche/astroparticules/
+p: Heide Costantini | Nhà nghiên cứu; trưởng nhóm
+p: Lorenzo Feligioni | Nhà nghiên cứu
+p: Mathieu De Bony De Lavergne | PD
+p: Alessandra Briscioli | NCS
+pp: Kỹ sư / kỹ thuật viên | William Assal; Franca Cassol; Dirk Hoffmann; Julien Houles

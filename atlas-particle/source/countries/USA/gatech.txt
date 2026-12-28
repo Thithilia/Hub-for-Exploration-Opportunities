@@ -1,0 +1,25 @@
+@city atlanta_ga | Atlanta, GA | -84.39, 33.75 | state=GA
+@inst Georgia Institute of Technology — School of Physics
+city: atlanta_ga
+type: university
+url: https://physics.gatech.edu/
+research: IceCube, theoretical particle physics.
+coverage: limited
+structure: Georgia Institute of Technology — School of Physics.
+structureUrl: https://physics.gatech.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Georgia Tech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit IceCube
+parent: Georgia Tech
+topics: IceCube
+url: https://physics.gatech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Georgia%20Tech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ignacio Taboada; Jiyuan Liao; M. Velazquez; Andrew Wang; Bennett Brinson
+
+#unit Theoretical particle physics
+parent: Georgia Tech
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.gatech.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Georgia%20Tech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Piyush Jha; Aishik Ghosh
+

@@ -1,0 +1,57 @@
+@city roma | Roma | 12.50, 41.90
+
+@inst Sapienza Università di Roma — Khoa Vật lý (cùng INFN Roma)
+city: roma
+type: university
+url: https://www.phys.uniroma1.it/en/particle-astroparticle-and-fundamental-interactions
+research: Khoa Vật lý lớn nhất Italy: ATLAS, CMS, NA62, KLOE-2, PADME, MEG; neutrino và double beta decay (CUORE, CUPID, DUNE, KM3NeT); dark matter (DarkSide, CYGNO, SABRE); gravitational waves (Virgo, Einstein Telescope); lý thuyết: lattice QCD và flavour physics, hiệu chỉnh bậc cao cho collider hadron, hadron lạ, light dark matter.
+coverage: partial
+structure: Khoa Vật lý, Sapienza Università di Roma, làm việc chặt với INFN Sezione di Roma; mảng "Thí nghiệm về các fundamental interactions" và nhóm Particle theory.
+structureUrl: https://web.infn.it/area-particelle-roma/people/
+scope: Mảng thực nghiệm theo trang People của "Experiments on Fundamental Interactions" (12/2026), chỉ gồm giảng viên của trường, mỗi người ghi thí nghiệm tham gia. Nghiên cứu viên INFN, postdoc và nghiên cứu sinh chưa có danh sách công khai. Nhóm lý thuyết mới có một giáo sư được xác nhận.
+
+#unit Experiments on Fundamental Interactions (thực nghiệm)
+parent: Khoa Vật lý, Sapienza
+topics: Particle physics với accelerator, astroparticle physics và gravitational waves, R&D công nghệ.
+url: https://web.infn.it/area-particelle-roma/
+src: https://web.infn.it/area-particelle-roma/people/
+p: Giacomo Artoni | Trợ lý giáo sư (tenure track) (ATLAS)
+p: Fabio Bellini | PGS (CUORE, CUPID)
+p: Cesare Bini | GS (ATLAS)
+p: Alessandra Betti | Trợ lý giáo sư (ATLAS)
+p: Gianluca Cavoto | PGS (ANDROMeDa, CRYSBEAM, CYGNO, MEG, PTOLEMY, RD_MUCOLL)
+p: Silvia Celli | Trợ lý giáo sư (ANTARES, KM3NeT)
+p: Leticia Cunqueiro Mendez | PGS (CMS)
+p: Giulio D'Agostini | PGS (KLOE-2, NA62)
+p: Sandro De Cecco | PGS (DarkSide)
+p: Daniele Del Re | GS (CMS)
+p: Antonio Di Domenico | PGS (KLOE-2, ATLAS, DUNE)
+p: Sibilla Di Pace | Trợ lý giáo sư (Virgo, ET, EPR, SIPS)
+p: Irene Di Palma | PGS (ANTARES, KM3NeT, Virgo)
+p: Marco Drago | Trợ lý giáo sư (tenure track) (Virgo)
+p: Riccardo Faccini | GS (ARPG)
+p: Guido Fantini | Trợ lý giáo sư (CUORE, CUPID)
+p: Paolo Gauzzi | PGS (KLOE-2, ATLAS, DUNE)
+p: Stefano Giagu | GS (ATLAS, ML INFN, RD_FCC)
+p: Marumi Marcello Kado | GS (ATLAS)
+p: Paola Leaci | PGS (Virgo, ET)
+p: Claudio Luci | PGS (ATLAS)
+p: Ettore Majorana | GS (Virgo, ET, EPR, SIPS)
+p: Carlo Mancini Terraciano | Trợ lý giáo sư (tenure track) (MC INFN)
+p: Andrea Messina | PGS (CYGNO, DarkSide)
+p: Giovanni Organtini | PGS (CMS, PADME)
+p: Francesco Pannarale Greco | PGS (Virgo)
+p: Riccardo Paramatti | PGS (CMS)
+p: Mauro Raggi | PGS (NA62, PADME, SHERPA)
+p: Shahram Rahatlou | GS (CMS, SABRE)
+p: Piero Rapagnani | PGS (Virgo, ET, Archimedes, EPR, SIPS)
+p: Francesco Santanastasio | PGS (CMS)
+p: Marco Vignati | PGS (CUORE, NUCLEUS)
+p: Cecilia Voena | PGS (MC INFN, MEG, ML INFN)
+
+#unit Nhóm Elementary particle theory
+parent: Khoa Vật lý, Sapienza
+topics: Lattice gauge theory và flavour physics, hiệu chỉnh bậc cao cho collider hadron, hadron lạ, tìm light dark matter.
+url: https://www.phys.uniroma1.it/en/particle-astroparticle-and-fundamental-interactions
+src: https://corsidilaurea.uniroma1.it/en/users/antoniodavidepolosauniroma1it
+p: Antonio Davide Polosa | GS (theoretical particle physics, hadron lạ)

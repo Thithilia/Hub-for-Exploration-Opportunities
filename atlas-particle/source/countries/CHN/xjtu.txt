@@ -1,0 +1,39 @@
+@city xi_an | Xi'an | 108.94, 34.26 | state=Shaanxi
+@inst Xi'an Jiaotong University — School of Physics
+city: xi_an
+type: university
+url: https://en.xjtu.edu.cn/
+research: Theoretical particle physics, JUNO, BESIII, Accelerator physics.
+coverage: limited
+structure: Xi'an Jiaotong University — School of Physics.
+structureUrl: https://en.xjtu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Xian Jiaotong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: XJTU
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.xjtu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Xian%20Jiaotong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qingyu Chen; Yuan Zhong; Si-Wei Han; Jun Feng; Yong-Chang Zhang; Zi-Zhao Zhang; Bo-Chao Liu; Shi-jun Mao; Andrew Fowlie; Hanbing Yang; Yvming Tian; Min Zhou; Chong-long Xie; Guo-yun Shao; Rui Zhou; Ming-zheng-xuan Wu; Xin-ran Yang; Ya-Ke Chen; Ju Guo; Libo Zhao; Chun-E. Fu; Wen-Xuan Ma; Jehanzad Zafar; Ye-Hao Yang; Yi Pan; Zihao Wang; Wenjing Chen
+
+#unit JUNO
+parent: XJTU
+topics: JUNO
+url: https://en.xjtu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Xian%20Jiaotong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qingmin Zhang; Yankai Liu; Kangfu Zhu; Yuhang Guo; Zhipeng Lv; Zhuang Shao
+
+#unit BESIII
+parent: XJTU
+topics: BESIII
+url: https://en.xjtu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Xian%20Jiaotong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhenchao Liu; Yonglong Li
+
+#unit Accelerator physics
+parent: XJTU
+topics: Accelerator science
+url: https://en.xjtu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Xian%20Jiaotong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jie Liu; Chao Li; Jinwen Wang
+

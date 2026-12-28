@@ -1,0 +1,47 @@
+@city jyvaskyla | Jyväskylä | 25.75, 62.24
+@inst University of Jyväskylä — Department of Physics (HIP projects)
+city: jyvaskyla
+type: university
+url: https://www.jyu.fi/en/faculties/faculty-of-mathematics-and-science/department-of-physics
+research: ALICE (flow, correlations, FIT detector), small-x QCD và saturation, nuclear PDFs (EPPS), heavy-ion phenomenology, cosmology và dark matter theory.
+coverage: partial
+structure: Department of Physics, University of Jyväskylä; các nhóm particle physics tham gia HIP (ALICE, Phases of Strongly Interacting Matter, Theoretical Cosmology).
+structureUrl: https://www.hip.fi/people/
+scope: Theo HIP People Directory (12/2026), chỉ ghi thành viên có địa điểm Jyväskylä trong các dự án particle physics của HIP; chưa đối chiếu với danh bạ khoa Vật lý Jyväskylä (bỏ nuclear physics: IGISOL, ISOLDE, FAIR).
+
+#unit Fundamental particle interactions beyond the Standard Model
+parent: Department of Physics, University of Jyväskylä (HIP)
+topics: BSM phenomenology, Higgs sector, noncommutative field theory, dark matter, COSINUS
+url: https://www.hip.fi/
+src: https://www.hip.fi/people/
+pp: Adjunct senior scientist | Wladyslaw Trzaska
+
+#unit Phases of Strongly Interacting Matter
+parent: Department of Physics, University of Jyväskylä (HIP)
+topics: QCD at high temperature và density, neutron-star matter, holography, small-x physics, nuclear PDFs, heavy-ion phenomenology, lattice
+url: https://www.hip.fi/
+src: https://www.hip.fi/people/
+pp: Project Leader | Heikki Mäntysaari
+pp: NCS | Ville Alanko; Magnus Bertilsson; Carlisle Casuga; Madhav Chithirasreemadam; Patricia Estivill; Kosmo Kukkonen; Tero Lappeteläinen; Joni Laulainen; Anna-Mari Levälampi; Xinyu Qin; Hemanth Regi; Pyry Runko; Constantina Sporleder; Sami Yrjänheikki
+pp: Adjunct scientist | Caio de Brito; Oleh Fedkevych; Felix Hekhorn; Abhiram Kaushik; Renata Krupczak; Gabriele Parisi; Pooja Pooja; Hendrik Roch
+pp: Adjunct senior scientist | Kari J. Eskola; Vadim Guzey; Ilkka Helenius; Tuomas Lappi; Harri Niemi; Hannu Paukkunen
+pp: Scientist | Swaleha Mulani
+
+#unit Theoretical Cosmology and Astroparticle Physics
+parent: Department of Physics, University of Jyväskylä (HIP)
+topics: Cosmological phase transitions, gravitational waves, dark matter, inflation, cosmic strings
+url: https://www.hip.fi/
+src: https://www.hip.fi/people/
+pp: NCS | Michele Benaco; Olli Väisänen
+pp: Adjunct senior scientist | Kimmo Kainulainen; Sami Nurmi
+
+#unit ALICE
+parent: Department of Physics, University of Jyväskylä (HIP)
+topics: ALICE, flow và correlations, FIT detector
+url: https://www.hip.fi/
+src: https://www.hip.fi/people/
+pp: Project Leader | Sami Räsänen
+pp: NCS | Uzair Aslam; Andreas Molander; Hira Sharif; Finn Smits
+pp: Senior scientist | DongJo Kim; Wladyslaw Trzaska
+pp: PD | Neelkamal Mallick; Yury Melikyan
+

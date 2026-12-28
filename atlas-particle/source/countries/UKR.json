@@ -1,0 +1,472 @@
+{
+ "cities": [
+  {
+   "id": "kyiv",
+   "city": "Kyiv",
+   "coordinates": [
+    30.52,
+    50.45
+   ],
+   "institutions": [
+    {
+     "name": "Institute for Nuclear Research, National Academy of Sciences of Ukraine (KINR)",
+     "type": "institute",
+     "research": "LHCb (silicon tracker, radiation monitoring), double-beta decay (CUPID), BSM phenomenology.",
+     "url": "https://www.kinr.kyiv.ua/",
+     "coverage": "limited",
+     "structure": "High Energy Physics Department và Lepton Physics Department, KINR (Kyiv).",
+     "structureUrl": "https://www.kinr.kyiv.ua/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Kiev, INR\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INR NASU",
+       "topics": "LHCb",
+       "url": "https://www.kinr.kyiv.ua/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Valery Pugatch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksandr Okhrimenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Serhii Chernyshenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Serhii Koliiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksander Kot",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksandr Kshyvanskyi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vasyl Dobishuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Valeriia Lukashenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Double-beta decay (CUPID)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INR NASU",
+       "topics": "Double-beta decay (CUPID)",
+       "url": "https://www.kinr.kyiv.ua/",
+       "researchers": {
+        "people": [
+         {
+          "name": "O. G. Polischuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M.M. Zarytskyy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INR NASU",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.kinr.kyiv.ua/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tetiana Obikhod",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yaroslav D. Krivenko-Emetov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ievgenii Petrenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kiev%2C%20INR%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Taras Shevchenko National University of Kyiv — Faculty of Physics",
+     "type": "university",
+     "research": "DUNE, LHCb, SND@LHC, ZEUS, theoretical particle physics (hidden sector, axions, baryogenesis).",
+     "url": "https://phys.knu.ua/en/",
+     "coverage": "limited",
+     "structure": "Department of Nuclear Physics và Department of Quantum Field Theory, Faculty of Physics, KNU.",
+     "structureUrl": "https://phys.knu.ua/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Taras Shevchenko U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Taras Shevchenko National University of Kyiv",
+       "topics": "DUNE",
+       "url": "https://phys.knu.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vladimir Aushev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ihor M. Kadenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olga Gogota",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yuriy Onishchuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Taras Shevchenko National University of Kyiv",
+       "topics": "LHCb",
+       "url": "https://phys.knu.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oleg Bezshyyko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Larysa Golinka-Bezshyyko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Denys Klekots",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ZEUS và SND@LHC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Taras Shevchenko National University of Kyiv",
+       "topics": "ZEUS và SND@LHC",
+       "url": "https://phys.knu.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oleksandr Zenaiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Boyarsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Taras Shevchenko National University of Kyiv",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://phys.knu.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Volodymyr Gorkavenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksandr O. Sobol",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksii Ihnatenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yehor Kyselov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mariia Tsarenkova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "O. Barabash",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nazar Yakovenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrii Zaporozhchenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kharkiv",
+   "city": "Kharkiv",
+   "coordinates": [
+    36.23,
+    49.99
+   ],
+   "institutions": [
+    {
+     "name": "National Science Center \"Kharkiv Institute of Physics and Technology\" (KIPT)",
+     "type": "institute",
+     "research": "LHCb (calorimeter), CMS (HCAL), theoretical particle physics (tau decays, hadron physics).",
+     "url": "https://www.kipt.kharkov.ua/en/",
+     "coverage": "limited",
+     "structure": "Akhiezer Institute for Theoretical Physics và Institute of High Energy Physics and Nuclear Physics, NSC KIPT (Kharkiv).",
+     "structureUrl": "https://www.kipt.kharkov.ua/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Kharkov Inst. Phys. Tech.\" / \"Kharkov, KIPT\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSC KIPT",
+       "topics": "LHCb",
+       "url": "https://www.kipt.kharkov.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander Korchin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sergii Kandybei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alex Fomin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Volodymyr Kushnir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Igor Kyryllin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Viktor Mytrochenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sergii Trofymenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Truten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%2C%20KIPT%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSC KIPT",
+       "topics": "CMS",
+       "url": "https://www.kipt.kharkov.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leonid G. Levchuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kim Klimenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexey Kurov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksiy Kurov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sergiy Lukyanenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Pristavka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dmytro Soroka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%2C%20KIPT%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSC KIPT",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.kipt.kharkov.ua/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olga Shekhovtsova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%20Inst.%20Phys.%20Tech.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Kharkov%2C%20KIPT%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "UKR",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

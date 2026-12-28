@@ -1,0 +1,23 @@
+@city milano | Milano | 9.19, 45.46
+
+@inst Università di Milano-Bicocca — Nhóm Vật lý lý thuyết (và INFN Milano-Bicocca)
+city: milano
+type: university
+url: https://www.fisica.unimib.it/it/node/844
+research: perturbative QCD và event generation cho LHC (POWHEG), lattice field theory, field theory supersymmetry và holography, string theory.
+coverage: full
+structure: Nhóm Theoretical physics của Khoa Vật lý "Giuseppe Occhialini", Đại học Milano-Bicocca, cùng nghiên cứu viên INFN Milano-Bicocca.
+structureUrl: https://www.fisica.unimib.it/it/node/844
+scope: Danh sách đầy đủ theo trang nhóm (12/2026). Tên dẫn tới trang nhóm; trang cá nhân có trong danh bạ của trường.
+
+#unit Gruppo di Fisica Teorica
+parent: Khoa Vật lý, Đại học Milano-Bicocca
+topics: Phenomenology LHC và precision QCD, lattice field theory, conformal field theory và supersymmetry, holography, string theory.
+url: https://www.fisica.unimib.it/it/node/844
+src: https://www.fisica.unimib.it/it/node/844
+pp: Giảng viên biên chế (faculty) | Simone Alioli; Alexandre Belin; Mattia Bruno; Marco Cè; Mattia Dalla Brida; Leonardo Giusti; Carlo Oleari; Sara Pasquetti; Silvia Penati; Emanuele Re; Luca Rottoli; Alessandro Tomasiello; Alberto Zaffaroni
+pp: Nghiên cứu viên INFN | Massimo Giovannini; Noppadol Mekareeya; Michele Pepe
+pp: PD | Guilherme Catumba; Simone Giacomelli; Mitsuaki Hirasawa; Vincent Menet; Alexander Neuwirth; Giovanni Pelliccioli; Palash Singh; Huai-Min Yu
+pp: NCS | Francesca Bresciani; Davide Castiglioni; Riccardo Comi; Sebastiano Garavaglia; William Harding; Gabriele Morandi; Luca Virzì
+p: Paolo Nason | Danh dự (emeritus, INFN)
+pp: EM | Claudio Destri; Federico Rapuano

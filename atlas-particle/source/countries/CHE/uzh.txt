@@ -1,0 +1,118 @@
+@city zurich | Zürich | 8.54, 47.37
+
+@inst Universität Zürich — Physik-Institut (Vật lý hạt)
+city: zurich
+type: university
+url: https://www.physik.uzh.ch/en/research/reports/Annual-Report-2025/Particle-Physics.html
+research: Thực nghiệm CMS và LHCb tại CERN, Mu3e tại PSI, SHiP, FCC; tìm dark matter (XENON/DARWIN, LEGEND); lý thuyết: precision calculations QCD, Higgs, physics beyond the Standard Model và vị, QED cho thí nghiệm muon.
+coverage: full
+structure: Viện Vật lý, Khoa Toán và Khoa học tự nhiên, Đại học Zürich; các nhóm experimental particle physics (Canelli, Kilminster, Caminada, Serra, Steinkamp, Baudis) và lý thuyết (Gehrmann, Grazzini, Isidori, Pozzorini, Signer, Stoffer, Crivellin).
+structureUrl: https://www.physik.uzh.ch/en/study/Study-Degree-Programmes/Master/Elementary-Particle-Physics.html
+scope: Danh sách theo trang thành viên của từng nhóm (cập nhật 10/2026). Nhóm Signer và Crivellin không đăng thành viên ngoài trưởng nhóm. Trang nhóm Pozzorini có thể chưa cập nhật. Bỏ thành viên cũ.
+
+#unit Nhóm CMS (Canelli, Kilminster, Caminada)
+kind: Nhóm nghiên cứu
+parent: Physik-Institut, UZH
+topics: Higgs, QCD và heavy ions tại CMS; chế tạo silicon pixel detector cho nâng cấp CMS (TEPX, LGAD); nghiên cứu cho FCC-ee.
+url: https://www.physik.uzh.ch/en/researcharea/cms.html
+src: https://www.physik.uzh.ch/en/researcharea/cms/people.html
+p: Florencia Canelli | GS
+p: Ben Kilminster | GS
+p: Lea Michaela Caminada | Giáo sư (SNF)
+p: Cristina Botta | Giáo sư thỉnh giảng (adjunct) | https://www.physik.uzh.ch/en/researcharea/cms.html
+p: Anna Macchiolo | Nghiên cứu viên cao cấp
+p: Peter Robmann | Nghiên cứu viên cao cấp
+p: Stefanos Leontsinis | Nghiên cứu viên cao cấp
+pp: PD | Armin Ilg; Jona Motta; Vagelis Gkougkousis; Valeriia Lukashenko; Valentina Guglielmi; Raffaella Tramontano
+pp: NCS | Anson Kwok; Eslam Shokr; Fabian Stäger; Fanqiang Meng; Filip Bilandzija; Giovanni Celotto; Lars Noehte; Piero Viscone; Zobeyer Ghafoor; Theresa Alexandra Goldschmidt; Livio Redard-Jacot
+
+#unit Nhóm LHCb và SHiP (Serra, Steinkamp)
+parent: Physik-Institut, UZH
+topics: Flavour physics tại LHCb, thiết kế lá chắn muon cho SHiP bằng AI, thí nghiệm Mu3e.
+url: https://www.physik.uzh.ch/en/groups/serra.html
+src: https://www.physik.uzh.ch/en/groups/serra/team.html
+p: Nicola Serra | GS
+p: Olaf Steinkamp | GS
+p: Katharina Mueller | Nghiên cứu viên cao cấp
+p: Patrick Kooij | Nghiên cứu viên cao cấp
+p: Roland Bernet | Nghiên cứu viên cao cấp
+p: Carlos Abellan Beteta | Kỹ sư
+pp: PD | Daniel Craik; William Sutcliffe; Shah Rukh Qasim; Martin Andersson
+pp: NCS | Martina Ferrillo; Luis Felipe Cattelan; Sara Zoccheddu; Olivia Jullian Parra; Pasquale Andreola; Guillermo Hijano Mendizabal; Thomas Senger
+
+#unit Nhóm astroparticle physics (Baudis)
+parent: Physik-Institut, UZH
+topics: Tìm dark matter bằng liquid xenon (XENONnT, DARWIN/XLZD), neutrinoless double beta decay (LEGEND).
+url: https://www.physik.uzh.ch/en/groups/baudis.html
+src: https://www.physik.uzh.ch/en/groups/baudis/Group.html
+p: Laura Baudis | GS; trưởng khoa
+p: Jose Cuenca García | Trợ lý nghiên cứu cao cấp
+p: Francesco Piastra | Trưởng nhóm kỹ thuật
+p: Sebastian George | Nhà khoa học cao cấp
+pp: PD | Marta Babicz; Sofia Calgaro; Luisa Hötzsch; Florian Jörg
+pp: NCS | Margherita Noia; Sana Ouahada; Aravind Remesan Sreekala; Giovanna Saleh; Gloria Senatore
+x: Noah Rowe | Nghiên cứu sinh khách mời
+x: Esteban Tapia Peñas | Học viên thạc sĩ
+
+#unit Precision calculations (Gehrmann)
+parent: Physik-Institut, UZH
+topics: Higher-order calculations QCD cho quan sát tại collider, scattering amplitudes nhiều vòng.
+url: https://www.physik.uzh.ch/en/groups/gehrmann.html
+src: https://www.physik.uzh.ch/en/groups/gehrmann/team.html
+p: Thomas Gehrmann | GS
+p: Vasily Sotnikov | Nghiên cứu viên cao cấp
+p: Simone Zoia | Nghiên cứu viên cao cấp
+pp: PD | Florian Lorkowski; Peter Meinzinger; Marco Niggetiedt
+pp: NCS | Leonardo Bonino; Weijie Feng; Gaia Fontana; Max Schneider; Giovanni Luca Ferro; Samuël Bakker
+
+#unit Standard Model và Higgs tại collider (Grazzini)
+parent: Physik-Institut, UZH
+topics: Phenomenology và công cụ số (MATRIX) cho quá trình high energy tại collider.
+url: https://www.physik.uzh.ch/en/groups/grazzini.html
+src: https://www.physik.uzh.ch/en/groups/grazzini/team.html
+p: Massimiliano Grazzini | GS
+p: Stefan Kallweit | Nghiên cứu viên cao cấp
+pp: PD | Xiang Chen; Michele Dradi; Prasanna Dhani
+pp: NCS | Fazila Ahmadova; Giovanbattista Favorito; Paolo Garbarino; Jiahao Miao
+
+#unit Physics beyond the Standard Model (Isidori)
+parent: Physik-Institut, UZH
+topics: Mở rộng Standard Model, flavour physics, dark matter.
+url: https://www.physik.uzh.ch/en/groups/isidori.html
+src: https://www.physik.uzh.ch/en/groups/isidori/people.html
+p: Gino Isidori | GS
+pp: PD | Mario Fernandez Navarro; Gioacchino Piazza; Emanuelle Pinsard
+pp: NCS | Sebastiano Covone; Noemi Fabri; Christiane Mayer; Arianna Tinari
+
+#unit Mô phỏng tự động cho collider (Pozzorini, Zoller)
+parent: Physik-Institut, UZH
+topics: Phương pháp scattering amplitudes tự động, công cụ OpenLoops, rút gọn tích phân.
+url: https://www.physik.uzh.ch/en/groups/pozzorini.html
+src: https://www.physik.uzh.ch/en/groups/pozzorini/team.html
+p: Stefano Pozzorini | GS
+p: Max Frederik Zoller | Giáo sư (theo báo cáo thường niên 2025) | https://www.physik.uzh.ch/en/groups/zoller.html
+pp: PD | Tomas Jezo; Jean-Nicolas Lang
+
+#unit Low-energy high-intensity particle physics (Signer)
+parent: Physik-Institut, UZH và PSI
+topics: Tính toán QED bậc cao cho thí nghiệm muon (MUonE, Mu3e), khung McMule.
+url: https://www.physik.uzh.ch/en/groups/signer.html
+src: https://www.physik.uzh.ch/en/groups/signer/team.html
+p: Adrian Signer | GS
+
+#unit Effective field theory (Stoffer)
+parent: Physik-Institut, UZH và PSI
+topics: Low-energy effective field theory, tái chuẩn hoá, mômen từ dị thường của muon.
+url: https://www.physik.uzh.ch/en/groups/stoffer.html
+src: https://www.physik.uzh.ch/en/groups/stoffer/people.html
+p: Peter Matthias Stoffer | Giáo sư (SNSF Eccellenza) | https://www.physik.uzh.ch/en/groups/stoffer/people/Peter-Stoffer.html
+p: Eleftheria Solomonidi | Nghiên cứu sau tiến sĩ (PSI)
+p: Jan-Niklas Toelstede | PD
+pp: NCS | Òscar Lara Crosas; Eirini Lymperiadou
+
+#unit Flavour beyond the Standard Model (Crivellin)
+parent: Physik-Institut, UZH
+topics: Flavour physics và dị thường, mô hình mới cho physics beyond the Standard Model.
+url: https://www.physik.uzh.ch/en/groups/crivellin.html
+src: https://www.physik.uzh.ch/en/groups/crivellin.html
+p: Andreas Crivellin | Giáo sư

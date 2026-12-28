@@ -1,0 +1,53 @@
+@city shanghai | Shanghai | 121.43, 31.03 | state=Shanghai
+@inst Shanghai Jiao Tong University — School of Physics and Astronomy
+city: shanghai
+type: university
+url: https://physics.sjtu.edu.cn/en/
+research: PandaX, ATLAS, Theoretical particle physics, JUNO, BESIII, Detector R&D và instrumentation.
+coverage: limited
+structure: Shanghai Jiao Tong University — School of Physics and Astronomy.
+structureUrl: https://physics.sjtu.edu.cn/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shanghai Jiao Tong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit PandaX
+parent: SJTU
+topics: PandaX
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jianglai Liu; Yue Meng; Mengjiao Xiao; Yankai Xu; Mingfei Zhang; Yadong Wu; Weihao Wu; Binbin Yan; Jifang Zhou; Yuanchun Liu; Xiangyi Cui; Zhixing Gao; Guangyu Wang; Chunxiang Zhu; Shaobo Wang; Junxuan Xu; Yuanyuan Zhang; Roni Dey; Yilin Yang; Yuxin Tian
+
+#unit ATLAS
+parent: SJTU
+topics: ATLAS
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haijun Yang; Ning Zhou; Liang Li; Jun Guo; Kim Siang Khaw; Zongwu Wang; Xianfeng Chen; Jialin Li; Songting Li; Lining Mao; Cen Mo; Matthias Jean Tartarin; Bai-Hong Zhou; Yi-Fan Zhu; Kang Liu; Xinzhu Wang; Qibin Liu; Dian Yu; Rui Yuan
+
+#unit Theoretical particle physics
+parent: SJTU
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jun Gao; Shao-Feng Ge; Xiao-Gang He; Hong-Jian He; Keping Xie; Yuichiro Nakai; Fangchao Liu; Wenting Wang; Joao Paulo Pinheiro; Shihwen Hor; Hyeonseok Seong; Jin-Xin Tan; Zhi-Chao Gong; Han-Zhang Wang; Jiancheng Zeng; Wen-Yuan Ai; Yu-Chen Wang; Oleg Titov; Junpeng Zhang; Qianteng Zhu; Meisen Gao; Shota Nakagawa; Andrew Cheek; Xin-Yu Du; Zi-Yue Zou; Sk Jeesun; Zhong-Lv Huang
+
+#unit JUNO
+parent: SJTU
+topics: JUNO
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Iwan Morton-Blake; Zhengyang Sun; Arsenii Gavrikov; Hanyu Huang; Shishen Xian; Akira Takenaka; Ziping Ye
+
+#unit BESIII
+parent: SJTU
+topics: BESIII
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xin-Hang Li; Changda He; Tong Sun
+
+#unit Detector R&D và instrumentation
+parent: SJTU
+topics: Detector development, instrumentation
+url: https://physics.sjtu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Shanghai%20Jiao%20Tong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haidar Mas’ud Alfanda; Jiahui Wu; Zelin Yan; Zhiyu Zhao; Cheng Chen; Zhaolin Chu; Siew Yan Hoh; Tianqi Hu; Yuekai Hu; Jun Kai Ng; Yusuke Takeuchi; Yonghao Zeng
+

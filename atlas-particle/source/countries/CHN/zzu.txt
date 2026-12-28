@@ -1,0 +1,39 @@
+@city zhengzhou | Zhengzhou | 113.63, 34.75 | state=Henan
+@inst Zhengzhou University — School of Physics
+city: zhengzhou
+type: university
+url: https://www5.zzu.edu.cn/en/
+research: BESIII, Theoretical particle physics, JUNO, Accelerator physics.
+coverage: limited
+structure: Zhengzhou University — School of Physics.
+structureUrl: https://www5.zzu.edu.cn/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Zhengzhou U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Zhengzhou University
+topics: BESIII
+url: https://www5.zzu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Zhengzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shuxian Du; Bai-Cian Ke; De-Min Li; Wencheng Yan; Xiaocong Ai; Zi-Ming Li; Yuan Liu; Yun-He Lyu; Han Zhang; Ya-Teng Zhang; Yihui An; Minghui Shi; Yiming Yang; Yechun Yu; Shujun Zhao; Ji-Yuan Zhang; Nan Zhang; Qiuyan Zhang
+
+#unit Theoretical particle physics
+parent: Zhengzhou University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www5.zzu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Zhengzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junjie Cao; Hongfei Shu; Fei Wang; Wen-Tao Lyu; Cheng-Ming Li; Fei Li; Xiaoyu Wang; Qin-Tao Song; Subhadip Bisal; Jian-Gang Tang; En Wang
+
+#unit JUNO
+parent: Zhengzhou University
+topics: JUNO
+url: https://www5.zzu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Zhengzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiao-Fei Gu; Shilin Heng; Shuxiang Lu; Qingru Meng; Manhao Qu; She Shuai; Aoqi Su; Haidong Liu; Li Wang
+
+#unit Accelerator physics
+parent: Zhengzhou University
+topics: Accelerator science
+url: https://www5.zzu.edu.cn/en/
+src: https://inspirehep.net/literature?q=aff%20%22Zhengzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yang Wan
+

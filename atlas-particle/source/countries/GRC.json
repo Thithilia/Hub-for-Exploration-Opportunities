@@ -1,0 +1,1239 @@
+{
+ "cities": [
+  {
+   "id": "thessaloniki",
+   "city": "Thessaloniki",
+   "coordinates": [
+    22.94,
+    40.64
+   ],
+   "institutions": [
+    {
+     "name": "Aristotle University of Thessaloniki — School of Physics",
+     "type": "university",
+     "research": "ATLAS (Micromegas NSW, Higgs, BSM), ESSnuSB, theoretical physics (cosmology-particle interface, holography, inflation), nuclear-matter theory (neutron stars).",
+     "url": "https://www.physics.auth.gr/en",
+     "coverage": "limited",
+     "structure": "Department of Nuclear and Elementary Particle Physics, School of Physics, AUTh (cùng thành viên Hellenic Open University ở ATLAS).",
+     "structureUrl": "https://www.physics.auth.gr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Aristotle U., Thessaloniki\" / \"Thessaloniki U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "ATLAS, Micromegas NSW, Higgs, BSM",
+       "url": "https://www.physics.auth.gr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chariclia Petridou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dimitrios Sampsonidis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kostas Kordas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Spyros Tzamarias",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Bachas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Spyridon Argyropoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dimitra Amperiadou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dimitrios Iliadis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eirini Kasimi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christos Lampoudis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Antonios Leisos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandros Marantis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Spyros Merianos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Angelos Tsiamis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Apostolos Tsirigotis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dmitriy Zubov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maria-Evanthia Tsopoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ESSnuSB",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "ESSnuSB, neutrino physics",
+       "url": "https://www.physics.auth.gr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "E. Fasoula",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Karakoulias",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "Holography, inflation, supersymmetric models, BSM",
+       "url": "https://www.physics.auth.gr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anastasios C. Petkou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Constantinos Pallis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Asterios T. Papadopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Evangelos G. Filothodoros",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Euaggelos E. Zotos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Songyuan Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Nuclear and hadronic matter theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "Dense matter equation of state, neutron stars",
+       "url": "https://www.physics.auth.gr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Charalampos C. Moustakidis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Folias",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pavlos Laskos-Patkos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "heraklion",
+   "city": "Heraklion",
+   "coordinates": [
+    25.13,
+    35.34
+   ],
+   "institutions": [
+    {
+     "name": "University of Crete — Department of Physics (Crete Center for Theoretical Physics)",
+     "type": "university",
+     "research": "String theory, holography, AdS/CFT, black holes, cosmology-particle interface.",
+     "url": "https://www.physics.uoc.gr/en",
+     "coverage": "limited",
+     "structure": "Crete Center for Theoretical Physics (CCTP), Department of Physics, University of Crete (cùng ITCP/FORTH).",
+     "structureUrl": "https://www.physics.uoc.gr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Crete U.\" / \"FORTH, Heraklion\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical high energy physics (CCTP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Crete",
+       "topics": "String theory, holography, AdS/CFT, black holes",
+       "url": "https://www.physics.uoc.gr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elias Kiritsis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vasilis Niarchos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "José Manuel Penín",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christopher Rosen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Achilleas P. Porfyriadis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Avik Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Stratoudakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "T. Kontos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22FORTH%2C%20Heraklion%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "athens",
+   "city": "Athens",
+   "coordinates": [
+    23.73,
+    37.98
+   ],
+   "institutions": [
+    {
+     "name": "NCSR \"Demokritos\" — Institute of Nuclear and Particle Physics (INPP)",
+     "type": "institute",
+     "research": "CMS (tracker, GEM muon detectors), ATLAS, KM3NeT (neutrino telescope), neutrino physics (ESSnuSB), theoretical high energy physics (scattering amplitudes, string theory, integrability).",
+     "url": "https://www.inp.demokritos.gr/",
+     "coverage": "partial",
+     "structure": "Institute of Nuclear and Particle Physics, National Centre for Scientific Research \"Demokritos\" (Agia Paraskevi, Athens); research groups: High Energy Physics, Astroparticle Physics, Nuclear Physics & Applications.",
+     "structureUrl": "https://www.inp.demokritos.gr/",
+     "scopeNote": "Chức danh theo People Grid của INPP (phân trang lỗi, chỉ đọc được một phần, không ghi nhóm); xếp nhóm và thành viên còn lại từ INSPIRE-HEP (≥2 bài ghi \"Democritos Nucl. Res. Ctr.\" từ 06/2025). Bỏ nuclear physics & applications.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INPP, NCSR Demokritos",
+       "topics": "CMS, tracker, GEM detectors, Higgs và BSM searches",
+       "url": "https://www.inp.demokritos.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Daskalakis",
+          "role": "Director of Research",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Georgios Anagnostou",
+          "role": "Senior Researcher",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Patrick Asenov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Dimitris Loukas",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Aristoteles Kyriakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Alkiviadis Papadopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Anna Stakia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inp.demokritos.gr/people/",
+         "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INPP, NCSR Demokritos",
+       "topics": "ATLAS, Micromegas (NSW)",
+       "url": "https://www.inp.demokritos.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Theodoros Geralis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eleni Kanellaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Psallidas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "George Stavropoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olga Zormpa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "KM3NeT (Astroparticle Physics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INPP, NCSR Demokritos",
+       "topics": "KM3NeT, high-energy neutrino astronomy, neutrino oscillations",
+       "url": "https://www.inp.demokritos.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christos Markou",
+          "role": "Director of Research",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Ekaterini Tzamariudaki",
+          "role": "Director of Research",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "E. Drakopoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "C. Karagiannis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "V. Tsourapis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inp.demokritos.gr/people/",
+         "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino physics (ESSnuSB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INPP, NCSR Demokritos",
+       "topics": "ESSnuSB, neutrino beams, CP violation",
+       "url": "https://www.inp.demokritos.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Fanourakis",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Ioannis Karakoulias",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inp.demokritos.gr/people/",
+         "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical high energy physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INPP, NCSR Demokritos",
+       "topics": "Scattering amplitudes, Feynman integrals, string theory, integrability, gauge theories",
+       "url": "https://www.inp.demokritos.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Linardopoulos",
+          "role": "Research Associate",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Georgios Pastras",
+          "role": "Research Associate",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Konstantinos Filippas",
+          "role": "Research Associate",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Nikolaos Syrrakos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Dhimiter Canko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Georgios Savvidis",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Minos Axenides",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         },
+         {
+          "name": "Giuseppe Bevilacqua",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.inp.demokritos.gr/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inp.demokritos.gr/people/",
+         "https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National Technical University of Athens (NTUA) — School of Applied Mathematical and Physical Sciences",
+     "type": "university",
+     "research": "ATLAS (Micromegas NSW, Higgs), CMS (jets, top, BSM), MoEDAL, theoretical physics (supergravity, noncommutative geometry, gauge-Higgs unification), n_TOF.",
+     "url": "https://www.semfe.ntua.gr/en/",
+     "coverage": "limited",
+     "structure": "Physics Department, School of Applied Mathematical and Physical Sciences, NTUA (Zografou, Athens).",
+     "structureUrl": "https://www.semfe.ntua.gr/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Natl. Tech. U., Athens\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Technical University of Athens (NTUA)",
+       "topics": "ATLAS, Micromegas NSW, Higgs",
+       "url": "https://www.semfe.ntua.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Theodoros Alexopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Evangelos Gazis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stavros Maltezos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michaela Arampatzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Drivas-Koulouris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nikolaos Kanellos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Kopsalis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maria Perganti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sotirios-Neilos Vlachos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Technical University of Athens (NTUA)",
+       "topics": "CMS, jets, top quark, BSM searches",
+       "url": "https://www.semfe.ntua.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Tsipolitis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Kousouris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgia Karapostoli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Theodoros Chatzistavrou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Paschos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Liza Penny Rouseliotaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eirini Siamarkou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artemis Taxeidi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgios Bakas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Papakrivopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna Zacharopoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "MoEDAL và theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Technical University of Athens (NTUA)",
+       "topics": "MoEDAL, magnetic monopoles, supergravity, noncommutative gauge theories, string phenomenology",
+       "url": "https://www.semfe.ntua.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nick E. Mavromatos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "George Zoupanos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Fotis Farakos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ulf Lindström",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stelios Stefas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandros Zarafonitis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gerasimos Kouniatalis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "n_TOF",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Technical University of Athens (NTUA)",
+       "topics": "n_TOF, neutron-induced reactions",
+       "url": "https://www.semfe.ntua.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. Vlastou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Kokkoris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Diakaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Michalopoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Natl.%20Tech.%20U.%2C%20Athens%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "National and Kapodistrian University of Athens — Department of Physics",
+     "type": "university",
+     "research": "CMS (Higgs, BSM, trigger, BRIL), ATLAS (muon spectrometer, Higgs), DUNE, ALICE, theoretical physics (string theory, holography).",
+     "url": "https://www.phys.uoa.gr/en/",
+     "coverage": "limited",
+     "structure": "Section of Nuclear and Particle Physics, Department of Physics, NKUA.",
+     "structureUrl": "https://www.phys.uoa.gr/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Athens U.\" / \"Athens Natl. Capodistrian U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National and Kapodistrian University of Athens",
+       "topics": "CMS, Higgs, BSM, trigger, BRIL",
+       "url": "https://www.phys.uoa.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paraskevas Sphicas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Niki Saoulidou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Vellidis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ilias Zisopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgios Melachroinos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Theofilatos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eftychia Tzovara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nikolaos Plastiras",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zacharias Painesis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Haris Painesis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Polytimi Iosifidou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Panagiotis Katris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eirini Tziaferi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Paraskevas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maria Kotsarini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andromachi Tsirou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pantelis Kontaxakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioanna Papavergou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National and Kapodistrian University of Athens",
+       "topics": "ATLAS, muon spectrometer, Higgs",
+       "url": "https://www.phys.uoa.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dimitris Fassouliotis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christine Kourkoumelis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Gkialas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stylianos Angelidakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leonidas Fountas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Sioulas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna Vasileiadou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National and Kapodistrian University of Athens",
+       "topics": "DUNE, neutrino physics, CEvNS",
+       "url": "https://www.phys.uoa.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pantelis Melas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dimitrios Papoulias",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National and Kapodistrian University of Athens",
+       "topics": "ALICE, heavy-ion collisions",
+       "url": "https://www.phys.uoa.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paraskevi Ganoti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maria Vasileiou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National and Kapodistrian University of Athens",
+       "topics": "String theory, integrable deformations, holography",
+       "url": "https://www.phys.uoa.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Konstantinos Sfetsos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Papadimitriou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ioannina",
+   "city": "Ioannina",
+   "coordinates": [
+    20.85,
+    39.66
+   ],
+   "institutions": [
+    {
+     "name": "University of Ioannina — Department of Physics",
+     "type": "university",
+     "research": "CMS (tracker, ECAL, trigger, top/Higgs), theoretical physics (string phenomenology, F-theory, neutrinos).",
+     "url": "https://www.physics.uoi.gr/en/",
+     "coverage": "limited",
+     "structure": "High Energy Physics Laboratory và Theoretical Physics Section, Department of Physics, University of Ioannina.",
+     "structureUrl": "https://www.physics.uoi.gr/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Ioannina U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Ioannina",
+       "topics": "CMS, tracker, trigger, top quark, Higgs",
+       "url": "https://www.physics.uoi.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Costas Foudas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Evangelou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Panagiotis Kokkas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nikolaos Manthos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Papadopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "John Strologas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Panagiotis Katsoulis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Polidamas Georgios Kosmoglou Kioseoglou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgios Karathanasis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis Bestintzanos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christos Kamtsikis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Ioannina",
+       "topics": "String phenomenology, F-theory GUTs, neutrino physics",
+       "url": "https://www.physics.uoi.gr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "George K. Leontaris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vasileios Basiouris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "patras",
+   "city": "Patras",
+   "coordinates": [
+    21.73,
+    38.25
+   ],
+   "institutions": [
+    {
+     "name": "University of Patras — Department of Physics",
+     "type": "university",
+     "research": "Theoretical physics: holography, entanglement, extra dimensions.",
+     "url": "https://www.physics.upatras.gr/",
+     "coverage": "limited",
+     "structure": "Division of Theoretical and Mathematical Physics, Department of Physics, University of Patras.",
+     "structureUrl": "https://www.physics.upatras.gr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Patras U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Patras",
+       "topics": "Holography, entanglement, extra dimensions",
+       "url": "https://www.physics.upatras.gr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dimitrios Zoakos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Patras%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kenji Nishiwaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Patras%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Patras%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GRC",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.inp.demokritos.gr/people/"
+}

@@ -1,0 +1,32 @@
+@city iowa_city_ia | Iowa City, IA | -91.53, 41.66 | state=IA
+@inst University of Iowa — Department of Physics and Astronomy
+city: iowa_city_ia
+type: university
+url: https://physics.uiowa.edu/
+research: CMS, DUNE và NOvA, ATLAS và TH.
+coverage: limited
+structure: University of Iowa — Department of Physics and Astronomy.
+structureUrl: https://physics.uiowa.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Iowa (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Iowa
+topics: CMS
+url: https://physics.uiowa.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yasar Onel; Kai Yi; Aldo Penzo; Alexi Mestvirishvili; Mohammad Alhusseini; Dylan Rachofsky Blend; Kamuran Dilsiz; Ohannes Kamer Köseyan; Orgho Neogi; Hasan Ogul; Christina Michelle Snyder; Gurkan Karaman; Emrah Tiras; Luiz Emediato; Jean-Pierre Merlo; Reddy Pratap Gandrajula; J. Wetzel
+
+#unit DUNE và NOvA
+parent: Iowa
+topics: DUNE và NOvA
+url: https://physics.uiowa.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.M. Nachtman; Burak Bilki; Paul Debbins; Halit Bagdu; Nilay Bostan; Bhavesh Chauhan; Biao Wang; Sarah Choate; Matheus Hostert
+
+#unit ATLAS và TH
+parent: Iowa
+topics: ATLAS và TH
+url: https://physics.uiowa.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Usha Mallik; Weitao Wang; Yannick Meurice; Sudipta Das; Stephan A. Meighen-Berger; Zane Ozzello; Blake Senseman
+

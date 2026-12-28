@@ -1,0 +1,32 @@
+@city ottawa_on | Ottawa, ON | -75.70, 45.39 | state=ON
+@inst Carleton University — Department of Physics
+city: ottawa_on
+type: university
+url: https://physics.carleton.ca/
+research: ATLAS, Dark matter và nEXO (DEAP, DarkSide, nEXO), Theoretical particle physics.
+coverage: limited
+structure: Carleton University — Department of Physics.
+structureUrl: https://physics.carleton.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Carleton (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Carleton
+topics: ATLAS
+url: https://physics.carleton.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Manuella Vincter; Thomas Koffas; Alain Bellerive; Dag Gillberg; John Stakely Keller; Philippe Calfayan; Jeffrey Dandoy; Kevin Robert Graham; Jesse Heilman; Callan Egyed Jessiman; Christoph Thomas Klein; Jeremie Lepage-Bourbonnais; Bryce John Norman; Dylan Pizzi; Ian Alejandro Ramirez-Berend; William Rettie; Patrick Scholer; Matthew Bruce Smith; Ezekiel Jared Staats; Ishan Kiritbhai Vyas; Yuzhan Zhao; Owen Darragh; Alexander Bachiu; Sandeep Kaur; Magda Diamantopoulou; Damir Duvnjak; Laura Stephanie Miller
+
+#unit Dark matter và nEXO (DEAP, DarkSide, nEXO)
+parent: Carleton
+topics: Dark matter và nEXO (DEAP, DarkSide, nEXO)
+url: https://physics.carleton.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark G. Boulay; Simon Viel; R. Gornea; Pushparaj Adhikari; Bansari Vyas; M.A. Bigentini; B. Cai; R. Crampton; S. Daugherty; M. Dunford; A. Erlandson; G. Kaur; G. Killaire; A. Maru; J. Mason; A. Moharana; M. Needs; G. Oliviéro; M. Perry; F. Rad; C. Rethmeier; Susnata Seth; K. Sobotkiewich; T. Sonley; J. Sosiak; R. Stainforth; C. Tierney; R. Turcotte-Tardif; S. Garg; D. Goeldi; M. Hamstra; S. Haskins; D. Gallacher; R. Collister; A. Gaur; I. Badhrees; B. Veenstra; J. Watkins; T. Vallivilayil John; M. Elbeltagi; K. Gracequist
+
+#unit Theoretical particle physics
+parent: Carleton
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.carleton.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Carleton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yue Zhang; Drona Vatsyayan; Saeid Foroughi-Abari; Camilla Mupo
+

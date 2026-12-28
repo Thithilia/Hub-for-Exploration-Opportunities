@@ -1,0 +1,32 @@
+@city ankara | Ankara | 32.85, 39.93
+@inst Middle East Technical University (METU) — Department of Physics
+city: ankara
+type: university
+url: https://physics.metu.edu.tr/en
+research: CMS, SND@LHC (neutrino physics), QCD sum rules, BSM phenomenology, Belle II.
+coverage: limited
+structure: High Energy Physics group, Department of Physics, METU.
+structureUrl: https://physics.metu.edu.tr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Middle East Tech. U., Ankara" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit SND@LHC và FASER/neutrino
+parent: Department of Physics, METU
+topics: SND@LHC và FASER/neutrino
+url: https://physics.metu.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ali Murat Güler; C. Kamiscioglu; Onur Durhan; Berk Türk; Cemal Dinç
+
+#unit CMS
+parent: Department of Physics, METU
+topics: CMS
+url: https://physics.metu.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Metin Yalvac; Kadir Ocalan; Gamze Sokmen; Guler Karapinar
+
+#unit Theoretical particle physics
+parent: Department of Physics, METU
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.metu.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. M. Aliev; M. Savci; Altug Ozpineci; Ufuk Aydemir; S. Bilmis; Soner Albayrak; Büşra Dedeoğlu; Rasim Yılmaz; Mehmet Tevfik Zeyrek
+

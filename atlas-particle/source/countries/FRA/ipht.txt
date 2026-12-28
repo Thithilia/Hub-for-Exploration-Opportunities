@@ -1,0 +1,44 @@
+@city saclay | Saclay (Gif-sur-Yvette) | 2.15, 48.71 | 14, 12
+
+@inst CEA — Institut de Physique Théorique (IPhT)
+city: saclay
+type: institute
+url: https://www.ipht.fr/en/
+research: Viện theoretical physics hàng đầu châu Âu (~50 nhà vật lý biên chế của CEA và CNRS): physics beyond the Standard Model, scattering amplitudes, QCD và heavy-ion collisions, cosmology và gravity, string theory và lỗ đen, mathematical physics.
+coverage: partial
+structure: Viện của CEA (DRF) và CNRS tại Orme des Merisiers, Đại học Paris-Saclay; các nhóm chia theo ba mảng lớn (cosmology–high energy–hadronic matter; mathematical physics–string theory–gravity; statistical physics).
+structureUrl: https://www.ipht.fr/en/
+scope: Chỉ có nhà nghiên cứu biên chế theo mục "Scientific staff"/"Permanent members" trên trang từng nhóm (12/2026); trang nhóm không liệt kê postdoc và nghiên cứu sinh. Nhóm scattering amplitudes và nhóm string theory chưa đăng danh sách; các thành viên này cùng postdoc và nghiên cứu sinh được bổ sung từ INSPIRE-HEP (12/2026): người ghi IPhT làm nơi công tác trên ít nhất 2 bài báo hep-ph/hep-th từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Mỗi người có thể thuộc nhiều nhóm.
+
+#unit Nhóm Physics beyond the Standard Model (BSM)
+parent: IPhT
+topics: Ràng buộc effective field theory từ nhân quả và unitarity, tìm dark matter axion và gravitational waves, bài toán phân cấp, neutrino mass và matter–antimatter asymmetry.
+url: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/physics-beyond-the-standard-model/
+src: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/physics-beyond-the-standard-model/
+pp: Nhà nghiên cứu biên chế | Brando Bellazzini; Raffaele Tito D'Agnolo; Stéphane Lavignac; Hyungjin Kim
+
+#unit Nhóm Cosmology và gravity
+parent: IPhT
+topics: Large-scale structure of the Universe, dark energy và modified gravity, dark matter, gravitational waves.
+url: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/cosmology-and-gravity/
+src: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/cosmology-and-gravity/
+pp: Nhà nghiên cứu biên chế | Francis Bernardeau; Philippe Brax; Carlo Heissenberg; Patrick Valageas; Filippo Vernizzi; Brando Bellazzini; Raffaele Tito D'Agnolo; Hyungjin Kim
+
+#unit Nhóm Dense nuclear matter, heavy-ion collisions và jet
+parent: IPhT
+topics: QCD ở mật độ và high energy, bão hoà gluon, thuỷ động lực học trong heavy-ion collisions, jet physics tại LHC.
+url: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/nuclear-matter-at-high-density-heavy-ion-collisions-jet-physics/
+src: https://www.ipht.fr/en/cosmology-astrophysics-high-energy-physics-and-hadronic-matter/nuclear-matter-at-high-density-heavy-ion-collisions-jet-physics/
+pp: Nhà nghiên cứu biên chế | François Gelis; Edmond Iancu; Jean-Yves Ollitrault; Gregory Soyez
+p: Jean-Paul Blaizot | EM
+
+#unit Field theory, string theory và scattering amplitudes (theo INSPIRE)
+parent: IPhT
+topics: String theory và hố đen (microstate geometries), scattering amplitudes và gravitational waves, conformal bootstrap, integrability, effective field theory.
+url: https://www.ipht.fr/en/
+src: https://inspirehep.net/literature?q=aff%20%22IPhT%2C%20Saclay%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Pierre Vanhove; Eric Perlmutter; Antoine Bourget; Sylvain Ribault
+p: Stefano De Angelis | Cán bộ trẻ (junior, theo INSPIRE)
+pp: PD | Manuel Ettengruber; Alessandro Testa; Xiang Zhao
+pp: NCS | Raphaël Dulac; Paul Roux; Angèle Lochet; Diego Perugini; Marcello Romano
+pp: Chưa rõ chức danh (nguồn không phân loại) | Iosif Bena; Nicholas P. Warner; David A. Kosower; Gregory P. Korchemsky; Mariana Graña; Ruben Minasian; Didina Serban; Ivan Kostov; Robi Peschanski; Yilber Fabian Bautista; Matteo Sergola; Leonardo de la Cruz; Giacomo Brunello; Jesse Thaler

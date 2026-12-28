@@ -1,0 +1,60 @@
+@city dubna | Dubna | 37.17, 56.74
+@inst Joint Institute for Nuclear Research (JINR)
+city: dubna
+type: institute
+url: https://www.jinr.ru/main-en/
+research: NICA (MPD, BM@N, SPD), CMS, JUNO, NOvA, Baikal-GVD, BESIII, STAR, T2K, theoretical physics (QCD, chiral models, precision calculations).
+coverage: limited
+structure: Dzhelepov Laboratory of Nuclear Problems (DLNP), Veksler and Baldin Laboratory of High Energy Physics (VBLHEP), Bogoliubov Laboratory of Theoretical Physics (BLTP), Meshcheryakov Laboratory of Information Technologies — JINR (international intergovernmental organization, Dubna).
+structureUrl: https://www.jinr.ru/main-en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Dubna, JINR" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. JINR có hàng trăm bài/năm; chỉ quét 240 bài gần nhất nên danh sách rất thiếu. Nhiều tác giả CMS ghi JINR là affiliation phụ (người thuộc viện khác).
+
+#unit JUNO
+parent: JINR
+topics: JUNO
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dmitry V. Naumov; Artem Chukanov; Oleg Smirnov; Yuri Gornushkin; Igor Nemchenok; Maxim Gonchar; Tatiana Antoshkina; Nikita Bessonov; Svetlana Biktemerova; Anastasia Bolshakova; Alexander Chepurnov; Alexey Chetverikov; Sergey Dmitrievsky; Dmitry Dolzhikov; Dmitry Fedoseev; Maxim Gromov; Vasily Gromov; Denis Korablev; Alexey Krasnoperov; Nikolay Kutovskiy; Petr Lenskii; Bayarto Lubsandorzhiev; Sultim Lubsandorzhiev; Arslan Lukanov; Stepan Novikov; Peter Rudakov; Arseniy Rybnikov; Alexandr Selyunin; Vladislav Sharov; Dmitrii Shpotya; Vitaly Shutov; Sergey Sokolov; Albert Sotnikov; Mikhail Strizh; Igor Tkachev; Vitalii Zavadskyi; Ivan Zhutikov
+
+#unit CMS
+parent: JINR
+topics: CMS
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sergei Shmatov; Alexandre Malakhov; Vladimir Karjavine; Victor Perelygin; Vladimir Palchik; Sergey Afanasyev; Vadim Alexakhin; Iouri Andreev; Alexey Kamenev; Vladimir Korenkov; Aleksei Kozyrev; Alexander Lanev; Viktor Matveev; Olesia Radchenko; Vitali Smirnov; Anatoli Zarubin; Ilya Gorbunov; Iurii Korsakov; Mariia Savina; Vladislav Shalaev; Kirill Slizhevskii; Nikolay Voytishin; Ilia Zhizhin; Dzmitry Budkouski; Siarhei Shulha; Olga Kodolova; Alexander Nikitenko; Zviadi Tsamalaidze; Ruslan Chistov; Mikhail Danilov; Tatyana Dimova; Iurii Skovpen; Alexandre Toropin; Sergey Polikarpov; Sergei N. Gninenko
+
+#unit NOvA
+parent: JINR
+topics: NOvA
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander Olshevskiy; Nikolay Anfimov; O. Samoylov; L. Kolupaeva; A.D. Ivanova; Nikita Balashov; A. Antoshkin; I. Kakorin; A. Kalitkina; O. Klimov; A. Morozova; A. Sheshukov
+
+#unit BESIII
+parent: JINR
+topics: BESIII
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexey Zhemchugov; Igor Boyko; Alexey Guskov; Olga Bakina; Dmitry Dedovich; Igor Denisenko; Prokhor Egorov; Yury Nefedov; Andrei Sarantsev
+
+#unit STAR và SPD (NICA)
+parent: JINR
+topics: STAR và SPD (NICA)
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.V. Tokarev; O.V. Rogachevsky; A.A. Aparin; T.G. Dedovich; A.A. Korobitsin; A. Timofeev; A.Yu. Korzenev
+
+#unit T2K
+parent: JINR
+topics: T2K
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu.I. Davydov; Vladimir Baranov; Viktoriia Kiseeva; I.A. Suslov; Ilya Vasilyev
+
+#unit Theoretical particle physics
+parent: JINR
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.jinr.ru/main-en/
+src: https://inspirehep.net/literature?q=aff%20%22Dubna%2C%20JINR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anatoly V. Kotikov; M.K. Volkov; Mikhail A. Ivanov; Andrej Arbuzov; Oleg V. Teryaev; Evgeny Ivanov; M. Bordag; I.G. Pirozhenko; Yakov Shnir; B.G. Shaikhatdenov; I.R. Gabdrakhmanov; N.A. Gramotkov; D.A. Volkova; Gennady Lykasov; A.A. Zaitsev; Roman N. Lee; N. Volchanskiy; A.A. Pivovarov; K. Nurlan; Nikita Zaigraev; Alexander Nesterenko; Alina Dadashova; Vladimir Lyubushkin; Nazim Huseynov; Andrei Prokhorov; Dmitri Melikhov; L.P. Kaptari; Alexey S. Zhevlakov
+

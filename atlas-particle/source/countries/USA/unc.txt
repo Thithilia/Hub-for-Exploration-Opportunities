@@ -1,0 +1,25 @@
+@city chapel_hill_nc | Chapel Hill, NC | -79.06, 35.91 | state=NC
+@inst University of North Carolina at Chapel Hill — Department of Physics and Astronomy
+city: chapel_hill_nc
+type: university
+url: https://physics.unc.edu/
+research: LEGEND (TUNL), theoretical particle physics.
+coverage: limited
+structure: University of North Carolina at Chapel Hill — Department of Physics and Astronomy.
+structureUrl: https://physics.unc.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UNC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit LEGEND (TUNL)
+parent: UNC
+topics: LEGEND (TUNL)
+url: https://physics.unc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UNC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.F. Wilkerson; R. Henning; Julieta Gruszko; H. Acharya; Kevin Bhimani; A. Mazumdar; Beatriz Romeo
+
+#unit Theoretical particle physics
+parent: UNC
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.unc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UNC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Amy N. Nicholson; Gokce Basar; Joseph Moscoso
+

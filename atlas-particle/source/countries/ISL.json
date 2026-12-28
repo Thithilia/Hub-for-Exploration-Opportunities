@@ -1,0 +1,95 @@
+{
+ "cities": [
+  {
+   "id": "reykjavik",
+   "city": "Reykjavík",
+   "coordinates": [
+    -21.94,
+    64.14
+   ],
+   "institutions": [
+    {
+     "name": "University of Iceland — Science Institute",
+     "type": "university",
+     "research": "Theoretical high energy physics: holography, black holes, quantum gravity, string theory.",
+     "url": "https://raunvisindastofnun.hi.is/en",
+     "coverage": "limited",
+     "structure": "Theoretical physics group, Science Institute, University of Iceland.",
+     "structureUrl": "https://raunvisindastofnun.hi.is/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Iceland U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Science Institute, University of Iceland",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://raunvisindastofnun.hi.is/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lárus Thorlacius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matthew M. Roberts",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David A. Lowe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Kudlis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vyshnav Mohan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexia Nix",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matthias Harksen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Diego Hidalgo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Evangelos Tsolakidis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Iceland%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ISL",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

@@ -1,0 +1,1628 @@
+{
+ "cities": [
+  {
+   "id": "gothenburg",
+   "city": "Gothenburg (Göteborg)",
+   "coordinates": [
+    11.97,
+    57.71
+   ],
+   "institutions": [
+    {
+     "name": "Chalmers University of Technology — Department of Physics (Subatomic, High Energy and Plasma Physics)",
+     "type": "university",
+     "research": "Theoretical particle physics: string theory và supergravity, BSM (composite Higgs), dark matter theory, neutrino-nucleus interactions, teleparallel gravity.",
+     "url": "https://www.chalmers.se/en/departments/physics/",
+     "coverage": "limited",
+     "structure": "Division of Subatomic, High Energy and Plasma Physics, Department of Physics, Chalmers (Gothenburg).",
+     "structureUrl": "https://www.chalmers.se/en/departments/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Chalmers U. Tech.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear theory, radio astronomy và Event Horizon Telescope. Không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical high energy physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chalmers",
+       "topics": "String theory, supergravity, composite Higgs, dark matter, neutrino-nucleus scattering",
+       "url": "https://www.chalmers.se/en/departments/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Cederwall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gabriele Ferretti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Riccardo Catena",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joanna Ewa Sobczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Taylor R. Gray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Blixt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lund",
+   "city": "Lund",
+   "coordinates": [
+    13.19,
+    55.7
+   ],
+   "institutions": [
+    {
+     "name": "Lund University — Division of Particle and Nuclear Physics",
+     "type": "university",
+     "research": "ATLAS, ALICE, LDMX, ESS (HIBEAM/NNBAR), NorduGrid computing; theoretical particle physics (PYTHIA và Monte Carlo event generators, QCD, chiral perturbation theory, BSM, heavy-ion theory, jet quenching); nuclear structure physics.",
+     "url": "https://www.particle-nuclear.lu.se/",
+     "coverage": "full",
+     "structure": "Division of Particle and Nuclear Physics, Department of Physics, Lund University (gồm cả nhóm lý thuyết trước đây là Department of Theoretical Physics, và nuclear physics).",
+     "structureUrl": "https://www.lunduniversity.lu.se/lucat/group/v1000632",
+     "scopeNote": "Theo danh bạ LUCAT của division (12/2026); bỏ research engineers và nhân viên hành chính. Division gồm cả nuclear structure (Rudolph, Cederkäll, Fahlander, Ryde…) và applied nuclear physics, không tách nhóm.",
+     "units": [
+      {
+       "name": "Particle and Nuclear Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Lund University",
+       "topics": "ATLAS, ALICE, LDMX, ESS NNBAR, PYTHIA, QCD, chiral perturbation theory, BSM, nuclear structure.",
+       "url": "https://www.particle-nuclear.lu.se/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Johan Bijnens",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Joakim Cederkäll",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Peter Christiansen",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Gösta Gustafson",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Else Lytken",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Leif Lönnblad",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Dirk Rudolph",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "David Silvermyr",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Torsten Åkesson",
+          "role": "Giáo sư",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Bernhard Meirose",
+          "role": "Associate professor",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Caterina Doglioni",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Rikkert Frederix",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Vincent Hedberg",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Charlotta Nilsson",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Alice Ohlson",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Roman Pasechnik",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Ruth Pöttgen",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Johan Rathsman",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Valentina Santoro",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Luis Sarmiento Pico",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Malin Sjödahl",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Oxana Smirnova",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Korinna Zapp",
+          "role": "Senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Hannah Herde",
+          "role": "Associate senior lecturer",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Christian Bierlich",
+          "role": "Researcher",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Lene Kristian Bryngemark",
+          "role": "Researcher",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Balazs Konya",
+          "role": "Researcher",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Volodymyr Kotlyar",
+          "role": "Researcher",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Oliver Matonoha",
+          "role": "Researcher",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Clay Barton",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "João Pedro Gomes Pinheiro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Nils Hermansson-Truedsson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Albi Kerbizi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Iaroslav Panasenko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Nairit Sur",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Sushanta Tripathy",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Hans Alin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Mårten Bertenstam",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Benjamin Bolling",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Lara Calic",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Tomás Dähn Costante",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Einar Elén",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Anton Gunnarsson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Joachim Hansen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Kaare Iversen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Rafael Antonio Lopez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Torbjörn Lundberg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Paraskevi Mastrokalou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Adrian Nassirpour",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Roman Nepeivoda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Linus Persson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Ioannis Polychronakos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Anca Preda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Belikse Ramljak",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Blahoslav Rataj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Timea Vitos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Isabella Vojskovic",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Erik Jakob Wallin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Sten Åstrand",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Claes Fahlander",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Göran Jarlskog",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Leif Jönsson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Ulf Mjörnmark",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Anders Oskarsson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Hans Ryde",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Bent Schröder",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Torbjörn Sjöstrand",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Evert Stenlund",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Bengt E. Y. Svensson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Katerina Lipka",
+          "role": "Giáo sư thỉnh giảng (visiting professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Phillip Bentley",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Oleksandr Bobovnikov",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Mamad Eshraqi",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Lars Gislén",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Natalia Milas",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "James Nagle",
+          "role": "Khách mời",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Pavel Golubev",
+          "role": "Thành viên liên kết (affiliated)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Yuliia Hrabar",
+          "role": "Thành viên liên kết (affiliated)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Chiara Le Roux",
+          "role": "Thành viên liên kết (affiliated)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Marwan Mohamed",
+          "role": "Thành viên liên kết (affiliated)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         },
+         {
+          "name": "Robin Törnkvist",
+          "role": "Thành viên liên kết (affiliated)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000632"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stockholm",
+   "city": "Stockholm",
+   "coordinates": [
+    18.07,
+    59.33
+   ],
+   "institutions": [
+    {
+     "name": "KTH Royal Institute of Technology — Division of Particle Physics, Astrophysics and Medical Imaging",
+     "type": "university",
+     "research": "ATLAS (muon system, HGTD, Higgs, BSM), neutrino phenomenology (ESSnuSB, neutrino oscillations), astroparticle physics (X-ray/gamma-ray polarimetry, gamma-ray bursts).",
+     "url": "https://www.kth.se/",
+     "coverage": "partial",
+     "structure": "Division of Particle Physics, Astrophysics and Medical Imaging, Department of Physics, KTH (AlbaNova University Centre).",
+     "structureUrl": "https://www.kth.se/directory/s/sh/shr?l=en",
+     "scopeNote": "Theo danh bạ của division (12/2026); bỏ medical imaging (Mats Danielsson, Mats Persson, Erik Fredenberg, Gavin Poludniowski và các nghiên cứu sinh industry), research engineers, teaching assistants. Danh bạ không ghi nhóm nên một số nghiên cứu sinh có thể thuộc medical imaging.",
+     "units": [
+      {
+       "name": "Particle and Astroparticle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, KTH",
+       "topics": "ATLAS, HGTD, neutrino phenomenology, ESSnuSB, astroparticle physics, gamma-ray polarimetry.",
+       "url": "https://www.kth.se/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jonas Strandberg",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Mark Pearce",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Felix Ryde",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Josefin Larsson",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Tommy Ohlsson",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Mattias Blennow",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Sandhya Choubey",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Christian Ohm",
+          "role": "Associate professor",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Filip Alamaa",
+          "role": "Researcher",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Mózsi Kiss",
+          "role": "Researcher",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Alexander Leopold",
+          "role": "Researcher",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Moa Yveborg Tamm",
+          "role": "Researcher",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Christina Dimitriadi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Janette Suherli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Varun",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Filip af Malmborg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Julia Ahlvind",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Andreas Lund",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Anita Isabel Schwaiger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Truls Svensson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Christos Tegkelidis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Luca Terenzi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Magdalena Vande Voorde",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Renske Wierda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Oscar Wistemar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Emil Zaya",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Joel Wållberg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Per Johan Fritz Carlson",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Thomas Lindblad",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Elisabeth Rachlew",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Karl Håkan Snellman",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         },
+         {
+          "name": "Rolf Karl Otto Behling",
+          "role": "Khách mời",
+          "url": "https://www.kth.se/directory/s/sh/shr?l=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kth.se/directory/s/sh/shr?l=en"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Nordita — Nordic Institute for Theoretical Physics",
+     "type": "institute",
+     "research": "High energy theory: string theory, holography, integrability, non-relativistic strings và Newton-Cartan geometry, scattering amplitudes và gravitational waves, BSM và cosmology.",
+     "url": "https://www.nordita.org/",
+     "coverage": "limited",
+     "structure": "Viện Bắc Âu đặt tại AlbaNova (Stockholm), do KTH và Stockholm University đồng tổ chức; nhóm Subatomic Physics and Astrophysics.",
+     "structureUrl": "https://www.nordita.org/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Nordita\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; nhiều người cũng thuộc KTH, Stockholm University hoặc NBI. Không có chức danh.",
+     "units": [
+      {
+       "name": "High energy theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Nordita",
+       "topics": "String theory, holography, integrability, non-relativistic strings, amplitudes, cosmology",
+       "url": "https://www.nordita.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Konstantin Zarembo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Niels A. Obers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Paolo Di Vecchia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Troels Harmark",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Watse Sybesma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ziqi Yan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Parameshwar R. Pasnoori",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Diego Hidalgo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Fabiano Feleppa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Stockholm University — Department of Physics (Fysikum) và Oskar Klein Centre",
+     "type": "university",
+     "research": "ATLAS (Tile Calorimeter, trigger, Higgs, BSM), IceCube, dark matter và axion experiments (XENON, ALPHA haloscope), theoretical particle physics và astroparticle (dark matter, axions, neutrinos), string theory, holography, bimetric gravity.",
+     "url": "https://www.su.se/department-of-physics/",
+     "coverage": "limited",
+     "structure": "Fysikum (AlbaNova University Centre): divisions Elementary Particle Physics và Cosmology, Particle Astrophysics and String Theory; Oskar Klein Centre for Cosmoparticle Physics (OKC).",
+     "structureUrl": "https://www.su.se/department-of-physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Stockholm U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmology/astrophysics thuần (DES, Euclid, ZTF, supernovae). Không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fysikum, Stockholm University",
+       "topics": "ATLAS, Tile Calorimeter, trigger, Higgs, BSM, LLPs",
+       "url": "https://www.su.se/department-of-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christophe Clement",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Anthony Milstead",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Samuel Silverstein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jörgen Sjölin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sara Strandberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kerstin Jon-And",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sten Hellman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christian Bohm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Torbjorn Moa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katharina Voss",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Brunner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alessandro Montella",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ellen Maria Riefel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Antonia Hanna Strubig",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eduardo Valdes Santurio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrea Visibile",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tom Ingebretsen Carlson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gabriele Bertoli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olga Bessidskaia Bylund",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rebecca Carney",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karl Gellerstedt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Simon Elof Molander",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrawan Pasuwan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nabila Wahab Ahlgren",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michael Ughetto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Veronica Wallangen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katherine Elaine Dunne",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dongwon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Xuanhong Lou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefan Richter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "IceCube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fysikum, Stockholm University",
+       "topics": "IceCube, neutrino astronomy",
+       "url": "https://www.su.se/department-of-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Klas Hultqvist",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christian Walck",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Chad Finley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Attila Hidvegi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Hrywniak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Kastanas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ludwig Neste",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Obertacke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Dark matter và axion experiments (XENON, ALPHA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fysikum, Stockholm University",
+       "topics": "XENON, XLZD, ALPHA haloscope, axion searches",
+       "url": "https://www.su.se/department-of-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Conrad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jörn Mahlstedt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Torben Flehmke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Junu Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jacob Lindahl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gagandeep Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gaganpreet Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrea Gallo Rosso",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jon E. Gudmundsson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics và astroparticle theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fysikum, Stockholm University",
+       "topics": "Dark matter, axions, string theory, holography, bimetric gravity, neutrinos",
+       "url": "https://www.su.se/department-of-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S. F. Hassan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bo Sundborg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. C. David Marsh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tim Linden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katherine Freese",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joshua Eby",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pierluca Carenza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Carlos Blanco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Giuseppe Di Giulio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joakim Flinckman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Felix Herber",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Charalampos Nikolis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eike Ravensburg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleksandr Chatrchyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Xiangwen Guan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ronnie Rodgers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yi-Xiao Tao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tran Quang Loc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Thong T. Q. Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "uppsala",
+   "city": "Uppsala",
+   "coordinates": [
+    17.64,
+    59.86
+   ],
+   "institutions": [
+    {
+     "name": "Uppsala University — Department of Physics and Astronomy (High Energy Physics, Theoretical Physics)",
+     "type": "university",
+     "research": "ATLAS (Higgs, BSM, ITk), IceCube và RNO-G (neutrino astronomy, radio detection), FASER, theoretical particle physics và phenomenology (BSM, Higgs, collider physics), string theory, AdS/CFT và integrability, scattering amplitudes, string cosmology, mathematical physics.",
+     "url": "https://www.uu.se/en/department/physics-and-astronomy/research/high-energy-physics",
+     "coverage": "full",
+     "structure": "Hai division của Department of Physics and Astronomy (Ångström Laboratory): High Energy Physics (32.1.8) và Theoretical Physics (32.1.4).",
+     "structureUrl": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208",
+     "scopeNote": "Theo danh bạ tổ chức của Uppsala University (12/2026) cho hai division; bỏ research engineers.",
+     "units": [
+      {
+       "name": "High Energy Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, Uppsala University",
+       "topics": "ATLAS, IceCube, RNO-G, FASER, BSM phenomenology.",
+       "url": "https://www.uu.se/en/department/physics-and-astronomy/research/high-energy-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olga Botner",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Richard Brenner",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Rikard Enberg",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Arnaud Ferrari",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Allan Hallgren",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Stefano Moretti",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Carlos Perez de los Heros",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Elin Bergeås Kuutmann",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Christian Glaser",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Rebeca Gonzalez Suarez",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Erin O'Sullivan",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Petar Bokan",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Thorsten Glüsenkamp",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Geoffrey Mullier",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Atri Dey",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Thomas Dingley",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Maciej Kierkla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Giulia Ripellino",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Timea Vitos Andersson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Harri Mikael Waltari",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Jakob Beise",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Axel Gallén",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Nils Heyer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Yong Sheng Koay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Jacob Persson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Axel Pontén",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Martin Ravn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Philipp Rincke",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Gunnar Ingelman",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Yasar Hicyilmaz",
+          "role": "Khách mời",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         },
+         {
+          "name": "Johan Löfgren",
+          "role": "Khách mời",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, Uppsala University",
+       "topics": "String theory, AdS/CFT, integrability, scattering amplitudes, string cosmology, supersymmetric gauge theories, mathematical physics.",
+       "url": "https://www.uu.se/en/department/physics-and-astronomy/research/theoretical-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ulf Danielsson",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Magdalena Larfors",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Ulf Lindström",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Joseph Minahan",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Antti Niemi",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Maxim Zabzine",
+          "role": "Giáo sư",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Agnese Bissi",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Michele Del Zotto",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Guido Festuccia",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Lisa Freyhult",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Pietro Longhi",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Jian Qiu",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Oliver Schlotterer",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Dmytro Volin",
+          "role": "Senior lecturer / associate professor",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Henrik Johansson",
+          "role": "Senior lecturer",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Marco Chiodaroli",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Suvendu Giri",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Ingrid Holm",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Chia-Hsien Shen",
+          "role": "Researcher",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Konstantin Baune",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Tommaso Canneti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Maria Derda",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Simon Ekhammar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Matijn François",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Lucas Tsun Yin Leung",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Zijun Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Andrea Sangiovanni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Michele Santagata",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Philine Van Vliet",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Ludvig Chen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Kunal Gupta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Yacoub Hendi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Elizabeth Kelauridze",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Enrico Perron Cabus",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Lorenzo Pietrini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Sofiya Sianiuta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Gustav Ström",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Moritz Walden",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Staffan Yngve",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Ezra Getzler",
+          "role": "Giáo sư thỉnh giảng (visiting professor)",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         },
+         {
+          "name": "Nikita Nekrasov",
+          "role": "Giáo sư thỉnh giảng (visiting professor)",
+          "url": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SWE",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.uu.se/en/contact-and-organisation/organisation?query=X208"
+}

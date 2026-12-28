@@ -1,0 +1,159 @@
+{
+ "cities": [
+  {
+   "id": "vilnius",
+   "city": "Vilnius",
+   "coordinates": [
+    25.28,
+    54.69
+   ],
+   "institutions": [
+    {
+     "name": "Vilnius University — Faculty of Physics",
+     "type": "university",
+     "research": "CMS (Higgs, scintillators/fast timing), LHCb, theoretical particle physics.",
+     "url": "https://www.ff.vu.lt/en/",
+     "coverage": "limited",
+     "structure": "Institute of Photonics and Nanotechnology và Institute of Theoretical Physics and Astronomy, Faculty of Physics, Vilnius University.",
+     "structureUrl": "https://www.ff.vu.lt/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Vilnius U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Vilnius University",
+       "topics": "CMS",
+       "url": "https://www.ff.vu.lt/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrius Juodagalvis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gintautas Tamulaitis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aurelijus Rinkevicius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marijus Ambrozas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Saulius Nargelas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Samarendra Nayak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Saswati Nandan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Tamosiunas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Vilnius University",
+       "topics": "LHCb",
+       "url": "https://www.ff.vu.lt/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Morris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ramunas Aleksiejunas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleg Kravcov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ruta Racz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mindaugas Šarpis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Augustas Vaitkevicius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Vilnius University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.ff.vu.lt/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simonas Draukšas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "LTU",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

@@ -1,0 +1,39 @@
+@city knoxville_tn | Knoxville, TN | -83.92, 35.96 | state=TN
+@inst University of Tennessee, Knoxville — Department of Physics and Astronomy
+city: knoxville_tn
+type: university
+url: https://www.phys.utk.edu/
+research: CMS, ALICE và sPHENIX, Neutrino và neutron physics (COHERENT, LEGEND), theoretical particle physics.
+coverage: limited
+structure: University of Tennessee, Knoxville — Department of Physics and Astronomy.
+structureUrl: https://www.phys.utk.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UT Knoxville (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UT Knoxville
+topics: CMS
+url: https://www.phys.utk.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Knoxville%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stefan Spanier; Lawrence Lee; Tova Holmes; Alaa Abdelhamid; Daniel Ally; Andres Guillermo Delannoy Sotomayor; John Dervan; Sara Fiorendi; Jesse Harris; Nimmitha Karunarathna; John Steven Lawless; Emery Nibigira; Brandi Nicole Skipworth; Colby Thompson; Adam Vendrasco; Ankush Reddy Kanuganti; Samuel Higginbotham
+
+#unit ALICE và sPHENIX
+parent: UT Knoxville
+topics: ALICE và sPHENIX
+url: https://www.phys.utk.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Knoxville%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christine Nattrass; Kenneth Francis Read; S.P. Sorensen; Ewa Glimos; Austin Robert Schmier; C. Martin
+
+#unit Neutrino và neutron physics (COHERENT, LEGEND)
+parent: UT Knoxville
+topics: Neutrino và neutron physics (COHERENT, LEGEND)
+url: https://www.phys.utk.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Knoxville%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuri Kamyshkov; Yu. Efremenko; A. Galindo-Uribarri; I. Bernardi; J. Skweres; E.M. Ward; Ibrahim Mirza
+
+#unit Theoretical particle physics
+parent: UT Knoxville
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.phys.utk.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Knoxville%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lucas Platter; Caroline Riggall
+

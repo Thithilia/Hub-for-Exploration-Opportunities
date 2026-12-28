@@ -1,0 +1,31 @@
+@inst University of British Columbia — Department of Physics and Astronomy
+city: vancouver_bc
+type: university
+url: https://phas.ubc.ca/
+research: ATLAS, Belle II, SuperCDMS và T2K, Theoretical particle physics.
+coverage: limited
+structure: University of British Columbia — Department of Physics and Astronomy.
+structureUrl: https://phas.ubc.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UBC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: UBC
+topics: ATLAS
+url: https://phas.ubc.ca/
+src: https://inspirehep.net/literature?q=aff%20%22UBC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Colin Warren Gay; Alison Lister; Russell Bate; Alexander Taras Bunka; Jenna Lori Chisholm; Cole Michael Helling; Hao Jia; Callum Christopher McCracken; Ryan Patrick Quinn; Abhishek Sharma; Surya Sundar Raman; Zhengcheng Tao
+
+#unit Belle II, SuperCDMS và T2K
+parent: UBC
+topics: Belle II, SuperCDMS và T2K
+url: https://phas.ubc.ca/
+src: https://inspirehep.net/literature?q=aff%20%22UBC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Janis Anne McKenna; S.M. Oser; Robin Leboucher; Miho Wakai; M.F. Albakry; S. Dharani; S. Salehi; J. Zhang; Douglas Bryman
+
+#unit Theoretical particle physics
+parent: UBC
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://phas.ubc.ca/
+src: https://inspirehep.net/literature?q=aff%20%22UBC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Moshe Rozali; Ariel Zhitnitsky; Gordon W. Semenoff; R.T. Kleiv; Jeremy van der Heijden; Jonah Berean-Dutcher; Alejandro Vilar López; Abhisek Sahu; Rana Zibakhsh
+

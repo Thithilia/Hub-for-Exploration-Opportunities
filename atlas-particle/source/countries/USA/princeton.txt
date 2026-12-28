@@ -1,0 +1,32 @@
+@city princeton_nj | Princeton, NJ | -74.66, 40.35 | state=NJ
+@inst Princeton University — Department of Physics
+city: princeton_nj
+type: university
+url: https://phy.princeton.edu/
+research: CMS, theoretical particle physics, Dark matter và neutrino (DarkSide, KM3NeT, IceCube).
+coverage: limited
+structure: Princeton University — Department of Physics.
+structureUrl: https://phy.princeton.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Princeton (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Princeton
+topics: CMS
+url: https://phy.princeton.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Princeton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christopher Tully; James Olsen; Isobel Ojalvo; Daniel R. Marlow; Peter Elmer; David Lange; David Stickland; Hichem Bouchamaoui; Justin Gage Dezoort; Andre Frankenthal; Massimiliano Galli; Bennett Greenberg; Kiley Elizabeth Kennedy; Yihui Lai; Andrew David Loeliger; Farrah Simpson; Soohyun Yoon; Peter Fackeldey; Nicholas Joseph Haubrich; Gillian Baron Kopp
+
+#unit Theoretical particle physics
+parent: Princeton
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://phy.princeton.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Princeton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Igor R. Klebanov; Herman Verlinde; Simone Giombi; Carlos Blanco; Victor Ivo; Henry W. Lin; Julien Barrat; Tommaso Marini; Damiano Tietto; Zimo Sun; Vladimir Narovlansky; Gautam Satishchandran; Alek Bedroya; Anirudh Prabhu
+
+#unit Dark matter và neutrino (DarkSide, KM3NeT, IceCube)
+parent: Princeton
+topics: Dark matter và neutrino (DarkSide, KM3NeT, IceCube)
+url: https://phy.princeton.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Princeton%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cristiano Galbiati; Andrea Ianni; P. Organtini; Wonyong Chung; M. Farino; C. Hanna; E. Hazelton; A. Langella; Chenyuan Li; Jianyang Fu
+

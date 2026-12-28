@@ -1,0 +1,86 @@
+@city bellaterra | Bellaterra (Barcelona) | 2.11, 41.50
+@inst Institut de Física d'Altes Energies (IFAE)
+city: bellaterra
+type: institute
+url: https://www.ifae.es/
+research: ATLAS và silicon detector R&D, neutrino physics (T2K, Hyper-Kamiokande, DUNE), theoretical particle physics (BSM, flavour, QCD, cosmology), gravitational waves (Virgo, Einstein Telescope), gamma-ray astronomy (MAGIC, CTAO), observational cosmology (DESI, DES, Euclid, PAUS).
+coverage: full
+structure: Consortium công lập của Generalitat de Catalunya và Universitat Autònoma de Barcelona (UAB), campus UAB tại Bellaterra; Severo Ochoa Centre of Excellence; gồm các research group, Technical Division và Port d'Informació Científica (PIC, cùng CIEMAT).
+structureUrl: https://www.ifae.es/people/
+scope: Theo trang IFAE People (12/2026); giữ các nhóm particle physics, astroparticle và cosmology; bỏ Medical Physics, Quantum Computing Technologies, Technical Division, PIC và hành chính (trừ người cũng thuộc một nhóm vật lý). Chức danh giữ nguyên như trang nguồn.
+
+#unit Collider Physics Group
+parent: IFAE
+topics: ATLAS, ITk, HGTD, silicon pixel detectors, top quark, Higgs
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: PD | Marco Aparo; Lisandro Tomás Bazzano; Danijela Bogavac; Stanislav Polacek; Krishnan Rama; Nadav Michael Tamir; Edmund Ting Xiang Lin
+pp: NCS | Amir Azzam; Adrià Berrocal; Pablo Castaño Basurto; Gabriel Correa; Niraj Kakoty; Rossana Mammone; Pritha Mitra; Helena Moyano; Atanay Odella; Joaquim Piñol; Clarisse Prat; Sanchari Ray; Sanjay Rijal; Mahima Sachdeva; Pietro Tricarico; Pau Fuste
+pp: EM | Martine Bosman
+pp: Research Professor, ICREA | Aurelio Juste
+pp: Research Associate Professor | Ilya Korolkov; Imma Riu; Lluïsa Mir
+pp: Tenure Track Researcher | Tamara Vázquez Schröder; Stefano Terzo
+pp: Associate Professor, UAB | Pilar Casado
+pp: Research Professor | Sebastián Grinstein
+pp: Senior Applied Physicist (Computing) | Andreu Pacheco
+
+#unit Neutrinos Group
+parent: IFAE
+topics: T2K, Hyper-Kamiokande, DUNE, neutrino oscillations
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: Associate Professor, UAB | Pilar Casado
+pp: Research Associate Professor | Thorsten Lux
+pp: PD | Pingal Dasgupta; Ewan Milller
+pp: NCS | Pauline Collard; Annalisa De Lorenzis; Loris Martínez
+
+#unit Theory Division
+parent: IFAE
+topics: BSM, composite Higgs, flavour, QCD, EFT, axions, cosmology
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: PD | Dorian Amaral; Wenqi Ke; Tom Krokotsch; Martín Rodrigo Novoa Brunet; Emilio Royo; Pablo Sesma; Stefan Stelzl; Juan Sebastián Valbuena; Xing Wang; Xiao Xue
+pp: NCS | Guillermo Baltà Foix; Davide Barbini; Yuliia Borysenkova; Héctor Cancio; Eugenia Dallari; Emerson Miguel Diaz Jiménez; Noé Duarte; Balma Duch; Tomas Kvietkauskas; Sophie Lund Wagner; Francesco Montagno; Antonio Rivera
+pp: Research Professor, ICREA | Diego Blas; Andrea Wulzer
+pp: Professor, UAB | Rafel Escribano; Eduard Masso; Joaquim Matias; Santi Peris; Antonio Pineda; Àlex Pomarol
+pp: Associate Professor | Pere Masjuan
+pp: Honorary Professor, UAB | Antoni Méndez; Ramon Pascual
+pp: Research Associate Professor | Oriol Pujolàs
+pp: Research Professor | Mariano Quirós
+pp: Ramón y Cajal fellow, UAB | Fabrizio Rompineve; Ennio Salvioni
+
+#unit Gravitational Waves Group
+parent: IFAE
+topics: Virgo, Einstein Telescope, gravitational waves
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: Research Professor, ICREA | Mario Martínez; Andrew Lundgren
+pp: Research Associate Professor | Lluïsa Mir
+pp: PD | Machiel Kolstein; Avani Vikrambhai Patel; Jam Sadiq; Kanchan Soni
+pp: NCS | Saqlain Afroz; Sakshi Satish Madekar; Dounia Nanadoumgar Lacroze; Leonardo Toti; Elisabet Vallejo Pagès
+
+#unit Gamma-ray Group
+parent: IFAE
+topics: MAGIC, CTAO, LST, gamma-ray astronomy
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: Gamma-ray Astronomy PI | Javier Rico
+pp: Research Associate Professor | Oscar Blanch; Abelardo Moralejo
+pp: Professor Lector, UAB | Cosimo Nigro
+pp: PD | Arnau Aguasca; Giulio Lucchetta; Sarah Wagner
+pp: NCS | Mathilde A.A. Croisonnier; Sanaé Gardette-Hofmann; Juan Jiménez; Alexandros Athanasios Kapelios; Antonio José Peñuela; Udai Sharma
+
+#unit Observational Cosmology Group
+parent: IFAE
+topics: DESI, DES, Euclid, PAUS, dark energy
+url: https://www.ifae.es/
+src: https://www.ifae.es/people/
+pp: Research Professor, ICREA | Ramon Miquel
+pp: Research Professor | Cristobal Padilla
+pp: Professor, UAB | Enrique Fernández
+pp: Serra Húnter Associate Professor, UAB | Marc Manera
+pp: Tenure Track Researcher | Andreu Font-Ribera
+pp: Ramón y Cajal fellow, UAB | Carles Sánchez
+pp: PD | Tyann Dumerchat; Christos Georgiou; Martine Lokken; Sara Maleubre Molinero; Simon Samuroff; Sindhu Sri Sravya Satyavolu; Elisabeth González
+pp: NCS | Fernando Abarzuza; Martine Campbell; Laura Casas; Alejandro Cortés Roca; Lucía Flores; Elisa Legnani; Lucy Reynolds
+

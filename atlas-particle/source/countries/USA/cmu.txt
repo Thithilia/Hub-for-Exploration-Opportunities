@@ -1,0 +1,24 @@
+@inst Carnegie Mellon University — Department of Physics
+city: pittsburgh_pa
+type: university
+url: https://www.cmu.edu/physics/
+research: CMS, TH và hadron physics (BESIII, CLAS).
+coverage: limited
+structure: Carnegie Mellon University — Department of Physics.
+structureUrl: https://www.cmu.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Carnegie Mellon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Carnegie Mellon
+topics: CMS
+url: https://www.cmu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Carnegie%20Mellon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Manfred Paulini; Thomas A. Ferguson; Valentina Dutta; John Alison; Matteo Cremonesi; Chiara Amendola; Sitong An; Erdem Yigit Ertorer; Tirso Alejandro Gómez Espinosa; Abhirami Harilal; Aleesha Kallil Tharayil; Manami Kanemura; Aniket Khanal; Chuyuan Liu; Matteo Marchegiani; Peter Eduard Meiring; Sindhu Murthy; Pritam Palit; Kyungmin Park; Andrew Roberts; Joy Zhou; Patrick Eugene Bryant; Tanmay Kamalakar Mudholkar; Alejandro Sanchez; Yuntong Zhou
+
+#unit TH và hadron physics (BESIII, CLAS)
+parent: Carnegie Mellon
+topics: TH và hadron physics (BESIII, CLAS)
+url: https://www.cmu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Carnegie%20Mellon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Colin Morningstar; Rachel A. Rosen; Riccardo Penco; Renwick J. Hudspith; R.A. Briere; R.A. Schumacher
+

@@ -1,0 +1,24 @@
+@inst Hunan Normal University — Department of Physics
+city: changsha
+type: university
+url: https://en.hunnu.edu.cn/
+research: Theoretical particle physics, BESIII.
+coverage: limited
+structure: Hunan Normal University — Department of Physics.
+structureUrl: https://en.hunnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hunan Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Hunan Normal University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.hunnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hunan%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xian-Hui Zhong; Qi-Fang Lü; Long-Cheng Gui; Rui Chen; Mu-Yang Chen; Yu-Yue Cui; Yangchun Tang
+
+#unit BESIII
+parent: Hunan Normal University
+topics: BESIII
+url: https://en.hunnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hunan%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Longke Li; Wei Shan; Zu-Cheng Chen
+

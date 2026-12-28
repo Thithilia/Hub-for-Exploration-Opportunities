@@ -1,0 +1,18 @@
+@city riga | Riga | 24.11, 56.95
+@inst Riga Technical University — Institute of Particle Physics and Accelerator Technologies
+city: riga
+type: university
+url: https://www.rtu.lv/en
+research: CMS (data analysis, computing), accelerator technology.
+coverage: limited
+structure: Institute of Particle Physics and Accelerator Technologies, Riga Technical University (thành viên CMS từ 2022).
+structureUrl: https://www.rtu.lv/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Riga Tech. U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Riga Technical University
+topics: CMS
+url: https://www.rtu.lv/en
+src: https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Markus Seidel; Karlis Dreimanis; Ojars Martins Eberlins; Antra Gaile; Martins Klevs; Conrado Munoz Diaz; Dace Osite; Guntis Pikurs; Robert Plese; Dimitrios Sidiropoulos Kontos; Andris Potrebko
+

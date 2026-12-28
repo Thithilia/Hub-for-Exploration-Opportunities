@@ -1,0 +1,38 @@
+@inst Taras Shevchenko National University of Kyiv — Faculty of Physics
+city: kyiv
+type: university
+url: https://phys.knu.ua/en/
+research: DUNE, LHCb, SND@LHC, ZEUS, theoretical particle physics (hidden sector, axions, baryogenesis).
+coverage: limited
+structure: Department of Nuclear Physics và Department of Quantum Field Theory, Faculty of Physics, KNU.
+structureUrl: https://phys.knu.ua/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Taras Shevchenko U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit DUNE
+parent: Faculty of Physics, Taras Shevchenko National University of Kyiv
+topics: DUNE
+url: https://phys.knu.ua/en/
+src: https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vladimir Aushev; Ihor M. Kadenko; Olga Gogota; Yuriy Onishchuk
+
+#unit LHCb
+parent: Faculty of Physics, Taras Shevchenko National University of Kyiv
+topics: LHCb
+url: https://phys.knu.ua/en/
+src: https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Oleg Bezshyyko; Larysa Golinka-Bezshyyko; Denys Klekots
+
+#unit ZEUS và SND@LHC
+parent: Faculty of Physics, Taras Shevchenko National University of Kyiv
+topics: ZEUS và SND@LHC
+url: https://phys.knu.ua/en/
+src: https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Oleksandr Zenaiev; A. Boyarsky
+
+#unit Theoretical particle physics
+parent: Faculty of Physics, Taras Shevchenko National University of Kyiv
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://phys.knu.ua/en/
+src: https://inspirehep.net/literature?q=aff%20%22Taras%20Shevchenko%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Volodymyr Gorkavenko; Oleksandr O. Sobol; Oleksii Ihnatenko; Yehor Kyselov; Mariia Tsarenkova; O. Barabash; Nazar Yakovenko; Andrii Zaporozhchenko
+

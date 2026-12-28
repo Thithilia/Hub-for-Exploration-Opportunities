@@ -1,0 +1,25 @@
+@city vermillion_sd | Vermillion, SD | -96.93, 42.78 | state=SD
+@inst University of South Dakota — Department of Physics
+city: vermillion_sd
+type: university
+url: https://www.usd.edu/physics
+research: Underground physics (SuperCDMS, LEGEND, COHERENT, nEXO, DUNE), theoretical particle physics.
+coverage: limited
+structure: University of South Dakota — Department of Physics.
+structureUrl: https://www.usd.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation South Dakota (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Underground physics (SuperCDMS, LEGEND, COHERENT, nEXO, DUNE)
+parent: South Dakota
+topics: Underground physics (SuperCDMS, LEGEND, COHERENT, nEXO, DUNE)
+url: https://www.usd.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22South%20Dakota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dongming Mei; Joel Sander; Jing Liu; Manish K. Jha; J.S. Mammo; Lekhraj Pandey; R. Podviianiuk; S.L. Franzen; A. Larson; T. Bhatta; R. MacLellan; S. Gent; G. Michna; Anupama Karki; Shasika A. Panamaldeniya; Kunming Dong; A. Warren; M. Adhikari; C. Bock; Y. Yang; N. Grau
+
+#unit Theoretical particle physics
+parent: South Dakota
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.usd.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22South%20Dakota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Doojin Kim; Varun Vaidya
+

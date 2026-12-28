@@ -1,0 +1,35 @@
+@inst SISSA — Scuola Internazionale Superiore di Studi Avanzati (nhóm TPP và APG)
+city: trieste
+type: university
+url: https://www.sissa.it/
+research: Trường sau đại học quốc tế (chỉ đào tạo tiến sĩ). Theoretical particle physics: phenomenology và physics beyond the Standard Model, quantum field theory và string theory, generalised symmetries; astroparticle physics và gravity: dark matter, gravitational waves, quantum gravity và cosmology.
+coverage: full
+structure: Khu Vật lý của SISSA ở Trieste; nhóm Theoretical particle physics (TPP, điều phối Francesco Benini) và nhóm Astroparticle physics và Gravity (APG, điều phối Takeshi Kobayashi). Gắn chặt với ICTP, INFN Trieste và Đại học Trieste.
+structureUrl: https://old.sissa.it/tpp/people.php.html
+scope: Danh sách đầy đủ theo trang People của hai nhóm (cập nhật 09–10/2026). Bỏ thư ký. Thành viên ICTP chỉ "liên kết" được ghi ở mục khách mời/liên kết để khỏi trùng với mục ICTP.
+
+#unit Theoretical Particle Physics (TPP)
+parent: Khu Vật lý, SISSA
+topics: Phenomenology LHC và flavour physics, physics beyond the Standard Model, quantum field theory phi nhiễu loạn, supersymmetry, string theory, generalised symmetries.
+url: https://old.sissa.it/tpp/
+src: https://old.sissa.it/tpp/people.php.html
+p: Francesco Benini | Giáo sư; điều phối nhóm TPP
+pp: Giảng viên biên chế (faculty) | Aleksandr Azatov; Matteo Bertolini; Giulio Bonelli; Sergio Cecotti; Gabriel Cuomo; Toby Opferkuch; Andrea Romanino; Marco Serone
+pp: Nghiên cứu viên INFN | Sergio Benvenuti; David Marzocca
+pp: PD | Philip Boyle Smith; Eduardo Garcia Valdecasas; Pierluigi Niro; Rudin Petrossian Byrne; Nicklas Ramberg; Simone Rota; Soichiro Shimamori; Neil Talwar
+pp: NCS | Fabrizio Aramini; Stefano Lanza; Pietro Moroni; Johann Sebastian Quenta Raygada; Michele Tortora; Paul Veltman; Vittorio Cagioni; Marco Caramanti; Massimo Cipressi; Simone Corbo; Bruno Missoni; Gorka Prieto Varela; Samuele Di Valeriano; Elisa Gramaglia; Matteo Guglielmetti; Shihabul Haque; Francesco Lozzi; Filippo Valcelli; Ginevra Bagnolesi; Martino Barbieri; Irene Di Federico; Sara Lanzi; Edoardo Loiero; Riccardo Salto
+xx: Thành viên liên kết (ICTP) | Bobby Acharya; Agnese Bissi; Paolo Creminelli; Atish Dabholkar; Joan Elias Miro; Mehrdad Mirbabayi; Pavel Putrov; Giovanni Villadoro
+xx: Thành viên liên kết | Lorenzo Di Pietro; Laura Donnay; Alessandro Tanzini; Roberto Valandro; Xinyi Zhang
+xx: Cựu thành viên (đã nghỉ hưu) | Loriano Bonora; Roberto Percacci; Serguey Petcov
+
+#unit Astroparticle and Gravitational Physics (APG)
+parent: Khu Vật lý, SISSA
+topics: Dark matter và neutrino trong vũ trụ, cosmic rays, gravitational waves và lỗ đen, modified gravity và quantum gravity, early-universe cosmology.
+url: https://old.sissa.it/app/
+src: https://old.sissa.it/app/people.php.html
+p: Takeshi Kobayashi | Giảng viên biên chế; điều phối nhóm APG
+pp: Giảng viên biên chế (faculty) | Enrico Barausse; Stefano Liberati; Piero Ullio; Matteo Viel
+pp: PD | Dominic Agius; Emma Albertini; Julio Arrechea; Valentin Boyanov; David Camarena Torres; Alessandro Camilletti; Rohit Subbarayan Chandramouli; Ran Chen; Kallol Dey; Lidia Gomes da Silva; Mariia Khelashvili; Takuya Okawa; Chantal Pitte; Benjamin Quevedo Camacho; Rahul Srinivasan; Farid Thaalba; Massimo Vaglio; Qile Zhang
+pp: NCS | Cecilia Oliveri; Warin Patrick McBlain; Michael Mancini; Hooman Neshat; Gabriele Autieri; Walter Arata; Valentin Pomakov; Anna D'Ambrosio; Thomas Lovo; Massimiliano Spadafora; Gianluca Minichetti; Davide Ciattaglia; Gabriele Russo; Erika Sottocorno; Margherita Pulga; Camilla Midollini; Sofia Dossena; Tobia Vecchiatto Montorio; Hemansh Alkesh Shah; Pedro Miguel Teixeira Gamito; Adith Praveen; Alberto Sartori
+xx: Thành viên liên kết | Paolo Creminelli; Emiliano Sefusatti
+xx: Khách mời thường xuyên / giảng viên phụ trợ | Enrico Morgante; Thomas Sotiriou; Lorenzo Ubaldi; Matt Visser; Gabrijela Zaharijas

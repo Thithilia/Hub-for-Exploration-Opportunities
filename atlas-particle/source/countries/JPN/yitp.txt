@@ -1,0 +1,17 @@
+@inst Yukawa Institute for Theoretical Physics, Kyoto University (YITP)
+city: kyoto
+type: institute
+url: https://www.yukawa.kyoto-u.ac.jp/en/
+research: Theoretical particle physics.
+coverage: limited
+structure: Yukawa Institute for Theoretical Physics (YITP), Kyoto University.
+structureUrl: https://www.yukawa.kyoto-u.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation YITP (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: YITP
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.yukawa.kyoto-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22YITP%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sinya Aoki; Tadashi Takayanagi; Ryuichiro Kitano; Masaki Shigemori; Norihiro Iizuka; Shigeki Sugimoto; Takahiro Tanaka; Yoshimasa Hidaka; Shinji Hirano; Yu Nakayama; Etsuko Itou; Masakiyo Kitazawa; Kenya Tasuki; Akihiro Miyata; Kento Asai; Kotaro Shinmyo; Toshiki Onagi; Wu-zhong Guo; Vikramaditya Mondal; Kohei Fujikura; Yuya Tanizaki; Jonathan Harper; Seiji Terashima; Javier Moreno; Kosei Fujiki; Michitaka Kohara; Andrea Cristofoli; Yutaka Yoshida; Liang Li; Pawel Caputa; Naoki Yamatsu; Yuri Michinobu; Tatsuya Wada; Ryoto Takai; Ryota Maeda; Hiromasa Watanabe; Hun Jang; Zixia Wei
+

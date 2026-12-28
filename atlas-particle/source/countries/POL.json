@@ -1,0 +1,3462 @@
+{
+ "cities": [
+  {
+   "id": "krakow",
+   "city": "Kraków",
+   "coordinates": [
+    19.94,
+    50.06
+   ],
+   "institutions": [
+    {
+     "name": "AGH University of Krakow — Faculty of Physics and Applied Computer Science",
+     "type": "university",
+     "research": "ATLAS (trigger, heavy ions, luminosity), LHCb (VELO/UT, silicon electronics), CMS (PPS), ALICE (O2 computing và FPGA electronics), NA61/SHINE, STAR, KM3NeT, CTAO, CREDO, theory (small-x QCD, heavy-ion theory).",
+     "url": "https://www.fis.agh.edu.pl/en/",
+     "coverage": "limited",
+     "structure": "Department of Particle Interactions and Detection Techniques và các nhóm liên quan thuộc Faculty of Physics and Applied Computer Science, AGH.",
+     "structureUrl": "https://www.fis.agh.edu.pl/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"AGH-UST, Cracow\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "ATLAS, trigger, heavy-ion physics, ultraperipheral collisions",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomasz Bold",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iwona Grabowska-Bold",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leszek Adamczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mariusz Przybycien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bartosz Mindur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wladyslaw Dabrowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefan Zenon Koperny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mateusz Dyndal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Balek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Marcin Ciesla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Kremer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Klaudia Maj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Paulina Majchrzak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Luthien Lucja Mlynarska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Santu Mondal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karolina Ograbek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrycja Anna Potepa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pawel Rybczynski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karolina Domijan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Kevin Gilbert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Moszkowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Piotr Mlynarski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "LHCb, VELO, Upstream Tracker, front-end ASICs",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomasz Szumlak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Agnieszka Oblakowska-Mucha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Idzik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslaw Firlej",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Fiutowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Moron",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Swientek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artur Ukleja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karol Mateusz Sowa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Saliha Bashir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Gomulka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sabin Hashmi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kamila Karina Kalecinska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bartlomiej Rachwal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Muzammil Akthar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CMS (PPS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "CMS Precision Proton Spectrometer, central exclusive production",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krzysztof Piotrzkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Valentina Avati",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Laurent Forthomme",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leszek Grzanka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Malawski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zahra Abdy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrea Bellora",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ALICE (computing và electronics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "ALICE O2, FPGA, readout electronics",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bartosz Balis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Boguslaw Gorgon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ernest Jamro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pawel Grzegorz Russek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Cezary Ireneusz Worek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Kazimierz Wiacek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Robert Waclaw Marcjan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslaw Rafal Jablonski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adrian Horzyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Marcin Lelek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Emilia Maria Majerz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damian Kacper Plociennik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksandr Savchenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukasz Janusz Drzensla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maksymilian Wojnar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sebastian Dominik Koryciak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Heavy-ion và astroparticle experiments (NA61/SHINE, STAR, KM3NeT, CTAO, CREDO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "NA61/SHINE, STAR, KM3NeT, CTAO, CREDO",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "W. Kucewicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ł. Mik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patryk Semeniuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Witek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sneha Bhosale",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Jan Wątroba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Kalaczyński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. C. K. Mehta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olga Sergijenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hubert Siejkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Łukasz Bibrzycki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University of Krakow",
+       "topics": "Small-x QCD, heavy-ion theory, hydrodynamics, string theory",
+       "url": "https://www.fis.agh.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Piotr Bozek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Bzdak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Kotko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hamzeh Khanpour",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tribhuban Parida",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adrita Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Henryk Niewodniczański Institute of Nuclear Physics PAN (IFJ PAN)",
+     "type": "institute",
+     "research": "ATLAS (incl. AFP forward physics), LHCb, Belle II, ALICE và NA61/SHINE, cosmic rays và neutrinos (Pierre Auger, CREDO, DUNE, Hyper-Kamiokande), gamma-ray astrophysics, particle theory (precision QCD, Monte Carlo generators, nuclear PDFs, BSM), theory of strong interactions (exclusive processes, small-x, heavy-ion theory).",
+     "url": "https://www.ifj.edu.pl/en/",
+     "coverage": "full",
+     "structure": "Viện của Polish Academy of Sciences, Bronowice (Kraków); gồm Division of Particle and Astroparticle Physics (NO1), Division of Nuclear Physics and Strong Interactions (NO2), Division of Theoretical Physics (NO4) và các division khác.",
+     "structureUrl": "https://www.ifj.edu.pl/en/institute/departments.php",
+     "scopeNote": "Theo trang \"Team\" của từng department (12/2026): NZ11, NZ12, NZ13, NZ14, NZ15, NZ17 (NO1), NZ21, NZ23 (NO2), NZ41, NZ42 (NO4); bỏ nuclear structure/reactions (NZ22, NZ24), complex systems, thư ký và kỹ thuật viên không có học vị. Trang NZ12 không liệt kê thành viên. Người ghi \"M.Sc.\" có thể là nghiên cứu sinh hoặc kỹ sư.",
+     "units": [
+      {
+       "name": "The Belle II Experiment Department (NZ11)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "Belle II, flavour physics, B physics, tau physics",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrzej Bożek",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Karol Adamczyk",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Devender Kumar",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Jarosław Wiechczyński",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Mateusz Kaleta",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Oliwia Krasowska",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         },
+         {
+          "name": "Maria Różańska",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz11.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of Gamma-Ray Astrophysics (NZ12)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "H.E.S.S., CTAO, particle acceleration, relativistic shocks",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz12.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jacek Niemiec",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz12.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz12.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of Diffractive Processes (NZ13)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "ATLAS forward physics (AFP), diffraction, forward proton tagging",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Janusz Chwastowski",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Sergio Javier Arbiol Val",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Tomasz Mróz",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Ferhat Öztürk",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Fasih Zareef",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Elżbieta Banaś",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Bartosz Dziedzic",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Daniel Ernani Martins Neto",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Maciej Lewicki",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Uzair Shah",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Rafał Staszewski",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Maciej Trzebiński",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         },
+         {
+          "name": "Krzysztof Korcyl",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz13.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "The ATLAS Experiment Department (NZ14)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "ATLAS, Higgs, heavy-ion physics, inner tracker, machine learning",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ewa Stanecka",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Paweł Brückman de Renstrom",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Anna Kaczmarska",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Paweł Malecki",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Marcin Wolter",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Krzysztof Woźniak",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Dominik Derendarz",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Monika Juzek",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Agnieszka Ogrodnik",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Magdalena Sławińska",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Bartłomiej Żabiński",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Maria Dudek",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Julia Leszczyńska",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Zuzanna Żak",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Piotr Malecki",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Adam Trzupek",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Michał Turała",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         },
+         {
+          "name": "Barbara Wosiek",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz14.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of Cosmic Ray Research and Neutrino Studies (NZ15)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "Pierre Auger Observatory, CREDO, DUNE, T2K/Hyper-Kamiokande, neutrino astronomy",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dariusz Góra",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "David Alvarez Castillo",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Tomasz Wąchała",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Marcela Batkiewicz-Kwaśniak",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Nataliia Borodai",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Jan Broulim",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Swathi Karanth",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Andreas Mantziris",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Syed Naqvi",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Chaitanya Priyadarshi",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Adrian Saina",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Grzegorz Żarnecki",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Ayush Fotedar",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Bartosz Izydorczyk",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Megha Mogarkar",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Wojciech Noga",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Shreya Sharma",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Sławomir Stuglik",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Rafał Wroński",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Piotr Homola",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Jan Pękala",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Jarosław Stasielak",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Henryk Wilczyński",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         },
+         {
+          "name": "Agnieszka Zalewska",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz15.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "The LHCb Experiment Department (NZ17)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "LHCb, flavour physics, CP violation, Upgrade II",
+       "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jolanta Brodzicka",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Agnieszka Dziurda",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Mateusz Goncerz",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Miłosz Zdybał",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Tianwen Zhou",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Maciej Giza",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Izabela Juszczak",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Damian Mizera",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Michał Kazanecki",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Tomasz Wojtoń",
+          "role": "M.Sc. (nghiên cứu sinh hoặc kỹ sư; nguồn không tách)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Marcin Kucharczyk",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         },
+         {
+          "name": "Mariusz Witek",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no1/nz17.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of the Theory of Strong Interactions and Many Body Systems (NZ21)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "QCD phenomenology, exclusive và diffractive processes, ultraperipheral collisions, heavy quarks",
+       "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antoni Szczurek",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Izabela Babiarz",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Mariola Kłusek-Gawenda",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Piotr Lebiedowicz",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Rafał Maciuła",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Katarzyna Mazurek",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Wolfgang Schäfer",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Longjie Chen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         },
+         {
+          "name": "Nikhil Krishna",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no2/nz21.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of the Ultrarelativistic Nuclear Physics and Hadron Interactions (NZ23)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "ALICE, NA61/SHINE, heavy-ion physics, quark-gluon plasma",
+       "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marek Kowalski",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Maria Barlou",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Nikolaos Davis",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Sándor Lökös",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Antoni Marcinek",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Vitalii Ozvenchuk",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Oleksandra Panova",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Rutuparna Rath",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Harsh Shah",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Iwona Sputowska",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Sahil Upadhyaya",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Jan Figiel",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Lidia Görlich",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Adam Matyja",
+          "role": "Dr. hab. (habilitated researcher)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Jacek Otwinowski",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Andrzej Rybicki",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         },
+         {
+          "name": "Łukasz Rozpłochowski",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no2/nz23.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of Theory of Structure of Matter (NZ41)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "Small-x QCD, parton distributions, heavy-ion theory, relativistic hydrodynamics, spin polarization",
+       "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krzysztof Golec-Biernat",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Wojciech Broniowski",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Robert Kamiński",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Leonard Leśniak",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Radosław Ryblewski",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Matteo Buzzegoli",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         },
+         {
+          "name": "Michael Fucilla",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no4/nz41.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Department of Particle Theory (NZ42)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "Precision QCD, Monte Carlo generators (KKMC, TAUOLA), nuclear PDFs, NNLO computations, BSM phenomenology, heavy neutrinos",
+       "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aleksander Kusina",
+          "role": "Trưởng department (head)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Marek Jeżabek",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Krzysztof Kutak",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Maciej Skrzypek",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Zbigniew Wąs",
+          "role": "Giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Andreas Maier",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Rene Poncelet",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Richard Ruiz",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Sebastian Sapeta",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Andreas van Hameren",
+          "role": "Phó giáo sư",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Mohammed Boukidi",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Filippo Delcarro",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Nivedita Ghosh",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Giovanni Limatola",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Jim M. John",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Giulia Marinelli",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Camila Pereira Ramos",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Minos Reinartz",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Federico Silvetti",
+          "role": "Dr. (nhà khoa học tiến sĩ)",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Trina Basu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Dimitrios Daskalas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Buddhadeb Dey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Jose Maria Escario Blanco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         },
+         {
+          "name": "Manuel Lopez Fuentes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifj.edu.pl/en/divisions/no4/nz42.php"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Jagiellonian University — Institute of Physics",
+     "type": "university",
+     "research": "ATLAS, hadron và heavy-ion experiments (NA61/SHINE, HADES), theoretical high energy physics (holography, AdS/CFT, QCD, Monte Carlo event generators, solitons và Skyrmions, random matrices, heavy-ion theory, lattice).",
+     "url": "https://fais.uj.edu.pl/en/",
+     "coverage": "limited",
+     "structure": "Marian Smoluchowski Institute of Physics và Institute of Theoretical Physics, Faculty of Physics, Astronomy and Applied Computer Science, Jagiellonian University.",
+     "structureUrl": "https://fais.uj.edu.pl/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Jagiellonian U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jagiellonian University",
+       "topics": "ATLAS, tau physics, Higgs, trigger",
+       "url": "https://fais.uj.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elzbieta Richter-Was",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Witold Wojciech Przygoda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damian Gil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Procter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yuriy Volkotrub",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Hadron và heavy-ion experiments (NA61/SHINE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jagiellonian University",
+       "topics": "NA61/SHINE, hadron production",
+       "url": "https://fais.uj.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roman Płaneta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Brzychczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Bajda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Lasko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Staszel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical high energy physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jagiellonian University",
+       "topics": "Holography, QCD, heavy-ion theory, event generators, solitons, lattice, random matrices",
+       "url": "https://fais.uj.edu.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Romuald A. Janik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Florkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej A. Nowak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michał Praszałowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrzej Wereszczyński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leszek Hadasz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mariusz Sadzikowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrzej Siódmok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zbigniew Drogosz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Korcyl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Stebel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarzyna Sławińska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Romańczukiewicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal P. Heller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yizhuang Liu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aranya Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mario Flory",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Florian Cougoulic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "James Whitehead",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nicola Bortolotti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lavish Chawla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Flieger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alberto García Martín-Caro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Omkar Shetye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sudip Kumar Kar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Valeriya Mykhaylova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Samapan Bhadury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pratixan Sarmah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Yu. Korchin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patryk Mach",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bartosz Grygielski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jagiellonian%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kielce",
+   "city": "Kielce",
+   "coordinates": [
+    20.63,
+    50.87
+   ],
+   "institutions": [
+    {
+     "name": "Jan Kochanowski University of Kielce — Institute of Physics",
+     "type": "university",
+     "research": "NA61/SHINE (onset of deconfinement, strong interactions), hadron phenomenology, chiral models, Tsallis statistics.",
+     "url": "https://www.ujk.edu.pl/",
+     "coverage": "limited",
+     "structure": "Institute of Physics, Faculty of Natural Sciences, Jan Kochanowski University.",
+     "structureUrl": "https://www.ujk.edu.pl/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Jan Kochanowski U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "NA61/SHINE và hadron physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jan Kochanowski University of Kielce",
+       "topics": "NA61/SHINE, heavy-ion collisions, hadron phenomenology",
+       "url": "https://www.ujk.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marek Gazdzicki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Grzegorz Stefanek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Rybczyński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Bazgir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksandra Panova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yehor Bondar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Milena Piotrowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Francesco Giacosa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zbigniew Włodarczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Trambak Bhattacharyya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Arthur Vereijken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martin Rohrmoser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lodz",
+   "city": "Łódź",
+   "coordinates": [
+    19.46,
+    51.76
+   ],
+   "institutions": [
+    {
+     "name": "University of Łódź — Department of Astrophysics và cosmic-ray physics",
+     "type": "university",
+     "research": "Gamma-ray astronomy (MAGIC, CTAO-LST), ultra-high-energy cosmic rays (Pierre Auger, Telescope Array), cosmic-ray theory.",
+     "url": "https://www.uni.lodz.pl/",
+     "coverage": "limited",
+     "structure": "Faculty of Physics and Applied Informatics, University of Łódź; liên kết với NCBJ Łódź (Cosmic Ray Laboratory).",
+     "structureUrl": "https://www.uni.lodz.pl/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Lodz U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Astroparticle physics (MAGIC, CTAO, Pierre Auger)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Łódź",
+       "topics": "MAGIC, CTAO-LST, Pierre Auger, Telescope Array",
+       "url": "https://www.uni.lodz.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Julian Sitarek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. Sobczynska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "W. Bednarek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pawel Gliwny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "N. Zywucka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G. Borkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Wójtowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zbigniew Szadkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Pytel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Przybylak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tadeusz Wibig",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Lodz%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "katowice",
+   "city": "Katowice",
+   "coordinates": [
+    19.02,
+    50.26
+   ],
+   "institutions": [
+    {
+     "name": "University of Silesia in Katowice — Institute of Physics",
+     "type": "university",
+     "research": "Neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande), NA61/SHINE, ALICE, theoretical particle physics (precision electroweak calculations, Feynman integrals, BSM, neutrino phenomenology).",
+     "url": "https://us.edu.pl/",
+     "coverage": "limited",
+     "structure": "August Chełkowski Institute of Physics, Faculty of Science and Technology, University of Silesia (Katowice/Chorzów).",
+     "structureUrl": "https://us.edu.pl/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Silesia U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Experimental particle physics (T2K, Hyper-Kamiokande, NA61/SHINE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Silesia in Katowice",
+       "topics": "T2K, Super-Kamiokande, Hyper-Kamiokande, NA61/SHINE, ALICE",
+       "url": "https://us.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Kisiel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Holeczek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Bubak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. M. Lakshmi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Seweryn Kowalski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Szymon Mateusz Pulawski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Schmidt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marta Urbaniak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Wójcik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Silesia in Katowice",
+       "topics": "Precision electroweak, Feynman integrals, BSM, neutrino phenomenology",
+       "url": "https://us.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Janusz Gluza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ievgen Dubovyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Biswajit Karmakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stéphane Delorme",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "warsaw",
+   "city": "Warsaw (Warszawa)",
+   "coordinates": [
+    21.01,
+    52.23
+   ],
+   "institutions": [
+    {
+     "name": "National Centre for Nuclear Research (NCBJ) — Department of Fundamental Research",
+     "type": "institute",
+     "research": "LHCb, CMS, BESIII, neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande, DUNE), COMPASS, NA61/SHINE, GBAR (antihydrogen), gravitational waves, IceCube, theoretical physics (small-x QCD, GPDs, dark matter, BSM, quantum gravity).",
+     "url": "https://www.ncbj.gov.pl/en",
+     "coverage": "limited",
+     "structure": "Department of Fundamental Research (BP) của NCBJ: Division of High Energy Physics, Division of Theoretical Physics và các nhóm liên quan; địa điểm Warsaw (Pasteura/Hoża) và Świerk.",
+     "structureUrl": "https://www.ncbj.gov.pl/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"NCBJ, Warsaw\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "LHCb, flavour physics, computing",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wojciech Wislicki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Henryk Karol Giemza",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konrad Klimaszewski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Krzemien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Mazurek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Padee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Szabelski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dmytro Melnychuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mateusz Rafal Kmiec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joseph George",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Salil Joshi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jianyu Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andres Mauricio Gomez Mongui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrzej Kupsc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrik Harri Adlarson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "CMS, Higgs, tau, muon system",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michal Szleper",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Bluj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Małgorzata Kazana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Zalewski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Helena Bialkowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Gorski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monika Ghimiray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hagop Awedikian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "BESIII",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "BESIII, hadron spectroscopy",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marcin Berlowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Varvara Batozskaya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nora Salone",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "T2K, Super-Kamiokande, Hyper-Kamiokande",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "E. Rondio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Justyna Lagoda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Zalipska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Kowalik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "T. Nosek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Skwarczynski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Mandal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "COMPASS, NA61/SHINE và GBAR",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "COMPASS, NA61/SHINE, GBAR antihydrogen",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Sandacz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Kurek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "W. Augustyniak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Stolarski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Koval",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "C. Quintans",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joanna Maria Stepaniak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marcin Bielewicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tobiasz Czopowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damian Pszczel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yuliia Balkova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Adrich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Matusiak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Szymczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. Wronka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "Small-x QCD, GPDs, quark-gluon plasma, dark matter, BSM, quantum gravity",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lech Szymanowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Paweł Sznajder",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stanisław Mrówczyński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Grzegorz Wilk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michał Spaliński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jerzy Kowalski-Glikman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tolga Altinoluk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Guillaume Beuf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Giovanni Antonio Chirilli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kamila Kowalska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Enrico Maria Sessolo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sebastian Trojanowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrzej Hryczuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Kotlarski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michael Fucilla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jaime Hoefken Zink",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alina Czajka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Shiuli Chatterjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Esau Cervantes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jules Favrel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefan Lederer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ludovic Varrin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jyotismita Adhikary",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Swaleha Mulani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrea Bevilacqua",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniele Rizzo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zhuoyi Pang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mehdi Assanioussi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ilkka Mäkinen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Gravitational waves và IceCube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Centre for Nuclear Research (NCBJ)",
+       "topics": "LIGO-Virgo-KAGRA, IceCube",
+       "url": "https://www.ncbj.gov.pl/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Krolak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "O. Dorosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. Harikumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Zadrozny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Verma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Warsaw — Faculty of Physics",
+     "type": "university",
+     "research": "CMS (muon trigger, Higgs, BSM), neutrino physics (Super-Kamiokande, Hyper-Kamiokande, DUNE), COMPASS, NA61/SHINE, future colliders (CLIC, LUXE, muon collider), gravitational waves (LIGO-Virgo), theoretical physics (flavour physics, BSM, supersymmetry, dark matter, string theory, scattering amplitudes, quantum field theory).",
+     "url": "https://www.fuw.edu.pl/",
+     "coverage": "partial",
+     "structure": "Division of Particles and Fundamental Interactions và Institute of Theoretical Physics, Faculty of Physics, University of Warsaw.",
+     "structureUrl": "https://www.fuw.edu.pl/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Warsaw U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chức danh/học hàm theo danh bạ nhân viên Faculty of Physics UW (12/2026; prof. dr hab. → GS, dr hab. prof. UW → PGS); thành viên Chair of Theory of Particles and Elementary Interactions và Chair of Theory of Hadrons and Leptons.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "CMS, muon trigger, Higgs, BSM",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marcin Konecki",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artur Kalinowski",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Doroba",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karol Buńkowski",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Muhammad Alibordi",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Krolikowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wiktor Matyszkiewicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Szymon Slawinski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06",
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (Super-Kamiokande, Hyper-Kamiokande, DUNE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "Super-Kamiokande, Hyper-Kamiokande, DUNE",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katarzyna Grzelak",
+          "role": "dr hab. (habilitated)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Magdalena Posiadała-Zezula",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Haradhan Adhikary",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yashwanth Sanjeev Prabhu",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Girgus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Govindaraj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06",
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "COMPASS, NA61/SHINE và future colliders",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "COMPASS, NA61/SHINE, CLIC, LUXE, muon collider",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aleksander Filip Żarnecki",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Barbara Badełek",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Dominik",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Mękała",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Klamka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Małgorzata Niemiec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06",
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Gravitational waves",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "LIGO-Virgo-KAGRA",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomasz Bulik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. Rosińska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Cieślar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek J. Szczepanczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alejandro Casallas-Lagos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Szewczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06",
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "Flavour physics, BSM, supersymmetry, dark matter, string theory, scattering amplitudes, QFT",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mikołaj Misiak",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Olechowski",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Meissner",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Sułkowski",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stanisław Głazek",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bohdan Grządkowski",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zygmunt Lalak",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Janusz Rosiek",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Chankowski",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz R. Taylor",
+          "role": "Visiting professor",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marcin Badziak",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kazuki Sakurai",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Turzyński",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof Rolbiecki",
+          "role": "dr hab. (habilitated)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Lewicki",
+          "role": "dr hab. (habilitated)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bogumiła Świeżewska",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ayuki Kamada",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anish Ghoshal",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniele Perri",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Suruj Jyoti Das",
+          "role": "Researcher (dr)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artur Krawczyk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefan Pokorski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pawel Caputa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Z. Kamiński",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Krajewska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Dunajski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alberto Navarro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Abhigyan Saha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Kucharski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pratik Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Ossowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06",
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Other members (official staff list)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Warsaw",
+       "topics": "Other members (official staff list)",
+       "url": "https://www.fuw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mikołaj Ćwiok",
+          "role": "Researcher (dr)",
+          "url": "https://m.fuw.edu.pl/staff.html"
+         },
+         {
+          "name": "Magdalena Kuich",
+          "role": "Researcher (dr)",
+          "url": "https://m.fuw.edu.pl/staff.html"
+         },
+         {
+          "name": "Lech Piotrowski",
+          "role": "Researcher (dr)",
+          "url": "https://m.fuw.edu.pl/staff.html"
+         },
+         {
+          "name": "Grzegorz Grzelak",
+          "role": "dr hab. (habilitated)",
+          "url": "https://m.fuw.edu.pl/staff.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://m.fuw.edu.pl/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Warsaw University of Technology — Faculty of Physics",
+     "type": "university",
+     "research": "ALICE (femtoscopy, machine learning, TPC/ITS), STAR, NA61/SHINE, T2K, CMS và AEgIS electronics, COMPASS.",
+     "url": "https://www.fizyka.pw.edu.pl/",
+     "coverage": "limited",
+     "structure": "Nuclear Physics Division (Heavy Ion Reactions group) thuộc Faculty of Physics, cùng Institute of Electronic Systems (Faculty of Electronics and Information Technology), Warsaw University of Technology.",
+     "structureUrl": "https://www.fizyka.pw.edu.pl/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Warsaw U. of Tech.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Warsaw University of Technology",
+       "topics": "ALICE, femtoscopy, machine learning, fast simulation",
+       "url": "https://www.fizyka.pw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Ryszard Kisiel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Malgorzata Anna Janik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukasz Kamil Graczykowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomasz Piotr Trzcinski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgui Kornakov Van",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Przemyslaw Stefan Rokita",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monika Joanna Jakubowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Janusz Oleniacz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna-Mariia Andrushko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pritam Chakraborty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zuzanna Anna Chochulska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Barbara Chytla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maciej Marek Czarnynoga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarzyna Gwizdziel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maja Jadwiga Karwowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mikolaj Jacek Kucharski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Shirajum Monira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Julian Wojciech Myrcha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jasper Elias Parkkila",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alicja Plachta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krystian Roslon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniela Ruggiano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Michal Dubinski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wioleta Rzesa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monika Kutyla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "STAR và NA61/SHINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Warsaw University of Technology",
+       "topics": "STAR, NA61/SHINE, heavy-ion collisions",
+       "url": "https://www.fizyka.pw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Pluta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hanna Zbroszczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Kikola",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Wielanek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Diana Pawlowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ashutosh Kumar Pandey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Priyanka Roy Chowdhury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Srikanta Kumar Tripathy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Kołaś",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarzyna Grebieszkow",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Maćkowiak-Pawłowska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Słodkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "B. Kozłowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Tefelska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. Tefelski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (T2K)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Warsaw University of Technology",
+       "topics": "T2K, ND280",
+       "url": "https://www.fizyka.pw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrzej Rychter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "R. P. Kurjata",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Dygnarowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Ziembicki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Electronics và DAQ cho HEP (CMS, AEgIS, COMPASS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Warsaw University of Technology",
+       "topics": "CMS, AEgIS, COMPASS, FPGA, data acquisition",
+       "url": "https://www.fizyka.pw.edu.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krzysztof Pozniak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Wojciech Zabolotny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Piotr Andrzej Fokow",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Grzegorz Kasprowicz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Zaremba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Marzec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wroclaw",
+   "city": "Wrocław",
+   "coordinates": [
+    17.04,
+    51.11
+   ],
+   "institutions": [
+    {
+     "name": "University of Wrocław — Institute of Theoretical Physics",
+     "type": "university",
+     "research": "Neutrino-nucleus interactions (NuWro, T2K), QCD phase diagram và dense matter, heavy-ion theory, quantum gravity và noncommutative spacetimes, string theory và generalized geometry.",
+     "url": "https://www.ift.uni.wroc.pl/en/",
+     "coverage": "limited",
+     "structure": "Institute of Theoretical Physics, Faculty of Physics and Astronomy, University of Wrocław.",
+     "structureUrl": "https://www.ift.uni.wroc.pl/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Wroclaw U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical high energy và neutrino physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Wrocław",
+       "topics": "NuWro, T2K, QCD phase diagram, dense matter, quantum gravity, string theory",
+       "url": "https://www.ift.uni.wroc.pl/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krzysztof Redlich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Chihiro Sasaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Blaschke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan T. Sobczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krzysztof M. Graczyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artur M. Ankowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pasi Huovinen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jerzy Kowalski-Glikman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Falk Hassler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zbigniew Haba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Remigiusz Durka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michał Marczenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oleksii Ivanytskyi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aneta Wojnar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pok Man Lo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Beata E. Kowal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jose Luis Bonilla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aritra Bandyopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Győző Kovács",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michał Szymański",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bithika Karmakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rwik Dharmapal Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hemant Prasad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Achilleas Gitsis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tadeusz Adach",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eric Lescano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Osten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleksander Głódkowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marcin Postolak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Davood Rafiei Karkevandi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Ayriyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mahboubeh Shahrbaf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "POL",
+ "checked": "2026-12-19",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.ifj.edu.pl/en/institute/departments.php"
+}

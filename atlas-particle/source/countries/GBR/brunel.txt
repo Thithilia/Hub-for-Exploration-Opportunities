@@ -1,0 +1,23 @@
+@inst Brunel University of London — Experimental Particle Physics Group (Uxbridge)
+city: london
+type: university
+url: https://www.brunel.ac.uk/research/Groups/Sensors-and-Instrumentation
+research: CMS (top quark physics, silicon tracker, endcap vacuum phototriodes), MICE (muon ionisation cooling), grid computing (GridPP London Tier-2, CMS@Home).
+coverage: full
+structure: Nhóm High Energy Physics thuộc Sensors and Instrumentation Research Group, College of Engineering, Design and Physical Sciences; trưởng nhóm Akram Khan. Trường ở Uxbridge (Tây London).
+structureUrl: https://www.brunel.ac.uk/research/Groups/Sensors-and-Instrumentation/Doctoral-researchers-guide
+scope: Theo mục "High Energy Physics (HEP) Group personnel" trong hướng dẫn cho nghiên cứu sinh của nhóm (12/2026); trang không ghi tên nghiên cứu sinh, nên bổ sung người có hồ sơ INSPIRE-HEP ghi PhD tại Brunel và có bài CMS từ 06/2025.
+
+#unit High Energy Physics (HEP) Group
+parent: Sensors and Instrumentation Research Group, Brunel University of London
+topics: CMS: top quark physics, vận hành silicon tracker; grid computing cho CMS.
+url: https://www.brunel.ac.uk/research/Groups/Sensors-and-Instrumentation
+src: https://www.brunel.ac.uk/research/Groups/Sensors-and-Instrumentation/Doctoral-researchers-guide ; https://inspirehep.net/literature?q=aff%20%22Brunel%20U.%22%20and%20de%20%3E%202025-06
+p: Akram Khan | Giáo sư; trưởng nhóm
+p: David Smith | Reader
+pp: Giảng viên cao cấp (senior lecturer) | Joanne Cole; Paul Kyberd; Liliana Teodorescu
+p: Ivan Reid | Nghiên cứu viên (research fellow II); quản lý hạ tầng tính toán
+p: Raul Lopes | Nghiên cứu viên (research fellow); quản lý cụm máy grid
+p: Kathryn Coldham | NCS
+p: Lisa Anne Juckett | Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)
+p: Peter Hobson | Giáo sư danh dự (honorary professor)

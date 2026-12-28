@@ -1,0 +1,25 @@
+@city debrecen | Debrecen | 21.63, 47.53
+@inst University of Debrecen — Institute of Physics
+city: debrecen
+type: university
+url: https://physics.unideb.hu/en
+research: CMS (muon detectors, alignment, NNLO QCD), QCD phenomenology (CoLoRFulNNLO), functional renormalization group, lattice QCD.
+coverage: limited
+structure: Department of Experimental Physics và Department of Theoretical Physics, Institute of Physics, University of Debrecen.
+structureUrl: https://physics.unideb.hu/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "U. Debrecen, Inst. Phys." / "Debrecen U." / "Kossuth Lajos U., Debrecen" / "MTA-DE, Debrecen" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Institute of Physics, University of Debrecen
+topics: CMS, muon alignment, QCD
+url: https://physics.unideb.hu/en
+src: https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Debrecen%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Balázs Ujvári; Gyula Zilizi; Balázs Gyöngyösi; László Oláh; Dávid Baranyai
+
+#unit Theoretical particle physics
+parent: Institute of Physics, University of Debrecen
+topics: NNLO QCD, functional renormalization group, lattice QCD
+url: https://physics.unideb.hu/en
+src: https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Debrecen%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zoltán László Trócsányi; Ádám Kardos; Zsolt Szép; Attila Pásztor
+

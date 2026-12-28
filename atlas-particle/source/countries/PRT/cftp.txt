@@ -1,0 +1,16 @@
+@inst Centre for Theoretical Particle Physics (CFTP) — Instituto Superior Técnico
+city: lisbon
+type: university
+url: https://cftp.tecnico.ulisboa.pt/
+research: Flavour physics, CP violation, neutrino masses và mixing, flavour symmetries, extended Higgs sectors (multi-Higgs models), BSM phenomenology, string theory và resurgence, astroparticle physics.
+coverage: limited
+structure: Research unit của Instituto Superior Técnico, Universidade de Lisboa.
+structureUrl: https://cftp.tecnico.ulisboa.pt/
+scope: Website CFTP không mở được do lỗi chứng chỉ TLS (12/2026). Danh sách dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "Lisbon, CFTP" từ 06/2025, chỉ giữ hep-ph/hep-th; bỏ nhóm gravitation (CENTRA/GRIT) và thành viên LIP (đã ghi ở mục LIP). Không có chức danh.
+
+#unit Theoretical particle physics
+parent: CFTP, IST
+topics: Flavour, CP violation, neutrino physics, multi-Higgs models, BSM, string theory.
+url: https://cftp.tecnico.ulisboa.pt/
+src: https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jorge C. Romão; Luís Lavoura; João P. Silva; Margarida Nesbitt Rebelo; F. R. Joaquim; Ivo de Medeiros Varzielas; Ricardo Schiappa; Ilídio Lopes; Andreas Trautner; Jorge V. Rocha; Aditya Batra; André Milagre; Xing-Xing Dong; Jan Hajer; Gonçalo Barreto; Jasper Kager; Noam Tamarin; João Rodrigues

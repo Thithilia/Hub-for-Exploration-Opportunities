@@ -1,0 +1,53 @@
+@city wuhan | Wuhan | 114.36, 30.52 | state=Hubei
+@inst Central China Normal University (CCNU) — Institute of Particle Physics
+city: wuhan
+type: university
+url: https://iopp.ccnu.edu.cn/
+research: ALICE, STAR, LHCb, Theoretical particle physics, BESIII, Detector R&D và instrumentation.
+coverage: limited
+structure: Central China Normal University (CCNU) — Institute of Particle Physics.
+structureUrl: https://iopp.ccnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hua-Zhong Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: CCNU
+topics: ALICE
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiangming Sun; Dai-Mei Zhou; Yaxian Mao; Hua Pei; Ben-Liang Zhang; Yunfan Liu; Ya-Ping Wang; Tiantian Cheng; Fuchun Cui; Yanchun Ding; Yixin Fan; Tao Fang; Wenhui Feng; Wenda Guo; Mingze Li; Ya-zhen Lin; Duanqing Liu; Weijian Lu; Youpeng Su; Qiaomu Tong; Chuntai Wu; Lang Xu; Xufei Xue; Jie Yi; Zhengning Yin; Maolin Zhang; Xiao-Ming Zhang; Zuman Zhang; Zixuan Zhou; Ran Xu; Ping Yang; Guang-ming Huang; Ya Zhu; Chaosong Gao; Feng Fan; Yongzhen Hou; Wenjing Deng
+
+#unit STAR
+parent: CCNU
+topics: STAR
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiao-Feng Luo; N. Xu; Shusu Shi; Liubing Chen; Bijun Fan; Hanwen Feng; Boyang Fu; Junyi Han; Xialei Jiang; Yixuan Jin; Yuli Kong; Changfeng Li; Wencan Li; Youquan Qi; Chensheng Wang; Xing Wu; Yongcong Xu; Ke-Long Zhang; Chenghao Zhu; Yicheng Feng; Yingjie Zhou; Hongcan Li; Debasish Mallick; Zeren Simon Wang; Zuowen Liu
+
+#unit LHCb
+parent: CCNU
+topics: LHCb
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiang-Peng Wang; Shulei Zhang; Gan-Rong Wang; Sheng-Tai Li; Dongliang Zhang; Jiuzhao Li; Qing-Fei Han; Junlin Wu; Hang Yin; Ziyu Bai; Jianqiao Deng; Ruiwen Hou; Qiming Liang; Weijie Liu; Ruitian Zhang; Kechen Li; Tiange Li; Heng Ma; Jiesheng Yu; Lingyun Dai; Kunal Garg
+
+#unit Theoretical particle physics
+parent: CCNU
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Heng-Tong Ding; De-Fu Hou; Guang-You Qin; Long-Gang Pang; Ya-Dong Yang; Han-Zhong Zhang; Si-Wei Dai; Haowu Duan; Qiang Wang; Cong Yi; Wenbin Zhao; De-Xing Zhu; Hai-Tao Shu; Kai-Fan Ye; Xin Yan; Li-Qiang Zhu; José Javier Hernández Hernández; Yuxiang Zhao; Jun-Kang He; Ben-Hao Sa; Fu-Peng Li; Wenyang Qian; Sheng-Qin Feng; Arpith Kumar; Jin-Biao Gu; Xun Chen; Mohammad Yousuf Jamal; Cheng Zhang; Liang Zheng; Yuan-He Zou; Jia Ni; Weiyao Ke; Wen-Feng Duan; Xuan-Zhen He; Yiwei Qiu; Meng-Chao Gao; Duan She; Ria Sain; Zhanyuan Gao; Zhaohui Feng; Pi Duan; Cai-E Liu; Tong-Kai Liu; Yan Shi; Man Xie; Jian Cao; Yun-Han Gui; Ajaharul Islam; Sheng Wang; Ran Luo; Lei Wang; Wen-Sheng Fang; Tripurari Srivastava; Chao-Jie Fan; Jin-Wen Kang; Zhong Yang; Xin-Qiang Li; Xing-Bo Yuan
+
+#unit BESIII
+parent: CCNU
+topics: BESIII
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Feng Liu; Yuehong Xie; Wenhao Yan; Wenjing Yao; Shiqiang Zhou; Xiao-Kang Zhou
+
+#unit Detector R&D và instrumentation
+parent: CCNU
+topics: Detector development, instrumentation
+url: https://iopp.ccnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hua-Zhong%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hulin Wang; Jing An; Tianyu Liang; Junshuai Liu; Ran Chen
+

@@ -1,0 +1,39 @@
+@city tbilisi | Tbilisi | 44.79, 41.72
+@inst Ivane Javakhishvili Tbilisi State University — HEPI và Andronikashvili Institute of Physics
+city: tbilisi
+type: university
+url: https://www.tsu.ge/en
+research: ATLAS (tile calorimeter, top), KM3NeT, CEPC, theoretical particle physics (chiral EFT, lattice-related, Lorentz violation, extra dimensions).
+coverage: limited
+structure: High Energy Physics Institute (HEPI TSU) và E. Andronikashvili Institute of Physics, Tbilisi State University.
+structureUrl: https://www.tsu.ge/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Tbilisi State U." / "Tbilisi, Inst. Phys." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Tbilisi State University
+topics: ATLAS
+url: https://www.tsu.ge/en
+src: https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Djemal Khubua; Tamar Djobava; Maia Mosidze; Vakhtang Kartvelishvili; Archil Durglishvili; Irakli Minashvili; Pavle Tsotskolauri; Edisher Tskhadadze; Bakar Chargeishvili; Juansher Jejelava; Vakhtang Tsiskaridze
+
+#unit KM3NeT
+parent: Tbilisi State University
+topics: KM3NeT
+url: https://www.tsu.ge/en
+src: https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Revaz Shanidze; T. Khvichia; G. Kistauri; G. Papalashvili; V. Kikvadze
+
+#unit CEPC
+parent: Tbilisi State University
+topics: CEPC
+url: https://www.tsu.ge/en
+src: https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giorgi Kakhniashvili; Irma Mklavashvili
+
+#unit Theoretical particle physics
+parent: Tbilisi State University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.tsu.ge/en
+src: https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jambul Gegelia; Akaki Rusetsky; T.G. Khunjua; J.L. Chkareuli; Merab Gogberashvili; Zurab Kepuladze
+

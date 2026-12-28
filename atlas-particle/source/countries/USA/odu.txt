@@ -1,0 +1,32 @@
+@city norfolk_va | Norfolk, VA | -76.29, 36.85 | state=VA
+@inst Old Dominion University — Department of Physics
+city: norfolk_va
+type: university
+url: https://www.odu.edu/physics
+research: Hadron physics (CLAS, GlueX, ePIC), theoretical particle physics, accelerator physics.
+coverage: limited
+structure: Old Dominion University — Department of Physics.
+structureUrl: https://www.odu.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation ODU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Hadron physics (CLAS, GlueX, ePIC)
+parent: ODU
+topics: Hadron physics (CLAS, GlueX, ePIC)
+url: https://www.odu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22ODU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.E. Kuhn; Lawrence Weinstein; Moskov Amaryan; S. Bueltmann; Mohammad Hattawy; F. Hauenstein; Junrui Zhang; Caleb Fogler; Y. Prok; M. Tenorio; Darren Upton; Yu-Chun Hung; D. Barton; V. Baturin; T. Viducic; Carlos Ayerbe Gayoso; Arkaitz Rodas
+
+#unit Theoretical particle physics
+parent: ODU
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.odu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22ODU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anatoly Radyushkin; T.C. Rogers; Jitao Xu; Yaohang Li; Richard Whitehill; Lin Qiu; M. Gabriel Santiago; Tommaso Rainaldi
+
+#unit Accelerator physics
+parent: ODU
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.odu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22ODU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrei Seryi; Hani E. Elsayed-Ali; Md Sharifuzzaman Shakel
+

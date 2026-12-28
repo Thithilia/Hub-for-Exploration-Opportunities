@@ -1,0 +1,54 @@
+@city napoli | Napoli | 14.25, 40.85
+
+@inst Università di Napoli Federico II — Khoa Vật lý "Ettore Pancini", cùng INFN Napoli
+city: napoli
+type: university
+url: https://www.fisica.unina.it/en_GB/ricerca/subnucleare
+research: ATLAS tại LHC, Belle II (flavour physics cường độ cao), neutrino và nuclear emulsion, rare processes; astroparticle physics: KM3NeT, cosmic rays, dark universe, gravitational waves (Virgo); lý thuyết: phenomenology fundamental interactions, field theory và dây, quantum gravity.
+coverage: partial
+structure: Khoa Vật lý chia thành các "Sezione": Subnuclear physics (điều phối Paolo Massarotti), Astroparticle physics (Fabio Garufi), Theoretical physics (Patrizia Vitale).
+structureUrl: https://www.fisica.unina.it/en_GB/ricerca/sezioni
+scope: Trang các Sezione chỉ ghi người điều phối (12/2026). Thành viên các nhóm dựng lại từ INSPIRE-HEP (12/2026): người ghi Đại học Napoli hoặc INFN Napoli làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Bỏ kỹ sư tham gia thiết kế SHiP, các thành viên SND@LHC có vẻ chỉ ghi Napoli làm đơn vị phụ, và các nhóm gravitational waves, nuclear physics (NUMEN, FOOT). Nhóm CMS Napoli chưa đưa vào.
+
+#unit Người điều phối các Sezione
+parent: Khoa Vật lý, Đại học Napoli Federico II
+topics: Tương tác proton–proton very high energy (ATLAS), flavour physics (Belle II), neutrino, astroparticle physics và gravitational waves, field theory.
+url: https://www.fisica.unina.it/en_GB/ricerca/sezioni
+src: https://www.fisica.unina.it/en_GB/ricerca/subnucleare ; https://www.fisica.unina.it/en_GB/ricerca/astroparticellare ; https://www.fisica.unina.it/en_GB/ricerca/teorica
+p: Paolo Massarotti | GS; điều phối Sezione Subnuclear physics | https://www.fisica.unina.it/en_GB/ricerca/subnucleare
+p: Fabio Garufi | GS; điều phối Sezione Astroparticle physics | https://www.fisica.unina.it/en_GB/ricerca/astroparticellare
+p: Patrizia Vitale | GS; điều phối Sezione Theoretical physics | https://www.fisica.unina.it/en_GB/ricerca/teorica
+
+#unit Nhóm ATLAS
+parent: Sezione Vật lý hạ hạt nhân, Đại học Napoli và INFN Napoli
+topics: ATLAS: muon spectrometer (New Small Wheel), trigger, Higgs và searches for new physics.
+url: https://www.fisica.unina.it/en_GB/ricerca/subnucleare
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Naples%22%20and%20de%20%3E%202025-06
+p: Leonardo Merola | Cán bộ cấp cao (senior, theo INSPIRE)
+p: Alessandra Doria | Nhà khoa học (staff, theo INSPIRE)
+p: Alessandra D'Alise | PD
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alberto Aloisio; Mariagrazia Alviggi; Vincenzo Canale; Giampaolo Carlino; Pierluigi Casolaro; Francesco Cirotto; Francesco Conventi; Antonio D'Avanzo; Massimo Della Pietra; Camilla Di Donato; Adelina D'Onofrio; Paolo Iengo; Vincenzo Izzo; Elvira Rossi; Bernardino Spisso; Givi Sekhniaidze; Marco Sessa; Riccardo De Asmundis
+
+#unit Neutrino, KM3NeT, hidden sector và dark matter
+parent: Đại học Napoli và INFN Napoli
+topics: DUNE, T2K, neutrino telescope KM3NeT, SND@LHC và SHiP, muon g-2, NA62, dark matter (DarkSide-20k, XENON).
+url: https://www.fisica.unina.it/en_GB/ricerca/astroparticellare
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Naples%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Francesco Di Capua; Yury Suvorov
+pp: Nhà khoa học (staff, theo INSPIRE) | A.G. Cocco; Pasquale Migliozzi
+p: Antonio Marinelli | Cán bộ trẻ (junior, theo INSPIRE)
+pp: PD | Daniele Centanni; R. Calabrese; G. Matteucci; D. Rudik; I.C. Rea; O. Lantwin
+p: Veronica Oliviero | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriel Botogoske; Nicola Canci; Giuliana Fiorillo; G. Grauso; G. De Rosa; A. Langella; Stefano Mastroianni; Antonio Ambrosone; M. Bendahman; Marouane Benhassi; C. Bozza; Riccardo Maria Bozza; R. Buompane; Antonio De Benedittis; A. Ferrara; L.A. Fusco; L. Gialanella; Walid Idrissi Ibnsalih; A. Manfreda; M.L. Mitsou; C.M. Mollo; L. Morales-Gallegos; M. R. Musone; C. Poirè; A. Simonelli; D. Vivolo; R. Albanese; Fabrizio Aloschi; N. Bangaru; Antimo Fiorillo; V.P. Loschiavo; Salvatore Buontempo; Michele Iacovacci; Atanu Nath; Marco Mirra; Marco La Commara; M. Simeone; R. Giacomobono; F. Marignetti
+
+#unit Lý thuyết
+parent: Sezione Vật lý lý thuyết, Đại học Napoli và INFN Napoli
+topics: Phenomenology flavour physics và neutrino, particle cosmology, field theory và dây, quantum gravity, noncommutative geometry.
+url: https://www.fisica.unina.it/en_GB/ricerca/teorica
+src: https://inspirehep.net/literature?q=aff%20%22Naples%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Giulia Ricciardi; Giampiero Esposito; Francesco Sannino; Salvatore Capozziello; Gianpiero Mangano; Gerardo Cristofano; G. De Nardo; Giancarlo D'Ambrosio; Luigi Cappiello; G. Miele
+pp: Cán bộ trẻ (junior, theo INSPIRE) | Giulia Gubitosi; Goffredo Chirco; Daniele Vernieri
+p: Ofelia Pisanti | Nhà khoa học (staff, theo INSPIRE)
+p: Dorin Weissman | PD
+p: Pietro Pellecchia | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Raoul Serao; Elisabetta Di Grezia; Stefano Morisi; M. Torres; Pietro Santorelli; Salvatore Esposito; Giuseppe Meluccio; Kyrylo Simonov; Damiano Fiorillo; Emmanuele Battista; Federico Nola; Damianos Iosifidis; Marco de Cesare; Marcello Miranda; M.A. Kurkov; A.C. Ruggeri; Fabiano Feleppa; Sara Rufrano Aliberti; Songlin Lyu; Valerio Bozza; Rome Samanta

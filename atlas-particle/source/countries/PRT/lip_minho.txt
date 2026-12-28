@@ -1,0 +1,44 @@
+@city braga | Braga (Minho) | -8.42, 41.55
+@inst LIP Minho — Laboratory of Instrumentation and Experimental Particle Physics
+city: braga
+type: institute
+url: https://www.lip.pt/
+research: ATLAS (top quark), phenomenology (top quark, BSM, heavy ions), SNO+, Pierre Auger.
+coverage: full
+structure: Pólo Minho của LIP, gắn với Universidade do Minho (campus Gualtar, Braga).
+structureUrl: https://www.lip.pt/?section=research&page=groups
+scope: Theo tab "Pessoas" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.
+
+#unit ATLAS
+parent: LIP Minho
+topics: ATLAS, Higgs, top quark, Tile Calorimeter, trigger
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | António Onofre
+
+#unit Phenomenology
+parent: LIP Minho
+topics: Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | Andrey Sadofyev; António Morais; António Onofre; João Pino; Nuno Castro
+pp: NCS | Daniel Araújo; Fernando Souza; Ilda Martins; Marco Finetti; Vinícius Oliveira
+pp: Cộng tác viên bên ngoài (external collaborator) | Guilherme Guedes
+
+#unit Pierre Auger
+parent: LIP Minho
+topics: Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: NCS | Alexandra Fernandes
+pp: Investigador (researcher) | Raul Sarmento
+
+#unit Neutrino physics (SNO+, DUNE)
+parent: LIP Minho
+topics: SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: NCS | Beymar Surco
+pp: Investigador (researcher) | Nuno Barros
+pp: Investigador estudante (research student) | Rui Filipe Oliveira
+

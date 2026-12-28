@@ -1,0 +1,38 @@
+@city manchester | Manchester | -2.24, 53.48 | 26, -18
+
+@inst University of Manchester — Particle Physics Group
+city: manchester
+type: university
+url: https://www.hep.manchester.ac.uk/
+research: Thực nghiệm: ATLAS và FASER, LHCb, neutrino (DUNE, MicroBooNE, SBND, NEXT, SuperNEMO), flavour physics lepton (muon g-2, Mu2e), dark matter (DarkSide), axion, future colliders (FCC), GridPP; lý thuyết: QCD và collider physics, parton distribution functions (MSHT, PDF4LHC), máy phát Herwig, particle cosmology và physics beyond the Standard Model.
+coverage: full
+structure: Nhóm Particle physics của Khoa Vật lý và Thiên văn, trưởng nhóm Andrew Pilkington; gồm các mảng Dark Sectors, Energy Frontier, Lepton Flavour, Neutrino, Quark Flavour và Theory.
+structureUrl: https://www.hep.manchester.ac.uk/people/
+scope: Danh sách đầy đủ theo trang People (12/2026). Trang gộp "nhân viên nghiên cứu và kỹ thuật" nên những người có học vị Dr được ghi là nghiên cứu viên, những người không ghi học vị để "không phân loại".
+
+#unit Particle Physics — Experiment
+parent: Department of Physics and Astronomy
+topics: ATLAS, FASER, LHCb, DUNE/MicroBooNE/SBND, NEXT, SuperNEMO, muon g-2, Mu2e, DarkSide, axion, FCC, GridPP.
+url: https://www.hep.manchester.ac.uk/
+src: https://www.hep.manchester.ac.uk/people/
+p: Andrew Pilkington | Giáo sư; trưởng nhóm (ATLAS, FCC)
+pp: GS | Rob Appleby; Brian Cox; Cinzia Da Via; Caterina Doglioni; Justin Evans; Roxanne Guenette; Mark Lancaster; Alex Oh; Chris Parkes; Yvonne Peters; Darren Price; Terry Wyatt
+pp: Giảng viên/nhà khoa học biên chế (Dr) | Conor Fitzpatrick; Elena Gramellini; Ivan Polyakov; Michaela Queitsch-Maitland
+pp: Nghiên cứu viên (research staff; nguồn không phân loại postdoc/biên chế) | Oscar Augusto de Aguiar Francisco; Diego Baron Moreno; Alexander Bitadze; Silvia Borghi; Rob Chapple; Antonio Jacques Costa; Stefano de Capua; Matteo D'Uffizi; Tobias Fitschen; Giulia Frau; David Friday; Miguel Garcia Peris; Pawel Guzowski; Jiri Masik; Andrew McNab; Ash Melissa Ritchie-Yates; Biljana Mitreska; Francisca Munoz Sanchez; Brais Palmeiro; Lorenzo Paolucci; Jo Pater; Savanna Shaw; Ethan Lewis Simpson; George Sweetmore; Alexandra Trettin; Valentina Vecchio; Aidan Wiederhold; Ben Wilson; Wenqian Yao
+pp: Nhân viên nghiên cứu/kỹ thuật (nguồn không phân loại) | Taabish Ahmed; Volker Austrup; Jake De'maine; Andrew Elvin; Alessandra Forti; Robert Frank; Slawomir Kubecki; Mark Langstaff; Graham Miller; Hamza Naseer; Yue Pan; Mike Perry; James Smith; Christopher Thorpe
+pp: Kỹ sư phần mềm nghiên cứu | Andrew Gait; Dave Love
+pp: NCS | Jonathan Allen; Mohamed Aly; Maximilian Amerl; Luciano Arellano; Rachel Bentham; Yichao Cai; Hayden Casey; Claudiu-Mihai Cotirlan; Rhiannon Coupe; Simon Della Santa; Michael England; Jac Fernandez-John; Lucas Foreman; Andrzej Gawdzik; Joshua Grocott; Akshat Gupta; Andreea-Irina Hedes; Lewis Higgins; Pratik Jawahar; Max Jenkinson; Nicholas Lane; Huanguo Li; Huazhen Li; Lanxing Li; George Marsden; Alexander May; Matthew Millns; Maitreyee M Moudgalya; Javier Nombela Royo; Ian Osborne; Saule Piguleviciute; Qichen Dong; Conner Roberts; Avalon Roberts; Jinyi Sun; Oscar Valdes Martinez; Chakravorthy Varadarajan; Luis Miguel Villar; John Waiton; Danielle Wilson-Edwards; Haoxiang Zhan; Zihan Zhang; Mathias Zurbriggen; Ana-Teodora Bercaru; Karim Kandeel
+pp: EM | George Lafferty; Fred Loebinger; Robin Marshall; Graham Shaw; Stephen Watts
+xx: KM | John Allison; Doug Cowen; Marco Gersabeck; Eva Gersabeck; Lucia Grillo; Steve Peggs; Keith Potter; Andrzej Szelc; Tomasz Szumlak; Mika Vesterinen
+
+#unit Particle Physics — Theory
+parent: Department of Physics and Astronomy
+topics: QCD và collider physics, parton distribution functions (MSHT), máy phát sự kiện Herwig, Higgs và physics beyond the Standard Model, particle cosmology, field theory không cân bằng.
+url: https://www.hep.manchester.ac.uk/theory/
+src: https://www.hep.manchester.ac.uk/people/
+pp: GS | Mrinal Dasgupta; Christoph Englert; Jeff Forshaw; Apostolos Pilaftsis; Michael Seymour
+pp: Giảng viên/nhà khoa học biên chế (Dr) | Thomas Cridge; Peter Millington; Yu-Dai Tsai
+pp: PD | Emmet Byrne; Steven Cotterill; Hesham El Faham; Jack Holguin; Ross Jenkinson; Jamie McDonald; Saad Nabeebaccus
+p: Robert Dickinson | Thành viên liên kết (associate staff)
+pp: NCS | Jasper Amirante; Lukasz Bunio; Eugenia Celada; Thomas Clark; Alex Fraley; Snehit Panghal; Esra Sablevice; Diyaco Shwany; Sid Sule; Michael Udemba
+xx: KM | David Fairlie; Jonathan Gaunt; Eleni Vryonidou

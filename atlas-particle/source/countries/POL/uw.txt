@@ -1,0 +1,65 @@
+@city warsaw | Warsaw (Warszawa) | 21.01, 52.23
+@inst University of Warsaw — Faculty of Physics
+city: warsaw
+type: university
+url: https://www.fuw.edu.pl/
+research: CMS (muon trigger, Higgs, BSM), neutrino physics (Super-Kamiokande, Hyper-Kamiokande, DUNE), COMPASS, NA61/SHINE, future colliders (CLIC, LUXE, muon collider), gravitational waves (LIGO-Virgo), theoretical physics (flavour physics, BSM, supersymmetry, dark matter, string theory, scattering amplitudes, quantum field theory).
+coverage: partial
+structure: Division of Particles and Fundamental Interactions và Institute of Theoretical Physics, Faculty of Physics, University of Warsaw.
+structureUrl: https://www.fuw.edu.pl/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Warsaw U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chức danh/học hàm theo danh bạ nhân viên Faculty of Physics UW (12/2026; prof. dr hab. → GS, dr hab. prof. UW → PGS); thành viên Chair of Theory of Particles and Elementary Interactions và Chair of Theory of Hadrons and Leptons.
+
+#unit CMS
+parent: University of Warsaw
+topics: CMS, muon trigger, Higgs, BSM
+url: https://www.fuw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06 ; https://m.fuw.edu.pl/staff.html
+pp: PGS | Marcin Konecki; Artur Kalinowski
+pp: GS | Krzysztof Doroba
+pp: Researcher (dr) | Karol Buńkowski; Muhammad Alibordi
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Krolikowski; Wiktor Matyszkiewicz; Szymon Slawinski
+
+#unit Neutrino physics (Super-Kamiokande, Hyper-Kamiokande, DUNE)
+parent: University of Warsaw
+topics: Super-Kamiokande, Hyper-Kamiokande, DUNE
+url: https://www.fuw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06 ; https://m.fuw.edu.pl/staff.html
+pp: dr hab. (habilitated) | Katarzyna Grzelak
+pp: Researcher (dr) | Magdalena Posiadała-Zezula; Haradhan Adhikary; Yashwanth Sanjeev Prabhu
+pp: Chưa rõ chức danh (nguồn không phân loại) | M. Girgus; P. Govindaraj
+
+#unit COMPASS, NA61/SHINE và future colliders
+parent: University of Warsaw
+topics: COMPASS, NA61/SHINE, CLIC, LUXE, muon collider
+url: https://www.fuw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06 ; https://m.fuw.edu.pl/staff.html
+pp: GS | Aleksander Filip Żarnecki; Barbara Badełek; Wojciech Dominik
+pp: Chưa rõ chức danh (nguồn không phân loại) | Krzysztof Mękała; Jan Klamka; Małgorzata Niemiec
+
+#unit Gravitational waves
+parent: University of Warsaw
+topics: LIGO-Virgo-KAGRA
+url: https://www.fuw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06 ; https://m.fuw.edu.pl/staff.html
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomasz Bulik; D. Rosińska; M. Cieślar; Marek J. Szczepanczyk; Alejandro Casallas-Lagos; P. Szewczyk
+
+#unit Theoretical particle physics
+parent: University of Warsaw
+topics: Flavour physics, BSM, supersymmetry, dark matter, string theory, scattering amplitudes, QFT
+url: https://www.fuw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%22%20and%20de%20%3E%202025-06 ; https://m.fuw.edu.pl/staff.html
+pp: GS | Mikołaj Misiak; Marek Olechowski; Krzysztof Meissner; Piotr Sułkowski; Stanisław Głazek; Bohdan Grządkowski; Zygmunt Lalak; Janusz Rosiek; Piotr Chankowski
+pp: Visiting professor | Tomasz R. Taylor
+pp: PGS | Marcin Badziak; Kazuki Sakurai; Krzysztof Turzyński
+pp: dr hab. (habilitated) | Krzysztof Rolbiecki; Marek Lewicki
+pp: Researcher (dr) | Bogumiła Świeżewska; Ayuki Kamada; Anish Ghoshal; Daniele Perri; Suruj Jyoti Das
+pp: NCS | Artur Krawczyk
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stefan Pokorski; Pawel Caputa; J. Z. Kamiński; K. Krajewska; Maciej Dunajski; Alberto Navarro; Abhigyan Saha; Piotr Kucharski; Pratik Roy; Maciej Ossowski
+
+#unit Other members (official staff list)
+parent: University of Warsaw
+topics: Other members (official staff list)
+url: https://www.fuw.edu.pl/
+src: https://m.fuw.edu.pl/staff.html
+pp: Researcher (dr) | Mikołaj Ćwiok; Magdalena Kuich; Lech Piotrowski
+pp: dr hab. (habilitated) | Grzegorz Grzelak

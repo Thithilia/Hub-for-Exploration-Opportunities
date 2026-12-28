@@ -1,0 +1,25 @@
+@city podgorica | Podgorica | 19.26, 42.44
+@inst University of Montenegro — Faculty of Science and Mathematics
+city: podgorica
+type: university
+url: https://www.ucg.ac.me/pmf
+research: CMS, theoretical physics.
+coverage: limited
+structure: Physics Department, Faculty of Science and Mathematics, University of Montenegro.
+structureUrl: https://www.ucg.ac.me/pmf
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Montenegro U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: University of Montenegro
+topics: CMS
+url: https://www.ucg.ac.me/pmf
+src: https://inspirehep.net/literature?q=aff%20%22Montenegro%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Natasa Raicevic; Itana Bubanja; Jelena Mijuskovic
+
+#unit Theoretical particle physics
+parent: University of Montenegro
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.ucg.ac.me/pmf
+src: https://inspirehep.net/literature?q=aff%20%22Montenegro%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Petar Tadić; Dušan Subotić
+

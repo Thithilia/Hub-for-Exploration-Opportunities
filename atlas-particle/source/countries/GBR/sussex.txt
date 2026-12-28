@@ -1,0 +1,24 @@
+@city brighton | Brighton (Sussex) | -0.14, 50.82
+
+@inst University of Sussex — Experimental Particle Physics Group
+city: brighton
+type: university
+url: https://www.sussex.ac.uk/epp/
+research: ATLAS (Higgs–top quark, future colliders), FASER, neutrino (NOvA, DUNE, SBND, SNO+, LiquidO), electric dipole moment neutron (nEDM), muon collider, Detector R&D.
+coverage: full
+structure: Nhóm Experimental particle physics (EPP) của Khoa Vật lý và Thiên văn, trưởng nhóm Jeff Hartnell.
+structureUrl: https://www.sussex.ac.uk/epp/people
+scope: Danh sách đầy đủ theo trang People and contacts (12/2026): giảng viên, postdoc, nghiên cứu sinh, kỹ thuật; bỏ danh sách cựu thành viên.
+
+#unit Experimental Particle Physics Group
+parent: Department of Physics and Astronomy
+topics: ATLAS, FASER, NOvA, DUNE, SBND, SNO+, LiquidO, nEDM, muon collider.
+url: https://www.sussex.ac.uk/epp/
+src: https://www.sussex.ac.uk/epp/people
+p: Jeff Hartnell | Giáo sư; trưởng nhóm (NOvA, DUNE, LiquidO)
+pp: GS | Antonella De Santo; Fabrizio Salvatore
+pp: Giảng viên/nhà khoa học biên chế (Dr) | Lily Asquith; Elisabeth Falk; Clark Griffith; Josh McFayden; Kate Shaw
+pp: PD | Benedict Allbroke; Dominic Jones; Jacob Kempster; Michal Rigan; Wilf Shorrock; Thiago Sogo Bezerra; Thomas Stevenson; Mark Sutton; Nicolo Tucori; Zhidong Zhang
+pp: NCS | Joshua Porter; Klaudia Wawrowska; James Page; Katie Piper; Robert Darby; Harry Simpson; Stanislav Biryukov; Andreas Löschcke Centeno; Jessica Lock; Ben Cattermole; Caley Yardley; Shaadil Mandarry; Sophie Butchart; Clara Dima; Emerson Bannister; Betsy Cunnett; Saurabh Saini; Max de Carlos Generowicz; Mattia Fornasiero; Ben Elderton; Sayan Das; Eva Sabater Andres; Adam Wong; Lauren McMahon; Matilde Uboldi; Callie Baylis
+pp: Kỹ thuật viên/kỹ sư | Cassandra Churchwell; Tony Earle; Antony Gibson-Foster; Chris Moore; Pablo Murray
+p: Philip Harris | EM

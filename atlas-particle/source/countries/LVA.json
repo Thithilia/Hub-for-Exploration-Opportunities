@@ -1,0 +1,105 @@
+{
+ "cities": [
+  {
+   "id": "riga",
+   "city": "Riga",
+   "coordinates": [
+    24.11,
+    56.95
+   ],
+   "institutions": [
+    {
+     "name": "Riga Technical University — Institute of Particle Physics and Accelerator Technologies",
+     "type": "university",
+     "research": "CMS (data analysis, computing), accelerator technology.",
+     "url": "https://www.rtu.lv/en",
+     "coverage": "limited",
+     "structure": "Institute of Particle Physics and Accelerator Technologies, Riga Technical University (thành viên CMS từ 2022).",
+     "structureUrl": "https://www.rtu.lv/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Riga Tech. U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Riga Technical University",
+       "topics": "CMS",
+       "url": "https://www.rtu.lv/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Markus Seidel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karlis Dreimanis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ojars Martins Eberlins",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Antra Gaile",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martins Klevs",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Conrado Munoz Diaz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dace Osite",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Guntis Pikurs",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Robert Plese",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dimitrios Sidiropoulos Kontos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andris Potrebko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Riga%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "LVA",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

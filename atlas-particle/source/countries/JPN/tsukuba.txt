@@ -1,0 +1,31 @@
+@inst University of Tsukuba — Division of Physics (Tomonaga Center)
+city: tsukuba
+type: university
+url: https://www.px.tsukuba.ac.jp/
+research: ATLAS, Heavy-ion physics (ALICE, STAR, PHENIX), TH và DET.
+coverage: limited
+structure: University of Tsukuba — Division of Physics (Tomonaga Center).
+structureUrl: https://www.px.tsukuba.ac.jp/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tsukuba (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: University of Tsukuba
+topics: ATLAS
+url: https://www.px.tsukuba.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tsukuba%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Koji Sato; Fumihiko Ukegawa; Shin Hong Kim; Sayaka Wada; Hiroki Yamauchi; Shunsuke Honda; Shigeki Hirose; Sayuka Kita; Hisanori Suzuki
+
+#unit Heavy-ion physics (ALICE, STAR, PHENIX)
+parent: University of Tsukuba
+topics: Heavy-ion physics (ALICE, STAR, PHENIX)
+url: https://www.px.tsukuba.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tsukuba%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tatsuya Chujo; ShinIchi Esumi; Yasuo Miake; Toshihiro Nonaka; Takafumi Niida; Shingo Sakai; Daiki Sekihata; Hadi Hassan; Motoi Inaba; Menghsiu Kuo; Yuto Nishida; Hanseo Park; Jonghan Park; Takuya Kumaoka; Moe Isshiki; Kosuke Okubo; S. Mizuno; T. Todoroki; H. Nakagomi
+
+#unit TH và DET
+parent: University of Tsukuba
+topics: TH và DET
+url: https://www.px.tsukuba.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tsukuba%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuhma Asano; Goro Ishiki; Yua Murayama; Issei Horikoshi; Takashi Iida
+

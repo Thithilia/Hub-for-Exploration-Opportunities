@@ -1,0 +1,25 @@
+@city mons | Mons | 3.95, 50.45
+@inst Université de Mons — Service de Physique de l'Univers, Champs et Gravitation
+city: mons
+type: university
+url: https://web.umons.ac.be/pucg/
+research: Higher-spin gauge theories và higher-spin gravity (chiral, Carrollian holography, twistors), asymptotic symmetries, gravitational waves và extreme mass ratio inspirals, BV-AKSZ quantization, duality trong gravity, quantum field theory.
+coverage: full
+structure: Service thuộc Department of Physics, Faculty of Sciences; nằm trong centre AGIF (Algèbre, Géométrie et Interactions Fondamentales) và institute COMPLEXYS.
+structureUrl: https://web.umons.ac.be/pucg/equipe/
+scope: Theo trang Équipe của service (12/2026); bỏ alumni.
+
+#unit Physique de l'Univers, Champs et Gravitation
+parent: Department of Physics, UMONS
+topics: Higher-spin theories, asymptotic symmetries, gravitational waves, holography, BV formalism.
+url: https://web.umons.ac.be/pucg/
+src: https://web.umons.ac.be/pucg/equipe/ ; https://web.umons.ac.be/pucg/en/team/phd-students/
+p: Nicolas Boulanger | Professeur Ordinaire, Chef de Service
+p: Andrea Campoleoni | Maître de Recherches du F.R.S.-FNRS
+p: Laura Donnay | Chercheuse Qualifiée du F.R.S.-FNRS
+p: Evgeny Skvortsov | Chercheur Qualifié du F.R.S.-FNRS
+p: Maxim Grigoriev | Giáo sư thỉnh giảng (MIS Ulysse F.R.S.-FNRS)
+pp: EM | Yves Brihaye; Philippe Spindel
+pp: PD | Felipe Figueroa; Maria Foteini Kallimani; Simon Pekar; Gabriel Andres Piovano; Richard Van Dongen; Matthieu Vilatte
+pp: Cộng tác viên khoa học (collaborateur scientifique) | Thomas Basile; Arnaud Delfante; Jordan François; Josh O'Connor; Mattia Serrani; Per Sundell
+pp: NCS | William Delplanque; Ivan Dneprov; Guillaume Lhost; Nicolas Maindiaux; Mikhail Markov; Lea Mele; Sylvain Thomée

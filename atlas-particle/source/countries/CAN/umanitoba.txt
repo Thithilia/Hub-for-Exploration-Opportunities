@@ -1,0 +1,25 @@
+@city winnipeg_mb | Winnipeg, MB | -97.13, 49.81 | state=MB
+@inst University of Manitoba — Department of Physics and Astronomy
+city: winnipeg_mb
+type: university
+url: https://umanitoba.ca/science/physics-astronomy
+research: TUCAN và MOLLER, Theoretical particle physics.
+coverage: limited
+structure: University of Manitoba — Department of Physics and Astronomy.
+structureUrl: https://umanitoba.ca/science/physics-astronomy
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Manitoba (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TUCAN và MOLLER
+parent: Manitoba
+topics: TUCAN và MOLLER
+url: https://umanitoba.ca/science/physics-astronomy
+src: https://inspirehep.net/literature?q=aff%20%22Manitoba%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J. Mammei; Russell Mammei; W. Deconinck; Savino Longo; B. Algohi; S. Stargardter; Tushar; A. Zahra; T. Bui; A. Jaison; Maedeh Lavvaf; T. Mohammadi; W. Rathnakela; August Mendelsohn; Nicholas Macsai; David Harrison; Paolo Leo
+
+#unit Theoretical particle physics
+parent: Manitoba
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://umanitoba.ca/science/physics-astronomy
+src: https://inspirehep.net/literature?q=aff%20%22Manitoba%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew R. Frey; Naman Agarwal; Dario L. Lorenzoni; Tammi Chowdhury
+

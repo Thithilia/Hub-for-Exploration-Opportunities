@@ -1,0 +1,35 @@
+@city wuerzburg | Würzburg | 9.93, 49.79
+
+@inst Julius-Maximilians-Universität Würzburg (Lehrstuhl für Theoretische Physik II)
+city: wuerzburg
+type: university
+url: https://www.physik.uni-wuerzburg.de/en/tp2/
+research: Elementary particle theory: precision calculations và radiative corrections cho LHC, Monte Carlo simulation, Higgs, supersymmetry và dark matter, neutrino, matter–antimatter asymmetry; thực nghiệm ATLAS (W boson mass, top quark, gauge boson scattering).
+coverage: partial
+structure: Chair of Theoretical Physics II (Denner, Porod, Ohl, Huss) và trường đào tạo sau đại học GRK 2994; nhóm thực nghiệm ATLAS thuộc Khoa Vật lý.
+structureUrl: https://www.physik.uni-wuerzburg.de/en/tp2/people/
+scope: Chair of Theoretical Physics II liệt kê theo trang People (12/2026); người không ghi học vị được để "không phân loại" vì có thể là học viên thạc sĩ. Bỏ thư ký. Nhóm thực nghiệm ATLAS (thuộc Ghế Vật lý và Giáo học pháp) lấy theo danh sách nhân sự của ghế, chỉ giữ người có tên trên các bài ATLAS trong INSPIRE-HEP từ 06/2025; ba người cuối có trên bài ATLAS nhưng không có trong danh sách nhân sự.
+
+#unit Theoretical elementary particle physics (TP2)
+parent: Fakultät für Physik und Astronomie
+topics: Higher-order calculations và hiệu chính electroweak cho LHC (Denner, Huss), phenomenology beyond the Standard Model, supersymmetry, dark matter và neutrino (Porod), Monte Carlo simulation WHIZARD (Ohl).
+url: https://www.physik.uni-wuerzburg.de/en/tp2/
+src: https://www.physik.uni-wuerzburg.de/en/tp2/people/
+p: Ansgar Denner | GS
+p: Werner Porod | GS; phát ngôn viên GRK 2994
+p: Thorsten Ohl | GS
+p: Alexander Huss | GS
+p: Manuel Kunkel | Nhà khoa học (nguồn không phân loại biên chế/postdoc)
+pp: Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS) | Konrad Becker; Rosy Caliri; Yu Chen; María Espinazo Bravo; Philip Fredholm; Jan Hadlik; Luís Miguel Marques Lourenço; Deepali Singh; Monika Alexandra Wüst
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nico Büttner; Agnessa Mass; Dang Bao Nhi Nguyen; Patrick Weith; Hannes Winkler; Erik Wolf
+p: Reinhold Rückl | EM
+
+#unit Experimental particle physics (ATLAS) — Ghế Vật lý và Giáo học pháp
+parent: Fakultät für Physik und Astronomie
+topics: ATLAS: muon spectrometer (drift tubes MDT, New Small Wheel với detector MicroMegas), nâng cấp cho HL-LHC.
+url: https://www.physik.uni-wuerzburg.de/en/pid/particle-physics/
+src: https://www.physik.uni-wuerzburg.de/en/pid/particle-physics/hardware-our-contribution/ ; https://inspirehep.net/literature?q=aff%20%22Wurzburg%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Thomas Trefzger; Raimund Ströhmer
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Gia Khoriauli; Mahsana Haleem; Georgios Lamprinoudis
+p: Sina Aktas | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aryan Borkar; Abderahmane Maiza; Burkhard Böhm; Lucas Klein; Thorben Swirski

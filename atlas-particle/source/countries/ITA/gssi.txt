@@ -1,0 +1,55 @@
+@city laquila | L'Aquila (Gran Sasso) | 13.40, 42.35
+
+@inst GSSI — Gran Sasso Science Institute (Vật lý hạt thiên văn)
+city: laquila
+type: university
+url: https://www.gssi.it/research-area/physics-research
+research: Trường sau đại học quốc tế cạnh Phòng thí nghiệm ngầm Gran Sasso (LNGS) của INFN: dark matter (DarkSide, CYGNO), neutrinoless double beta decay (LEGEND, CUORE/CUPID), neutrino physics, cosmic rays và gamma-ray astronomy, gravitational waves (Virgo, Einstein Telescope) và multi-messenger astronomy.
+coverage: full
+structure: Khoa Vật lý của GSSI (chương trình tiến sĩ Astroparticle physics), L'Aquila; hợp tác chặt với LNGS.
+structureUrl: https://www.gssi.it/people/professors/lectures-physics
+scope: Danh sách đầy đủ theo các trang Faculty, Post doc và Students mục Physics của GSSI (12/2026), mỗi giảng viên có trang riêng. Không đưa vào hội đồng giảng viên ngoài (external faculty board).
+
+#unit Physics — Astroparticle Physics
+parent: GSSI
+topics: Dark matter, neutrino và double beta decay, cosmic rays, gamma-ray astronomy, gravitational waves, high-energy astrophysics.
+url: https://www.gssi.it/research-area/physics-research
+src: https://www.gssi.it/people/professors/lectures-physics ; https://www.gssi.it/people/post-doc/post-doc-physics ; https://www.gssi.it/people/students/students-physics
+p: Roberto Aloisio | GS | https://www.gssi.it/people/professors/lectures-physics/item/210-aloisio-roberto
+p: Elisabetta Baracchini | GS | https://www.gssi.it/people/professors/lectures-physics/item/2090-baracchini-elisabetta
+p: Pasquale Blasi | GS | https://www.gssi.it/people/professors/lectures-physics/item/201-blasi-pasquale
+p: Marica Branchesi | GS | https://www.gssi.it/people/professors/lectures-physics/item/1997-branchesi-marica
+p: Eugenio Coccia | GS | https://www.gssi.it/people/professors/lectures-physics/item/204-coccia-eugenio
+p: Ivan De Mitri | GS | https://www.gssi.it/people/professors/lectures-physics/item/1204-de-mitri-ivan
+p: Speranza Falciano | GS | https://www.gssi.it/people/professors/lectures-physics/item/11957-falciano-speranza
+p: Jan Harms | GS | https://www.gssi.it/people/professors/lectures-physics/item/1998-harms-jan
+p: Paolo Agnes | PGS | https://www.gssi.it/people/professors/lectures-physics/item/19509-agnes-paolo
+p: Manuel Arca Sedda | PGS | https://www.gssi.it/people/professors/lectures-physics/item/20287-arca-sedda-manuel
+p: Felicia Barbato | PGS | https://www.gssi.it/people/professors/lectures-physics/item/10314-barbato-felicia
+p: Giovanni Benato | PGS | https://www.gssi.it/people/professors/lectures-physics/item/19235-benato-giovanni
+p: Adriano Di Giovanni | PGS | https://www.gssi.it/people/professors/lectures-physics/item/14631-di-giovanni-adriano
+p: Natalia Di Marco | PGS | https://www.gssi.it/people/professors/lectures-physics/item/8290-di-marco-natalia
+p: Carmelo Evoli | PGS | https://www.gssi.it/people/professors/lectures-physics/item/1013-evoli-carmelo
+p: Andrea Maselli | PGS | https://www.gssi.it/people/professors/lectures-physics/item/11427-maselli-andrea
+p: Gor Oganesyan | PGS | https://www.gssi.it/people/professors/lectures-physics/item/4781-oganesyan-gor
+p: Lorenzo Pagnanini | PGS | https://www.gssi.it/people/professors/lectures-physics/item/12454-pagnanini-lorenzo
+p: Antonio Perreca | PGS | https://www.gssi.it/people/professors/lectures-physics/item/25726-perreca-antonio
+p: Emanuele Sobacchi | PGS | https://www.gssi.it/people/professors/lectures-physics/item/25289-sobacchi-emanuele
+p: Michele Angiolilli | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25232-angiolilli-michele
+p: Stefano Ascenzi | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/22680-ascenzi-stefano
+p: Riccardo Biondi | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25728-biondi-riccardo
+p: Riccardo Buscicchio | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/26268-buscicchio-riccardo
+p: Mauro Caravati | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/21869-caravati-mauro
+p: Damiano Fiorillo | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/26226-fiorillo-damiano
+p: Herman Lima | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25308-lima-herman
+p: Laura Marini | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/12418-marini-laura
+p: Serhii Nahornyi | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25559-nahornyi-serhii
+p: Stefano Piacentini | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25284-piacentini-stefano
+p: Ritabrata Sarkar | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25422-sarkar-ritabrata
+p: Pierpaolo Savina | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25349-savina-pierpaolo
+p: Christoph Andreas Ternes | TrGS | https://www.gssi.it/people/professors/lectures-physics/item/25919-ternes-christoph-andreas
+p: Fernando Ferroni | Giáo sư cao cấp (senior professor) | https://www.gssi.it/people/professors/lectures-physics/item/4531-ferroni-fernando
+p: Sergio Petrera | Giáo sư cao cấp (senior professor) | https://www.gssi.it/people/professors/lectures-physics/item/207-petrera-sergio
+p: Carlo Rubbia | Giáo sư cao cấp (senior professor); giải Nobel Vật lý 1984 | https://www.gssi.it/people/professors/lectures-physics/item/549-rubbia-carlo
+pp: PD | Antonio Ambrosone; Tomislav Andric; Biswajit Banerjee; Valentina Biancacci; Antonio Capanema; Elisabetta Casilli; Simone Castellano; Yingjie Chu; Fabio Convenga; Elena De Panfilis; Matteo Di Giovanni; Davide Fiorina; Boris Goncharov; Zahoor Ul Islam; Luqian Jiang; Soumen Koley; Pablo Kunzé; Dimitrios Kyratzis; Miryam Martinez-Vara; Davide Miceli; Hiroko Miyamoto; Riccardo Nicolaidis; Michael Pagano; Diptiranjan Pattanaik; Camilla Petrucci; Samuele Ronchini; Abhijit Roy; Marcelo Enrique Rubio; Filippo Santoliquido; Hussain Saquib; Ruslan Shaiakhmetov; Matthew Jake Stukel; Oscar Taborda; Caterina Trimarelli; Cristiano Ugolini; Marek Bohdan Walczak; Kangkang Zhao; Xiong Zheng
+pp: NCS | Lorenzo Ascenzo; Marco Bianchi; Filippo Camilli; Serena Caslini; Giulia Doda; Leonardo Gioacchini; Emma Giussani; Michela Ignoti; Camilla Lucchetta; Michele Maserati; Tomasz Antoni Mazur; Francesco Rossi; Angelo Serrecchia; Alessandro Angeloni; Veronica Beligotti; Allegra Cavicchi; Nicole Grillo; Jean-Pierre Jonckheere; Pietro Laudenzi; Xuanhan Liang; Paolo Magnani; Luca Nagni; Giuseppe Maria Oppedisano; Giulia Ruggeri; Deeksha Sabhari; Giovanni Saturno; Juhoon Son; Lorenzo Unich; Melissa Hoda Baiocchi; Martina Beccaria; Rita Feriozzi; Sara Fogliacco; Chun Khai Loo; Costanza Marinelli; Yasir Raja Mehmood Khan; Akshita Mittal; Leonardo Perna; Camilla Salerno; Filippo Simonato; Luciana Andrade Dourado; Matteo Ballelli; Ansh Chopra; Luis Enrique Espinosa Castro; Ben Li; Laura Pezzella; Francesca Maria Pofi; Matteo Schulz; Izumi Takimoto Schmiegelow; Rodrigo Alberto Torres Saavedra; Igor Vaiman; Lioni-Moana Bourguinat; Raoul Cesarano; Andrea Cozzumbo; Melba D'Astolfo; Alessio Ludovico De Santis; Sara Gliorio; Annarita Ierardi; Benedetta Mestichelli; Lavinia Paiella; Gesue Riccardo; Pawan Tiwari; Anjali Abirami Kugarajh; David Marques

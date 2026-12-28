@@ -1,0 +1,46 @@
+@city stanford_ca | Stanford, CA | -122.17, 37.43 | state=CA
+@inst Stanford University — Department of Physics
+city: stanford_ca
+type: university
+url: https://physics.stanford.edu/
+research: theoretical particle physics, EXO-200 và nEXO, LZ, SuperCDMS và HPS, detector R&D.
+coverage: limited
+structure: Stanford University — Department of Physics.
+structureUrl: https://physics.stanford.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stanford (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: Stanford
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Peter W. Graham; Leonard Susskind; Erwin H. Tanin; Gowri Sundaresan; Umar Sohail Qureshi; Alessandro Russo
+
+#unit EXO-200 và nEXO
+parent: Stanford
+topics: EXO-200 và nEXO
+url: https://physics.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giorgio Gratta; Ralph G. DeVoe; D. Fudenberg; M.J. Jewell; Brian Lenardo; M. Weber; Shuoxing Wu
+
+#unit LZ
+parent: Stanford
+topics: LZ
+url: https://physics.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J. Aalbers; A. Fan; S. Han; W.J. Wisniewski
+
+#unit SuperCDMS và HPS
+parent: Stanford
+topics: SuperCDMS và HPS
+url: https://physics.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Blas Cabrera; S. Yellin; Sarah Gaiser; Emrys Peets; Rory O'Dwyer
+
+#unit Detector R&D và instrumentation
+parent: Stanford
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://physics.stanford.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stanford%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Clarke A. Hardy; Lin Si; Liangyu Wu; Taj A. Dyson; Evan Angelico; Marie Vidal
+

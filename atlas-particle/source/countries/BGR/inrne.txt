@@ -1,0 +1,32 @@
+@city sofia | Sofia | 23.32, 42.70
+@inst Institute for Nuclear Research and Nuclear Energy (INRNE), Bulgarian Academy of Sciences
+city: sofia
+type: institute
+url: https://www.inrne.bas.bg/en/
+research: CMS (HCAL, muon RPC, tracker), ATLAS, JINR experiments, theoretical physics.
+coverage: limited
+structure: Elementary Particle Physics Division và Theoretical Physics Division, INRNE-BAS (Sofia).
+structureUrl: https://www.inrne.bas.bg/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Sofiya, Inst. Nucl. Res." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: INRNE-BAS
+topics: CMS
+url: https://www.inrne.bas.bg/en/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gueorgui Antchev; Roumyana Mileva Hadjiiska; Plamen Stoianov Iaydjiev; Mariana Shopova; Gueorgui Soultanov; Georgi Sultanov; Milena Hristova Misheva; Petar Mladenov Danev; Aleksandar Aleksandrov
+
+#unit ATLAS và JINR experiments (BM@N)
+parent: INRNE-BAS
+topics: ATLAS và JINR experiments (BM@N)
+url: https://www.inrne.bas.bg/en/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mariya Shiyakova; V.K. Velichkov
+
+#unit Theoretical particle physics
+parent: INRNE-BAS
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.inrne.bas.bg/en/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vasil Dimitrov
+

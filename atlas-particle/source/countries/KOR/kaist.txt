@@ -1,0 +1,18 @@
+@city daejeon | Daejeon | 127.36, 36.37 | state=Daejeon
+@inst Korea Advanced Institute of Science and Technology (KAIST) — Department of Physics
+city: daejeon
+type: university
+url: https://physics.kaist.ac.kr/
+research: Theoretical particle physics.
+coverage: limited
+structure: Korea Advanced Institute of Science and Technology (KAIST) — Department of Physics.
+structureUrl: https://physics.kaist.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation KAIST, Taejon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: KAIST
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.kaist.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hye-Sung Lee; Minho Son; Jaewon Song; Sungwoo Hong; Hongseok Kim; Hyejung Moon; Jehyun Lee; Paul Luis Roehl; Qiang Jia; MinSu Ko; Young-Jin Kim; Yu Cheng; Sungjoon Kim; Shuailiang Ge; Minseok Cho
+

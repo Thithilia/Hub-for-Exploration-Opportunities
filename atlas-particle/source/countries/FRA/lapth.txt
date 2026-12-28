@@ -1,0 +1,76 @@
+@city annecy | Annecy | 6.13, 45.90
+
+@inst LAPTh — Laboratoire d'Annecy-le-Vieux de Physique Théorique (CNRS, Université Savoie Mont Blanc)
+city: annecy
+type: institute
+url: https://www.lapth.cnrs.fr/
+research: Theoretical particle physics (Higgs, vị, QCD, dark matter), astroparticle physics và cosmology, mathematical physics (scattering amplitudes, hệ khả tích, string theory).
+coverage: full
+structure: Phòng thí nghiệm lý thuyết của CNRS và Đại học Savoie Mont Blanc, ở Annecy cạnh LAPP; ba nhóm nghiên cứu.
+structureUrl: https://www.lapth.cnrs.fr/annuaire/
+scope: Danh sách đầy đủ theo danh bạ LAPTh (12/2026), nhóm và chức danh lấy từ trang riêng của từng người. Bỏ nhân viên hành chính và kỹ thuật.
+
+#unit Équipe Physique des particules
+parent: LAPTh
+topics: Phenomenology Higgs và new physics tại LHC, flavour physics, QCD bậc cao, dark matter (micrOMEGAs).
+url: https://www.lapth.cnrs.fr/annuaire/
+src: https://www.lapth.cnrs.fr/annuaire/
+p: Geneviève Belanger | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/genevieve-belanger/
+p: Fawzi Boudjema | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/fawzi-boudjema/
+p: Cédric Delaunay | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/cedric-delaunay/
+p: Diego Guadagnoli | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/diego-guadagnoli/
+p: Jean-Philippe Guillet | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/jean-philippe-guillet/
+p: Björn Herrmann | Giảng viên – nghiên cứu viên (Đại học Savoie Mont Blanc) | https://www.lapth.cnrs.fr/blog/annuaire/bjorn-herrmann/
+p: Axel Iohner | NCS | https://www.lapth.cnrs.fr/blog/annuaire/axel-iohner/
+p: Amaury Marchon | NCS | https://www.lapth.cnrs.fr/blog/annuaire/amaury-marchon/
+p: Jérémie Quevillon | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/jeremie-quevillon/
+p: Alexei Sopov | PD | https://www.lapth.cnrs.fr/blog/annuaire/alexei-sopov/
+
+#unit Équipe Astroparticules et Cosmologie
+parent: LAPTh
+topics: Dark matter và tín hiệu gián tiếp, cosmic rays, neutrino trong cosmology, cấu trúc lớn.
+url: https://www.lapth.cnrs.fr/annuaire/
+src: https://www.lapth.cnrs.fr/annuaire/
+p: Matthieu Bouchet | NCS | https://www.lapth.cnrs.fr/blog/annuaire/matthieu-bouchet/
+p: Francesca Calore | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/francesca-calore/
+p: Louis Christoph | NCS | https://www.lapth.cnrs.fr/blog/annuaire/louis-christoph/
+p: Yoann Genolini | Giảng viên – nghiên cứu viên (Đại học Savoie Mont Blanc) | https://www.lapth.cnrs.fr/blog/annuaire/yoann-genolini/
+p: Léo Lam Kon Seng | NCS | https://www.lapth.cnrs.fr/blog/annuaire/leo-lam-kon-seng/
+p: Abhishek Maniyar | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/abhishek-maniyar/
+p: Azadeh Moradinezhad | Nhà nghiên cứu | https://www.lapth.cnrs.fr/blog/annuaire/azadeh-moradinezhad/
+p: Pierre Salati | Giảng viên danh dự (émérite) | https://www.lapth.cnrs.fr/blog/annuaire/pierre-salati/
+p: Pasquale Serpico | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/pasquale-serpico/
+
+#unit Équipe Physique Mathématique
+parent: LAPTh
+topics: Scattering amplitudes và tích phân Feynman, hệ khả tích, string theory và quantum gravity.
+url: https://www.lapth.cnrs.fr/annuaire/
+src: https://www.lapth.cnrs.fr/annuaire/
+p: David Andriot | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/david-andriot/
+p: Dmitrii Chicherin | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/dmitrii-chicherin/
+p: Nicolas Crampe | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/nicolas-crampe/
+p: Mathieu Dabrowski | NCS | https://www.lapth.cnrs.fr/blog/annuaire/mathieu-dabrowski/
+p: Luc Frappat | Giảng viên danh dự (émérite) | https://www.lapth.cnrs.fr/blog/annuaire/luc-frappat/
+p: Laurent Gallot | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/laurent-gallot/
+p: Mehmet Gumus | PD | https://www.lapth.cnrs.fr/blog/annuaire/mehmet-gumus/
+p: Stanislav Pakuliak | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/stanislav-pakuliak/
+p: Gilles Parez | Giảng viên – nghiên cứu viên (Đại học Savoie Mont Blanc) | https://www.lapth.cnrs.fr/blog/annuaire/gilles-parez/
+p: Hadrien Quillet | NCS | https://www.lapth.cnrs.fr/blog/annuaire/hadrien-quillet/
+p: Eric Ragoucy | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/eric-ragoucy/
+p: Emeri Sokatchev | Giảng viên danh dự (émérite) | https://www.lapth.cnrs.fr/blog/annuaire/emeri-sokatchev/
+p: Paul Sorba | Nghiên cứu viên danh dự (émérite) | https://www.lapth.cnrs.fr/blog/annuaire/paul-sorba/
+p: Frank Thuillier | Giảng viên – nghiên cứu viên (Đại học Savoie Mont Blanc) | https://www.lapth.cnrs.fr/blog/annuaire/frank-thuillier/
+p: Piotr Tourkine | Nghiên cứu viên CNRS | https://www.lapth.cnrs.fr/blog/annuaire/piotr-tourkine/
+p: Antoine Villey | NCS | https://www.lapth.cnrs.fr/blog/annuaire/antoine-villey/
+
+#unit Thành viên chưa ghi nhóm
+parent: LAPTh
+topics: Thành viên mới, trang cá nhân chưa ghi nhóm nghiên cứu.
+url: https://www.lapth.cnrs.fr/annuaire/
+src: https://www.lapth.cnrs.fr/annuaire/
+p: Bruno Bento | PD | https://www.lapth.cnrs.fr/blog/annuaire/bruno-bento/
+p: Loïc Brousse | NCS | https://www.lapth.cnrs.fr/blog/annuaire/loic-brousse/
+p: Bruno De Luca | Nhà nghiên cứu | https://www.lapth.cnrs.fr/blog/annuaire/bruno-de-luca/
+p: Nataly Debellis | NCS | https://www.lapth.cnrs.fr/blog/annuaire/nataly-debellis/
+p: Ivan Godino | NCS | https://www.lapth.cnrs.fr/blog/annuaire/ivan-godino/
+p: Léo Veissiere | NCS | https://www.lapth.cnrs.fr/blog/annuaire/leo-veissiere/

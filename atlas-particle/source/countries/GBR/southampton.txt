@@ -1,0 +1,39 @@
+@city southampton | Southampton | -1.40, 50.93 | -16, 34
+
+@inst University of Southampton — Southampton High Energy Physics (SHEP) và lý thuyết dây tại Mathematical Sciences
+city: southampton
+type: university
+url: https://www.southampton.ac.uk/research/institutes-centres/high-energy-physics-group
+research: Lý thuyết: collider phenomenology trong và beyond the Standard Model, model building, flavour physics và neutrino physics, lattice QCD (UKQCD, RBC-UKQCD), strongly coupled gauge theories và composite Higgs, scattering amplitudes, particle cosmology và gravitational waves từ early universe; string theory, holography và quantum field theory (Mathematical Sciences, thuộc trung tâm STAG).
+coverage: partial
+structure: SHEP thuộc School of Physics and Astronomy; nhóm string theory và holography thuộc School of Mathematical Sciences; cả hai cùng nhóm Gravity trong Southampton Theory, Astrophysics and Gravity (STAG) Research Centre. Nhóm Gravity (general relativity, gravitational waves) không đưa vào.
+structureUrl: https://www.southampton.ac.uk/research/institutes-centres/high-energy-physics-group/our-people
+scope: Cán bộ của SHEP theo trang "Our people" của nhóm (12/2026); trang này hầu như không liệt kê postdoc và nghiên cứu sinh. Postdoc, nghiên cứu sinh của SHEP và thành viên nhóm string theory/holography dựng lại từ INSPIRE-HEP: người ghi Southampton làm nơi công tác trên ít nhất 2 bài hep-ph/hep-th/hep-lat từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có; chưa tách chắc chắn người thuộc Physics hay Mathematical Sciences.
+
+#unit Southampton High Energy Physics (SHEP)
+parent: School of Physics and Astronomy
+topics: Collider phenomenology, model building, flavour physics và neutrino physics, lattice QCD, strongly coupled gauge theories và composite Higgs, scattering amplitudes, particle cosmology.
+url: https://www.southampton.ac.uk/research/institutes-centres/high-energy-physics-group
+src: https://www.southampton.ac.uk/research/institutes-centres/high-energy-physics-group/our-people ; https://inspirehep.net/literature?q=aff%20%22Southampton%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Alexander Belyaev; Andreas Jüttner; James Drummond; Nicholas Evans; Pasquale Di Bari; Stefano Moretti
+p: Bipasha Chakraborty | PGS
+p: Ömer Gürdogan | Nghiên cứu viên chính (principal research fellow)
+p: Ken Mimasu | Giảng viên (Ernest Rutherford Fellow)
+p: Graham White | GV
+p: Andrew Akeroyd | Principal teaching fellow
+p: Priscilla Corsi | Senior teaching fellow
+pp: EM | Christopher Sachrajda; Douglas Ross; Jonathan Flynn; Stephen King; Tim Morris
+pp: PD | Mehregan Doroudiani; Chang-Yuan Yao
+pp: NCS | Irfan Ullah Khan; Martina Fusi; Orestis Papadopoulos; Angus Spalding; Ollie Heald
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Rishav Roshan; Manimala Chakraborti; Wanxiang Fan; Alexander Haber
+
+#unit String theory, holography và quantum field theory (theo INSPIRE)
+parent: School of Mathematical Sciences, STAG Research Centre
+topics: Holography và AdS/CFT, string theory, black holes trong string theory, scattering amplitudes, resurgence, quantum field theory.
+url: https://www.southampton.ac.uk/research/institutes-centres/high-energy-physics-group
+src: https://inspirehep.net/literature?q=aff%20%22Southampton%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Kostas Skenderis; Benjamin Withers
+pp: Cán bộ trẻ (junior, theo INSPIRE) | Felix M. Haehl; Fridrik Freyr Gautason; Itamar Yaakov; Prahar Mitra; Riccardo Gonzo
+pp: PD | Paolo Arnaudo
+pp: NCS | Filip Landgren; Alex Ratcliffe; Chen Huang; Elisa Iris Marieni; James Ratcliffe; Arvind Shekar; Altay Etkin
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Oscar J.C. Dias; David Turton; Carlos R. Mafra; Inês Aniceto; Chandramouli Chowdhury; Adrián Sánchez-Garrido; Raphaela Wutte; Ida G. Zadeh; Samuel D. Upton; Radu N. Moga; Bruno Giménez Umbert

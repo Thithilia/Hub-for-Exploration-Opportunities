@@ -1,0 +1,39 @@
+@city durham_nc | Durham, NC | -78.90, 35.99 | state=NC
+@inst Duke University — Department of Physics
+city: durham_nc
+type: university
+url: https://physics.duke.edu/
+research: ATLAS, Neutrino physics (DUNE, Super-K, COHERENT, LEGEND), Hadron physics (CLAS, ePIC) và Belle II, theoretical particle physics.
+coverage: limited
+structure: Duke University — Department of Physics.
+structureUrl: https://physics.duke.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Duke (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Duke
+topics: ATLAS
+url: https://physics.duke.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Duke%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ashutosh Kotwal; Ayana Tamu Arce; A.T. Goshaw; Mark Kruse; Peter Robert Jacobson; Shuaiyan Kang; Joseph Mullin; Utsav Mukesh Patel; Soumya Sarkar; Ross Matthew Snyder; Konstantin Vorobev; Neza Ribaric
+
+#unit Neutrino physics (DUNE, Super-K, COHERENT, LEGEND)
+parent: Duke
+topics: Neutrino physics (DUNE, Super-K, COHERENT, LEGEND)
+url: https://physics.duke.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Duke%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kate Scholberg; Christopher W. Walter; P.S. Barbeau; Janina Hakenmüller; Seog Oh; Geting Qin; Joshua Queen; Andrew Sutton; Jack Fowler; A. Major; B. Bodur; N. Cedarblade-Jones; A. Zaalishvili; E.E. van Nieuwenhuizen
+
+#unit Hadron physics (CLAS, ePIC) và Belle II
+parent: Duke
+topics: Hadron physics (CLAS, ePIC) và Belle II
+url: https://physics.duke.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Duke%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anselm Vossen; Zhiwen Zhao; Tyler Hellstern; A. Liu; Gregory Matousek; C. Nunez; C. Pecar; Frank Meier
+
+#unit Theoretical particle physics
+parent: Duke
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.duke.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Duke%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Berndt Müller; Shailesh Chandrasekharan; Andreas Kirchner; Jyotirmoy Roy; Yu Fu
+

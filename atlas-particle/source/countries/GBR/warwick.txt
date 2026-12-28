@@ -1,0 +1,31 @@
+@city coventry | Coventry (Warwick) | -1.56, 52.38 | 30, 16
+
+@inst University of Warwick — Elementary Particle Physics Group
+city: coventry
+type: university
+url: https://warwick.ac.uk/fac/sci/physics/research/epp/
+research: LHCb (CP violation, B decays), ATLAS (Higgs, searches for new physics), neutrino (T2K, Hyper-Kamiokande, DUNE, MicroBooNE, SBND, JUNO, nuSTORM, BUTTON), muon collider, detector R&D.
+coverage: full
+structure: Nhóm Elementary particle physics (EPP) của Khoa Vật lý, trưởng nhóm Gary Barker.
+structureUrl: https://warwick.ac.uk/fac/sci/physics/research/epp/people
+scope: Danh sách đầy đủ theo trang Group Members (12/2026). Thành viên danh dự ghi là liên kết.
+
+#unit Elementary Particle Physics Group
+parent: Department of Physics
+topics: LHCb, ATLAS, T2K/Hyper-K, DUNE/MicroBooNE/SBND, JUNO, nuSTORM, muon collider, detector.
+url: https://warwick.ac.uk/fac/sci/physics/research/epp/
+src: https://warwick.ac.uk/fac/sci/physics/research/epp/people
+p: Gary Barker | Giáo sư; trưởng nhóm (T2K, Hyper-K, DUNE)
+pp: GS | Steve Boyd; Tim Gershon; Paul Harrison; Bill Murray
+pp: Reader (tương đương phó giáo sư) | Michal Kreps; John Marshall; Yorck Ramachers
+pp: PGS | Xianguo Lu; Karolos Potamianos; Angela Romano; Nicole Skidmore; Mika Vesterinen
+pp: TrGS | Kathrin Becker; Chris Pollard
+p: Benjamin Richards | UKRI Future Leaders Fellow (nghiên cứu viên độc lập)
+pp: Phó giáo sư nghiên cứu (STFC, research-focussed) | Tom Latham; Ben Morgan
+pp: Nghiên cứu viên (STFC research fellow) | Ahmed Abdelmotteleb; Muhammad Alhroob; John Back; Andy Chappell; Ryan Cross; Menai Lamers-James; Marcus Madurai; Ankush Mitra; Alex Wilkinson; Bowen Zhang; Valeriia Zhovkovska
+p: Chen Chen | Marie Skłodowska-Curie Fellow
+p: James Clewett | Kỹ sư lập trình nghiên cứu (research physicist programmer)
+p: Keith Jewkes | Kỹ thuật viên cao cấp
+pp: NCS | Rachel Ashby-Pickering; William Bishop; Yaoqi Cao; Snigdho Chakraborty; Wonjong Chang; James Connaughton; Alex Davidson; Joel Davidson; Alex Doheny; Rory Edwards; Gaofeng Fan; Fin Fullerton; Luke Grazette; George Hallett; Grace Hannaford; Ziou He; Alexander Jelavic; Sinead Leckey; Adam Libby; Jonathan Maddock; Matthew Osbiston; Jyotiska Panda; Matt Snape; Hong-Kai Tan; Eleni Togia; Jinxi Yan
+p: Theresa Harrison | STFC IPS Fellow (chuyển giao tri thức)
+pp: LK | Bill Scott; Martin Spangenberg

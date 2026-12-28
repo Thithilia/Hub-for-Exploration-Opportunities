@@ -1,0 +1,131 @@
+@city london | London | -0.13, 51.51
+
+@inst Imperial College London — High Energy Physics Group và Abdus Salam Centre for Theoretical Physics
+city: london
+type: university
+url: https://www.imperial.ac.uk/high-energy-physics/
+research: CMS (trigger, tracker, Higgs, searches for new physics), LHCb (flavour physics, rare decays), neutrino (T2K, Hyper-Kamiokande, DUNE), dark matter (LZ, XLZD), AION (atom interferometry), antimatter (ASACUSA), accelerator và chùm muon, grid computing GridPP.
+coverage: full
+structure: Nhóm High energy physics (trưởng nhóm Mitesh Patel) và Abdus Salam Centre for Theoretical Physics (giám đốc Claudia de Rham), cùng thuộc Khoa Vật lý Imperial College.
+structureUrl: https://www.imperial.ac.uk/high-energy-physics/people/
+scope: Danh sách đầy đủ theo trang People (12/2026): cán bộ giảng dạy, nghiên cứu sinh, nghiên cứu viên và kỹ thuật. Trong số khách mời chỉ ghi giáo sư thỉnh giảng và nghiên cứu viên danh dự; bỏ khách mời học thuật ngắn hạn và nhân viên hành chính. Abdus Salam Centre for Theoretical Physics liệt kê đầy đủ theo các trang Academic staff, Research staff và PhD students (2026–27); bỏ học viên MSc, Salam/Kibble Fellows và nhân viên hành chính.
+
+#unit High Energy Physics Group
+parent: Department of Physics
+topics: CMS, LHCb, T2K/Hyper-K/DUNE, LZ/XLZD, AION, ASACUSA, accelerator, GridPP.
+url: https://www.imperial.ac.uk/high-energy-physics/
+src: https://www.imperial.ac.uk/high-energy-physics/people/
+p: Henrique Araujo | GS
+p: Oliver Buchmueller | GS
+p: David J Colling | GS
+p: Linda Cremonesi | PGS
+p: Paul Dauncey | GS
+p: Gavin J Davies | GS
+p: Patrick James Dunne | PGS
+p: Andrei Golutvin | GS
+p: Geoff Hall | GS
+p: Masaki Hori | PGS
+p: Ken Long | GS
+p: Michael A McCann | PGS
+p: Jaroslaw Pasternak | PGS
+p: Mitesh Patel | Giáo sư, trưởng nhóm (Head of Community)
+p: Mark Scott | PGS
+p: Stefan Söldner-Rembold | GS
+p: Timothy J Sumner | GS
+p: Alexander Tapper | GS
+p: Yoshi Uchida | GS
+p: Tejinder Virdee | GS
+p: Nicholas Wardle | TrGS
+p: Christian Wittweg | TrGS
+p: Clarence Wret | Royal Society URF (nghiên cứu viên độc lập)
+p: Lauren Anthony | PD
+p: Robert Bainbridge | Nghiên cứu viên (research fellow)
+p: Raymond Beuselinck | Nghiên cứu viên (research fellow)
+p: Matthew Birch | PD
+p: Alex Booth | PD
+p: Scott Ely | PD
+p: Giacomo Fedi | PD
+p: Philip Hamilton | Nghiên cứu viên (research fellow)
+p: Richard Hobson | Nghiên cứu viên (research fellow)
+p: Alex Howard | PD
+p: Gregory Iles | Kỹ sư/kỹ thuật viên (Electronic Engineer)
+p: Elisa Jacquet | TL
+p: Per Jonsson | Kỹ sư/kỹ thuật viên (Senior Instrument Manager)
+p: Paul-Bogdan Jurj | PD
+p: Anezka Klustova | PD
+p: Charlotte Knight | PD
+p: Ajit Kurup | Nghiên cứu viên (research fellow)
+p: Lauri Laatu | PD
+p: Jonathon Langford | Nghiên cứu viên (research fellow)
+p: Kai Hong Law | Nghiên cứu viên (research fellow)
+p: Anne-Marie Magnan | Nghiên cứu viên (research fellow)
+p: Benedikt Maier | Nghiên cứu viên (research fellow)
+p: Stavros Mallios | Kỹ sư/kỹ thuật viên (Electronic Engineer)
+p: Timothy Marley | PD
+p: Janusz Martyniak | PD
+p: Josie McGarrigle | PD
+p: Ewan Miller | PD
+p: Ricardo Jose Mota Peres | PD
+p: Emir Muhammad | PD
+p: Chloë Naseby | PD
+p: Anyssa Navrer-Agasson | PD
+p: John Nugent | PD
+p: Kelsey Oliver-Mallory | PD
+p: Mark Pesaresi | Nghiên cứu viên (research fellow)
+p: Pawel Plesniak | TL
+p: Prijith Babu Pradeep | TL
+p: Nick Prouse | Nghiên cứu viên (research fellow)
+p: Benjamin Radburn-Smith | PD
+p: Duncan Rand | PD
+p: Nicholas Reed | PD
+p: Alexander Richards | PD
+p: Andrew William Rose | Kỹ sư/kỹ thuật viên (Electronic Engineer)
+p: Arindam Roy | PD
+p: Aisha Saba | PD
+p: Ryan Schmitz | PD
+p: Raghunandan Shukla | Kỹ sư/kỹ thuật viên (Electronic Engineer)
+p: Mark Smith | Nghiên cứu viên (research fellow)
+p: Hanae Tilquin | PD
+p: Kirika Uchida | PD
+p: George Uttley | PD
+p: Thomas Walker | PD
+p: Daniel Wenz | Nghiên cứu viên (research fellow)
+p: Daniel Winterbottom | PD
+pp: NCS | Thomas Accattatis; Raman Ahluwalia; Tiago Alves; Koustubh Apte; Sulayman Awan; Ilinca Butu; Alex Chen Hu; Louis Choron; Arianna Cox; Linda Di Felice; Calvin Dyson; Albert Forsyth Daneri; Sophie Hannon; Ye He; Alexander Hergenhan; Hank Hua; Ludo Iannizzotto Venezze; Kieren Joseph; Alice Josset; Rohan Kamath; Paul Krueper; Dillen Lee; Henry Linton; Yiwei Liu; Thomas Lobmaier; Max Long; Max Marriott-Clarke; Jude Martin; Andreas Mastronikolis; Yue Meng; Dhruv Naik; Finn Nevill; Marvin Pfaff; Ekaterini Veroe Protopapa; Anthony Quinlan; Rehanah Razak; Ryleigh Resendiz; Thomas Runting; Lucas Russell; Celyn Sammons; Matthew Smith; Yoogeun Song; Niamh Terranova; Thomas Travis; Olivia Valentino; Athina Vogiatzi; Benjamin Wagner-Gammon; Andy Wang; Dougal Wentworth; Shuwen Zheng; Yubo Zhou
+p: Daniela Bauer | Kỹ sư/kỹ thuật viên (Computing Collaborations Manager)
+p: Chris Bird | Kỹ sư/kỹ thuật viên (Technician)
+p: Simon Fayer | Kỹ sư/kỹ thuật viên (System and Software Infrastructure Development Manager)
+p: Oliver Jeremy | Kỹ sư/kỹ thuật viên (Mechanical Engineer)
+p: Kevin Ladhams | Kỹ sư/kỹ thuật viên (Mechanical Workshop Manager)
+p: Sam Mansbridge | Kỹ sư/kỹ thuật viên (Technician)
+p: Duncan Parker | Kỹ sư/kỹ thuật viên (Electronics Engineer and Workshop Manager)
+p: Munir Saleh | Kỹ sư/kỹ thuật viên (Technician)
+p: Trevor Savidge | Kỹ sư/kỹ thuật viên (Project Engineer)
+p: Dan Whitehouse | Kỹ sư/kỹ thuật viên (Computer System Administrator)
+p: Michel Della Negra | Distinguished Research Fellow (đã nghỉ hưu)
+p: Peter J Dornan | Distinguished Research Fellow (đã nghỉ hưu)
+p: Julia K Sedgbeer | Distinguished Research Fellow (đã nghỉ hưu)
+p: Chris Seez | Distinguished Research Fellow (đã nghỉ hưu)
+p: William Gareth Jones | EM
+p: David Websdale | EM
+p: Elliot Leader | Senior Research Investigator (đã nghỉ hưu)
+xx: Giáo sư thỉnh giảng (visiting professor) | Philippe Bloch; Albert De Roeck; John Ellis; Lyndon Evans; Jordan Nash; Nigel Smith; Paris Sphicas; Louis Lyons; Ruth McLauchlan; Pawel Majewski
+
+#unit Abdus Salam Centre for Theoretical Physics
+parent: Department of Physics, Imperial College London
+topics: String theory và M-theory, quantum field theory, conformal bootstrap, integrability, massive gravity, cosmology và early universe, quantum gravity (causal sets), topological defects.
+url: https://www.imperial.ac.uk/theoretical-physics/
+src: https://www.imperial.ac.uk/a-z-research/theoretical-physics/people/academic-staff/ ; https://www.imperial.ac.uk/a-z-research/theoretical-physics/people/research-associates/ ; https://www.imperial.ac.uk/a-z-research/theoretical-physics/people/phd-students/
+p: Claudia de Rham | Giáo sư; giám đốc Salam Centre
+p: Daniel Waldram | Giáo sư; phó giám đốc, phụ trách nghiên cứu sinh
+pp: Giáo sư (chair in theoretical physics) | Jerome Gauntlett; Chris Hull
+pp: GS | Carlo Contaldi; Fay Dowker; Jonathan Halliwell; Amihay Hanany; Joao Magueijo; Arttu Rajantie; Andrew Tolley; Arkady Tseytlin; Toby Wiseman
+p: Shota Komatsu | PGS
+p: Shai Chester | TrGS
+p: Tim Evans | Giảng viên cao cấp (senior lecturer)
+p: Mike Duff | Giáo sư danh dự; senior research investigator
+pp: Giáo sư danh dự; distinguished research fellow | Christopher Isham; Ray Rivers
+p: Hugh F Jones | Distinguished research fellow
+pp: PD | Johanna Borissova; Riccardo Comi; Peter Du; Serena Giardino; Jasson Leung; Karapet Mkrtchyan; Andrea Mitridate; Rishi Mouland; Kiarash Naderi; Alessandro Piazza; Henry Price; Evangelos Tsolakidis; Jessi van Muiden; David Wright
+pp: NCS | Haya Al Muhanna; Stephanie Baines; Anubha Bal; Carlos Barredo; Pedro Bautista-Navarro; Samuel Bennett; Michael Fine; Julia Hallgren; Bror Hjemard; Raymond Isichei; Pawel Kazmierski; Theo Keseman; Stefan Kremminger; Stefan Kurlyand; Jieming Lin; Deshuo Liu; Eric Lizalde; Jaeha Park; Daniele Pavarini; Nicky Ross; Elias van den Driessche; Zihan Wang; Shuwen Zheng
+pp: NCS thỉnh giảng | Andreas Wallberg; Zhuo Hui Wang

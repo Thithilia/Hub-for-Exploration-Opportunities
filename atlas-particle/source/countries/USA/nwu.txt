@@ -1,0 +1,32 @@
+@city evanston_il | Evanston, IL | -87.69, 42.05 | state=IL
+@inst Northwestern University — Department of Physics and Astronomy
+city: evanston_il
+type: university
+url: https://physics.northwestern.edu/
+research: CMS, theoretical particle physics, Dark matter (LZ, SuperCDMS).
+coverage: limited
+structure: Northwestern University — Department of Physics and Astronomy.
+structureUrl: https://physics.northwestern.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Northwestern (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Northwestern
+topics: CMS
+url: https://physics.northwestern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northwestern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mayda Velasco; Michael Henry Schmitt; Kristian Allan Hahn; Susan J. Dittmer; Savannah King; Daniel Sunyou Li; Michael McGinnis; Yulun Miao; David Gabriel Monk; Sitian Qian; Angela Taliercio; Jinglu Wang; Daniel John Wilbern; Yihan Liu; James Bueghly
+
+#unit Theoretical particle physics
+parent: Northwestern
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.northwestern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northwestern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | André L.C. de Gouvêa; Frank Petriello; Ian Low; Radja Boughezal; Olivia M. Bitter; Zigeng Ding; Xin-Yang Wang; Haotian Cao; Silvia Zorzetti; Mamiya Kawaguchi; Qun Wang; Fan Lin; Adrian Thompson
+
+#unit Dark matter (LZ, SuperCDMS)
+parent: Northwestern
+topics: Dark matter (LZ, SuperCDMS)
+url: https://physics.northwestern.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Northwestern%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Enectali Figueroa-Feliciano; C.E. Dahl; C. Coulson; J. Long; J. McLaughlin; Baisakhi Mitra; R. Chen; C. Hays; K.T. Kennard; P.K. Patel; E. Celi
+

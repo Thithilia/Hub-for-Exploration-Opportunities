@@ -1,0 +1,32 @@
+@city baltimore_md | Baltimore, MD | -76.61, 39.29 | state=MD
+@inst Johns Hopkins University — Department of Physics and Astronomy
+city: baltimore_md
+type: university
+url: https://physics-astronomy.jhu.edu/
+research: CMS, Neutrino và dark matter (CUORE, DAMIC), theoretical particle physics.
+coverage: limited
+structure: Johns Hopkins University — Department of Physics and Astronomy.
+structureUrl: https://physics-astronomy.jhu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Johns Hopkins (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Johns Hopkins
+topics: CMS
+url: https://physics-astronomy.jhu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Johns%20Hopkins%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrei Gritsan; Petra Maksimovic; Morris Swartz; Barry Jay Blumenfeld; Jeffrey Davis; Zhiyuan Huang; Lucas Kang; Nicholas Pinto; Matej Roguljic; Sanjana Sekhar; Mohit Vir Srivastav; Lucas Corcodilos; Savvas Kyriacou; Jeffrey Roskes
+
+#unit Neutrino và dark matter (CUORE, DAMIC)
+parent: Johns Hopkins
+topics: Neutrino và dark matter (CUORE, DAMIC)
+url: https://physics-astronomy.jhu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Johns%20Hopkins%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Danielle H. Speller; R. Kowalski; D. Norcini; D. Venegas-Vargas
+
+#unit Theoretical particle physics
+parent: Johns Hopkins
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics-astronomy.jhu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Johns%20Hopkins%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Surjeet Rajendran; Joseph Silk
+

@@ -1,0 +1,134 @@
+@city strasbourg | Strasbourg | 7.75, 48.58
+
+@inst IPHC — Institut Pluridisciplinaire Hubert Curien, Khoa Nghiên cứu Hạ nguyên tử (CNRS/IN2P3, Université de Strasbourg)
+city: strasbourg
+type: institute
+url: https://iphc.cnrs.fr/
+research: CMS, Belle II, ALICE; neutrino (KM3NeT-ORCA, JUNO, ESSnuSB); pixel sensor CMOS (PICSEL); gravitational waves và multi-messenger (Virgo, KM3NeT); nuclear theory và trường.
+coverage: full
+structure: Viện đa ngành của CNRS và Đại học Strasbourg; particle physics thuộc Khoa Nghiên cứu Hạ nguyên tử (DRS, trưởng khoa Auguste Besson).
+structureUrl: https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+scope: Theo danh bạ IPHC (12/2026), chức danh và nhóm lấy từ danh bạ; trưởng nhóm theo sơ đồ tổ chức 04/2026. Bỏ thực tập sinh và các nhóm ngoài particle physics. Người thuộc nhiều nhóm chỉ ghi ở nhóm đầu tiên. Danh bạ không tách postdoc khỏi nhà nghiên cứu.
+
+#unit Nhóm CMS
+parent: DRS, IPHC
+topics: Higgs và top tại CMS, tracker silicon cho nâng cấp Phase-2, grid computing centre.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Jean-Laurent Agram | Giảng viên – nghiên cứu viên
+p: Jérémy Andrea | Nhà nghiên cứu (chercheur)
+p: Louise Beriet | NCS
+p: Daniel Bloch | Nhà nghiên cứu (chercheur)
+p: Christian Bonnin | Kỹ sư / kỹ thuật viên
+p: Eric Chabert | Giảng viên – nghiên cứu viên
+p: Caroline Collard | Nhà nghiên cứu (chercheur)
+p: Eric Conte | Giảng viên – nghiên cứu viên
+p: Frederic Drouhin | Giảng viên – nghiên cứu viên
+p: Cyril Eschenlauer | NCS
+p: Jean-Charles Fontaine | Giảng viên – nghiên cứu viên
+p: Ulrich Goerlach | Giảng viên – nghiên cứu viên
+p: Clément Haas | Kỹ sư / kỹ thuật viên
+p: Jerome Hosselet | Kỹ sư / kỹ thuật viên
+p: Armin Ilg | Nhà nghiên cứu (chercheur)
+p: Marc Krauth | Kỹ sư / kỹ thuật viên
+p: Anne-Catherine Le Bihan | Nhà nghiên cứu (chercheur); trưởng nhóm CMS
+p: Xavier Madre | NCS
+p: Jérôme Pansanel | Kỹ sư / kỹ thuật viên
+p: Yannick Patois | Kỹ sư / kỹ thuật viên
+p: Gourab Saha | Nhà nghiên cứu (chercheur)
+p: Aurore Savoy Navarro | Nhà nghiên cứu (chercheur)
+
+#unit Nhóm Belle II
+parent: DRS, IPHC
+topics: Flavour physics tại SuperKEKB, CMOS pixel vertex detector.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Merna Abumusabh | NCS
+p: Jerome Baudot | Giảng viên – nghiên cứu viên
+p: Giulio Dujany | Nhà nghiên cứu (chercheur)
+p: Christian Finck | Nhà nghiên cứu (chercheur)
+p: Mattéo Maushart | NCS
+p: Isabelle Ripp Baudot | Nhà nghiên cứu (chercheur); trưởng nhóm Belle II
+p: Sahil Saha | NCS
+
+#unit Nhóm ALICE
+parent: DRS, IPHC
+topics: Quark–gluon plasma và hadron lạ trong heavy-ion collisions, detector ITS.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Iouri Belikov | Nhà nghiên cứu (chercheur)
+p: Olivier Clausse | Kỹ sư / kỹ thuật viên
+p: Valerio Di Bella | NCS
+p: Yann Gogel | NCS
+p: Boris Hippolyte | Giảng viên – nghiên cứu viên
+p: Marc Imhoff | Kỹ sư / kỹ thuật viên
+p: Christian Kuhn | Nhà nghiên cứu (chercheur)
+p: Antonin Maire | Nhà nghiên cứu (chercheur); trưởng nhóm ALICE
+p: Christelle Roy | Nhà nghiên cứu (chercheur)
+p: Serhiy Senyukov | Kỹ sư / kỹ thuật viên
+
+#unit Nhóm Neutrino
+parent: DRS, IPHC
+topics: Neutrino oscillations với KM3NeT-ORCA và JUNO, chùm neutrino ESSnuSB.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Thomas Adam | Kỹ sư / kỹ thuật viên
+p: Joao Pedro Athayde Marcondes De Andre | Nhà nghiên cứu (chercheur); trưởng nhóm Neutrino
+p: Eric Baussan | Giảng viên – nghiên cứu viên
+p: Aurelie Bonhomme | Nhà nghiên cứu (chercheur)
+p: Elian Bouquerel | Kỹ sư / kỹ thuật viên
+p: Marcos Dracos | Nhà nghiên cứu (chercheur)
+p: Marcellin Fotze | Kỹ sư / kỹ thuật viên
+p: Loic-René Labit | Giảng viên – nghiên cứu viên
+p: Emile Lavaut | Nhà nghiên cứu (chercheur)
+p: Willy Perrin | Kỹ sư / kỹ thuật viên
+p: Pascal Poussot | Kỹ sư / kỹ thuật viên
+p: Thomas Raymond | NCS
+p: Cedric Schwab | Kỹ sư / kỹ thuật viên
+p: Jacques Wurtz | Kỹ sư / kỹ thuật viên
+
+#unit Nhóm PICSEL (CMOS sensors)
+parent: DRS, IPHC
+topics: Pixel sensor CMOS đơn khối cho thí nghiệm particle physics và collider electron.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Auguste Besson | Giảng viên – nghiên cứu viên; trưởng Khoa Nghiên cứu Hạ nguyên tử (DRS)
+p: Ziad El Bitar | Nhà nghiên cứu (chercheur)
+p: Mathieu Goffe | Kỹ sư / kỹ thuật viên
+p: Emmanuel Medernach | Kỹ sư / kỹ thuật viên
+
+#unit Nhóm OGMA (gravitational waves và multi-messenger)
+parent: DRS, IPHC
+topics: Gravitational waves với Virgo, neutrino astronomy KM3NeT và multi-messenger astronomy.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Arnauld Albert | Giảng viên – nghiên cứu viên
+p: Florian Aubin | Nhà nghiên cứu (chercheur)
+p: Doriane Drouhin | Giảng viên – nghiên cứu viên
+p: Clara Gostiaux | NCS
+p: Safia Kihel | Kỹ sư / kỹ thuật viên
+p: Benoit Mours | Nhà nghiên cứu (chercheur)
+p: Thierry Pradier | Giảng viên – nghiên cứu viên; trưởng nhóm OGMA
+p: Pierre Van Hove | Nhà nghiên cứu (chercheur)
+p: Christian Weber | Kỹ sư / kỹ thuật viên
+
+#unit Nhóm Lý thuyết
+parent: DRS, IPHC
+topics: Chủ yếu nuclear theory (nuclear structure, mô hình vỏ) cùng field theory và đối xứng.
+url: https://iphc.cnrs.fr/en/directory/
+src: https://iphc.cnrs.fr/en/directory/ ; https://iphc.cnrs.fr/wp-content/uploads/2026/05/Organigramme-IPHC-avril-2026.pdf
+p: Johann Bartel | Giảng viên – nghiên cứu viên
+p: Simon Beaudoin | NCS
+p: Quentin Bonnefoy | Giảng viên – nghiên cứu viên
+p: Duy Duc Dao | Nhà nghiên cứu (chercheur)
+p: Jerzy Dudek | Giảng viên – nghiên cứu viên
+p: Marianne Dufour | Giảng viên – nghiên cứu viên
+p: Rimantas Lazauskas | Nhà nghiên cứu (chercheur)
+p: Oscar Le Noan | Nhà nghiên cứu (chercheur)
+p: Herve Molique | Giảng viên – nghiên cứu viên
+p: Frederic Nowacki | Nhà nghiên cứu (chercheur)
+p: Janos Polonyi | Giảng viên – nghiên cứu viên
+p: Michel Rausch de Traubenberg | Giảng viên – nghiên cứu viên
+p: David Rouvel | Giảng viên – nghiên cứu viên
+p: Victor Saulquin | NCS
+p: Kamila Sieja | Nhà nghiên cứu (chercheur); trưởng nhóm Lý thuyết

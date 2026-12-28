@@ -1,0 +1,39 @@
+@city kyoto | Kyoto | 135.78, 35.03 | state=Kyoto
+@inst Kyoto University — Division of Physics and Astronomy
+city: kyoto
+type: university
+url: https://www.scphys.kyoto-u.ac.jp/en/
+research: Neutrino physics (T2K, Super-K/Hyper-K), ATLAS, Hadron physics (J-PARC, Belle II), Theoretical particle physics.
+coverage: limited
+structure: Kyoto University — Division of Physics and Astronomy.
+structureUrl: https://www.scphys.kyoto-u.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyoto University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Neutrino physics (T2K, Super-K/Hyper-K)
+parent: Kyoto University
+topics: Neutrino physics (T2K, Super-K/Hyper-K)
+url: https://www.scphys.kyoto-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tsuyoshi Nakaya; R.A. Wendell; Tatsuya Kikawa; S. Arimoto; K. Hasegawa; K. Hayashi; J.R. Hu; K. Indo; Jake McKean; N. Onda; N. Otani; N. Yoshimura; L. Feng; S. Han; M. Kawaue; J. Feng; N. Fujimoto; J. Hikida; F. Nakanishi; K. Yasutome; Z. Hu; T.V. Ngoc
+
+#unit ATLAS
+parent: Kyoto University
+topics: ATLAS
+url: https://www.scphys.kyoto-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shion Chen; Chihiro Kawamoto; Tetsuro Nakagawa; Takane Sano; Yoshiaki Tsujikawa; Yuya Mino
+
+#unit Hadron physics (J-PARC, Belle II)
+parent: Kyoto University
+topics: Hadron physics (J-PARC, Belle II)
+url: https://www.scphys.kyoto-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomofumi Nagae; Megumi Naruki; T. Murakami; K.R. Nakamura
+
+#unit Theoretical particle physics
+parent: Kyoto University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.scphys.kyoto-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Kyoto%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Takahiro Tanaka; Shigeki Sugimoto; Kenichiro Hashimoto; Daniel Panizo; Yasu Gen; Jojiro Totsuka; Akio Tomiya; Kimihiro Nomura; Keito Shimizu; Hidetoshi Omiya; Masaki Tezuka; Satsuki Nishimura; Norihiro Tanahashi
+

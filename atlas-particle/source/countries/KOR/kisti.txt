@@ -1,0 +1,31 @@
+@inst Korea Institute of Science and Technology Information (KISTI) — Global Science experimental Data hub Center
+city: daejeon
+type: institute
+url: https://www.kisti.re.kr/eng/
+research: ALICE, DUNE, Belle II.
+coverage: limited
+structure: Korea Institute of Science and Technology Information (KISTI) — Global Science experimental Data hub Center.
+structureUrl: https://www.kisti.re.kr/eng/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation KISTI, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: KISTI
+topics: ALICE
+url: https://www.kisti.re.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Byungyun Kong; Geonmo Ryu
+
+#unit DUNE
+parent: KISTI
+topics: DUNE
+url: https://www.kisti.re.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kihyeon Cho
+
+#unit Belle II
+parent: KISTI
+topics: Belle II
+url: https://www.kisti.re.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kihong Park
+

@@ -1,0 +1,45 @@
+@inst South China Normal University — Institute of Quantum Matter / School of Physics
+city: guangzhou
+type: university
+url: https://www.scnu.edu.cn/
+research: BESIII, Theoretical particle physics, Heavy-ion physics (STAR), CMS, LHCb.
+coverage: limited
+structure: South China Normal University — Institute of Quantum Matter / School of Physics.
+structureUrl: https://www.scnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation South China Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: South China Normal University
+topics: BESIII
+url: https://www.scnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22South%20China%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hengne Li; Jingjing Hu; Guoming Liu; Liangchen Liu; Zaochen Ye
+
+#unit Theoretical particle physics
+parent: South China Normal University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.scnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22South%20China%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Enke Wang; Yu Jia; Yi Liao; Tong-Zhi Yang; Xiao-Dong Ma; Jun Hua; Jin-Han Liang; Zhongtao Wang; Hui Zhang; Sahabub Jahedi; Jun Shi; Han-yang Xing; Liqiang Zhu; Nan Wang; Hao-Lin Wang; Xiang Zhao; Peng-Yu Niu; Shinsuke Yoshida
+
+#unit Heavy-ion physics (STAR)
+parent: South China Normal University
+topics: Heavy-ion physics (STAR)
+url: https://www.scnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22South%20China%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dingkai Zhang; Zhaowei Li; Xiao-Ming Zhang
+
+#unit CMS
+parent: South China Normal University
+topics: CMS
+url: https://www.scnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22South%20China%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xueli Hua; Shuai Yang
+
+#unit LHCb
+parent: South China Normal University
+topics: LHCb
+url: https://www.scnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22South%20China%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaolin Wang; Weisong Duan; Tianqi Li; Wenjie Shi; Shu Xian
+

@@ -1,0 +1,25 @@
+@city st_louis_mo | St. Louis, MO | -90.20, 38.63 | state=MO
+@inst Washington University in St. Louis — Department of Physics
+city: st_louis_mo
+type: university
+url: https://physics.wustl.edu/
+research: theoretical particle physics, detector R&D.
+coverage: limited
+structure: Washington University in St. Louis — Department of Physics.
+structureUrl: https://physics.wustl.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation WashU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: WashU
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.wustl.edu/
+src: https://inspirehep.net/literature?q=aff%20%22WashU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | P.S. Bhupal Dev; Claude W. Bernard; Christopher V. Cappiello; Writasree Maitra; Fang Xu
+
+#unit Detector R&D và instrumentation
+parent: WashU
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://physics.wustl.edu/
+src: https://inspirehep.net/literature?q=aff%20%22WashU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | William D. Ho; Karthik Ramanathan; Haohui Che
+

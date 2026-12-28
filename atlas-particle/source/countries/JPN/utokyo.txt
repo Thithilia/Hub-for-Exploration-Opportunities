@@ -1,0 +1,53 @@
+@city tokyo | Tokyo | 139.76, 35.71 | state=Tokyo
+@inst University of Tokyo — Department of Physics và ICEPP
+city: tokyo
+type: university
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+research: ATLAS (ICEPP), MEG II và muon physics (ICEPP), Neutrino physics (T2K, Super-K/Hyper-K), ALICE (CNS), Belle II, Theoretical particle physics.
+coverage: limited
+structure: University of Tokyo — Department of Physics và ICEPP.
+structureUrl: https://www.icepp.s.u-tokyo.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS (ICEPP)
+parent: University of Tokyo
+topics: ATLAS (ICEPP)
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shoji Asai; Junichi Tanaka; Koji Terashi; Yasuyuki Okumura; Masaya Ishino; Tomoyuki Saito; Yuichiro Hayashi; Kohei Yorita; Toshinori Mori; Martin Habedank; Arely Cortes-Gonzalez; Marin Furukawa; Yutaro Iiyama; Tomoya Iizawa; Wonho Jang; Toshiaki Kaji; Sayuka Kita; Shota Kondo; Airu Makita; Masahiro Morinaga; Ren Nagasaka; Yoshifumi Narukawa; Daniel Nishimura; Takuya Nobe; Masahiko Saito; Ryu Sawada; Aoto Tanaka; Jian Wu; Erika Yamashita; Yi-Lin Yang; Jiaqi Zang; Takumi Aoki; Ryunosuke Iguchi; Wai Yuen Chan; Sanmay Ganguly; Zhelun Li; Tingyu Zhang; Gen Tateno; Reiyo Oishi
+
+#unit MEG II và muon physics (ICEPP)
+parent: University of Tokyo
+topics: MEG II và muon physics (ICEPP)
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Iwamoto; Wataru Ootani; Hiroyuki A. Torii; Atsushi Oya; Meng Lyu; Sei Ban; Lukas Gerritzen; Rei Sakakibara; Rintaro Yokota
+
+#unit Neutrino physics (T2K, Super-K/Hyper-K)
+parent: University of Tokyo
+topics: Neutrino physics (T2K, Super-K/Hyper-K)
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M. Yokoyama; Y. Nakajima; T. Arai; A. Eguchi; H. Kobayashi; S. Nishimori; W. Okinaga; Y. Yoshimoto; S. Kodama; M. Sekiyama; T. Yamazumi; K. Nakagiri; S. Abe; W. Cai; Y. Endo; S. Goto; H. Hayasaki; Y. Kong; K. Li; Y. Masaki; Y. Mizuno; T. Muro; N. Taniuchi
+
+#unit ALICE (CNS)
+parent: University of Tokyo
+topics: ALICE (CNS)
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Taku Gunji; Hitoshi Baba; Ren Ejima; Ryotaro Kohara; Bong-Hwi Lim
+
+#unit Belle II
+parent: University of Tokyo
+topics: Belle II
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Onuki; S. Wang
+
+#unit Theoretical particle physics
+parent: University of Tokyo
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.icepp.s.u-tokyo.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Takeo Moroi; Kenji Fukushima; Masahito Yamazaki; Natsumi Nagata; Yang-yang Tan; Lingxiao Wang; Anamaria Hell; Dongao Zhou; Tomoya Uji; Masataka Watanabe; Josuke Minamiguchi; Kensuke Akita; Hajime Fukuda; Tsuyoshi Okubo; Kei Kaneda; Yutaka Yoshida; Jiakang Bao; Lento Nagano; Fumika Suzuki; Shinichiro Akiyama
+

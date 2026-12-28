@@ -1,0 +1,68 @@
+@city paris | Paris | 2.35, 48.85
+
+@inst LPNHE — Laboratoire de Physique Nucléaire et de Hautes Énergies (CNRS/IN2P3, Sorbonne Université, Université Paris Cité)
+city: paris
+type: institute
+url: https://lpnhe.in2p3.fr/
+research: ATLAS và FCC; CP violation và neutrino (LHCb, T2K/Hyper-K, NA61, COMET, PIONEER); multi-messenger astronomy và dark matter (HESS, CTA, GRAND, DAMIC, XENON); cosmology (LSST, ZTF, DESI).
+coverage: partial
+structure: Phòng thí nghiệm hỗn hợp UMR 7585; giám đốc Marco Zito (phó: Tristan Beau). Bốn mảng: MIF (khối lượng và fundamental interactions), AMA (matter–antimatter asymmetry), AM3N (multi-messenger astronomy và dark matter), Cosmology.
+structureUrl: https://lpnhe.in2p3.fr/IMG/pdf/organigramme_2026_ge_ne_ral.pdf
+scope: Danh bạ IN2P3 chỉ mở cho nhân viên CNRS. Nhóm ATLAS lấy theo ảnh tập thể 03/2026 (không tách chức danh; người có trang cá nhân ở mục nhân viên biên chế được ghi là biên chế). Các nhóm khác mới có trưởng nhóm theo sơ đồ tổ chức 2026. Thành viên các nhóm LHCb, neutrino và dark matter bổ sung từ INSPIRE-HEP (12/2026): người ghi LPNHE làm nơi công tác trên ít nhất 2 bài báo từ 06/2025.
+
+#unit Nhóm ATLAS
+parent: Mảng MIF, LPNHE
+topics: Data analysis ATLAS (Higgs, top, searches for new physics), pixel detector ITk và HGTD cho HL-LHC, machine learning.
+url: https://lpnhe.in2p3.fr/IMG/pdf/atlas-lpnhe-trombinoscope.pdf
+src: https://lpnhe.in2p3.fr/IMG/pdf/atlas-lpnhe-trombinoscope.pdf ; https://lpnhe.in2p3.fr/spip.php?rubrique122
+p: José Ocariz | Nghiên cứu viên biên chế; trưởng nhóm ATLAS
+pp: Nghiên cứu viên / giảng viên biên chế | Tristan Beau; Giovanni Calderini; Reina Camacho Toro; Frédéric Derue; Didier Lacour; Bertrand Laforge; Irena Nikolic; Mélissa Ridel; Lydia Roos; Sophie Trincaz-Duvoid; Bogdan Malaescu
+pp: Thành viên (nguồn không phân loại) | Anja Butter; Andrés Eloy Pinto Pinoargote; Stéphanie Beauceron; Thiziri Amezza; Yahja Khwaira; Chloé Pénélaud; Mateus Hufnagel; Luiz Balabram Filho; André Malvezzi Lopess; Sarita Rimes; Joaquin Iturizza Ramirez; William Roth; Luka Selem; Frédéric Dejean; Sebastian Pitz; Bianca Raciti
+
+#unit Các nhóm khác (trưởng nhóm)
+parent: LPNHE
+topics: FCC; LHCb; T2K/Hyper-K/NA61; COMET; PIONEER; NUCUBE; HESS; CTA; GRAND/HERON; DAMIC; XENON/XELAB; LSST; ZTF; StarDICE; DESI.
+url: https://lpnhe.in2p3.fr/IMG/pdf/organigramme_2026_ge_ne_ral.pdf
+src: https://lpnhe.in2p3.fr/IMG/pdf/organigramme_2026_ge_ne_ral.pdf
+p: Marco Zito | Giám đốc phòng thí nghiệm
+p: Bogdan Malaescu | Trưởng nhóm FCC
+p: Eli Ben-Haïm | Trưởng nhóm LHCb
+p: Boris Popov | Trưởng nhóm T2K / Hyper-K / NA61
+p: Wilfrid Da Silva | Trưởng nhóm COMET / PMPP
+p: Francesco Polci | Trưởng nhóm PIONEER
+p: Claudio Giganti | Trưởng nhóm NUCUBE
+p: Julien Bolmont | Trưởng nhóm HESS
+p: Jean-Philippe Lenain | Trưởng nhóm CTA
+p: Olivier Martineau | Trưởng nhóm GRAND / HERON
+p: Antoine Letessier-Selvon | Trưởng nhóm DAMIC
+p: Luca Scotto Lavina | Trưởng nhóm XENON / XELAB
+p: Pierre Antilogus | Trưởng nhóm LSST
+p: Nicolas Regnault | Trưởng nhóm ZTF
+p: Marc Betoule | Trưởng nhóm StarDICE
+p: Pauline Zarrouk | Trưởng nhóm DESI
+
+#unit Nhóm LHCb
+parent: LPNHE
+topics: CP violation và rare decays tại LHCb, trigger thời gian thực trên GPU.
+url: https://lpnhe.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22LPNHE%2C%20Paris%22%20and%20de%20%3E%202025-06
+p: Zekun Jia | PD
+p: Diego Mendoza Granada | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vladimir V. Gligorov; Luigi Del Buono; Christina Agapopoulou; Matthew Charles; Pascal Vincent; Aloïs Caillet; Edoardo Mariani; Anthony Correia; Fotis Ioannis Giasemis; Sergio Javier Jaimes Elles; Jairo Alexis Rodriguez Lopez; Renaud Amalric
+
+#unit Nhóm neutrino (T2K, Hyper-K, NA61)
+parent: LPNHE
+topics: Neutrino oscillations với T2K và Hyper-K, near detector ND280, đo hadron cross-sections tại NA61/SHINE.
+url: https://lpnhe.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22LPNHE%2C%20Paris%22%20and%20de%20%3E%202025-06
+p: Adrien Blanchet | Cán bộ cấp cao (senior, theo INSPIRE)
+p: D. Ferlewicz | PD
+p: U. Virginet | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alain Blondel; A. Chalumeau; Claire Dalmazzone; C. De Dominicis; G. Diaz Lopez; J. Dumarchez; A.N. Gaciño Olmedo; Mathieu Guigue; M. Martini; Lorenzo Restrepo; L. Russo; W. Saenz
+
+#unit Nhóm dark matter (DAMIC, XENON)
+parent: LPNHE
+topics: Detector CCD DAMIC-M, XENONnT và XLZD.
+url: https://lpnhe.in2p3.fr/
+src: https://inspirehep.net/literature?q=aff%20%22LPNHE%2C%20Paris%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sid El Moctar Ahmed Maouloud; Bernard Andrieu; Yongyu Pan; Quentin Pellegrini; Yajing Xing; Harrys Lumengo-Kidimbu; Frederic Girard; R. Gaior; L.C. Daniel Garcia

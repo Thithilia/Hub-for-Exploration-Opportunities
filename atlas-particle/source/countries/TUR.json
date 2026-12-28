@@ -1,0 +1,861 @@
+{
+ "cities": [
+  {
+   "id": "istanbul",
+   "city": "Istanbul",
+   "coordinates": [
+    28.98,
+    41.01
+   ],
+   "institutions": [
+    {
+     "name": "Boğaziçi University — Department of Physics",
+     "type": "university",
+     "research": "CMS, ATLAS (trigger, computing), theoretical physics (supergravity, integrable models, cosmology).",
+     "url": "https://phys.boun.edu.tr/en",
+     "coverage": "partial",
+     "structure": "High Energy Physics group (KAF), Department of Physics, Boğaziçi University.",
+     "structureUrl": "https://phys.boun.edu.tr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bogazici U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chức danh giảng viên theo trang Full Time Faculty của Department of Physics (12/2026); người khác giữ nguồn INSPIRE.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Boğaziçi University",
+       "topics": "CMS",
+       "url": "https://phys.boun.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erhan Gülmez",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mithat Kaya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ozlem Sevinc Kaya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bora Akgün",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ismail Okan Atakisi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mehmet Alp Sarkisla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sevgi Tekten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Elif Asli Yetkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06",
+         "https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Boğaziçi University",
+       "topics": "ATLAS",
+       "url": "https://phys.boun.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Veysi Erkcan Özcan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Serhat Istin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Haluk Denizli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Berare Gokturk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06",
+         "https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Boğaziçi University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://phys.boun.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilmar Gahramanov",
+          "role": "Giảng viên",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gizem Şengör",
+          "role": "Giảng viên",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Can Kozçaz",
+          "role": "Giảng viên",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tonguç Rador",
+          "role": "Giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Levent Akant",
+          "role": "Phó giáo sư",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nihat Sadik Deger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Firdevs Karakus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Şahin Çetin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Doğa Sağlam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mustafa Mullahasanoglu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Manizheh Botshekananfard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06",
+         "https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Istanbul University — Department of Physics",
+     "type": "university",
+     "research": "CMS (HCAL, Higgs, BSM), ATLAS, QCD sum rules.",
+     "url": "https://fen.istanbul.edu.tr/en/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Science, Istanbul University.",
+     "structureUrl": "https://fen.istanbul.edu.tr/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Istanbul U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Istanbul University",
+       "topics": "CMS",
+       "url": "https://fen.istanbul.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Salim Cerci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Deniz Sunar Cerci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Suat Ozkorucuklu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Burak Hacisahinoglu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ilknur Hos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Onur Potok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hale Sert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Cagdas Simsek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Caglar Zorbilmez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Orhan Aydilek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Berkan Kaynak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bora Isildak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Istanbul University",
+       "topics": "ATLAS",
+       "url": "https://fen.istanbul.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aytul Adiguzel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ahmetcan Sansar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Istanbul University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://fen.istanbul.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Saliha Türkmen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "H. Sundu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Istanbul%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Istanbul Technical University — Department of Physics Engineering",
+     "type": "university",
+     "research": "CMS (HCAL, Higgs, machine learning).",
+     "url": "https://www.itu.edu.tr/en",
+     "coverage": "limited",
+     "structure": "Department of Physics Engineering, ITU.",
+     "structureUrl": "https://www.itu.edu.tr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Istanbul Tech. U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Istanbul Technical University",
+       "topics": "CMS",
+       "url": "https://www.itu.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kerem Cankocak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Altan Cakir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dorukhan Boncukcu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mihriye Gumustekin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Acelya Deniz Gungordu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sercan Sen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gizem Gul Dincer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "adana",
+   "city": "Adana",
+   "coordinates": [
+    35.32,
+    37.0
+   ],
+   "institutions": [
+    {
+     "name": "Çukurova University — Department of Physics",
+     "type": "university",
+     "research": "CMS (HCAL, Higgs, exotica), ESSnuSB.",
+     "url": "https://fizik.cu.edu.tr/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Arts and Sciences, Çukurova University.",
+     "structureUrl": "https://fizik.cu.edu.tr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Cukurova U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Çukurova University",
+       "topics": "CMS",
+       "url": "https://fizik.cu.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aysel Kayis Topaksu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gulsen Onengut",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Isa Dumanoglu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bayram Tali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kadri Ozdemir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Doruk Agyel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Furkan Dolek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yalcin Guler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Emine Gurpinar Guler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ufuk Guney Tok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ebru Uslan Zorbakir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Fatma Boran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eda Eskut",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Candan Isik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ozgun Kara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yildiray Komurcu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ayse Polatoz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ibrahim Soner Zorbakir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ugur Kiminsu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Semra Turkcapar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ESSnuSB",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Çukurova University",
+       "topics": "ESSnuSB",
+       "url": "https://fizik.cu.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "G. Gokbulut",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Oglakci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Cukurova%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ankara",
+   "city": "Ankara",
+   "coordinates": [
+    32.85,
+    39.93
+   ],
+   "institutions": [
+    {
+     "name": "Ankara University — Department of Physics",
+     "type": "university",
+     "research": "ATLAS, BESIII, future colliders (FCC/accelerator design), anomalous couplings.",
+     "url": "https://physics.ankara.edu.tr/en/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Science, Ankara University (cùng TOBB ETU).",
+     "structureUrl": "https://physics.ankara.edu.tr/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Ankara U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Saleh Sultansoy (TOBB ETU) được ghi kèm vì trùng nhóm ATLAS Ankara.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Ankara University",
+       "topics": "ATLAS",
+       "url": "https://physics.ankara.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Orhan Cakir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ilkay Turk Cakir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "H. Duran Yildiz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sinan Kuday",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ali Can Canbay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Saleh Sultansoy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "BESIII",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Ankara University",
+       "topics": "BESIII",
+       "url": "https://physics.ankara.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Serkant Ali Cetin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Onur Bugra Kolcu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, Ankara University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://physics.ankara.edu.tr/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ümit Ertem",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "I. Sahin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rafid H. Dejrah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Middle East Technical University (METU) — Department of Physics",
+     "type": "university",
+     "research": "CMS, SND@LHC (neutrino physics), QCD sum rules, BSM phenomenology, Belle II.",
+     "url": "https://physics.metu.edu.tr/en",
+     "coverage": "limited",
+     "structure": "High Energy Physics group, Department of Physics, METU.",
+     "structureUrl": "https://physics.metu.edu.tr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Middle East Tech. U., Ankara\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "SND@LHC và FASER/neutrino",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, METU",
+       "topics": "SND@LHC và FASER/neutrino",
+       "url": "https://physics.metu.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ali Murat Güler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "C. Kamiscioglu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Onur Durhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Berk Türk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Cemal Dinç",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, METU",
+       "topics": "CMS",
+       "url": "https://physics.metu.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Metin Yalvac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kadir Ocalan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gamze Sokmen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Guler Karapinar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, METU",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://physics.metu.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "T. M. Aliev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Savci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Altug Ozpineci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ufuk Aydemir",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. Bilmis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Soner Albayrak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Büşra Dedeoğlu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rasim Yılmaz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mehmet Tevfik Zeyrek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Middle%20East%20Tech.%20U.%2C%20Ankara%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TUR",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

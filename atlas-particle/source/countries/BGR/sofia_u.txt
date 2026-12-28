@@ -1,0 +1,45 @@
+@inst Sofia University "St. Kliment Ohridski" — Faculty of Physics
+city: sofia
+type: university
+url: https://www.phys.uni-sofia.bg/
+research: CMS (ECAL, Higgs), ALICE, ESSnuSB, PADME, SND@LHC, theoretical physics (string theory, holography, supergravity).
+coverage: limited
+structure: Department of Atomic Physics và Department of Theoretical Physics, Faculty of Physics, Sofia University.
+structureUrl: https://www.phys.uni-sofia.bg/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Sofiya U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Faculty of Physics, Sofia University
+topics: CMS
+url: https://www.phys.uni-sofia.bg/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Leandar Litov; Borislav Pavlov; Peicho Petkov; Anton Dimitrov; Anton Petrov; Elton Shumka
+
+#unit ALICE
+parent: Faculty of Physics, Sofia University
+topics: ALICE
+url: https://www.phys.uni-sofia.bg/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Venelin Valeriev Kozhuharov; Momchil Nikolaev Naydenov; Valentin Dimitrov Buchakchiev; Kalina Dimitrova; Martin Vasilev Makariev; Radoslav Simeonov
+
+#unit Neutrino physics (ESSnuSB)
+parent: Faculty of Physics, Sofia University
+topics: Neutrino physics (ESSnuSB)
+url: https://www.phys.uni-sofia.bg/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Tsenov; M. Bogomilov; G. Petkov; Galina Vankova-Kirilova
+
+#unit Fixed-target và beam-dump experiments (PADME, SND@LHC)
+parent: Faculty of Physics, Sofia University
+topics: Fixed-target và beam-dump experiments (PADME, SND@LHC)
+url: https://www.phys.uni-sofia.bg/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Katerina Kostova; S. Ilieva; Ivaylo Dionisov; V. Verguilov
+
+#unit Theoretical particle physics
+parent: Faculty of Physics, Sofia University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.phys.uni-sofia.bg/
+src: https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Radoslav C. Rashkov; Kiril Hristov
+

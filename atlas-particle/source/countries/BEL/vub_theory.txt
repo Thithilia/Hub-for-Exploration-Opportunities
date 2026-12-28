@@ -1,0 +1,21 @@
+@inst Vrije Universiteit Brussel — Theoretical Physics và Gravitational Waves (HEP@VUB)
+city: brussels
+type: university
+url: https://hep.research.vub.be/theoretical-physics
+research: String theory và holography (entanglement và spacetime, holographic thermalization, black holes, complexity và quantum chaos), geometry của string dualities; gravitational waves (cosmological stochastic background, LIGO-Virgo-KAGRA, Einstein Telescope); phenomenology beyond the Standard Model (cosmological phase transitions, cosmic defects).
+coverage: full
+structure: Các nhóm lý thuyết trong chương trình nghiên cứu chiến lược HEP@VUB của Department of Physics; nhóm thực nghiệm của VUB (CMS, IceCube, radio) thuộc IIHE.
+structureUrl: https://hep.research.vub.be/groups
+scope: Theo trang Theoretical Physics và trang People của HEP@VUB (12/2026). Nhóm phenomenology và gravitational waves của Alberto Mariotti đã ghi trong mục IIHE nên không ghi lại.
+
+#unit Theoretical Physics (string theory và holography)
+parent: Department of Physics, VUB
+topics: String theory, holography, black holes, quantum chaos và complexity, gravitational waves.
+url: https://hep.research.vub.be/theoretical-physics
+src: https://hep.research.vub.be/theoretical-physics ; https://hep.research.vub.be/people-0
+pp: GS | Ben Craps; Alexander Sevrin; Christoph Uhlemann
+p: Vijay Balasubramanian | Giáo sư (10%)
+pp: Giáo sư khách mời (guest professor) | Oleg Evnin; Daniel Thompson
+pp: PD | Pratik Nandy; Andrew Rolph; Paolo Vallarino
+pp: NCS | Enrico Di Salvo; Seppe Geukens; Niranjan Kamath; Gabriele Pascuzzi; Giacomo Petruzzelli
+p: Mairi Sakellariadou | EM

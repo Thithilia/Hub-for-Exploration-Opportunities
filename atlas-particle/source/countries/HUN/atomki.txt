@@ -1,0 +1,17 @@
+@inst HUN-REN Institute for Nuclear Research (ATOMKI)
+city: debrecen
+type: institute
+url: https://www.atomki.hu/
+research: CMS (muon barrel alignment), particle physics phenomenology (X17 anomaly searches).
+coverage: limited
+structure: Section of Particle Physics, HUN-REN ATOMKI (Debrecen).
+structureUrl: https://www.atomki.hu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Debrecen, Inst. Nucl. Res." / "KLTE-ATOMKI" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ nuclear physics (ISOLDE, nuclear structure).
+
+#unit CMS
+parent: HUN-REN ATOMKI
+topics: CMS, muon alignment
+url: https://www.atomki.hu/
+src: https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22KLTE-ATOMKI%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sándor Czellár; György Bencze; József Molnár; Zoltán Szillasi; Daniel Teyssier; Dezső Horváth
+

@@ -1,0 +1,101 @@
+@city lausanne | Lausanne | 6.63, 46.52
+
+@inst EPFL — Laboratoire de Physique des Hautes Énergies (LPHE)
+city: lausanne
+type: university
+url: https://www.epfl.ch/labs/lphe/en/
+research: Thực nghiệm LHCb (CP violation, rare decays, detector SciFi), rare kaon decays NA62/HIKE, SND@LHC và Forward Physics Facility, light particle searches (SHiP), astroparticle physics trong không gian (LCP).
+coverage: full
+structure: Laboratory for High Energy Physics (LPHE) thuộc Viện Vật lý (IPHYS), Trường Khoa học Cơ bản, EPFL; gồm các đơn vị LCP (Perrina), LPHE-LD (Dufour), LPHE-RM (Marchevski), LPHE-LS (Shchutska) và SCI-SB-FB (Blanc).
+structureUrl: https://www.epfl.ch/labs/lphe/en/members/
+scope: Danh sách đầy đủ theo trang Members (12/2026), mỗi người có trang people.epfl.ch. Bỏ trợ lý hành chính. "Scientist" ở EPFL phần lớn là vị trí sau tiến sĩ. Người thuộc hai đơn vị chỉ ghi ở đơn vị đầu.
+
+#unit LPHE-LS (Shchutska)
+parent: LPHE, EPFL
+topics: Tìm hidden sector và neutrino nặng (SHiP, SND@LHC), LHCb, detector R&D scintillating fibres.
+url: https://www.epfl.ch/labs/lphe/en/members/
+src: https://www.epfl.ch/labs/lphe/en/members/
+p: Lesya Shchutska | Trợ lý giáo sư (tenure track) | https://people.epfl.ch/lesya.shchutska
+p: Andrea Merli | Nhà khoa học (SNSF Ambizione) | https://people.epfl.ch/andrea.merli
+p: Irene Bachiller Perea | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/irene.bachillerperea
+p: Xiaoxuan Ding | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/xiaoxuan.ding
+p: Federico Ronchetti | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/federico.ronchetti
+p: Ettore Zaffaroni | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/ettore.zaffaroni
+p: Xunwu Zuo | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/xunwu.zuo
+p: Spencer Collaviti | NCS | https://people.epfl.ch/spencer.collaviti
+p: Yiyang Ding | NCS | https://people.epfl.ch/yiyang.ding
+p: Vasilisa Guliaeva | NCS | https://people.epfl.ch/vasilisa.guliaeva
+p: Valerii Kholoimov | NCS | https://people.epfl.ch/valerii.kholoimov
+p: Pierre Mayencourt | NCS | https://people.epfl.ch/pierre.mayencourt
+p: Elena De Santis | NCS | https://people.epfl.ch/elena.desantis
+p: Zhibin Yang | NCS | https://people.epfl.ch/zhibin.yang
+p: Guido Haefeli | Kỹ sư | https://people.epfl.ch/guido.haefeli
+p: Joanna Liberadzka-Porret | Kỹ sư | https://people.epfl.ch/joanna.liberadzka-porret
+p: Jason Fontana | Kỹ thuật viên cơ khí (polymécanicien) | https://people.epfl.ch/jason.fontana
+p: Koen Denekamp | Sinh viên dự án | https://people.epfl.ch/koen.denekamp
+p: Paolo Fossati | Sinh viên dự án | https://people.epfl.ch/paolo.fossati
+p: Aurelio Bay | EM | https://people.epfl.ch/aurelio.bay
+p: Tatsuya Nakada | EM | https://people.epfl.ch/tatsuya.nakada
+p: Olivier Schneider | EM | https://people.epfl.ch/olivier.schneider
+p: Claude Joseph | Danh dự (emeritus, UNIL) | https://people.epfl.ch/claude.joseph
+x: Alexey Boyarsky | Giáo sư khách mời (host professor) | https://people.epfl.ch/alexey.boyarsky
+x: Konstantin Androsov | KM | https://people.epfl.ch/konstantin.androsov
+x: Elena Graverini | KM | https://people.epfl.ch/elena.graverini
+x: Anni Kauniskangas | KM | https://people.epfl.ch/anni.kauniskangas
+x: Raphaël van Laak | KM | https://people.epfl.ch/raphael.vanlaak
+x: Vitalii Lisovskyi | KM | https://people.epfl.ch/vitalii.lisovskyi
+x: Yunxuan Song | KM | https://people.epfl.ch/yunxuan.song
+
+#unit LPHE-RM (Marchevski)
+parent: LPHE, EPFL
+topics: Kiểm tra chính xác Standard Model bằng ultra-rare kaon decays (NA62, HIKE), LHCb, R&D công nghệ SciFi.
+url: https://www.epfl.ch/labs/lphe/en/members/
+src: https://www.epfl.ch/labs/lphe/en/members/
+p: Radoslav Marchevski | Trợ lý giáo sư (tenure track) | https://people.epfl.ch/radoslav.marchevski
+p: Miguel Fernandez Gomez | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/miguel.fernandezgomez
+p: Luis Miguel Garcia Martin | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/luis.garciamartin
+p: Alina Kleimenova | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/alina.kleimenova
+p: Shuqi Sheng | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/shuqi.sheng
+p: Ismet Siral | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/ismet.siral
+p: Giacomo Belleri | NCS | https://people.epfl.ch/giacomo.belleri
+p: Xiafei Chang | NCS | https://people.epfl.ch/xiafei.chang
+p: Noémie Duc | NCS | https://people.epfl.ch/noemie.duc
+p: Kerim Guseinov | NCS | https://people.epfl.ch/kerim.guseinov
+p: Tobias Alexandre Monnard | NCS | https://people.epfl.ch/tobias.monnard
+p: Gauri Napoletano | NCS | https://people.epfl.ch/gauri.napoletano
+x: Mireya Pando Poblador | Nghiên cứu sinh khách mời | https://people.epfl.ch/mireya.pandopoblador
+
+#unit LPHE-LD (Dufour)
+parent: LPHE, EPFL
+topics: Hadron physics nặng và CP violation tại LHCb, luminosity measurement (luminosity), detector operation.
+url: https://www.epfl.ch/labs/lphe/en/members/
+src: https://www.epfl.ch/labs/lphe/en/members/
+p: Laurent Dufour | Trợ lý giáo sư | https://people.epfl.ch/laurent.dufour
+p: Paula Herrero Gascón | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/paula.herrerogascon
+p: Roberto Ribatti | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/roberto.ribatti
+p: Andrea Villa | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/andrea.villa
+p: Luca Hartman | NCS | https://people.epfl.ch/luca.hartman
+p: Sofia Miano | NCS | https://people.epfl.ch/sofia.miano
+p: Samuel Morand | NCS | https://people.epfl.ch/samuel.morand
+
+#unit LCP (Perrina)
+parent: LPHE, EPFL
+topics: Astroparticle physics trong không gian: cosmic rays và dark matter (DAMPE, HERD).
+url: https://www.epfl.ch/labs/lphe/en/members/
+src: https://www.epfl.ch/labs/lphe/en/members/
+p: Chiara Perrina | Trợ lý giáo sư | https://people.epfl.ch/chiara.perrina
+p: Claudio Brugnoni | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/claudio.brugnoni
+p: Kimberly Sarah Keyser | NCS | https://people.epfl.ch/kimberly.keyser
+p: Irwin Khai Cheng Tay | NCS | https://people.epfl.ch/irwin.tay
+
+#unit SCI-SB-FB (Blanc)
+parent: LPHE, EPFL
+topics: LHCb, detector scintillating fibres và ứng dụng trong medical physics.
+url: https://www.epfl.ch/labs/lphe/en/members/
+src: https://www.epfl.ch/labs/lphe/en/members/
+p: Frédéric Blanc | Giáo sư thỉnh giảng (adjunct professor) | https://people.epfl.ch/fred.blanc
+p: Alexandre Brea Rodriguez | Nhà khoa học (scientist, thường là postdoc) | https://people.epfl.ch/alexandre.brearodriguez
+p: Dimitrios Kaminaris | NCS | https://people.epfl.ch/dimitrios.kaminaris
+p: Rita De Sousa Ataíde Da Silva | NCS | https://people.epfl.ch/rita.silva
+x: Maria Carolina Feliciano Faria | KM | https://people.epfl.ch/maria.faria
+x: Aravindhan Venkateswaran | KM | https://people.epfl.ch/aravindhan.venkateswaran

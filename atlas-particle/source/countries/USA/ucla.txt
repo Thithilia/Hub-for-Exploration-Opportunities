@@ -1,0 +1,39 @@
+@city los_angeles_ca | Los Angeles, CA | -118.24, 34.05 | state=CA
+@inst University of California, Los Angeles — Department of Physics and Astronomy
+city: los_angeles_ca
+type: university
+url: https://www.pa.ucla.edu/
+research: CMS, theoretical particle physics, STAR, LZ và CUORE.
+coverage: limited
+structure: University of California, Los Angeles — Department of Physics and Astronomy.
+structureUrl: https://www.pa.ucla.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UCLA (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UCLA
+topics: CMS
+url: https://www.pa.ucla.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UCLA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Cousins; Jay Hauser; David Saltzberg; Michail Bachtis; Kosmas Adamidis; Havyn Ancelin; Delano Anthony Campos; Samuel Oliver Crossley; Gael Flores Avila; Mikhail Ignatenko; Muhammad Ansar Iqbal; Tyler Christopher Lam; Ya-Feng Lo; Antonett Nunez Del Prado; Vyacheslav Valuev; Abhisek Datta; Elisabetta Manca
+
+#unit Theoretical particle physics
+parent: UCLA
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.pa.ucla.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UCLA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhong-Bo Kang; Graciela B. Gelmini; Eric D'Hoker; Mikhail P. Solon; Daniel McLoughlin; Yu Watanabe; Congyue Zhang; Koichiro Yasuda; Benjamin Jobilal; Diego Padilla; Adar Sharon; Suzanne Bintanja; Amey P. Gaikwad; Dikshant Rathore; Sven Harder; Jani Penttala
+
+#unit STAR
+parent: UCLA
+topics: STAR
+url: https://www.pa.ucla.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UCLA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Huan-Zhong Huang; Gang Wang; Yunshan Cheng; O.D. Tsai; Xiatong Wu; A.P. Dash
+
+#unit LZ và CUORE
+parent: UCLA
+topics: LZ và CUORE
+url: https://www.pa.ucla.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UCLA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Samantha Contreras; S. Desai; D.Q. Huang; Alvine C. Kamaha; Yongheng Xu; L. Ma
+

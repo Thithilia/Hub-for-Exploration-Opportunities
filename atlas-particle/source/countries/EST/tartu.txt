@@ -1,0 +1,25 @@
+@city tartu | Tartu | 26.72, 58.38
+@inst University of Tartu — Institute of Physics
+city: tartu
+type: university
+url: https://www.fi.ut.ee/en
+research: CLIC accelerator technology (vacuum arcs, field emission), theoretical particle physics.
+coverage: limited
+structure: Institute of Physics, University of Tartu.
+structureUrl: https://www.fi.ut.ee/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Tartu U." / "Tartu, Inst. Phys." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CLIC (accelerator technology, vacuum breakdown)
+parent: Institute of Physics, University of Tartu
+topics: CLIC (accelerator technology, vacuum breakdown)
+url: https://www.fi.ut.ee/en
+src: https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tartu%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Veronika Zadin; Andreas Kyritsakis; Roni Koitermaa; Tauno Tiirats
+
+#unit Theoretical particle physics
+parent: Institute of Physics, University of Tartu
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.fi.ut.ee/en
+src: https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Tartu%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stefan Groote; Stefania De Matteo; Marco Frasca
+

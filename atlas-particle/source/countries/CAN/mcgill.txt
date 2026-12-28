@@ -1,0 +1,32 @@
+@city montreal_qc | Montréal, QC | -73.58, 45.50 | state=QC
+@inst McGill University — Department of Physics
+city: montreal_qc
+type: university
+url: https://www.physics.mcgill.ca/
+research: ATLAS, nEXO và DET, Theoretical particle physics.
+coverage: limited
+structure: McGill University — Department of Physics.
+structureUrl: https://www.physics.mcgill.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McGill (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: McGill
+topics: ATLAS
+url: https://www.physics.mcgill.ca/
+src: https://inspirehep.net/literature?q=aff%20%22McGill%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Brigitte Vachon; Francois Corriveau; Andreas Warburton; Eli Jacob Cohen; Hassnae El Jarrari; Raphael Alain Hulsken; Maheyer Jamshed Shroff; Christina Nelson; Alessandro Ambler; Xingguo Li
+
+#unit nEXO và DET
+parent: McGill
+topics: nEXO và DET
+url: https://www.physics.mcgill.ca/
+src: https://inspirehep.net/literature?q=aff%20%22McGill%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. Brunner; E. Caden; D. Gallacher; F. Girard; S.C. Lavoie; S. Majidi; I. Nitu; R. Rai; H. Rasiwala; D. Ray; R. Ross; T.I. Totev; Trevor Shillington
+
+#unit Theoretical particle physics
+parent: McGill
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.physics.mcgill.ca/
+src: https://inspirehep.net/literature?q=aff%20%22McGill%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James M. Cline; Keshav Dasgupta; Katelin Schutz; Yitian Sun; Melissa D. Diamond; Joydeep Chakravarty; Yue Katherine Lei; Reishi Maeta; Vahid Kamali; Tatsuya Daniel; Yong Xu; Miguel Correia
+

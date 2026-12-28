@@ -1,0 +1,315 @@
+@city munchen | München (Garching) | 11.58, 48.14
+
+@inst Max-Planck-Institut für Physik (MPP, Werner-Heisenberg-Institut)
+city: munchen
+type: institute
+url: https://www.mpp.mpg.de/en/
+research: ATLAS, Belle II, NA62, AWAKE; dark matter và neutrino (CRESST, COSINUS, LEGEND, MADMAX, BabyIAXO); gamma-ray astronomy (MAGIC, CTA); lý thuyết: new computational methods cho LHC, quantum field theory, string theory, particle physics và cosmology, astroparticle physics lý thuyết.
+coverage: full
+structure: Viện Max Planck về Vật lý tại Garching gần München; ban giám đốc gồm Florian Bernlochner, Allen Caldwell, Gia Dvali, Johannes Henn, Marumi Kado, Dieter Lüst, Masahiro Teshima, Lindley Winslow và Giulia Zanderighi (giám đốc điều hành).
+structureUrl: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+scope: Danh sách đầy đủ theo trang Research groups của MPP (12/2026). Bỏ thư ký, thực tập sinh và sinh viên. Người thuộc nhiều nhóm được ghi ở từng nhóm. Nhóm "Phenomenology" được gộp vào nhóm "Novel computational methods" vì trùng thành viên.
+
+#unit ATLAS
+parent: MPP
+topics: Data analysis ATLAS, liquid argon calorimeter, buồng muon và tracker cho HL-LHC, tính toán.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Teresa Barillari | Nhà khoa học cao cấp (senior scientist)
+p: Siegfried Bethke | EM
+p: Shudhashil Bharthuar | PD
+p: Janek Peter Both | NCS
+p: Daniel Britzger | PD
+p: Davide Cieri | Nhà khoa học cao cấp (senior scientist)
+p: Elena Cuppini | NCS
+p: Cesare Delle Fratte | Nhà khoa học cao cấp (senior scientist)
+p: Matteo Greco | PD
+p: Maximilian Kei Hattenbach | NCS
+p: Johannes Hessler | NCS
+p: Xuewei Jia | PD
+p: Marumi Kado | Giám đốc (director) MPP
+p: Andrey Kiryunin | Nhà khoa học cao cấp (senior scientist)
+p: Stefan Kluth | Nhà khoa học cao cấp (senior scientist)
+p: Oliver Kortner | Nhà khoa học cao cấp (senior scientist)
+p: Sandra Kortner | Nhà khoa học cao cấp (senior scientist)
+p: Hubert Kroha | Nhà khoa học cao cấp (senior scientist)
+p: Ulrich Leis | Kỹ sư
+p: Changqiao Li | PD
+p: Pavel Maly | Kỹ sư
+p: Nick Meier | NCS
+p: Sven Menke | Nhà khoa học cao cấp (senior scientist)
+p: Josef Murnauer | NCS
+p: Richard Nisius | Nhà khoa học cao cấp (senior scientist)
+p: Julia Okfen | NCS
+p: Giorgia Proto | PD
+p: Dimbiniaina Soanasolo Rafanoharana | PD
+p: Robert Richter | Nhà khoa học cao cấp (senior scientist)
+p: Peter Schacht | EM
+p: Elia Schmidt | NCS
+p: Daniel Soyk | Kỹ sư
+p: Luca Matthias Spitzauer | NCS
+p: Stefan Stonjek | Nhà khoa học cao cấp (senior scientist)
+p: Meisam Tabriz | Kỹ sư công nghệ thông tin
+p: Andrii Verbytskyi | Nhà khoa học cao cấp (senior scientist)
+p: Mattia Verzeroli | PD
+p: Elena Voevodina | PD
+p: Nina Wenke | NCS
+
+#unit AWAKE
+parent: MPP
+topics: Gia tốc hạt bằng plasma wakefield với chùm proton tại CERN.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Michele Bergamaschi | PD
+p: Allen Caldwell | Giám đốc (director) MPP
+p: Arthur Clairembaud | NCS
+p: John Farmer | PD
+p: Patric Muggli | Nhà khoa học cao cấp (senior scientist)
+
+#unit BabyIAXO/RADES và NA62
+parent: MPP
+topics: Axion searches và hidden sector (BabyIAXO, RADES), rare kaon decays và exotic particles tại NA62; nhóm Lise Meitner của Babette Döbrich.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Cristian Cogollos | PD
+p: Akbar Díaz Rodarte | NCS
+p: Babette Döbrich | Nhà khoa học cao cấp (senior scientist)
+p: Elisa Gabbrielli | NCS
+p: José María García Barceló | PD
+p: Jessica Golm | PD
+p: David Kittlinger | Kỹ sư
+p: Tobias Ortmann | PD
+p: Daniel Grewe | NCS
+p: Jan Jerhot | PD
+p: Prisco Lo Chiatto | PD
+p: Jonathan Schubert | PD
+
+#unit Belle II
+parent: MPP
+topics: Flavour physics và CP violation tại SuperKEKB, pixel detector DEPFET.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Martin Bartl | NCS
+p: Florian Bernlochner | Giám đốc (director) MPP
+p: Katarina Dugic | NCS
+p: Alexander Leon Gilman | PD
+p: Lukas Grußbach | NCS
+p: Christian Kiesling | EM
+p: Ulrich Leis | Kỹ sư
+p: Hans-Günther Moser | Nhà khoa học cao cấp (senior scientist)
+p: Stephan Paul | Nhà khoa học cao cấp (senior scientist)
+p: Justin Skorupa | NCS
+p: Oskar Tittel | NCS
+p: Stefan Wallner | PD
+
+#unit COSINUS
+parent: MPP
+topics: Kiểm chứng tín hiệu dark matter DAMA bằng NaI crystals ở ultra-low temperatures.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Karlheinz Ackermann | Kỹ sư
+p: Godehard Angloher | Nhà khoa học cao cấp (senior scientist)
+p: Mukund Bharadwaj | PD
+p: Clemens Johannes Udo Dittmar | NCS
+p: Maximilian Gapp | NCS
+p: Maximilian Hughes | PD
+p: Moritz Kellermann | NCS
+p: Walter Reindl | Kỹ sư
+p: Karoline Schäffner | Nhà khoa học cao cấp (senior scientist)
+p: Kumrie Shera | NCS
+p: Robert Stadler | Kỹ sư
+p: Martin Stahlberg | PD
+p: Martina Belen Varela | NCS
+p: Vanessa Zema | PD
+p: Lutz Ziegele | NCS
+
+#unit CRESST
+parent: MPP
+topics: Tìm light dark matter bằng bolometric detectors ở millikelvin temperatures (Gran Sasso).
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Heerak Banerjee | PD
+p: Antonio Bento | Nhà khoa học cao cấp (senior scientist)
+p: Federico Casadei | NCS
+p: Eleonora Rebecca Cipelli | NCS
+p: Felix Dominsky | NCS
+p: Dieter Hauff | Nhà khoa học cao cấp (senior scientist)
+p: Alexander Langenkämper | PD
+p: Michele Mancuso | Nhà khoa học cao cấp (senior scientist)
+p: Beatrice Mauri | PD
+p: Colin Moore | PD
+p: Federica Petricca | Nhà khoa học cao cấp (senior scientist)
+p: Franz Pröbst | Nhà khoa học cao cấp (senior scientist)
+p: Kenneth John Vetter | PD
+p: Lindley Winslow | Giám đốc (director) MPP
+p: Marco Maria Zanirato | NCS
+
+#unit LEGEND
+parent: MPP
+topics: Neutrinoless double beta decay bằng enriched germanium detectors.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Claudia Alvarez García | PD
+p: Allen Caldwell | Giám đốc (director) MPP
+p: Christopher Gooch | Kỹ sư
+p: Felix Hagemann | PD
+p: Xiang Liu | Nhà khoa học cao cấp (senior scientist)
+p: Béla Majorovits | Nhà khoa học cao cấp (senior scientist)
+p: Oliver Schulz | Nhà khoa học cao cấp (senior scientist)
+p: Maninder Singh | PD
+p: Lindley Winslow | Giám đốc (director) MPP
+x: Peng Zhang | KM
+
+#unit MADMAX
+parent: MPP
+topics: Axion searches dark matter bằng dielectric haloscope.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: HeeSu Byun | PD
+p: Allen Caldwell | Giám đốc (director) MPP
+p: Raed Diab | PD
+p: Gia Dvali | Giám đốc (director) MPP
+p: Babette Döbrich | Nhà khoa học cao cấp (senior scientist)
+p: Giacomo Giannetti | PD
+p: Christopher Gooch | Kỹ sư
+p: Anton Ivanov | PD
+p: David Kittlinger | Kỹ sư
+p: Xiang Liu | Nhà khoa học cao cấp (senior scientist)
+p: Béla Majorovits | Nhà khoa học cao cấp (senior scientist)
+p: Juan Maldonado | NCS
+p: Georg Obermüller | Kỹ sư
+p: Alexander Sedlak | Kỹ sư
+p: Lindley Winslow | Giám đốc (director) MPP
+
+#unit MAGIC và CTA
+parent: MPP
+topics: Very-high-energy gamma-ray astronomy với kính MAGIC và CTAO (LST).
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Axel Arbet-Engels | PD
+p: Florian Bernlochner | Giám đốc (director) MPP
+p: Alessio Berti | PD
+p: Jürgen Besenrieder | Kỹ sư
+p: Giovanni Ceribella | PD
+p: Gayoung Chon | Nhà khoa học cao cấp (senior scientist)
+p: Jarred Gershon Green | NCS
+p: Alexander Hahn | PD
+p: Irene Jimenez Martinez | PD
+p: Razmik Mirzoyan | Nhà khoa học cao cấp (senior scientist)
+p: David Paneque | Nhà khoa học cao cấp (senior scientist)
+p: Michele Peresano | PD
+p: Giorgio Pirola | NCS
+p: Thomas Schweizer | Nhà khoa học cao cấp (senior scientist)
+p: Derek Strom | Kỹ sư
+p: Masahiro Teshima | Giám đốc (director) MPP
+x: Heshou Zhang | KM
+
+#unit Lý thuyết — New computational methods và phenomenology
+parent: MPP
+topics: Precision calculations cho LHC, event generation, phenomenology Higgs và new physics.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Arnd Behring | Nhà khoa học cao cấp (senior scientist)
+p: Colomba Brancaccio | PD
+p: Gaia Fontana | PD
+p: Camilla Forgione | NCS
+p: Francesco Garosi | PD
+p: Rhorry Gauld | Nhà khoa học cao cấp (senior scientist)
+p: Lorenzo Guerra | NCS
+p: Ulrich Haisch | Nhà khoa học cao cấp (senior scientist)
+p: Alexander Karlberg | PD
+p: Sophie Kollatzsch | PD
+p: Florian König | NCS
+p: Jakob Linder | NCS
+p: Prisco Lo Chiatto | PD
+p: Sara Martellini | NCS
+p: Renato Prisco | PD
+p: Leonardo Sartori | NCS
+p: Lorenzo Sparaneo | NCS
+p: Marion Thomas | PD
+p: Giuseppe Ventura | PD
+p: Nils Wagner | NCS
+p: Giulia Zanderighi | Giám đốc (director) MPP
+
+#unit Lý thuyết — Quantum field theory
+parent: MPP
+topics: Scattering amplitudes, tích phân Feynman, cấu trúc toán học của gauge theory.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Jan Bartels | NCS
+p: Colomba Brancaccio | PD
+p: Paola Cappellazzi | NCS
+p: Sérgio Carrôlo | NCS
+p: Dimitri Corradini | NCS
+p: Sara Ditsch | NCS
+p: Gaia Fontana | PD
+p: Jonathan Gräfe | NCS
+p: Johannes Henn | Giám đốc (director) MPP
+x: Benjamin Hollering | KM
+p: Xavier Kervyn | NCS
+p: Chia-Kai Kuo | PD
+p: Diana López-Falcón | Điều phối khoa học
+p: Dmitrii Pavlov | Nhà khoa học cao cấp (senior scientist)
+p: Leonid Shumilov | PD
+p: Cristian Vergu | Nhà khoa học cao cấp (senior scientist)
+p: Denis Werth | PD
+p: Qinglin Yang | Nhà khoa học cao cấp (senior scientist)
+
+#unit Lý thuyết — String theory
+parent: MPP
+topics: String theory, swampland, quantum gravity và cosmology dây.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Manuel Artime | NCS
+p: Leonardo Bersigotti | NCS
+p: Ralph Blumenhagen | Nhà khoa học cao cấp (senior scientist)
+p: Matilda Delgado | PD
+p: Jin Dong | PD
+p: Muldrow Etheredge | PD
+p: Atakan Firat Hilmi | PD
+p: Alvaro Herraez | PD
+p: Daniel Junghans | PD
+p: Xavier Kervyn | NCS
+p: Dieter Lüst | Giám đốc (director) MPP
+p: Joaquin Aurelio Masias Teves | NCS
+p: Luca Melotti | PD
+p: Carmine Montella | NCS
+p: Antonia Paraskevopoulou | NCS
+x: Khanh Pham | KM
+p: Amartya Saha | PD
+p: Stephan Stieberger | Nhà khoa học cao cấp (senior scientist)
+p: Giulia Tazzoli | NCS
+p: Vincent Van Hemelryck | PD
+p: Matteo Zatti | PD
+
+#unit Lý thuyết — Particle physics và cosmology
+parent: MPP
+topics: Lỗ đen và quantum gravity, physics beyond the Standard Model, early-universe cosmology.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Maximilian Bachmaier | NCS
+p: Philipp Bakauov | NCS
+p: Lasha Berezhiani | Nhà khoa học cao cấp (senior scientist)
+p: Davide Chiego | NCS
+p: Giacomo Contri | NCS
+p: Gia Dvali | Giám đốc (director) MPP
+p: Sophia Fitz | NCS
+p: Anna Jankowsky | NCS
+p: Lucy Komisel | NCS
+p: Ruofei Li | NCS
+p: Prisco Lo Chiatto | PD
+p: Otari Sakhelashvili | PD
+p: Sebastian Zell | PD
+p: Tongxuan Zhang | NCS
+p: Martin Schmaltz | Nhà khoa học cao cấp (senior scientist)
+
+#unit Lý thuyết — Astroparticle physics lý thuyết
+parent: MPP
+topics: Neutrino astrophysics (supernovae), axion, dark matter.
+url: https://www.mpp.mpg.de/en/research
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Sajad Abbar | PD
+p: Anja Brenner | NCS
+p: Georg Raffelt | Nhà khoa học cao cấp (senior scientist)
+p: Frank Daniel Steffen | Nhà khoa học cao cấp (senior scientist)
+p: Leo Stodolsky | EM

@@ -1,0 +1,24 @@
+@city granada | Granada | -3.60, 37.18
+@inst Universidad de Granada — CAFPE và Departamento de Física Teórica y del Cosmos
+city: granada
+type: university
+url: https://www.ugr.es/~cafpe/
+research: Experimental: DUNE, SBND (liquid argon neutrino detectors, photon detection), KM3NeT, Pierre Auger. Theory: BSM phenomenology, effective field theories (SMEFT), Higgs và flavour physics, lattice QCD, hadron và nuclear physics, cosmology (inflation, dark matter), gravitation và loop quantum cosmology, holography.
+coverage: limited
+structure: Centro Andaluz de Física de Partículas Elementales (CAFPE) và Departamento de Física Teórica y del Cosmos, Facultad de Ciencias, Universidad de Granada.
+structureUrl: https://www.ugr.es/~cafpe/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "CAFPE, Granada", "Granada U." hoặc "Granada U., Theor. Phys. Astrophys." từ 06/2025; bỏ astrophysics (Event Horizon Telescope, DESI, IAA) và lĩnh vực ngoài particle physics. Không có chức danh. Chưa tìm được trang thành viên chính thức có thể đọc.
+
+#unit Experimental neutrino và astroparticle physics
+parent: Universidad de Granada
+topics: DUNE, SBND, KM3NeT, Pierre Auger.
+url: https://www.ugr.es/~cafpe/
+src: https://inspirehep.net/literature?q=aff%20%22Granada%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Antonio Bueno; Sergio Navas; A. F. Díaz; Diego García-Gámez; Francisco Nicolás-Arnaldos; Alejandro Sánchez-Castillo; Patricia Sánchez-Lucas; Alicia Vázquez-Ramos; Bruno Zamorano; Luis Pelegrina-Gutiérrez; C. Martín-Morales; S. Yebes
+
+#unit Theoretical physics (CAFPE)
+parent: Universidad de Granada
+topics: SMEFT, BSM, Higgs, flavour, lattice QCD, hadron physics, cosmology, gravitation, holography.
+url: https://www.ugr.es/~cafpe/
+src: https://inspirehep.net/literature?q=aff%20%22CAFPE%2C%20Granada%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jorge de Blas; Abdelhak Djouadi; Mikael Chala; Manuel Masip; Mar Bastero-Gil; Elvira Gámiz; José Santiago; Javier Fuentes-Martín; Enrique Ruiz Arriola; José E. Amaro; Eugenio Megías; Bert Janssen; Javier Olmedo; Pablo Sánchez-Puertas; Alba Soto-Ontoso; João M. Silva; Juan Carlos Criado; Roberto Vega-Morales; Samuel Abreu; Adrián Moreno-Sánchez; Luis Gil; Javier López Miras; Andrea F. Sanfilippo; Andrii Dashko; M. C. Gordillo; Pedro García Osorio; Miguel Sánchez; Pablo Sampedro; Paloma Rodríguez Casalé; Paulo B. Ferraz; António Torres Manso; Daniel Espín; Adeilton Dean Marques Valois; Maria Cristina Fiore; Pablo de la Torre; Ramón Merino; Renato M. Fonseca; María Gómez-Rocha

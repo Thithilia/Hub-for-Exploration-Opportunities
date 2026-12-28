@@ -1,0 +1,85 @@
+@inst Université de Genève — Département de Physique Nucléaire et Corpusculaire (DPNC)
+city: geneve
+type: university
+url: https://www.unige.ch/dpnc/en/
+research: Thực nghiệm ATLAS và FASER tại CERN; neutrino (T2K, Hyper-Kamiokande); astroparticle physics (IceCube, CTA); astroparticle physics trong không gian (DAMPE, HERD, AMS, POLAR-2, PAN); detector R&D và microelectronics.
+coverage: full
+structure: Department of Nuclear and Particle Physics (DPNC), Khoa Khoa học, Đại học Genève; trưởng khoa Federico Sánchez Nieto. Chia nhóm theo thí nghiệm.
+structureUrl: https://www.unige.ch/dpnc/en/members/
+scope: Danh sách đầy đủ theo trang Members của DPNC (12/2026), xếp vào nhóm theo ghi chú trên trang. Bỏ thư ký. Người không ghi nhóm được xếp vào mục kỹ thuật hoặc mục chung. Trang không có link riêng cho từng người nên tên dẫn tới danh sách chung.
+
+#unit Nhóm ATLAS và FASER
+parent: DPNC, UNIGE
+topics: Data analysis ATLAS (Higgs, searches for new physics), machine learning cho particle physics, semiconductor detectors ITk và pixel đơn khối, thí nghiệm FASER light particle searches tương tác yếu.
+url: https://www.unige.ch/dpnc/en/groups/
+src: https://www.unige.ch/dpnc/en/members/
+p: Tobias Golling | Giáo sư (professeur ordinaire)
+p: Anna Sfyrla | Phó giáo sư (professeure associée)
+p: Steven Schramm | Trợ lý giáo sư (assistant professor)
+p: Marzio Nessi | Giáo sư thay thế (professeur titulaire suppléant)
+p: Sergio Gonzalez Sevilla | Giảng viên – nghiên cứu viên (MER)
+p: Didier Ferrere | Nghiên cứu viên (adjoint scientifique)
+pp: Giảng viên trợ lý (maître-assistant) | Roberto Cardella; Johnny Raine; Stefano Zambito
+pp: PD | Claire Antel; Carlo Alberto Fenoglio; Luca Iodice; Matteo Milanesio; Théo Moretti; Chiara Rizzi; Shohei Shirabe; Kinga Anna Wozniak
+pp: NCS | Malte Algren; Mariia Drozdova; Lukas Ehrke; Stefano Franchellucci; Daigo Harada; Samuel Klein; Pantelis Kontaxakis; Matthew Leigh; Bálint Máté; Ivan Oleksiyuk; Antti Pietari Pirttikoski; Andrea Pizarro Medina; Guillaume Quétant; Tomke Schröer; Debajyoti Sengupta; Noshin Tarammum; Ondrej Theiner
+p: Sébastien Michal | Kỹ sư nghiên cứu
+x: Roberto Cardarelli | Nhà nghiên cứu khách mời
+x: Allan Geoffrey Clark | Giáo sư danh dự (honoraire)
+
+#unit Nhóm Neutrino
+parent: DPNC, UNIGE
+topics: Neutrino oscillations với T2K và Hyper-Kamiokande, near detector ND280, cross-sections tương tác neutrino; Mu3e.
+url: https://www.unige.ch/dpnc/en/groups/
+src: https://www.unige.ch/dpnc/en/members/
+p: Federico Sanchez Nieto | Giáo sư; trưởng khoa
+p: Alessandro Bravar | Giảng viên – nghiên cứu viên (MER)
+p: Stefania Bordoni | Giảng viên trợ lý (maître-assistante)
+p: Adrien Blanchet | Trợ lý nghiên cứu
+pp: NCS | Robert-Mihai Amarinei; Dana Douqa; Lorenzo Giannessi; Thanh Nguyen Hoang Duy
+x: Alain Blondel | Giáo sư danh dự (honoraire)
+
+#unit Nhóm IceCube và CTA
+parent: DPNC, UNIGE
+topics: Neutrino astronomy với IceCube, very-high-energy gamma-ray astronomy với CTA, camera SiPM; dự án POSICS.
+url: https://www.unige.ch/dpnc/en/groups/
+src: https://www.unige.ch/dpnc/en/members/
+p: Teresa Montaruli | Giáo sư (professeure ordinaire)
+p: Domenico Della Volpe | Phó giáo sư (professeur associé)
+pp: Giảng viên trợ lý (maître-assistant) | Leonid Burmistrov; Mykhailo Dalchenko; Georgios Voutsinas
+p: Matthieu Heller | Nhà khoa học (collaborateur scientifique)
+pp: PD | Gabriel Emery; Cyril Alispach
+pp: NCS | Francesco Lucarelli; Luis David Medina Miranda; Grégoire Uhlrich
+p: Magdalena Stodulska | Kỹ sư nghiên cứu (CTA)
+
+#unit Nhóm astroparticle physics trong không gian (DAMPE, HERD, AMS, POLAR-2, PAN)
+parent: DPNC, UNIGE
+topics: Cosmic rays và dark matter với DAMPE, HERD và AMS-02 trên International Space Station; gamma-ray polarimetry (POLAR-2); compact particle detectors cho không gian (PAN).
+url: https://www.unige.ch/dpnc/en/groups/
+src: https://www.unige.ch/dpnc/en/members/
+p: Xin Wu | Giáo sư (professeur ordinaire)
+p: Andrii Tykhonov | Phó giáo sư (ERC PeVSPACE)
+p: Johannes Hulsman | Giảng viên trợ lý (maître-assistant)
+pp: Nhà khoa học (collaborateur scientifique) | Philipp Azzarello; Paul Coppin; Mercedes Paniccia
+pp: PD | David Droz; Vishal Kumar; Manbing Li; Pengwei Xie
+pp: NCS | Hugo Boutin; Jindrich Jelinek; Andrii Kotenko; Erwan Robyn; Ivan Semendyaev; Andrea Serpolla
+x: Yao Chen | Nghiên cứu sau tiến sĩ khách mời (Shandong)
+x: Chiara Perrina | Khách mời từ EPFL
+x: Martin Pohl | Giáo sư danh dự (honoraire)
+x: Maurice Bourquin | Giáo sư danh dự (honoraire)
+x: Divic Jean Rapin | Giáo sư (đã nghỉ hưu)
+x: Catherine Leluc | Giáo sư (đã nghỉ hưu)
+
+#unit Các thành viên khác và bộ phận kỹ thuật
+parent: DPNC, UNIGE
+topics: Nhóm microelectronics và semiconductor detectors (Iacobucci: pixel đơn khối SiGe), electronics infrastructure và cơ khí của khoa, dự án FCC và QUASAR.
+url: https://www.unige.ch/dpnc/en/
+src: https://www.unige.ch/dpnc/en/members/
+p: Giuseppe Iacobucci | GS
+pp: Nghiên cứu viên (adjoint scientifique) | Thanushan Kugathasan; Viros Sriskaran
+p: Aramis Raiola | Nghiên cứu sinh (dự án QUASAR)
+pp: Kỹ sư nghiên cứu | Franck Cadoux; Terry Baltus; Stéphane Débieux; Philippe Favre; Yannick Favre; Daniel La Marra; Adrien Stil; Sébastien Cap; Yann Meunier
+pp: Kỹ thuật viên | Laurent Nicola; Javier Mesa; Gabriel Pelleriti; Sylvain Pampaloni; Coralie Husi
+x: Leonid Rivkin | Giáo sư khách mời
+x: Katsunobu Oide | Nhà nghiên cứu khách mời (FCC)
+x: Karolina Kulesz | Học giả Swiss Government Excellence
+x: Maria Novella Kienzle-Focacci | Giáo sư (đã nghỉ hưu)

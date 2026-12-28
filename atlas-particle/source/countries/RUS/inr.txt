@@ -1,0 +1,67 @@
+@city moscow | Moscow | 37.62, 55.75
+@inst Institute for Nuclear Research of the Russian Academy of Sciences (INR RAS)
+city: moscow
+type: institute
+url: https://www.inr.ru/eng/
+research: T2K (ND280 upgrade), Baikal-GVD, JUNO, BM@N (FHCal), ALICE (FIT), NA64, BSM phenomenology, cosmology-particle interface.
+coverage: limited
+structure: Department of Theoretical Physics, Department of High Energy Physics, Baksan Neutrino Observatory, INR RAS (Moscow/Troitsk).
+structureUrl: https://www.inr.ru/eng/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Moscow, INR" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit T2K
+parent: INR RAS
+topics: T2K
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu. G. Kudenko; A. Khotjantsev; O. Mineev; N. Yershov; A. Beliakova; B. Bombin; A.A. Chvirova; A. Dergacheva; G. Erofeev; D.V. Fedorova; S. Fedotov; K.Yu. Gorshanov; A.O. Izmaylov; M. Khabibullin; M. Kolupanova; V. Kurochka; N. Mashin; A. Mefodiev; A. Shaikhiev; N. Shvarev; A.S. Shvartsman; Nataliya Skrobova; Y. Stroke
+
+#unit Neutrino và underground physics (JUNO, Baikal-GVD, LEGEND)
+parent: INR RAS
+topics: Neutrino và underground physics (JUNO, Baikal-GVD, LEGEND)
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Igor Tkachev; Bayarto Lubsandorzhiev; Sultim Lubsandorzhiev; Arslan Lukanov; Andrei Sidorenkov; Dmitrii Voronin; Eugene Doroshkevich; Nikita Ushakov; Alexey Lokhov; Vladimir Lyashuk; Grigory B. Safronov; A.M. Gangapshev; V.V. Kazalov
+
+#unit BM@N
+parent: INR RAS
+topics: BM@N
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fedor Guber; A.P. Ivashkin; Igor Pshenichnov; Aleksandr Svetlichnyi; Savva Savenkov; P.A. Klimai; Nikolay Karpushkin; D.M. Idrisov; D. Serebryakov
+
+#unit ALICE
+parent: INR RAS
+topics: ALICE
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tatiana Karavicheva; Dmitry Finogeev; Mikhail Sukhanov; Artur Furs; Nikita Vozniuk
+
+#unit Future colliders (CEPC)
+parent: INR RAS
+topics: Future colliders (CEPC)
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anastasiia Budzinskaya; Almaz Fazliakhmetov; Dmitrii Nanzanov; Tatiana Skorodko
+
+#unit NOvA
+parent: INR RAS
+topics: NOvA
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A.V. Butkevich; V. Matveev; S. Zadorozhnyy
+
+#unit LHCb
+parent: INR RAS
+topics: LHCb
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Leonid Kravchuk; Sergey Filippov; Evgeny Gushchin
+
+#unit Theoretical particle physics
+parent: INR RAS
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.inr.ru/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%2C%20INR%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | N.V. Krasnikov; Dmitry Gorbunov; Sergei N. Gninenko; S.V. Demidov; Emin Nugaev; Andrei Kataev; Yulia A. Ageeva; Maxim A. Stepanov; Eduard Kim; M.A. Vasiliev; Dmitry Kalashnikov; S.V. Luchuk; I. Voronchikhin; D. Kirpichnikov; P.I. Kivokurtseva; Ekaterina Dmitrieva
+

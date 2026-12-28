@@ -1,0 +1,53 @@
+@city bratislava | Bratislava | 17.11, 48.15
+@inst Comenius University Bratislava — Faculty of Mathematics, Physics and Informatics
+city: bratislava
+type: university
+url: https://fmph.uniba.sk/en/
+research: ATLAS (tile calorimeter, top quark), NA62 (rare kaon decays), ALICE (TPC), neutrino physics (double-beta decay theory, JUNO, KM3NeT, LEGEND), low-background physics, theoretical particle physics.
+coverage: limited
+structure: Department of Nuclear Physics and Biophysics và Department of Theoretical Physics, FMPH, Comenius University.
+structureUrl: https://fmph.uniba.sk/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Comenius U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: FMPH, Comenius University
+topics: ATLAS
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Astalos; Pavol Bartos; Adriana Dohnalova; Michal Dubovsky; Barbora Eckerova; Lucia Keszeghova; Matus Kostov; Ivan Sykora; Stano Tokar; Tibor Zenis; Daniel Suchy
+
+#unit Neutrino physics (JUNO, KM3NeT, LEGEND)
+parent: FMPH, Comenius University
+topics: Neutrino physics (JUNO, KM3NeT, LEGEND)
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fedor Šimkovic; Amina Khatun; Andrej Babic; Lukas Fajt; Vladko Fekete; Matej Karas; Dušan Štefánik; Z. Beňušová; R. Dvornický; E. Eckerová; J. Kaizer
+
+#unit NA62
+parent: FMPH, Comenius University
+topics: NA62
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomas Blazek; Vladimir Cerny; Tomas Velas; Roberta Volpe; Zuzana Kucerova
+
+#unit ALICE
+parent: FMPH, Comenius University
+topics: ALICE
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marian Ivanov; Michal Meres; Miroslav Pikna; Branislav Sitar; Natalia Dzalaiova
+
+#unit Low-background physics (CRESST)
+parent: FMPH, Comenius University
+topics: Low-background physics (CRESST)
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | P.P. Povinec; R. Breier; M. Ješkovský
+
+#unit Theoretical particle physics
+parent: FMPH, Comenius University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://fmph.uniba.sk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Samuel Kováčik; Katarína Magdolenová; Matej Hrmo; Patrik Rusnák; Anna Zuzana Dubničková
+

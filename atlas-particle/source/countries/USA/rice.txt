@@ -1,0 +1,32 @@
+@city houston_tx | Houston, TX | -95.37, 29.76 | state=TX
+@inst Rice University — Department of Physics and Astronomy
+city: houston_tx
+type: university
+url: https://physics.rice.edu/
+research: CMS, XENON, STAR và DUNE, theoretical particle physics.
+coverage: limited
+structure: Rice University — Department of Physics and Astronomy.
+structureUrl: https://physics.rice.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rice (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Rice
+topics: CMS
+url: https://physics.rice.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rice%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paul Padley; Karl Matthew Ecklund; Wei Li; Darin Acosta; Frank J.M. Geurts; Aman Agrawal; Collin Arbour; Taylor Carnahan; Iason Krommydas; Nicole Lewis; Jiazhao Lin; Xiaoyu Liu; Constantinos Loizides; Osvaldo Miguel Colin; Laria Redjimi; John Rotter; Carlos Vico Villalba; Meutia Wulansatiti; Efe Yigitbasi; Yixiang Zhang; Pedro José Fernández Manteca; Sarah Marika Freed; Parker Gardner; Tao Huang; Pallabi Das
+
+#unit XENON, STAR và DUNE
+parent: Rice
+topics: XENON, STAR và DUNE
+url: https://physics.rice.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rice%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christopher D. Tunnell; Ivy Li; Luis Sanchez; Juehang Qin; Shixiao Liang; Geary Eppley; Chenliang Jin; Tonko Ljubicic; Daniel Torres-Valladares; Aaron Higuera
+
+#unit Theoretical particle physics
+parent: Rice
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.rice.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Rice%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew J. Long; Balin Armstrong; Mudit Jain; Dorian W.P. Amaral
+

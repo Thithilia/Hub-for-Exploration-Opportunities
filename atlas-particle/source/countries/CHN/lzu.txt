@@ -1,0 +1,32 @@
+@city lanzhou | Lanzhou | 103.83, 36.06 | state=Gansu
+@inst Lanzhou University — School of Physical Science and Technology
+city: lanzhou
+type: university
+url: https://en.lzu.edu.cn/
+research: BESIII, Theoretical particle physics, LHCb.
+coverage: limited
+structure: Lanzhou University — School of Physical Science and Technology.
+structureUrl: https://en.lzu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Lanzhou U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Lanzhou University
+topics: BESIII
+url: https://en.lzu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pei-Rong Li; Xiongfei Wang; Shu-Peng Wang; Minghang Cai; Qianxi Feng; Kailu Li; Heshan Liu; Kai Liu; Liang Liu; Xiaokang Liu; Zhengyang Liu; Qile Niu; Xiaodong Peng; Yunyi Peng; Zijie Shang; Minghao Song; Cheng-Jie Wang; Hong-Jian Wang; Yong-Qiang Wang; Dong Xiao; Yongchao Yu; Ruoyu Zhang; Jia-Ting Zhang; Long-Xing Huang; Lin Feng; Hangxiang Mao; Ze-Zhou Zhang; Zhengwu Yang
+
+#unit Theoretical particle physics
+parent: Lanzhou University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.lzu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fu-Sheng Yu; Dian-Yong Chen; Yu-Xiao Liu; Tian-Rong Cheng; Wen-Xuan Zhang; Si-Qiang Luo; Fu-Lai Wang; Ao-Sheng Xiong; Qi-Wei Yuan; Ming-Zhu Liu; Tian-Le Gao; Jia-Ning Cui; Zhi-Rong Deng; Jie Yang; Tian-Cai Peng; Ting-Yan Li; Zi-Yue Bai; Duo-Jie Jia; Jian-Peng Wang; Hao Chen; Peng-Yu Sun; Cheng-Xi Liu; Qi-Liang Xie; Qiu-Rui Wu; Fang-Chao Han; Yu Zhuge; Qi Huang; Hao Zhou; Xu Cao; Rui Chen; Bo-Rui Li; Hengyuan Guo; Bing Chen; Ri-Qing Qian; Shu-man Hu; Ji Xu; Xiao-Hui Hu; Yifan He; Zi-Long Man; Qi Yang; Yong Zheng; Sreeraj Nair; Ting Wei; Xu Ye; Ji-Xin Yu; Sheng-nan Han; Tian-Liang Feng; Qing-Hua Shen
+
+#unit LHCb
+parent: Lanzhou University
+topics: LHCb
+url: https://en.lzu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kunpeng Yu
+

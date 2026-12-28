@@ -1,0 +1,25 @@
+@city dallas_tx | Dallas, TX | -96.80, 32.78 | state=TX
+@inst Southern Methodist University — Department of Physics
+city: dallas_tx
+type: university
+url: https://www.smu.edu/dedman/academics/departments/physics
+research: ATLAS, TH và NOvA.
+coverage: limited
+structure: Southern Methodist University — Department of Physics.
+structureUrl: https://www.smu.edu/dedman/academics/departments/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: SMU
+topics: ATLAS
+url: https://www.smu.edu/dedman/academics/departments/physics
+src: https://inspirehep.net/literature?q=aff%20%22SMU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ryszard Andrzej Stroynowski; Jingbo Ye; Allison Mccarn Deiana; Katharine Leney; Saptaparna Bhattacharya; Mohammed Abdelrazek Aboelela; Sully Billingsley; Patrick Dougan; Matthew Henry Klein; Tetiana Moskalets; Austin Charles Mullins; Easwar Anand Narayanan; Andrey Ryzhov; Mohamed Amr Essam Saadawy; Susan Bataju; R.D. Schaffer; R.E. Thornberry
+
+#unit TH và NOvA
+parent: SMU
+topics: TH và NOvA
+url: https://www.smu.edu/dedman/academics/departments/physics
+src: https://inspirehep.net/literature?q=aff%20%22SMU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fredrick Olness; T.E. Coan; Maryam Bayat Makou; Peter Risse; Yingnan Xu; B. Wang
+

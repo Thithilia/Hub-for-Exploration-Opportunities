@@ -1,0 +1,94 @@
+@inst Tsinghua University — Department of Physics và Department of Engineering Physics
+city: beijing
+type: university
+url: https://www.phys.tsinghua.edu.cn/phyen/
+research: Theoretical particle physics, BESIII, LHCb, ATLAS, CMS, FASER, XENON, Super-Kamiokande, STAR, Detector R&D và instrumentation, Accelerator physics, JUNO.
+coverage: limited
+structure: Tsinghua University — Department of Physics và Department of Engineering Physics.
+structureUrl: https://www.phys.tsinghua.edu.cn/phyen/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tsinghua U., Beijing (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Tsinghua University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Babak Haghighat; Chi-Ming Chang; Keyu Han; Zhenyu Chen; Baptiste Filoche; Zhong-Zhi Xianyu; Jiaju Zang; Kai Xu; Qiang Wen; Shuzhe Shi; Ricardo Espíndola; Dachen Zhang; Boyang Chen; Bing-Song Zou; Jie Sun; Hewei Frederic Jia; Yi-Xiao Tao; Pengfei Zhuang; Mingchen Liu; Xin-Xiang Ju; Bartlomiej Czech; Daria Prokhorova; Zhijin Li; Zhi-Hong Ye; Sarthak Duary; Ke Wang; Xingjian Lu; Gabriel Luz Almeida; Hong-Tao An; Yichen Feng; Isabella Yin; Kaoru Yagi; Kevin Yifan Jiang; Tingyu Li; Haoming Nie
+
+#unit BESIII
+parent: Tsinghua University
+topics: BESIII
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shaomin Chen; Hongrong Qi; Kai Sun; Yin-Jie Wang; Jiarong Li
+
+#unit LHCb
+parent: Tsinghua University
+topics: LHCb
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xinchen Dai; Liming Zhang; Yuxuan Zhang; Ching-Hua Li; Zhaocheng Wang; Zhenbin Yang; Xiang-Bin Wang; Zhongchi Zhang; Xiaoxuan Pan; Da Yu Tou; Yiming Li; Guanghua Gong; Yanbo Chu; Chenzhi Dong; Xiaofan Hu; Youen Kang; Anfeng Li; Zhengchen Lian; Fanjie Meng; Ning Qin; Yuxiang Song; Jianqiao Wang; Liangjun Xu; Ming Zeng; Xutao Zheng; Xianglei Zhu; Hao Chang; G.M. Ma; Hongjie Mu; Sanqiang Qu; Yinghua Tan; Di Yang
+
+#unit ATLAS
+parent: Tsinghua University
+topics: ATLAS
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qi Cai; Xin Chen; Hexuan Li; Shaogang Peng; Yan Zhou
+
+#unit CMS
+parent: Tsinghua University
+topics: CMS
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jinjing Gu; Zhen Hu; Zhengchen Liang; Jin-Peng Liu; Haoyan Yang; Shunliang Zhang; Yuanchen Zhao; Vladimir Sergeychik
+
+#unit FASER
+parent: Tsinghua University
+topics: FASER
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zijian Zhao; Junkai Qin; Chi Wang; Lekai Yao
+
+#unit XENON
+parent: Tsinghua University
+topics: XENON
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chang Cai; Fei Gao; Kai-Hang Li; Kangning Liu
+
+#unit Super-Kamiokande
+parent: Tsinghua University
+topics: Super-Kamiokande
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Benda Xu; Yiyang Wu; Aiqiang Zhang; Borui Zhang; H. Adhikary
+
+#unit STAR
+parent: Tsinghua University
+topics: STAR
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhehan Qin; J. Cheng; Zhi-Gang Xiao
+
+#unit Detector R&D và instrumentation
+parent: Tsinghua University
+topics: Detector development, instrumentation
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xu Han; Yanzhou Hao; Yang Lei; Yuhuang Wan; Ling-Feng Xie; Li-Tao Yang; Qian Yue; Huaizhong Gao; Chengjie Jia; Mingzhuo Song
+
+#unit Accelerator physics
+parent: Tsinghua University
+topics: Accelerator science
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shengtai Wei
+
+#unit JUNO
+parent: Tsinghua University
+topics: JUNO
+url: https://www.phys.tsinghua.edu.cn/phyen/
+src: https://inspirehep.net/literature?q=aff%20%22Tsinghua%20U.%2C%20Beijing%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chong-Yuan Xu
+

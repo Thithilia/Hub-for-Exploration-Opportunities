@@ -1,0 +1,25 @@
+@inst Charles University — Institute of Particle and Nuclear Physics (IPNP), Faculty of Mathematics and Physics
+city: prague
+type: university
+url: https://ipnp.cz/
+research: ATLAS (Tile Calorimeter, jets, heavy ions, top quark), Belle II (PXD/DEPFET), neutrino physics (Daya Bay, JUNO, DUNE, SuperNEMO), Pierre Auger, hadron và nuclear physics, theoretical particle physics (chiral perturbation theory, BSM, neutrino mass models, scattering amplitudes), nuclear structure theory.
+coverage: full
+structure: Department 114 của Faculty of Mathematics and Physics (MFF UK), campus Troja (Prague 8).
+structureUrl: https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114
+scope: Theo trang department 114 của MFF UK (12/2026): professors, emeriti, associate/assistant professors, academic research scientists, research scientists, external members và Ph.D. students; bỏ thư ký và other staff. Department gồm cả nuclear physics (nuclear structure theory, nuclear experiment), không tách nhóm.
+
+#unit Institute of Particle and Nuclear Physics
+parent: Faculty of Mathematics and Physics, Charles University
+topics: ATLAS, Belle II, neutrino physics, Pierre Auger, chiral perturbation theory, BSM, scattering amplitudes, nuclear structure.
+url: https://ipnp.cz/
+src: https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114
+pp: Trưởng viện (head of department) | Tomáš Davídek
+pp: Phó trưởng viện (vice-head) | Pavel Cejnar
+pp: GS | Zdeněk Doležal; Jiří Hořejší; Alfredo Iorio; Karol Kampf; Milan Krtička; Jan Kvasil; Rupert Leitner; Michal Malinský
+pp: EM | Jiří Formánek; Ivan Wilhelm; Josef Žáček
+pp: PGS | Jiří Dolejší; František Knapp; Peter Kodyš; Dalibor Nosek; Pavel Řezníček; Martin Spousta; Pavel Stránský
+pp: Assistant professor | Vít Vorobel
+pp: Academic research scientist | Jana Faltová; Michal Kovaľ; Jiří Novotný; Vojtěch Pleskot; Bedřich Roskovec; Martin Rybář; Daniel Scheirich; Radek Žlebčík
+pp: Research scientist | Anshika Bansal; Petr Baroň; Peter Berta; Hanna Didenko; Tadeáš Dohnal; Fabian Esser; Pavol Federič; Lukáš Gráf; Tomáš Husek; Marián Kolesár; Peter Kvasnička; Elizabeth Sarah Long; Shubhangi Krishan Maurya; Zuzana Mediankin Gruberová; Tomáš Nosek; Vladimír Novotný; Franciszek Jerzy Monique Pauwels; Karel Soustružník; Jonah Stalknecht; Martin Sýkora; Tomáš Sýkora; Petr Tas; Denys Timoshyn; Stanislav Valenta; Pavel Váňa; Petr Vaško; David Benjamin Villasenor Perez; Roberta Volpe
+pp: Thành viên bên ngoài (external member) | Ľuboš Bičian; Paolo Castorina; Samuel Jankových; Jiří Kroll; Alexander Kupčo; Agnieszka Ewa Ogrodnik; Pablo Sebastián Pais Hirigoyen; Alan Cosimo Ruggeri; Oliver Scholer; Jaroslav Trnka; Alice Valkárová
+pp: NCS | Christoph Bartsch; Jakub Bucko; Anastasia Cassisa; Karolína Denner Syrokvaš; Ravinder Dhayal; Martin Divíšek; Gokul Duraikandan; Radek Folprecht; Hedvika Gedeonová; Matej Haviernik; Nihad Hidić; Lukáš Honsa; Kamila Horčičková; Radek Jirásek; Tom Josef Kermer; Daniil Koliadko; Věra Latoňová; Emil Lelák; Michal Lelák; Dang Bao Nhi Nguyen; Jakub Novotný; Leo Bror Vilhelm Östman; Mariia Petropavlova; Tadeáš Petrů; David Podivín; Riccardo Poletti; Jaroslav Říha; Dimitra Samara; Dominik Starý; Jan Střeleček; Jakub Tatárik; Tomáš Tměj; Valeriia Tynianskaia; Radek Vavřička; Ludvík Vízdal; Milan Vrána

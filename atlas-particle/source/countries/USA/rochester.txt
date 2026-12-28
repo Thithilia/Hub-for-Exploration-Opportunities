@@ -1,0 +1,39 @@
+@city rochester_ny | Rochester, NY | -77.61, 43.16 | state=NY
+@inst University of Rochester — Department of Physics and Astronomy
+city: rochester_ny
+type: university
+url: https://www.sas.rochester.edu/pas/
+research: CMS, Neutrino physics (DUNE, MINERvA, ICARUS, IceCube, T2K), LZ, TH và DET.
+coverage: limited
+structure: University of Rochester — Department of Physics and Astronomy.
+structureUrl: https://www.sas.rochester.edu/pas/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Rochester (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Rochester
+topics: CMS
+url: https://www.sas.rochester.edu/pas/
+src: https://inspirehep.net/literature?q=aff%20%22Rochester%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Arie Bodek; Regina Demina; Aran Garcia-Bellido; Thomas Ferbel; Pawel De Barbaro; Honor Suzanne Hare; Otto Heinz Hindrichs; Yu-Wei Kao; Nukulsinh Parmar; Pavel Parygin; Hyon San Seo; Yu-Heng Yu; Rhys Andrew Taus; Joseph Lynn Dulemba; Aleko Khukhunaishvili; Olga Bessidskaia Bylund; Colin Fallon; Mario Galanti
+
+#unit Neutrino physics (DUNE, MINERvA, ICARUS, IceCube, T2K)
+parent: Rochester
+topics: Neutrino physics (DUNE, MINERvA, ICARUS, IceCube, T2K)
+url: https://www.sas.rochester.edu/pas/
+src: https://inspirehep.net/literature?q=aff%20%22Rochester%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kevin McFarland; Steve Manly; Howard Budd; Segev BenZvi; Chris Marshall; Faiza Akbar; Jaesung Kim; Jacob Larkin; J.S. Smedley; Jean Wolfs; Nimmy Sarah Alex; Gweneth Choi; KiYoung Jung; Mitchell Lachat; David Last; Shivanshi Tiwari; Hilary Utaegbulam; Renzo Vizarreta; Quynh Vuong; Z. Lin; R. Howell; S. Shah; G.N. Perdue; D. Ruterbories; J. Kleykamp; J. Elias
+
+#unit LZ
+parent: Rochester
+topics: LZ
+url: https://www.sas.rochester.edu/pas/
+src: https://inspirehep.net/literature?q=aff%20%22Rochester%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | F.L.H. Wolfs; M. Converse; E. Druszkiewicz; D. Khaitan; M.E. McCarthy; Y. Qie
+
+#unit TH và DET
+parent: Rochester
+topics: TH và DET
+url: https://www.sas.rochester.edu/pas/
+src: https://inspirehep.net/literature?q=aff%20%22Rochester%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Antonino Di Piazza; Cody Fagan; Michael W. Koch
+

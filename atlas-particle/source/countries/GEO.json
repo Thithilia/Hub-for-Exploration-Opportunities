@@ -1,0 +1,394 @@
+{
+ "cities": [
+  {
+   "id": "tbilisi",
+   "city": "Tbilisi",
+   "coordinates": [
+    44.79,
+    41.72
+   ],
+   "institutions": [
+    {
+     "name": "Georgian Technical University — CMS group",
+     "type": "university",
+     "research": "CMS (HCAL, endcap muon), DUNE.",
+     "url": "https://gtu.ge/eng/",
+     "coverage": "limited",
+     "structure": "Georgian Technical University (CMS group with JINR collaboration).",
+     "structureUrl": "https://gtu.ge/eng/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"GTU, Tbilisi\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Georgian Technical University",
+       "topics": "CMS",
+       "url": "https://gtu.ge/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zviadi Tsamalaidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iuri Bagaturia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Irakli Lomidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexi Mestvirishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Romani Abramishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Arsen Khvedelidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "George Adamov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Chokheli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tengizi Toriashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. Gurgenidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "T. Lominadze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Georgian Technical University",
+       "topics": "DUNE",
+       "url": "https://gtu.ge/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nikolozi Tsverava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Otari Kemularia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Georgian Technical University",
+       "topics": "ATLAS",
+       "url": "https://gtu.ge/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexi Gongadze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Ilia State University — Institute of Theoretical Physics",
+     "type": "university",
+     "research": "GUTs, neutrino masses, BSM.",
+     "url": "https://iliauni.edu.ge/en/",
+     "coverage": "limited",
+     "structure": "Andronikashvili Institute / theoretical physics, Ilia State University.",
+     "structureUrl": "https://iliauni.edu.ge/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Ilia State U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ilia State University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://iliauni.edu.ge/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zurab Tavartkiladze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ilia%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ilia%20State%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Ivane Javakhishvili Tbilisi State University — HEPI và Andronikashvili Institute of Physics",
+     "type": "university",
+     "research": "ATLAS (tile calorimeter, top), KM3NeT, CEPC, theoretical particle physics (chiral EFT, lattice-related, Lorentz violation, extra dimensions).",
+     "url": "https://www.tsu.ge/en",
+     "coverage": "limited",
+     "structure": "High Energy Physics Institute (HEPI TSU) và E. Andronikashvili Institute of Physics, Tbilisi State University.",
+     "structureUrl": "https://www.tsu.ge/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Tbilisi State U.\" / \"Tbilisi, Inst. Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tbilisi State University",
+       "topics": "ATLAS",
+       "url": "https://www.tsu.ge/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Djemal Khubua",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tamar Djobava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maia Mosidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vakhtang Kartvelishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Archil Durglishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Irakli Minashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pavle Tsotskolauri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Edisher Tskhadadze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bakar Chargeishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Juansher Jejelava",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vakhtang Tsiskaridze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "KM3NeT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tbilisi State University",
+       "topics": "KM3NeT",
+       "url": "https://www.tsu.ge/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Revaz Shanidze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "T. Khvichia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G. Kistauri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G. Papalashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Kikvadze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CEPC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tbilisi State University",
+       "topics": "CEPC",
+       "url": "https://www.tsu.ge/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giorgi Kakhniashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Irma Mklavashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Tbilisi State University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.tsu.ge/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jambul Gegelia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Akaki Rusetsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "T.G. Khunjua",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J.L. Chkareuli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Merab Gogberashvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zurab Kepuladze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%20State%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tbilisi%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GEO",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

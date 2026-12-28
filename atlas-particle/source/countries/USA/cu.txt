@@ -1,0 +1,46 @@
+@city boulder_co | Boulder, CO | -105.27, 40.01 | state=CO
+@inst University of Colorado Boulder — Department of Physics
+city: boulder_co
+type: university
+url: https://www.colorado.edu/physics/
+research: CMS, Heavy-ion (ATLAS, sPHENIX), DUNE và T2K, TH (lattice), ACC và DET.
+coverage: limited
+structure: University of Colorado Boulder — Department of Physics.
+structureUrl: https://www.colorado.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation CU Boulder (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: CU Boulder
+topics: CMS
+url: https://www.colorado.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22CU%20Boulder%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John Perry Cumalat; William T. Ford; Kevin Stenson; Keith Ulmer; Stephen Robert Wagner; Jared Fraticelli; Andrew Evan Hart; Maxwell Robert Herrmann; Stephanie Kwan; Jannicke Andree Pearkes; Nicolas Schonbeck; Noah Alexander Zipper; Davide Zuolo; Abbas Hassani; Nicholas Manganelli; Claire Savard; George Karathanasis
+
+#unit Heavy-ion (ATLAS, sPHENIX)
+parent: CU Boulder
+topics: Heavy-ion (ATLAS, sPHENIX)
+url: https://www.colorado.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22CU%20Boulder%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jamie Nagle; Dennis Perepelitsa
+
+#unit DUNE và T2K
+parent: CU Boulder
+topics: DUNE và T2K
+url: https://www.colorado.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22CU%20Boulder%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alysia Marino; Eric Zimmerman; Andrew Cudd; Brooke Schuld; Daniel Xing; K.K. Allison
+
+#unit TH (lattice)
+parent: CU Boulder
+topics: TH (lattice)
+url: https://www.colorado.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22CU%20Boulder%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas DeGrand; Anna Hasenfratz; Ethan T. Neil; Zhencheng Wang; Letizia Parato; Noah Schwartz; Seth Grable
+
+#unit ACC và DET
+parent: CU Boulder
+topics: ACC và DET
+url: https://www.colorado.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22CU%20Boulder%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Michael Litos; Paul Szypryt; Malcolm Durkin; Andrea Giachero
+

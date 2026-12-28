@@ -1,0 +1,1292 @@
+{
+ "cities": [
+  {
+   "id": "coimbra",
+   "city": "Coimbra",
+   "coordinates": [
+    -8.42,
+    40.21
+   ],
+   "institutions": [
+    {
+     "name": "LIP Coimbra — Laboratory of Instrumentation and Experimental Particle Physics",
+     "type": "institute",
+     "research": "Dark matter (LUX-ZEPLIN), liquid xenon và gaseous detector R&D, RPC R&D (timing RPCs, muon tomography), ATLAS, SNO+, Pierre Auger, SWGO, phenomenology.",
+     "url": "https://www.lip.pt/",
+     "coverage": "full",
+     "structure": "Pólo Coimbra của LIP, gắn với Department of Physics, Universidade de Coimbra.",
+     "structureUrl": "https://www.lip.pt/?section=research&page=groups",
+     "scopeNote": "Theo tab \"Pessoas\" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "ATLAS, Higgs, top quark, Tile Calorimeter, trigger",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Brito",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Daniel Pushmin",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Esteban Chalbaud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ricardo Gonçalo",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Phenomenology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Esteban Chalbaud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Miguel Fiolhais",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "FCC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "FCC feasibility study, future colliders",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Filipe Veloso",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Pierre Auger",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luís Lopes",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "SWGO",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "SWGO, gamma-ray astronomy, water Cherenkov detectors",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lidia Lappo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Luís Lopes",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Dark matter (LUX-ZEPLIN)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "LUX-ZEPLIN, dark matter direct detection, liquid xenon",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Isabel Lopes",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Alexandre Lindote",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cláudio Silva",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Francisco Neves",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "José Pinto da Cunha",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Paulo Brás",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Vladimir Solovov",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cécilia Russo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Kai Jenkins",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Sandro Saltão",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (SNO+, DUNE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco Neves",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Vladimir Solovov",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "RPC R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "Resistive plate chambers, timing RPCs, muon tomography",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Blanco",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ana Luísa Lopes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cayetano Soneira Landín",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Juan A. Garzon",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Miguel Couceiro",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Paulo Crespo",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Susete Fetal",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Gaseous detectors R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "Gaseous detectors, electroluminescence, photon detection",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Filomena Santos",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Afonso Paixão Marques",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Filipa Borges",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Barata",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "José Escada",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pedro Costa e Silva",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Liquid xenon R&D",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Coimbra",
+       "topics": "Liquid xenon detectors, scintillation",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vitaly Chepel",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Francisco Neves",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Vladimir Solovov",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Veloso",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lisbon",
+   "city": "Lisbon (Lisboa)",
+   "coordinates": [
+    -9.14,
+    38.72
+   ],
+   "institutions": [
+    {
+     "name": "Centre for Theoretical Particle Physics (CFTP) — Instituto Superior Técnico",
+     "type": "university",
+     "research": "Flavour physics, CP violation, neutrino masses và mixing, flavour symmetries, extended Higgs sectors (multi-Higgs models), BSM phenomenology, string theory và resurgence, astroparticle physics.",
+     "url": "https://cftp.tecnico.ulisboa.pt/",
+     "coverage": "limited",
+     "structure": "Research unit của Instituto Superior Técnico, Universidade de Lisboa.",
+     "structureUrl": "https://cftp.tecnico.ulisboa.pt/",
+     "scopeNote": "Website CFTP không mở được do lỗi chứng chỉ TLS (12/2026). Danh sách dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi \"Lisbon, CFTP\" từ 06/2025, chỉ giữ hep-ph/hep-th; bỏ nhóm gravitation (CENTRA/GRIT) và thành viên LIP (đã ghi ở mục LIP). Không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CFTP, IST",
+       "topics": "Flavour, CP violation, neutrino physics, multi-Higgs models, BSM, string theory.",
+       "url": "https://cftp.tecnico.ulisboa.pt/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorge C. Romão",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Luís Lavoura",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "João P. Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Margarida Nesbitt Rebelo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "F. R. Joaquim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivo de Medeiros Varzielas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ricardo Schiappa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ilídio Lopes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Trautner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jorge V. Rocha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aditya Batra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "André Milagre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Xing-Xing Dong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Hajer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gonçalo Barreto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jasper Kager",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Noam Tamarin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "João Rodrigues",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Lisbon%2C%20CFTP%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "LIP Lisboa — Laboratory of Instrumentation and Experimental Particle Physics",
+     "type": "institute",
+     "research": "ATLAS, CMS (PPS, MTD), phenomenology (jet quenching, heavy ions, top quark), FCC, hadron physics, AMS, Pierre Auger, SWGO, SNO+ và DUNE, SHiP/SND@LHC.",
+     "url": "https://www.lip.pt/",
+     "coverage": "full",
+     "structure": "LIP là associate laboratory tư nhân phi lợi nhuận với ba pólo (Lisboa, Coimbra, Minho); pólo Lisboa đặt tại campus Alameda (IST) và TagusLIP.",
+     "structureUrl": "https://www.lip.pt/?section=research&page=groups",
+     "scopeNote": "Theo tab \"Pessoas\" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "ATLAS, Higgs, top quark, Tile Calorimeter, trigger",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patricia Conde",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ademar Delgado",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Inês Moreira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Nuno Fernandes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Rui Fernandez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Rui Vieira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Agostinho Gomes",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Guiomar Evans",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Helena Santos",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Gentil",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pedro Assis",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Rute Pedro",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "CMS, PPS (precision proton spectrometer), top quark, B physics, MTD và ECAL upgrade",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Gallinaro",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Alessio Boletti",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cristóvão Silva",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Varela",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Jonathan Hollar",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Tiziano Camporesi",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Eliza Costa",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pietro Vischia",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Giacomo Da Molin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Henrique Legoinha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Johan Wulff",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pedro Chan",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Sebastian White",
+          "role": "Khách mời",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Phenomenology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Liliana Apolinário",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Afonso Guerreiro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Dario Vaccaro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Diogo Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Martins da Silva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Marco Leitão",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Nuno Olavo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ankita Budhraja",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Balbeer Singh",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Grigorios Chachamis",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Guilherme Milhano",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Helena Santos",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Nuno Pires",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Arruda Gonçalves",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pablo Guerrero",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "FCC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "FCC feasibility study, future colliders",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cibrán Ríos",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Grigorios Chachamis",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "NPStrong (hadron physics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "Hadron physics, strong interaction, relativistic bound states",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Arriaga",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Elmar Biernat",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "André Torcato",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Catarina Quintans",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Raúl Torres",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "AMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "AMS-02, cosmic rays",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fernando Barão",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Pierre Auger",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ruben Conceição",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Bernardo Tomé",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Luís Mendes",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Mário Pimenta",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pedro Abreu",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Pedro Assis",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "David Dias",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Guilherme Neves",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Luís Afonso",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Milton Freitas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "SWGO",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "SWGO, gamma-ray astronomy, water Cherenkov detectors",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mário Pimenta",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "André Neves",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Vincenzo Grieco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Bernardo Tomé",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Lucio Gibilisco",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ruben Conceição",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Clecio Bom",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ulisses Barres",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (SNO+, DUNE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Maneira",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ana Sofia Inácio",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cristóvão Vilela",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Sofia Andringa",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Valentina Lozza",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Joan Kladnik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Joana Vences",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Manuel Abreu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Wallison Campanelli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Leonor Gonçalves",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "SHiP / SND@LHC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Lisboa",
+       "topics": "SHiP, SND@LHC, hidden sector, collider neutrinos",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nuno Leonardo",
+          "role": "Trưởng nhóm (responsável de grupo)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Cristóvão Vilela",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Tiziano Camporesi",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Guilherme Soares",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Petr Gorbounov",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "braga",
+   "city": "Braga (Minho)",
+   "coordinates": [
+    -8.42,
+    41.55
+   ],
+   "institutions": [
+    {
+     "name": "LIP Minho — Laboratory of Instrumentation and Experimental Particle Physics",
+     "type": "institute",
+     "research": "ATLAS (top quark), phenomenology (top quark, BSM, heavy ions), SNO+, Pierre Auger.",
+     "url": "https://www.lip.pt/",
+     "coverage": "full",
+     "structure": "Pólo Minho của LIP, gắn với Universidade do Minho (campus Gualtar, Braga).",
+     "structureUrl": "https://www.lip.pt/?section=research&page=groups",
+     "scopeNote": "Theo tab \"Pessoas\" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Minho",
+       "topics": "ATLAS, Higgs, top quark, Tile Calorimeter, trigger",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "António Onofre",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Phenomenology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Minho",
+       "topics": "Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrey Sadofyev",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "António Morais",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "António Onofre",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "João Pino",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Nuno Castro",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Daniel Araújo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Fernando Souza",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Ilda Martins",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Marco Finetti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Vinícius Oliveira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Guilherme Guedes",
+          "role": "Cộng tác viên bên ngoài (external collaborator)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Pierre Auger",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Minho",
+       "topics": "Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandra Fernandes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Raul Sarmento",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino physics (SNO+, DUNE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LIP Minho",
+       "topics": "SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations",
+       "url": "https://www.lip.pt/?section=research&page=groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Beymar Surco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Nuno Barros",
+          "role": "Investigador (researcher)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         },
+         {
+          "name": "Rui Filipe Oliveira",
+          "role": "Investigador estudante (research student)",
+          "url": "https://www.lip.pt/?section=research&page=groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lip.pt/?section=research&page=groups"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "PRT",
+ "checked": "2026-12-19",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.lip.pt/?section=research&page=groups"
+}

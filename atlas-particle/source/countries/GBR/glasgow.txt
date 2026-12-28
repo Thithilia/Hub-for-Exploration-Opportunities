@@ -1,0 +1,37 @@
+@city glasgow | Glasgow | -4.25, 55.86
+
+@inst University of Glasgow — School of Physics & Astronomy (PPE, PPT)
+city: glasgow
+type: university
+url: https://www.gla.ac.uk/schools/physics/research/groups/particlephysicsexperiment/
+research: Thực nghiệm (PPE): ATLAS (Higgs, mô hình hoá Monte Carlo, detector upgrade), LHCb, neutrino (T2K, Hyper-K), collider e+e− tương lai, detector R&D (trung tâm vi chế tạo James Watt), grid computing ScotGrid/GridPP; lý thuyết (PPT): lattice QCD và particle phenomenology.
+coverage: full
+structure: Nhóm Experimental particle physics (PPE, trưởng nhóm Tony Doyle) và nhóm Theoretical particle physics (PPT, trưởng nhóm David Miller); thành viên liên minh vật lý Scotland SUPA.
+structureUrl: https://www.gla.ac.uk/schools/physics/research/groups/particlephysicsexperiment/members/
+scope: Danh sách đầy đủ theo trang Members của PPE và trang People của PPT (12/2026), bỏ nhân viên hành chính. Nghiên cứu viên danh dự ghi là thành viên liên kết.
+
+#unit Particle Physics Experiment (PPE)
+parent: School of Physics & Astronomy
+topics: ATLAS, LHCb, T2K/Hyper-K, collider tuyến tính, NA62, detector R&D, ScotGrid/GridPP.
+url: https://www.gla.ac.uk/schools/physics/research/groups/particlephysicsexperiment/
+src: https://www.gla.ac.uk/schools/physics/research/groups/particlephysicsexperiment/members/
+p: Anthony Doyle | Giáo sư; trưởng nhóm PPE (ATLAS, ScotGrid)
+pp: Giảng viên/giáo sư (academic staff) | Richard Bates; David Britton; Andy Buckley; Craig Buttar; Lucia Grillo; James Howarth; Phillip Litchfield; Mark Owen; Aidan Robson; Paul Soler; Mark Whitehead
+pp: PD | Andrew Blue; Albert Borbely; Giuseppe Callea; Liam Cunningham; Martin Habedank; Lucas Machado; Dzmitry Maneuski; Niall McHugh; Veera Mikola; Marcos Miralles Lopez; Dan Protopopescu; Alice Reed; Gary Robertson; Arif Abdulla Samy; Emanuele Simili; Sam Skipsey; Patrick Spradlin; Katie Walkingshaw-Pass; Kenneth Wraight; Siyuan Yan
+pp: Kỹ thuật viên | Joseph Ashby; Kamil Dulak; Fiona Grant; Calum Gray; Hazel Lickley
+pp: Kỹ sư | Ruirui Han; Vincent Lam; Sneha Naik
+pp: Kỹ sư công nghệ thông tin | Gordon Stewart; Jonathan Thompson
+pp: NCS | Will Barker; Richarnie Burrows-Chambers; Anna Casali; Fani Henry; Dylan Houston; Rory McFeely; Leonardo Monaco; Jay Nesbitt; David Riley; Tom Spencer; Ivo Young; Yuyang Zhang
+pp: LK | Peter Bussey; Michael Campbell; David Crooks; Saverio D'Auria; Lars Eklund; Federica Fabbri; James Ferrando; Leyre Flores; Umar Gul; Daniel Hynds; Thomas McMullen; Neil Moffat; Alan Norton; John Nugent; Adam Rennie; Ian Skillicorn; Ken Smith; Simon Spannagel; Dwayne Spiteri; Graeme Stewart; Rickard Stroem; Stan Thompson
+
+#unit Particle Physics Theory (PPT)
+parent: School of Physics & Astronomy
+topics: Lattice QCD (HPQCD), phenomenology Higgs và physics beyond the Standard Model, effective field theory.
+url: https://www.gla.ac.uk/schools/physics/research/groups/ppt/
+src: https://www.gla.ac.uk/schools/physics/research/groups/ppt/people/
+p: David Miller | Giáo sư; trưởng nhóm PPT
+pp: Giảng viên (academic staff) | Chris Bouchard; Sophie Renner; Dave Sutherland
+p: Douglas Tuckler | PD
+pp: NCS | Luke Gallacher; Jade Rizzo; Daniel Sutwilai; Alexander Hogg; Olivia Simon; Benjamin Smith; Graeme Crawford; Alastair Gosnay; Kerr Miller
+pp: EM | Christine Davies; Colin Froggatt
+pp: LK | Christoph Englert; Mario Fernandez Navarro; Wrishik Naskar; Brian Colquhoun; Anisha; Akanksha Bhardwaj; Will Parrott; Panagiotis Stylianou; Daniel Hatton; Dumitru Dan Smaranda; Peter Galler; Jonna Koponen; Andrew Lytle

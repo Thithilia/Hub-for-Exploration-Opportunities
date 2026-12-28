@@ -1,0 +1,31 @@
+@inst York University — Department of Physics and Astronomy
+city: toronto_on
+type: university
+url: https://www.yorku.ca/science/physics-and-astronomy/
+research: ATLAS, Neutrino physics (DUNE, T2K, MINERvA), Theoretical particle physics.
+coverage: limited
+structure: York University — Department of Physics and Astronomy.
+structureUrl: https://www.yorku.ca/science/physics-and-astronomy/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation York (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: York
+topics: ATLAS
+url: https://www.yorku.ca/science/physics-and-astronomy/
+src: https://inspirehep.net/literature?q=aff%20%22York%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wendy Jane Taylor; Ethan Michael Brooks; Justin Kerr; Priyanka Kumari; Ting Fung Lee; Wen Yi Song
+
+#unit Neutrino physics (DUNE, T2K, MINERvA)
+parent: York
+topics: Neutrino physics (DUNE, T2K, MINERvA)
+url: https://www.yorku.ca/science/physics-and-astronomy/
+src: https://inspirehep.net/literature?q=aff%20%22York%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Deborah Harris; Bruce Howard; Gianfranco Ingratta; Mahnoor Mansoor; Maria Mehmood; Noë Roy; Quinton Weyrich; Rowan Zaki; B. Radics; Tejin Cai
+
+#unit Theoretical particle physics
+parent: York
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.yorku.ca/science/physics-and-astronomy/
+src: https://inspirehep.net/literature?q=aff%20%22York%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Randy Lewis; Nikita Blinov; Arnab Pradhan
+

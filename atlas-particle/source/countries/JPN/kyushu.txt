@@ -1,0 +1,32 @@
+@city fukuoka | Fukuoka | 130.40, 33.59 | state=Fukuoka
+@inst Kyushu University — Department of Physics và RCAPP
+city: fukuoka
+type: university
+url: https://www.phys.kyushu-u.ac.jp/
+research: ATLAS, Theoretical particle physics, DET (RCAPP).
+coverage: limited
+structure: Kyushu University — Department of Physics và RCAPP.
+structureUrl: https://www.phys.kyushu-u.ac.jp/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyushu University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Kyushu University
+topics: ATLAS
+url: https://www.phys.kyushu-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kyushu%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junji Tojo; Hidetoshi Otono; Shohei Shirabe; Tomohiro Inada; Manabu Moritsu
+
+#unit Theoretical particle physics
+parent: Kyushu University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.kyushu-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kyushu%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Koji Tsumura; Yutaka Ookouchi; Atsushi Hosaka; Yuya Kusuki; Yin Tang; Ahmad Jafar Arifi; Kei Suzuki; Hiroyasu Tajima; Philipp Gubler; Yamato Honda; Justin Kaidi; Seishi Enomoto; Takuya Hirose
+
+#unit DET (RCAPP)
+parent: Kyushu University
+topics: DET (RCAPP)
+url: https://www.phys.kyushu-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kyushu%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Takashi Yamanaka; Tamaki Yoshioka; T. Kawata; K. Kitafuji
+

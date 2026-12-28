@@ -1,0 +1,25 @@
+@city ha_noi | Hà Nội | 105.80, 21.04
+@inst Institute of Physics, Vietnam Academy of Science and Technology (IOP-VAST)
+city: ha_noi
+type: institute
+url: https://iop.vast.vn/
+research: Theoretical particle physics, T2K.
+coverage: limited
+structure: Institute of Physics, Vietnam Academy of Science and Technology (IOP-VAST).
+structureUrl: https://iop.vast.vn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hanoi, Inst. Phys. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: IOP-VAST
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://iop.vast.vn/
+src: https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vu Hoa Binh; Do Thi Huong; Dinh Nguyen Dinh; Nguyen Hoang Vu; Nguyen Tuan Duy
+
+#unit T2K
+parent: IOP-VAST
+topics: T2K
+url: https://iop.vast.vn/
+src: https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | N.T. Hong Van
+

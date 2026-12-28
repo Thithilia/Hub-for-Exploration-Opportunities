@@ -1,0 +1,39 @@
+@city gatchina | Gatchina | 30.13, 59.57 | -16, 12
+@inst NRC "Kurchatov Institute" — PNPI (Petersburg Nuclear Physics Institute)
+city: gatchina
+type: institute
+url: https://www.pnpi.nrcki.ru/
+research: LHCb (muon system), PHENIX, neutron physics (neutron lifetime, EDM), QCD theory (diffraction, SUSY gauge theories).
+coverage: limited
+structure: High Energy Physics Division và Theoretical Physics Division, PNPI (Gatchina).
+structureUrl: https://www.pnpi.nrcki.ru/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "St. Petersburg, INP" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit LHCb
+parent: NRC KI — PNPI
+topics: LHCb
+url: https://www.pnpi.nrcki.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%2C%20INP%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexey Dzyuba; Nikolai Voropaev; P.V. Neustroev; Aleksei Chubykin; Dmitrii Ilin; Kuzma Ivshin; Polina Kravchenko; Dmitrii Maisuzenko; Naylya Sagidova; Aleksandr Solovev
+
+#unit PHENIX
+parent: NRC KI — PNPI
+topics: PHENIX
+url: https://www.pnpi.nrcki.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%2C%20INP%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | V.G. Riabov; V. Samsonov; A. Khanzadeev; B. Komkov; V. Baublis; D. Ivanishchev; D. Kotov; Y. Riabov; E. Vznuzdaev
+
+#unit Neutron physics (neutron lifetime, EDM)
+parent: NRC KI — PNPI
+topics: Neutron physics (neutron lifetime, EDM)
+url: https://www.pnpi.nrcki.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%2C%20INP%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. P. Serebrov; O. M. Zherebtsov; A. K. Fomin; R. M. Samoilov; N. S. Budanov
+
+#unit Theoretical particle physics
+parent: NRC KI — PNPI
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.pnpi.nrcki.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%2C%20INP%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Misha G. Ryskin; Alexei Yung; Victor T. Kim; Kirill M. Semenov-Tian-Shansky; B.I. Ermolaev; S.S. Afonin; Dmitrii V. Vasilev; Gleb Sumbatian; Anna Zakharova; E.M. Kuzminskii; Anatolii Iu. Egorov; Viktor A. Murzin; Vadim A. Oreshkin; V. M. Shabaev
+

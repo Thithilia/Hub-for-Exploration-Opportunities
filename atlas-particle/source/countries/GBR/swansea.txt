@@ -1,0 +1,23 @@
+@city swansea | Swansea | -3.94, 51.62
+
+@inst Swansea University — Particle Physics and Cosmology Theory (PPCT) group
+city: swansea
+type: university
+url: https://www.swansea.ac.uk/physics/research-and-impact/particle-physics-cosmology/
+research: Quantum fields và strings, holography, lattice field theory (QCD ở finite temperature, composite Higgs, dark matter từ strongly coupled theories), hadron physics, physics beyond the Standard Model, theoretical cosmology (inflation, gravitational waves), scattering amplitudes.
+coverage: partial
+structure: Nhóm PPCT thuộc Department of Physics, School of Biosciences, Geography and Physics; được STFC tài trợ từ năm 1993.
+structureUrl: https://www.swansea.ac.uk/physics/research-and-impact/particle-physics-cosmology/
+scope: Cán bộ theo mục "Affiliated Staff" trên trang nhóm (12/2026); bỏ Simon Hands vì đã chuyển sang Liverpool. Azadeh Maleknejad theo trang cá nhân. Postdoc và nghiên cứu sinh dựng lại từ INSPIRE-HEP: người ghi Swansea làm nơi công tác trên ít nhất 2 bài hep/gr-qc/astro-ph.CO từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có.
+
+#unit Particle Physics and Cosmology Theory (PPCT)
+parent: Department of Physics, Swansea University
+topics: String theory và holography, lattice field theory, hadron physics, beyond the Standard Model, theoretical cosmology, scattering amplitudes.
+url: https://www.swansea.ac.uk/physics/research-and-impact/particle-physics-cosmology/
+src: https://www.swansea.ac.uk/physics/research-and-impact/particle-physics-cosmology/ ; https://inspirehep.net/literature?q=aff%20%22Swansea%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Gert Aarts; Chris Allton; Adi Armoni; David Dunbar; Tim Hollowood; Prem Kumar; Biagio Lucini; Carlos Nunez; Maurizio Piai; Graham Shore
+p: Azadeh Maleknejad | Giảng viên cao cấp (senior lecturer); Royal Society University Research Fellow | https://www.swansea.ac.uk/staff/a.maleknejad/
+pp: Cán bộ giảng dạy (Dr) | Tim Burns; Warren Perkins; Gianmassimo Tasinato; Daniel Thompson; Ivonne Zavala
+p: Muhammad Naeem Anwar | PD
+pp: NCS | Leonardus B. Putra; Alisha Marriott-Best; Madison Hammond; Diaa Eddin Habibi; Nicolò Bragagnolo; Levy B.N. Batista; Bill Atkins
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Dimitrios Chatzis; Ameek Malhotra; Fabian Zierler; Antonio Smecca; Niccolò Forzano; Ali Fatemiabhari; Alexis Harilaos Verney-Provatas

@@ -1,0 +1,580 @@
+{
+ "cities": [
+  {
+   "id": "copenhagen",
+   "city": "Copenhagen (København)",
+   "coordinates": [
+    12.57,
+    55.68
+   ],
+   "institutions": [
+    {
+     "name": "Niels Bohr Institute, University of Copenhagen",
+     "type": "institute",
+     "research": "ATLAS (TRT, Higgs, tracking và machine learning), ALICE (flow, correlations, FoCal), IceCube và neutrino astrophysics (TAMBO, supernova neutrinos), SND@LHC, theoretical high energy physics (scattering amplitudes và gravitational waves, string theory, holography, integrability, quantum gravity, BSM).",
+     "url": "https://nbi.ku.dk/english/",
+     "coverage": "partial",
+     "structure": "Experimental Subatomic Physics (ATLAS, ALICE), Neutrino và astroparticle physics (IceCube, NBIA), Niels Bohr International Academy và Theoretical Particle Physics and Cosmology, Niels Bohr Institute (Blegdamsvej).",
+     "structureUrl": "https://nbi.ku.dk/english/",
+     "scopeNote": "Danh sách thành viên dựng từ INSPIRE-HEP (người có ≥2 bài ghi affiliation \"Bohr Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv); chức danh đối chiếu với danh bạ Employees của Niels Bohr Institute (12/2026, danh bạ không ghi section). Người không có trong danh bạ để \"chưa rõ chức danh\". Bỏ astrophysics, cosmology và gravitational-wave astrophysics.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Niels Bohr Institute",
+       "topics": "ATLAS, TRT, Higgs, tracking, machine learning",
+       "url": "https://nbi.ku.dk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Troels Christian Petersen",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Mogens Dam",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Alessandra Camplani",
+          "role": "Assistant professor",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Daniel Thomas Murnane",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Peter Hansen",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jorgen Beck Hansen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Stefania Xella",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Craig Wiglesworth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Arnau Morancho Tarda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Marcus Selchou Raaholt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Stine Kofoed Skov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ku.dk/nbi/en/employees",
+         "https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Niels Bohr Institute",
+       "topics": "ALICE, collective flow, correlations, FoCal",
+       "url": "https://nbi.ku.dk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Gardner Bearden",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jens Joergen Gaardhoeje",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Børge Svane Nielsen",
+          "role": "Teaching assistant",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Nina Francesca Nathanson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Preet Bhanjan Pati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "You Zhou",
+          "role": "Khách mời",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Maxim Mikael Olavi Virta",
+          "role": "Khách mời",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Christian Holm Christensen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Kristjan Herlache Gulbrandsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Shihai Jia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Vojtech Machacek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Emil Gorm Dahlbaek Nielsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Debojit Sarkar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Mikkel Tornhoj Petersen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ku.dk/nbi/en/employees",
+         "https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino và astroparticle physics (IceCube)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Niels Bohr Institute",
+       "topics": "IceCube, neutrino astrophysics, TAMBO, supernova neutrinos",
+       "url": "https://nbi.ku.dk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Irene Tamborra",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Markus Ahlers",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "David Jason Koskinen",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Mauricio Bustamante",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "K. M. Groth",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jose Alonso Carpio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "M. Jacquart",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Thomas Stuttard",
+          "role": "Khách mời",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "T. Kozynets",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "J. V. Mead",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "A. Søgaard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Pablo Martínez-Miravé",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Shashank Shalgar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ku.dk/nbi/en/employees",
+         "https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "SND@LHC và hidden sector",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Niels Bohr Institute",
+       "topics": "SND@LHC, heavy neutral leptons, dark sector",
+       "url": "https://nbi.ku.dk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oleg Ruchayskiy",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Inar Timiryasov",
+          "role": "Khách mời",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ku.dk/nbi/en/employees",
+         "https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical high energy physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Niels Bohr Institute",
+       "topics": "Scattering amplitudes, gravitational waves từ amplitudes, string theory, holography, integrability, quantum gravity, BSM",
+       "url": "https://nbi.ku.dk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "N. Emil J. Bjerrum-Bohr",
+          "role": "Professor, Head of Section",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Poul H. Damgaard",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Niels A. Obers",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Charlotte Kristjansen",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Konstantin Zarembo",
+          "role": "Giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Troels Harmark",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Alessia Platania",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Ziqi Yan",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Gang Chen",
+          "role": "Phó giáo sư",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jay Armas",
+          "role": "Affiliate professor",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Andrew Svesko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Nabha Shah",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Dennis le Plat",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jury Radkovski",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Francesco Ferrarin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Xin Qian",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Johann Ioannou-Nikolaides",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Jan Ambjørn",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Paolo Di Vecchia",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Holger Bech Nielsen",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Kevin A. Urquía-Calderón",
+          "role": "Khách mời",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Colin D. Froggatt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Emil Have",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "Edis Devin Tireli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "James L. Webb",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         },
+         {
+          "name": "James M. Cline",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ku.dk/nbi/en/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ku.dk/nbi/en/employees",
+         "https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "odense",
+   "city": "Odense",
+   "coordinates": [
+    10.39,
+    55.4
+   ],
+   "institutions": [
+    {
+     "name": "University of Southern Denmark — Quantum Theory Center và CP3-Origins",
+     "type": "university",
+     "research": "Theoretical particle physics (BSM, composite dynamics, lattice field theory, dark matter, scattering amplitudes, gravity), gamma-ray astroparticle physics (H.E.S.S., CTAO), axion searches (ALPS II).",
+     "url": "https://www.sdu.dk/en/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Chemistry and Pharmacy (FKF), SDU Odense: Quantum Theory Center (tiếp nối CP3-Origins), Danish Institute for Advanced Study.",
+     "structureUrl": "https://www.sdu.dk/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Southern Denmark U., CP3-Origins\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; ICN gồm cả \"U. Southern Denmark, Odense, DIAS\" và \"Odense U.\"; bỏ Event Horizon Telescope. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Southern Denmark",
+       "topics": "BSM, composite dynamics, lattice field theory, dark matter, amplitudes, quantum gravity",
+       "url": "https://www.sdu.dk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Sannino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michele Della Morte",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kai Schmidt-Hoberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matthias Wilhelm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Giacomo Cacciapaglia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Benjamin Jäger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pietro Butti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Florian Seefeld",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Du Pei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Manuel Del Piano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vania Vellucci",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Astroparticle physics (H.E.S.S., ALPS II)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Southern Denmark",
+       "topics": "H.E.S.S., CTAO, ALPS II, axion-like particles",
+       "url": "https://www.sdu.dk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuel Meyer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Atreya Acharyya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Elmeri Rivasto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "DNK",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://nbi.ku.dk/english/"
+}

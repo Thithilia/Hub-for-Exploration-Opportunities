@@ -1,0 +1,45 @@
+@inst National and Kapodistrian University of Athens — Department of Physics
+city: athens
+type: university
+url: https://www.phys.uoa.gr/en/
+research: CMS (Higgs, BSM, trigger, BRIL), ATLAS (muon spectrometer, Higgs), DUNE, ALICE, theoretical physics (string theory, holography).
+coverage: limited
+structure: Section of Nuclear and Particle Physics, Department of Physics, NKUA.
+structureUrl: https://www.phys.uoa.gr/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Athens U." / "Athens Natl. Capodistrian U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: National and Kapodistrian University of Athens
+topics: CMS, Higgs, BSM, trigger, BRIL
+url: https://www.phys.uoa.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paraskevas Sphicas; Niki Saoulidou; Konstantinos Vellidis; Ilias Zisopoulos; Georgios Melachroinos; Konstantinos Theofilatos; Eftychia Tzovara; Nikolaos Plastiras; Zacharias Painesis; Haris Painesis; Polytimi Iosifidou; Panagiotis Katris; Eirini Tziaferi; Ioannis Paraskevas; Maria Kotsarini; Andromachi Tsirou; Pantelis Kontaxakis; Ioanna Papavergou
+
+#unit ATLAS
+parent: National and Kapodistrian University of Athens
+topics: ATLAS, muon spectrometer, Higgs
+url: https://www.phys.uoa.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dimitris Fassouliotis; Christine Kourkoumelis; Ioannis Gkialas; Stylianos Angelidakis; Leonidas Fountas; Konstantinos Sioulas; Anna Vasileiadou
+
+#unit DUNE
+parent: National and Kapodistrian University of Athens
+topics: DUNE, neutrino physics, CEvNS
+url: https://www.phys.uoa.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pantelis Melas; Dimitrios Papoulias
+
+#unit ALICE
+parent: National and Kapodistrian University of Athens
+topics: ALICE, heavy-ion collisions
+url: https://www.phys.uoa.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paraskevi Ganoti; Maria Vasileiou
+
+#unit Theoretical physics
+parent: National and Kapodistrian University of Athens
+topics: String theory, integrable deformations, holography
+url: https://www.phys.uoa.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Athens%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Athens%20Natl.%20Capodistrian%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Konstantinos Sfetsos; Ioannis Papadimitriou
+

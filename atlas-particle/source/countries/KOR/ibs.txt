@@ -1,0 +1,45 @@
+@inst Institute for Basic Science (IBS) — CTPU, CUP và CAPP
+city: daejeon
+type: institute
+url: https://www.ibs.re.kr/eng.do
+research: TH (Center for Theoretical Physics of the Universe, CTPU), CEPC, Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE), Super-Kamiokande, Detector R&D và instrumentation.
+coverage: limited
+structure: Institute for Basic Science (IBS) — CTPU, CUP và CAPP.
+structureUrl: https://www.ibs.re.kr/eng.do
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IBS, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TH (Center for Theoretical Physics of the Universe, CTPU)
+parent: IBS
+topics: TH (Center for Theoretical Physics of the Universe, CTPU)
+url: https://www.ibs.re.kr/eng.do
+src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kiwoon Choi; Sang Hui Im; Seokhoon Yun; Myeonghun Park; Tae Hyun Jung; Chang Sub Shin; Sören Kotlewski; Yuhang Zhu; Fumio Uchida; Boris Betancourt Kamenetskaia; Rinku Maji; Sougata Ganguly; Seodong Shin; Jung Woo Lee; Sudhakantha Girmohanta; Chui-Fan Kong; Qianhang Ding; Sung Hak Lim; Jiayi Wu; Adil Jueid; Siyao Li; Dongwook Ghim; Jinzheng Li; Yi Chung
+
+#unit CEPC
+parent: IBS
+topics: CEPC
+url: https://www.ibs.re.kr/eng.do
+src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Huayang Song; Jin Sun
+
+#unit Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)
+parent: IBS
+topics: Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)
+url: https://www.ibs.re.kr/eng.do
+src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stephen Lars Olsen; Hye-Jin Lee; Kyungwon Kim; SungHyun Kim; Kyoung-Duck Park; Dong Geon Kim; Sungjin Cho; Olga Gileva; E.J. Jeon; W.G. Kang; E.K. Lee; InSoo Lee; MyeongJae Lee; K.A. Shin; Gyunho Yu; Won Kyung Kim
+
+#unit Super-Kamiokande
+parent: IBS
+topics: Super-Kamiokande
+url: https://www.ibs.re.kr/eng.do
+src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | N. Iovine
+
+#unit Detector R&D và instrumentation
+parent: IBS
+topics: Detector development, instrumentation
+url: https://www.ibs.re.kr/eng.do
+src: https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gowoon Kim; E. Sala
+

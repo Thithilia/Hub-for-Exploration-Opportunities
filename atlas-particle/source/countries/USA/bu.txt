@@ -1,0 +1,39 @@
+@city boston_ma | Boston, MA | -71.06, 42.36 | state=MA
+@inst Boston University — Department of Physics
+city: boston_ma
+type: university
+url: https://www.bu.edu/physics/
+research: CMS, Muon g-2, Neutrino physics (DUNE, Super-K), ATLAS và TH.
+coverage: limited
+structure: Boston University — Department of Physics.
+structureUrl: https://www.bu.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Boston University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Boston University
+topics: CMS
+url: https://www.bu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Boston%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James Rohlf; Zeynep Demiragli; Indara Suarez; David Sperka; Serhii Cholak; Carlos Erice; Caleb Arthur Fangmeier; Celia Fernandez Madrazo; Jonathan Fulcher; Javier Garcia De Castro Iribas; Frank Golf; Si Hyun Jeon; Garrett Steele Linney; Joshua George O'Cain; Ian Reed; Anna Tsatsos; Emilee Wurtz; Angelo Giacomo Zecchinelli; Gianfranco De Castro; Elisa Fontanesi; Daniel Gastler; Kaitlin Salyer; Daniel Spitzbart
+
+#unit Muon g-2
+parent: Boston University
+topics: Muon g-2
+url: https://www.bu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Boston%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | B. Lee Roberts; James P. Miller; Robert M. Carey; Andrew Edmonds; Sean Foster; Scott Israel; Nicolas Kinnaird; Ryan McCarthy; Yongyi Wu
+
+#unit Neutrino physics (DUNE, Super-K)
+parent: Boston University
+topics: Neutrino physics (DUNE, Super-K)
+url: https://www.bu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Boston%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Edward Kearns; Christopher Grant; Benjamin Jargowsky; J. Mirabito; L. Wan; T. Wester
+
+#unit ATLAS và TH
+parent: Boston University
+topics: ATLAS và TH
+url: https://www.bu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Boston%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John Mark Butler; Adam Brayton Lux; A. Liam Fitzpatrick; Giulia Fardelli; Huangyu Xiao
+

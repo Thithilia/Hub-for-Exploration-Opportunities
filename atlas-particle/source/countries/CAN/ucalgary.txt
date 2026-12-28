@@ -1,0 +1,25 @@
+@city calgary_ab | Calgary, AB | -114.13, 51.08 | state=AB
+@inst University of Calgary — Department of Physics and Astronomy
+city: calgary_ab
+type: university
+url: https://science.ucalgary.ca/physics-astronomy
+research: ALPHA (antihydrogen), Theoretical particle physics.
+coverage: limited
+structure: University of Calgary — Department of Physics and Astronomy.
+structureUrl: https://science.ucalgary.ca/physics-astronomy
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Calgary (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALPHA (antihydrogen)
+parent: Calgary
+topics: ALPHA (antihydrogen)
+url: https://science.ucalgary.ca/physics-astronomy
+src: https://inspirehep.net/literature?q=aff%20%22Calgary%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R.I. Thompson; T. Friesen; A. Powell; J. Suh; A.G. Swadling; A.J. Uribe Jimenez; P. Woosaree
+
+#unit Theoretical particle physics
+parent: Calgary
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://science.ucalgary.ca/physics-astronomy
+src: https://inspirehep.net/literature?q=aff%20%22Calgary%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aninda Sinha; John Anthony Dixon
+

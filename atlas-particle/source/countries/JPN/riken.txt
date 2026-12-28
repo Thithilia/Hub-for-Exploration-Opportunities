@@ -1,0 +1,32 @@
+@city wako | Wako | 139.61, 35.78 | state=Saitama
+@inst RIKEN — Nishina Center for Accelerator-Based Science, iTHEMS và RIKEN BNL Research Center
+city: wako
+type: institute
+url: https://www.riken.jp/en/
+research: Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR), TH (iTHEMS, RBRC, Nishina Center), Hadron physics, Belle II và DET.
+coverage: limited
+structure: RIKEN — Nishina Center for Accelerator-Based Science, iTHEMS và RIKEN BNL Research Center.
+structureUrl: https://www.riken.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation RIKEN (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR)
+parent: RIKEN
+topics: Spin và heavy-ion physics (RIKEN Nishina Center, RBRC — PHENIX, sPHENIX, STAR)
+url: https://www.riken.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuji Goto; Itaru Nakagawa; Y. Akiba; Hideto En'yo; R. Seidl; Akitomo Enokizono; Yutaka X. Watanabe; Kaito Watanabe; Genki Nukazuka; K. Aoki; H. Asano; S. Baumgart; K. Hashimoto; T. Ichihara; Y. Ikeda; Y. Imazu; M. Kurosawa; S. Miyasaka; S. Mizuno; B. Mulilo; Tomoki N. Murakami; J. Murata; S. Nagamiya; K.R. Nakamura; T. Nakamura; Kenichi Nakano; M. Nihashi; S. Park; Toshi-Aki Shibata; K. Shoji; A. Taketani; T. Todoroki; Satoshi Yokkaichi; Takashi Hachiya; Y.L. Yamaguchi; H. Nakagomi; T. Sumita; Yuko Sekiguchi; T. Harada; Seunghwan Lee
+
+#unit TH (iTHEMS, RBRC, Nishina Center)
+parent: RIKEN
+topics: TH (iTHEMS, RBRC, Nishina Center)
+url: https://www.riken.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuo Hatsuda; Emiko Hiyama; Makoto Oka; Atsushi Hosaka; Yoshimasa Hidaka; Masazumi Honda; Takumi Doi; Etsuko Itou; Jinyang Li; Yang-yang Tan; Lingxiao Wang; Kanato Goto; Yuya Kusuki; Masahito Yamazaki; Masamichi Miyaji; Gabriele Di Ubaldo; Kei Iida; Kotaro Murakami; Qianteng Zhu; Shuntaro Aoki; Liang Zhang; Yan Lyu; Duc Truyen Le; Yuki Yokokura; Shinichi Nakajima; Okuto Morikawa; Osamu Fukushima; Kazuya Mameda; Gergely Fejős; Jan Schütte-Engel; Hidetoshi Taya; Yuta Hamada; Daichi Takeda; Ritsuki Ito; Toshifumi Noumi; Kai Murai; Asher Jennings; Yuki Fujimoto; Wren A. Yamada; Osamu Morimatsu; Koichi Yazaki; Sotaro Sugishita; Yasunori Nomura; Tianyin Li; Álvaro Pastor-Gutiérrez; Wei-Hsiang Shao; Tomona Kinugawa; Nodoka Yamanaka
+
+#unit Hadron physics, Belle II và DET
+parent: RIKEN
+topics: Hadron physics, Belle II và DET
+url: https://www.riken.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22RIKEN%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoki Aramaki; Shunnosuke Nagafusa; Yue Ma; Makoto Takizawa; Cheng-Wei Shih; G. Nakano; H. Tsujibata; T. Matsuzaki
+

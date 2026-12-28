@@ -1,0 +1,18 @@
+@city stavanger | Stavanger | 5.73, 58.97
+@inst University of Stavanger — Department of Mathematics and Physics
+city: stavanger
+type: university
+url: https://www.uis.no/en
+research: Theoretical high energy physics: QCD và heavy-ion theory, lattice field theory, effective field theories, string theory và geometry, gravitational waves.
+coverage: limited
+structure: Department of Mathematics and Physics, Faculty of Science and Technology, University of Stavanger.
+structureUrl: https://www.uis.no/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Stavanger U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical physics
+parent: University of Stavanger
+topics: Heavy-ion theory, lattice QCD, EFT, string compactifications, gravitational waves
+url: https://www.uis.no/en
+src: https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aleksi Kurkela; Tomáš Brauner; Alexander Rothkopf; Eirik Eik Svanes; Helena Kolešová; Daniil Krichevskiy; A. B. Nielsen; Vegard Undheim
+

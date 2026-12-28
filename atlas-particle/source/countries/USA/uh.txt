@@ -1,0 +1,31 @@
+@inst University of Houston — Department of Physics
+city: houston_tx
+type: university
+url: https://www.uh.edu/nsm/physics/
+research: ALICE và STAR, Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide), theoretical particle physics.
+coverage: limited
+structure: University of Houston — Department of Physics.
+structureUrl: https://www.uh.edu/nsm/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Houston (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ALICE và STAR
+parent: Houston
+topics: ALICE và STAR
+url: https://www.uh.edu/nsm/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Houston%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rene Bellwied; Anthony Robert Timmins; Lawrence Pinsky; Adel Bensaoula; Ibrahim Jaser Abualrob; Maria Fernanda Torres Cabrera; Fabio Catalano; Justin Wei Ong Chan; Wenqing Fan; Sabrina Gabrielle Hernandez; Iris Likmeta; Adam Rafa Sharhan; Omar Vazquez Rueda; Adisa Wobogo; Alek Hutson; Marianna Mazzilli; Fernando Antonio Flor; Dhevan Raja Gangadharan; Anjaly Sasikumar Menon; Caleb Broodo; Aranya Giri; Mark C. Harvey; X. Liang; Niseem Magdy; Rutik Manikandhan; Tapan Nayak
+
+#unit Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide)
+parent: Houston
+topics: Neutrino và dark matter (DUNE, NOvA, ICARUS, DarkSide)
+url: https://www.uh.edu/nsm/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Houston%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lisa Koerner; Andrew Lee Renshaw; Daniel Cherdack; E.V. Hungerford; Fatima Abd Alrahman; Akshay Anilkumar; Karim Hassinin; Nathan Hughes; Donnie C. Munford; Lars Walker; Anthony Wood; Casandra Morris; Kristen Dobbs; Tai Huynh; Travis Olson; Muyuan He; Dat Quoc Tran; James Ryan Lesmeister; A. Aduszkiewicz; Daniel Thomas Plog Huff; Alejandro Ramirez; Sanjay Sharma Poudel; Sebastian Torres-Lara
+
+#unit Theoretical particle physics
+parent: Houston
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.uh.edu/nsm/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Houston%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carlos R. Ordóñez; Volodymyr Vovchenko; Grégoire Pihan; Hitansh Shah; Volodymyr A. Kuznietsov; Lorenzo Formaggio; Gustavo Valdivia-Mera; Nada Eissa
+

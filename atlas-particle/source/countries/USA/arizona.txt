@@ -1,0 +1,25 @@
+@city tucson_az | Tucson, AZ | -110.97, 32.22 | state=AZ
+@inst University of Arizona — Department of Physics
+city: tucson_az
+type: university
+url: https://www.physics.arizona.edu/
+research: ATLAS, theoretical particle physics.
+coverage: limited
+structure: University of Arizona — Department of Physics.
+structureUrl: https://www.physics.arizona.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Arizona (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Arizona
+topics: ATLAS
+url: https://www.physics.arizona.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Arizona%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elliott Cheu; Kenneth Johns; Walter Lampl; Peter Loch; John P. Rutherfoord; Erich Ward Varnes; Laura Elaine Bruce; Anindya Ghosh; Rachel Jordan Hyneman; Rachel Elizabeth Lindley; Nicholas Albert Lopez-Canelas; Jad Mathieu Sardain; Hava Rhian Schwartz; Maxwell Cui; You Zhou; Hao Zhou; M.C. Vetterli
+
+#unit Theoretical particle physics
+parent: Arizona
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.arizona.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Arizona%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Johann Rafelski; Shufang Su; Stefan Meinel; Ina Sarcevic; Navin McGinnis; Sepehr Salamat; Michael Hite; Samuel E. Gralla; Morifumi Mizuno; Callum R.T. Jones; Christoph A. Keller
+

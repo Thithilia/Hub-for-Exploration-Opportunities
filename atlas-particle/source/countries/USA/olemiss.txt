@@ -1,0 +1,25 @@
+@city oxford_ms | Oxford, MS | -89.52, 34.37 | state=MS
+@inst University of Mississippi — Department of Physics and Astronomy
+city: oxford_ms
+type: university
+url: https://physics.olemiss.edu/
+research: Neutrino và precision (DUNE, NOvA, Muon g-2, Belle II), theoretical particle physics.
+coverage: limited
+structure: University of Mississippi — Department of Physics and Astronomy.
+structureUrl: https://physics.olemiss.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ole Miss (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino và precision (DUNE, NOvA, Muon g-2, Belle II)
+parent: Ole Miss
+topics: Neutrino và precision (DUNE, NOvA, Muon g-2, Belle II)
+url: https://physics.olemiss.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ole%20Miss%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Breese Quinn; David Alan Sanders; J.V. Bennett; Gavin Davies; Xiaoyan Huang; Jeffrey Kleykamp; Daniel Souza Correia; On Kim; Baisakhi Mitra; Byungchul Yu; B. Acharya; A. Dye; L.R. Prais; Quinn Campagna
+
+#unit Theoretical particle physics
+parent: Ole Miss
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.olemiss.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ole%20Miss%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alakabha Datta; James Bonifacio; Francesco Bertucci
+

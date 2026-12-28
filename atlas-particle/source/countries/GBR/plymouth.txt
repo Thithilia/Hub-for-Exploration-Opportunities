@@ -1,0 +1,21 @@
+@city plymouth | Plymouth | -4.14, 50.37
+
+@inst University of Plymouth — Theoretical Physics (Centre for Mathematical Sciences)
+city: plymouth
+type: university
+url: https://www.plymouth.ac.uk/
+research: QED trong strong fields và vật lý laser cường độ cao, worldline formalism, lattice QCD và lattice gauge theory.
+coverage: limited
+structure: Nhóm theoretical physics thuộc School of Engineering, Computing and Mathematics.
+structureUrl: https://inspirehep.net/literature?q=aff%20%22Plymouth%20U.%22%20and%20de%20%3E%202025-06
+scope: Chưa tìm được trang thành viên chính thức của nhóm; danh sách dựng lại từ INSPIRE-HEP (12/2026): người ghi Plymouth làm nơi công tác trên ít nhất 2 bài hep từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có.
+
+#unit Theoretical Physics (theo INSPIRE)
+parent: Centre for Mathematical Sciences, University of Plymouth
+topics: Strong-field QED, worldline methods, lattice QCD và lattice gauge theory.
+url: https://www.plymouth.ac.uk/
+src: https://inspirehep.net/literature?q=aff%20%22Plymouth%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Thomas Heinzl; Ben King; James P. Edwards
+pp: Cán bộ trẻ (junior, theo INSPIRE) | Craig McNeile; Davide Vadacchino
+p: Muhammad Ridwan | NCS
+p: Patrick Copinger | Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại)

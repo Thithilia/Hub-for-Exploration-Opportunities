@@ -1,0 +1,42 @@
+@city wuppertal | Wuppertal | 7.15, 51.25 | -30, -14
+
+@inst Bergische Universität Wuppertal (Fachgruppe Physik)
+city: wuppertal
+type: university
+url: https://www.physik.uni-wuppertal.de/en/
+research: Thực nghiệm ATLAS (pixel detector, grid computing) và CMS/DESY; astroparticle physics: Đài quan sát Pierre Auger, IceCube; lattice QCD high-performance computing (cộng tác Budapest–Marseille–Wuppertal: mômen từ dị thường muon, QCD ở finite temperature).
+coverage: partial
+structure: Khoa Vật lý với các nhóm experimental particle physics cơ bản (Zeitnitz, Wagner, Lipka), astroparticle physics (Kampert, Helbing) và computational physics/lattice QCD (Fodor, Szabo, Borsányi, Knechtli, Günther).
+structureUrl: https://www.physik.uni-wuppertal.de/en/personen
+scope: Theo trang People của khoa (12/2026), trang này chỉ liệt kê giáo sư và nhân sự khoa học biên chế; postdoc và nghiên cứu sinh nằm trên trang riêng của từng nhóm, chưa tra. Bỏ các nhóm khí quyển, chất rắn và giáo học pháp.
+
+#unit Experimental particle physics và astroparticle physics
+parent: Fachgruppe Physik
+topics: ATLAS (pixel detector, grid computing, top physics), CMS (Lipka, chung với DESY), Pierre Auger và ultra-high-energy cosmic rays (Kampert), IceCube (Helbing).
+url: https://www.physik.uni-wuppertal.de/en/
+src: https://www.physik.uni-wuppertal.de/en/personen
+p: Christian Zeitnitz | GS (experimental elementary particle physics)
+p: Wolfgang Wagner | GS (experimental particle physics)
+p: Katerina Lipka | GS (experimental elementary particle physics; chung với DESY)
+p: Karl-Heinz Kampert | GS (particle physics, Pierre Auger)
+p: Klaus Helbing | GS (astroparticle physics)
+p: Frank Ellinghaus | Privatdozent (experimental particle physics)
+pp: Nhà khoa học biên chế | Tobias Flick; Torsten Harenberg; Dominic Hirschbühl; Julian Rautenberg; Marisa Sandhoff; Marius Wensing
+p: Peter Kind | Electronics engineer
+p: Ralf Koppmann | EM
+
+#unit Lattice QCD và computational physics
+parent: Fachgruppe Physik
+topics: Lattice QCD trên supercomputers: mômen từ dị thường muon, QCD ở nhiệt độ và mật độ hữu hạn, high-performance computing.
+url: https://www.physik.uni-wuppertal.de/en/
+src: https://www.physik.uni-wuppertal.de/en/personen
+p: Zoltán Fodor | GS (computational physics/elementary particles)
+p: Kálmán Szabó | GS (nuclear physics và hạt)
+p: Szabolcs Borsányi | GS (theoretical physics)
+p: Francesco Knechtli | GS (high-performance computing trong theoretical physics)
+p: Jana Günther | Giáo sư trẻ (theoretical particle physics)
+p: Stephan Dürr | Giáo sư ngoài biên chế (apl. Prof.)
+p: Christian Hölbling | Giáo sư ngoài biên chế (apl. Prof.)
+p: Jacob Finkenrath | Trưởng dự án ERC LEEX
+p: Tomasz Korzec | Nhà khoa học biên chế (Akademischer Rat)
+p: Balint Toth | Nhà khoa học biên chế

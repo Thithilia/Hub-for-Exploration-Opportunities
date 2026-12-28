@@ -1,0 +1,32 @@
+@city seattle_wa | Seattle, WA | -122.33, 47.61 | state=WA
+@inst University of Washington — Department of Physics và CENPA
+city: seattle_wa
+type: university
+url: https://phys.washington.edu/
+research: ATLAS, Precision và axion physics (CENPA, TH (INT và Particle Theory).
+coverage: limited
+structure: University of Washington — Department of Physics và CENPA.
+structureUrl: https://phys.washington.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UW Seattle (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UW Seattle
+topics: ATLAS
+url: https://phys.washington.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW%20Seattle%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henry Lubatti; Anna Goussiou; Gordon Watts; Shih-Chieh Hsu; Cristiano Alpigiani; Quentin Buat; Miles Cochran-Branson; Artur Cordeiro Oudot Choi; Abdelrahman Asem Elabd; Ali Garabaglu; Alex Golub; Nicholas Kyriacou; Charles Lewis; Tatiana Ovsiannikova; Jana Schaarschmidt; Yue Xu; Yuwen Ebony Zhang; Haoran Zhao; Yuan-Tang Chou; Ana Peixoto; Mason Proffitt; Elham E. Khoda; Qibin Liu
+
+#unit Precision và axion physics (CENPA
+parent: UW Seattle
+topics: Precision và axion physics (CENPA
+url: https://phys.washington.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW%20Seattle%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Muon g-2, ADMX): David W. Hertzog; Gray Rybka; Frederick Gray; On Kim
+
+#unit TH (INT và Particle Theory)
+parent: UW Seattle
+topics: TH (INT và Particle Theory)
+url: https://phys.washington.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW%20Seattle%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vincenzo Cirigliano; Silas R. Beane; Stephen R. Sharpe; Masha Baryakhtar; Natalie M. Paquette; Gustavo J. Turiaci; Xiaojun Yao; Ella Henry; Daniel C. Hackett; Thomas A. Trainor; Fabian Hahner; Anthony Morales; Zhiyao Li; Samuel S.Y. Wong; David Cyncynates; Xiaoyi Shi
+

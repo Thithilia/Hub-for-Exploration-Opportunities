@@ -1,0 +1,789 @@
+{
+ "cities": [
+  {
+   "id": "bergen",
+   "city": "Bergen",
+   "coordinates": [
+    5.32,
+    60.39
+   ],
+   "institutions": [
+    {
+     "name": "University of Bergen — Department of Physics and Technology (Subatomic Physics)",
+     "type": "university",
+     "research": "ATLAS (BSM searches, pixel detectors, ITk), ALICE (TPC readout, FoCal, ultraperipheral collisions, O2 computing), theoretical particle physics (multi-Higgs models, neutrino physics, BSM).",
+     "url": "https://www.uib.no/en/ift",
+     "coverage": "limited",
+     "structure": "Subatomic Physics group, Department of Physics and Technology, University of Bergen; cùng Western Norway University of Applied Sciences (HVL).",
+     "structureUrl": "https://www.uib.no/en/ift",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bergen U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Bergen",
+       "topics": "ATLAS, BSM searches, pixel/ITk, trigger",
+       "url": "https://www.uib.no/en/ift",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Lipniacka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bjarne Stugu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gerald Eigen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Trygve Buanes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bertrand Martin dit Latour",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Steffen Mæland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Therese Sjursen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dag Larsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Simen Hellesund",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tarje Solberg Hillersøy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Simon Kristian Huiberts",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bilal Javed Mughal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Igor Slazyk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Erlend Aakvaag",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Justas Zalieckas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aurora Singstad Grefsrud",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Bergen",
+       "topics": "ALICE, TPC, FoCal, ultraperipheral collisions, O2",
+       "url": "https://www.uib.no/en/ift",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dieter Röhrich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joakim Ingemar Nystrand",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kjetil Ullaland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Johan Alme",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Håvard Helstrup",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kristin Fanebust Hetland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matthias Rudolph Richter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Shiming Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maksim Melnik Storetvedt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bendik Husa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bjarte Wang-Kileng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Ulveseth Mikalsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lars Fintad Opgard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Attiq Ur Rehman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tea Bodova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ingrid McKibben Lofnes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Max Philip Rauch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleksandr Bylinkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Haakon Andre Reme-Ness",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Øystein Djuvsland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jon-Are Sætre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Bergen",
+       "topics": "Multi-Higgs models, CP violation, neutrino physics, BSM",
+       "url": "https://www.uib.no/en/ift",
+       "researchers": {
+        "people": [
+         {
+          "name": "Per Osland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Odd Magne Ogreid",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jörn Kersten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "trondheim",
+   "city": "Trondheim",
+   "coordinates": [
+    10.4,
+    63.43
+   ],
+   "institutions": [
+    {
+     "name": "Norwegian University of Science and Technology (NTNU) — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle và astroparticle physics: QCD phase diagram, cosmic rays và high-energy neutrinos, Casimir physics.",
+     "url": "https://www.ntnu.edu/physics",
+     "coverage": "limited",
+     "structure": "Department of Physics, NTNU (Trondheim).",
+     "structureUrl": "https://www.ntnu.edu/physics",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Norwegian U. Sci. Tech.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle và astroparticle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NTNU",
+       "topics": "QCD at finite density, cosmic rays, neutrino astrophysics, Casimir effect",
+       "url": "https://www.ntnu.edu/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jens O. Andersen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michael Kachelrieß",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Foteini Oikonomou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iver H. Brevik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mathias P. Nødtvedt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Aa. Solberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vittoria Vecchiotti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Egor Podlesnyi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "oslo",
+   "city": "Oslo",
+   "coordinates": [
+    10.75,
+    59.91
+   ],
+   "institutions": [
+    {
+     "name": "University of Oslo — Department of Physics (High Energy Physics và Theory)",
+     "type": "university",
+     "research": "ATLAS, ALICE, accelerator physics (plasma wakefield, HALHF, CLIC, AWAKE), theoretical particle physics và astroparticle theory (dark matter, BSM, GAMBIT global fits, heavy-ion theory).",
+     "url": "https://www.mn.uio.no/fysikk/english/",
+     "coverage": "partial",
+     "structure": "Section for High Energy Physics (HEP) và Section for Theoretical Physics, Department of Physics, Faculty of Mathematics and Natural Sciences, University of Oslo.",
+     "structureUrl": "https://www.mn.uio.no/fysikk/english/people/aca/",
+     "scopeNote": "Thành viên xác định từ INSPIRE-HEP (≥2 bài ghi \"Oslo U.\" từ 06/2025, xếp nhóm theo collaboration/arXiv); chức danh đối chiếu với danh sách Academic staff của Department of Physics (12/2026, không ghi section). Người không có hoặc không ghi chức danh trong danh sách để \"chưa rõ\". Bỏ cosmology (CMB), nuclear physics.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Oslo",
+       "topics": "ATLAS, Higgs, BSM searches, machine learning, ITk",
+       "url": "https://www.mn.uio.no/fysikk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Farid Ould-Saada",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Alexander Lincoln Read",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Heidi Sandaker",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "James Richard Catmore",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Eirik Gramstad",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ole Myren Røhne",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Even Simonsen Håland",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Alessio Pizzini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ruben Guevara",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Jan Malamant",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Martin Foll",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Sohaib Hassan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "David Richard Shope",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ievgen Sliusar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Maiken Pedersen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Oda Kristin Berg Langrekken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Viktor Ananiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Andreas Lokken Heggelund",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Eli Baeverfjord Rye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/fysikk/english/people/aca/",
+         "https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Oslo",
+       "topics": "ALICE, heavy-ion collisions, quark-gluon plasma, detector electronics",
+       "url": "https://www.mn.uio.no/fysikk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Trine Spedstad Tveter",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ketil Røed",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ionut Cristian Arsene",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Magnus Thøgersen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Christina Tsolanta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Sigurd Nese",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Toralf Bernhard Skaali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ida Torkjellsdatter Storehaug",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Alexandra Neagu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Emilie Haugland Solheim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Jon Wikne",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/fysikk/english/people/aca/",
+         "https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Accelerator physics (CLIC, HALHF, AWAKE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Oslo",
+       "topics": "Plasma wakefield acceleration, HALHF, CLIC, AWAKE, ESS",
+       "url": "https://www.mn.uio.no/fysikk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erik Adli",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Steinar Stapnes",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Carl Andreas Lindstrøm",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Felipe Peña",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Kyrre Ness Sjøbæk",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Pierre Drobniak",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Juergen Pfingstner",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Daniel Kalvik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Ole Gunnar Finnerud",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Jian Bin Ben Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Gevy J. Cao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/fysikk/english/people/aca/",
+         "https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics (dark matter, BSM, heavy ions)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Oslo",
+       "topics": "Dark matter, astroparticle theory, BSM, global fits (GAMBIT), supersymmetry, heavy-ion theory",
+       "url": "https://www.mn.uio.no/fysikk/english/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Torsten Bringmann",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Are Raklev",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Larissa Bravina",
+          "role": "Giáo sư",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Anders Kvellestad",
+          "role": "Researcher",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Yongheng Xu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Tore Klungland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Lucia Angel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Marcos M. Flores",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         },
+         {
+          "name": "Christopher Chang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/people/aca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/fysikk/english/people/aca/",
+         "https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stavanger",
+   "city": "Stavanger",
+   "coordinates": [
+    5.73,
+    58.97
+   ],
+   "institutions": [
+    {
+     "name": "University of Stavanger — Department of Mathematics and Physics",
+     "type": "university",
+     "research": "Theoretical high energy physics: QCD và heavy-ion theory, lattice field theory, effective field theories, string theory và geometry, gravitational waves.",
+     "url": "https://www.uis.no/en",
+     "coverage": "limited",
+     "structure": "Department of Mathematics and Physics, Faculty of Science and Technology, University of Stavanger.",
+     "structureUrl": "https://www.uis.no/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Stavanger U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Stavanger",
+       "topics": "Heavy-ion theory, lattice QCD, EFT, string compactifications, gravitational waves",
+       "url": "https://www.uis.no/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aleksi Kurkela",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomáš Brauner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Rothkopf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eirik Eik Svanes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Helena Kolešová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniil Krichevskiy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. B. Nielsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vegard Undheim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stavanger%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NOR",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.mn.uio.no/fysikk/english/people/aca/"
+}

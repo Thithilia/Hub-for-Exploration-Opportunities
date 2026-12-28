@@ -1,0 +1,32 @@
+@city tuscaloosa_al | Tuscaloosa, AL | -87.57, 33.21 | state=AL
+@inst University of Alabama — Department of Physics and Astronomy
+city: tuscaloosa_al
+type: university
+url: https://physics.ua.edu/
+research: CMS, Neutrino và dark matter (IceCube, LZ, nEXO), theoretical particle physics.
+coverage: limited
+structure: University of Alabama — Department of Physics and Astronomy.
+structureUrl: https://physics.ua.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Alabama (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Alabama
+topics: CMS
+url: https://physics.ua.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Alabama%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paolo Rumerio; Conor Henderson; Sergei V. Gleyzer; Emanuele Usai; S. Cooper; Bhim Bahadur Bam; Axel Newton Buchot Perraguin; Samuel Campbell; Ruchi Chudasama; Colin Carncrose Crovella; Guillermo Fidalgo; Ramneet Kaur; Aleko Khukhunaishvili; Konstantin T. Matchev; Emma Irene Pearson; Cilicia Uzziel Perez; Ruole Yi; Candan Isik; Andrew Buccilli; Christopher West; Eric A.F. Reinhardt
+
+#unit Neutrino và dark matter (IceCube, LZ, nEXO)
+parent: Alabama
+topics: Neutrino và dark matter (IceCube, LZ, nEXO)
+url: https://physics.ua.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Alabama%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Piepke; Dawn R. Williams; M. Santander; L. Bloom; A. Ghadimi; E.N. Paudel; V. Poojyam; E.H. S. Warrick; G.J. Homenides; A.B.M.R. Sazzad; J.J. Wang; A.M. Slivar; M. Hughes; O. Nusair; R.H.M. Tsang; V. Veeraraghavan; D. Chernyak; Praveen Kumar; P. Acharya
+
+#unit Theoretical particle physics
+parent: Alabama
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.ua.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Alabama%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nobuchika Okada; Allen Stern; Tony Menzo; Ian Pang; Alexander Roman
+

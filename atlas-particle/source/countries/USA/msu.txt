@@ -1,0 +1,46 @@
+@city east_lansing_mi | East Lansing, MI | -84.48, 42.74 | state=MI
+@inst Michigan State University — Department of Physics and Astronomy
+city: east_lansing_mi
+type: university
+url: https://pa.msu.edu/
+research: ATLAS, IceCube, Neutrino physics (DUNE, T2K, NOvA), TH (CTEQ, lattice), Muon g-2 (beam dynamics) và STAR.
+coverage: limited
+structure: Michigan State University — Department of Physics and Astronomy.
+structureUrl: https://pa.msu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Michigan State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Michigan State
+topics: ATLAS
+url: https://pa.msu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joey Huston; Reinhard Schwienhorst; Wade Cameron Fisher; Reiner Hauser; Raymond Brock; Maximilian Amerl; Binbin Dong; Yao Fu; Daniel Hayden; Julia Rose Hinds; Cecilia Vanesa Imthurn; Pratik Kafle; Stergios Kazakos; Kyle Stuart Krowpman; Rongqian Qian; Jason Peter Gombas; H.D.M. Le; Carlos Josue Buxo Vazquez; Trisha Farooque; Robert Les
+
+#unit IceCube
+parent: Michigan State
+topics: IceCube
+url: https://pa.msu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. DeYoung; K. Tollefson; Nathan Whitehorn; R. Babu; S. DiKerby; A. Granados; A.A. Harnisch; B. Henke; Alina Kochocki; E. Krupczak; F. Mayhew; M. Un Nisa; V. Parrish; B. Pries; D. Salazar-Gallegos; G. Sanger-Johnson; Chris Weaver; Shuo Zhang; H. Niederhausen
+
+#unit Neutrino physics (DUNE, T2K, NOvA)
+parent: Michigan State
+topics: Neutrino physics (DUNE, T2K, NOvA)
+url: https://pa.msu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kendall Mahn; Carl Bromberg; Sophie Berkman; Sarah Hawkins; Lucile Mellet; Katherine Pletcher; DeMario Ross; Elizabeth Triller; Maya Wallach; Joseph Walsh; Daniel Edmunds; Danielle Seppala; Dean Shooltz
+
+#unit TH (CTEQ, lattice)
+parent: Michigan State
+topics: TH (CTEQ, lattice)
+url: https://pa.msu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.-P. Yuan; Pavel Nadolsky; Huey-Wen Lin; Kirtimaan A. Mohan; Stephen D.H. Hsu; Heiko Hergert; Keping Xie; Peng-Cheng Lu; Daniel Adamiak; William Good; Joshua Isaacson; Alex NieMiera; Maximiliano Ponce-Chavez; Tanishq Sharma
+
+#unit Muon g-2 (beam dynamics) và STAR
+parent: Michigan State
+topics: Muon g-2 (beam dynamics) và STAR
+url: https://pa.msu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Berz; Kyoko Makino; Eremey Valetov; Adrian Weisskopf; T. Tarnowsky; G.D. Westfall
+

@@ -1,0 +1,32 @@
+@city bucharest | Bucharest | 26.10, 44.43 | 14, -12
+@inst University of Bucharest — Faculty of Physics
+city: bucharest
+type: university
+url: https://fizica.unibuc.ro/
+research: DUNE, ATLAS, theoretical particle physics.
+coverage: limited
+structure: Department of Nuclear Physics và Department of Theoretical Physics, Faculty of Physics, University of Bucharest (Măgurele campus).
+structureUrl: https://fizica.unibuc.ro/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Bucharest U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên LHCb cũng ghi "Bucharest U." — chỉ đặt ở IFIN-HH.
+
+#unit DUNE
+parent: Faculty of Physics, University of Bucharest
+topics: DUNE
+url: https://fizica.unibuc.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexandru Jipa; Ionel Lazanu; Denis Barbu; Mihaela Parvu; Ioana Lalău
+
+#unit ATLAS
+parent: Faculty of Physics, University of Bucharest
+topics: ATLAS
+url: https://fizica.unibuc.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ioana Duminica
+
+#unit Theoretical particle physics
+parent: Faculty of Physics, University of Bucharest
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://fizica.unibuc.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anca M. Dinu; Daniel-Cristian Costache; Gabriel C. Majeri
+

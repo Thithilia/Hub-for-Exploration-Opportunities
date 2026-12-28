@@ -1,0 +1,38 @@
+@inst Warsaw University of Technology — Faculty of Physics
+city: warsaw
+type: university
+url: https://www.fizyka.pw.edu.pl/
+research: ALICE (femtoscopy, machine learning, TPC/ITS), STAR, NA61/SHINE, T2K, CMS và AEgIS electronics, COMPASS.
+coverage: limited
+structure: Nuclear Physics Division (Heavy Ion Reactions group) thuộc Faculty of Physics, cùng Institute of Electronic Systems (Faculty of Electronics and Information Technology), Warsaw University of Technology.
+structureUrl: https://www.fizyka.pw.edu.pl/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Warsaw U. of Tech." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: Warsaw University of Technology
+topics: ALICE, femtoscopy, machine learning, fast simulation
+url: https://www.fizyka.pw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Ryszard Kisiel; Malgorzata Anna Janik; Lukasz Kamil Graczykowski; Tomasz Piotr Trzcinski; Georgui Kornakov Van; Przemyslaw Stefan Rokita; Monika Joanna Jakubowska; Janusz Oleniacz; Anna-Mariia Andrushko; Pritam Chakraborty; Zuzanna Anna Chochulska; Barbara Chytla; Maciej Marek Czarnynoga; Katarzyna Gwizdziel; Maja Jadwiga Karwowska; Mikolaj Jacek Kucharski; Shirajum Monira; Julian Wojciech Myrcha; Jasper Elias Parkkila; Alicja Plachta; Krystian Roslon; Daniela Ruggiano; Jan Michal Dubinski; Wioleta Rzesa; Monika Kutyla
+
+#unit STAR và NA61/SHINE
+parent: Warsaw University of Technology
+topics: STAR, NA61/SHINE, heavy-ion collisions
+url: https://www.fizyka.pw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Pluta; Hanna Zbroszczyk; Daniel Kikola; Daniel Wielanek; Diana Pawlowska; Ashutosh Kumar Pandey; Priyanka Roy Chowdhury; Srikanta Kumar Tripathy; J. Kołaś; Katarzyna Grebieszkow; M. Maćkowiak-Pawłowska; M. Słodkowski; B. Kozłowski; A. Tefelska; D. Tefelski
+
+#unit Neutrino physics (T2K)
+parent: Warsaw University of Technology
+topics: T2K, ND280
+url: https://www.fizyka.pw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrzej Rychter; R. P. Kurjata; K. Dygnarowicz; M. Ziembicki
+
+#unit Electronics và DAQ cho HEP (CMS, AEgIS, COMPASS)
+parent: Warsaw University of Technology
+topics: CMS, AEgIS, COMPASS, FPGA, data acquisition
+url: https://www.fizyka.pw.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Warsaw%20U.%20of%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Krzysztof Pozniak; Wojciech Zabolotny; Piotr Andrzej Fokow; Grzegorz Kasprowicz; K. Zaremba; J. Marzec
+

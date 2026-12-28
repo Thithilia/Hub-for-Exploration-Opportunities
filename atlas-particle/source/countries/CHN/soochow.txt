@@ -1,0 +1,32 @@
+@city suzhou | Suzhou | 120.62, 31.30 | state=Jiangsu
+@inst Soochow University — School of Physical Science and Technology
+city: suzhou
+type: university
+url: https://eng.suda.edu.cn/
+research: BESIII, Theoretical particle physics, CEPC.
+coverage: limited
+structure: Soochow University — School of Physical Science and Technology.
+structureUrl: https://eng.suda.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Suzhou, Soochow U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Soochow University
+topics: BESIII
+url: https://eng.suda.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Suzhou%2C%20Soochow%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jialiang Qin; Xinping Xu; Zhilong Zhang; Yanlin Zhao; Yaoyu Duan; Changcheng Lin; Xiang Pan; Kaikai He; Chao Chen; Wendi Niu; Jianfeng Shangguan; Qinqiang Shi; Yu Wan; Yehao Wu
+
+#unit Theoretical particle physics
+parent: Soochow University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://eng.suda.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Suzhou%2C%20Soochow%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yang Lei; Rui-Dong Zhu
+
+#unit CEPC
+parent: Soochow University
+topics: CEPC
+url: https://eng.suda.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Suzhou%2C%20Soochow%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Denis Bodrov
+

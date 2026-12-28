@@ -1,0 +1,52 @@
+@inst AGH University of Krakow — Faculty of Physics and Applied Computer Science
+city: krakow
+type: university
+url: https://www.fis.agh.edu.pl/en/
+research: ATLAS (trigger, heavy ions, luminosity), LHCb (VELO/UT, silicon electronics), CMS (PPS), ALICE (O2 computing và FPGA electronics), NA61/SHINE, STAR, KM3NeT, CTAO, CREDO, theory (small-x QCD, heavy-ion theory).
+coverage: limited
+structure: Department of Particle Interactions and Detection Techniques và các nhóm liên quan thuộc Faculty of Physics and Applied Computer Science, AGH.
+structureUrl: https://www.fis.agh.edu.pl/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "AGH-UST, Cracow" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: AGH University of Krakow
+topics: ATLAS, trigger, heavy-ion physics, ultraperipheral collisions
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomasz Bold; Iwona Grabowska-Bold; Leszek Adamczyk; Mariusz Przybycien; Bartosz Mindur; Wladyslaw Dabrowski; Stefan Zenon Koperny; Mateusz Dyndal; Petr Balek; Krzysztof Marcin Ciesla; Jakub Kremer; Klaudia Maj; Paulina Majchrzak; Luthien Lucja Mlynarska; Santu Mondal; Karolina Ograbek; Patrycja Anna Potepa; Pawel Rybczynski; Karolina Domijan; Alexander Kevin Gilbert; Piotr Moszkowicz; Marek Piotr Mlynarski
+
+#unit LHCb
+parent: AGH University of Krakow
+topics: LHCb, VELO, Upstream Tracker, front-end ASICs
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomasz Szumlak; Agnieszka Oblakowska-Mucha; Marek Idzik; Miroslaw Firlej; Tomasz Fiutowski; Jakub Moron; Krzysztof Swientek; Artur Ukleja; Karol Mateusz Sowa; Saliha Bashir; Wojciech Gomulka; Sabin Hashmi; Kamila Karina Kalecinska; Bartlomiej Rachwal; Muzammil Akthar
+
+#unit CMS (PPS)
+parent: AGH University of Krakow
+topics: CMS Precision Proton Spectrometer, central exclusive production
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Krzysztof Piotrzkowski; Valentina Avati; Laurent Forthomme; Leszek Grzanka; Maciej Malawski; Zahra Abdy; Andrea Bellora
+
+#unit ALICE (computing và electronics)
+parent: AGH University of Krakow
+topics: ALICE O2, FPGA, readout electronics
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bartosz Balis; Marek Boguslaw Gorgon; Ernest Jamro; Pawel Grzegorz Russek; Cezary Ireneusz Worek; Piotr Kazimierz Wiacek; Robert Waclaw Marcjan; Miroslaw Rafal Jablonski; Adrian Horzyk; Tomasz Marcin Lelek; Emilia Maria Majerz; Damian Kacper Plociennik; Oleksandr Savchenko; Lukasz Janusz Drzensla; Maksymilian Wojnar; Sebastian Dominik Koryciak
+
+#unit Heavy-ion và astroparticle experiments (NA61/SHINE, STAR, KM3NeT, CTAO, CREDO)
+parent: AGH University of Krakow
+topics: NA61/SHINE, STAR, KM3NeT, CTAO, CREDO
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | W. Kucewicz; Ł. Mik; Patryk Semeniuk; K. Witek; Sneha Bhosale; Adam Jan Wątroba; Piotr Kalaczyński; K. C. K. Mehta; Olga Sergijenko; Hubert Siejkowski; Łukasz Bibrzycki
+
+#unit Theoretical physics
+parent: AGH University of Krakow
+topics: Small-x QCD, heavy-ion theory, hydrodynamics, string theory
+url: https://www.fis.agh.edu.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22AGH-UST%2C%20Cracow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Piotr Bozek; Adam Bzdak; Piotr Kotko; Hamzeh Khanpour; Tribhuban Parida; Adrita Chakraborty
+

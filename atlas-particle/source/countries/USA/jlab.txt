@@ -1,0 +1,60 @@
+@city newport_news_va | Newport News, VA | -76.48, 37.10 | state=VA
+@inst Thomas Jefferson National Accelerator Facility (Jefferson Lab)
+city: newport_news_va
+type: institute
+url: https://www.jlab.org/
+research: CLAS, GlueX, Hall C, ePIC, theoretical particle physics, accelerator physics, detector R&D.
+coverage: limited
+structure: Thomas Jefferson National Accelerator Facility (Jefferson Lab).
+structureUrl: https://www.jlab.org/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Jefferson Lab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CLAS
+parent: Jefferson Lab
+topics: CLAS
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Volker D. Burkert; Latifa Elouadrhiri; Stepan Stepanyan; Daniel S. Carman; Harut Avakian; Patrizia Rossi; Nathan Baltzell; Florian Hauenstein; R. De Vita; Bhawani Singh; K. Neupane; V. Mokeev; Patrick Achenbach; S. Boiarinov; T. Cao; Alexandre Deur; C. Dilks; H. Egiyan; D. Heddle; T. Kageya; Valery Kubarovsky; P. Nadel-Turonski; R. Paremuzyan; E. Pasyuk; Jiwan Poudel; C. Salgado; Y.G. Sharabian; Maurizio Ungaro; X. Wei; W. Phelps; Richard Tyson; V. Ziegler; D. Nguyen; A. Vossen; Gagik Gavalian; W.K. Brooks; P.L. Cole
+
+#unit GlueX
+parent: Jefferson Lab
+topics: GlueX
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.M. Dalton; Michael McCaughan; E. Chudakov; Daniel Lersch; Edith Nissen; A. Asaturyan; Fernando Barbosa; Vladimir V. Berdnikov; T. Britton; Sergey Furletov; Torri Jeske; B. Zihlmann; Lubomir Pentchev; I. Jaegle; Alexander Somov; M. Albrecht; B. Grube; Alexander Austregesilo; I. Larin; A. Smith; S. Taylor; Arkaitz Rodas; Adam P. Szczepaniak
+
+#unit Hall C
+parent: Jefferson Lab
+topics: Hall C
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Holly Szumila-Vance; S. Covrig; Casey Morean; E. Brash; H. Fenker; M.K. Jones; D. Mack; E. Pooser; G.R. Smith
+
+#unit ePIC
+parent: Jefferson Lab
+topics: ePIC
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rolf Ent; Markus Diefenthaler; Xinzhan Bai; Kondo Gnanvo; Probir K. Ghoshal; Brian Eng; Sandesh Gopinath; Renuka Rajput-Ghoshal; Alberto Accardi; Anil Panta; Dmitry Romanov; Tyler J. Hague; Andrew Lumanog; James Maxwell; Eric Sun; Sourav Tarafdar; Daniel Young
+
+#unit Theoretical particle physics
+parent: Jefferson Lab
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Wei Qiu; Robert G. Edwards; David Richards; Wally Melnitchouk; Alexei Prokudin; Christian Weiss; Nobuo Sato; Joseph Karpie; Zhite Yu; Marco Zaccheddu; Jia-Yue Zhang; Peter Risse; Sanghwa Park; Lin Qiu; Gloria Montaña; June-Young Kim
+
+#unit Accelerator physics
+parent: Jefferson Lab
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Rimmer; Anne-Marie Valente-Feliciano; Joseph Grames; Todd Satogata; Alex Bogacz; Brian Freeman; Uttar Pudasaini; Bamunuvita Gamage; Kirsten Deitrick; J.F. Benesch; R.M. Bodenstein; Reza Kazimi; Donish Khan; Salim Ogur
+
+#unit Detector R&D và instrumentation
+parent: Jefferson Lab
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://www.jlab.org/
+src: https://inspirehep.net/literature?q=aff%20%22Jefferson%20Lab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chandan Ghosh; Klaus Dehmelt; Akash Pandey; Brian Kross; Jack McKisson; W. Xi
+

@@ -1,0 +1,25 @@
+@city providence_ri | Providence, RI | -71.41, 41.82 | state=RI
+@inst Brown University — Department of Physics
+city: providence_ri
+type: university
+url: https://www.brown.edu/academics/physics/
+research: CMS, theoretical particle physics.
+coverage: limited
+structure: Brown University — Department of Physics.
+structureUrl: https://www.brown.edu/academics/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Brown (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Brown
+topics: CMS
+url: https://www.brown.edu/academics/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Brown%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Greg Landsberg; Ulrich Heintz; Loukas Gouskos; Matt LeBlanc; Jennifer Roloff; Julie Managan Hogan; David Cutts; Gaetano Barone; Gabriele Benelli; Salvatore Costa; Spencer Ellis; Shachar Gottlieb; Mary Hill Hadley; Lauren Meryl Hay; Ka Wa Ho; Rishabh Rajeev Jain; Taeun Kwon; Luka Lambrecht; Jingyu Luo; Camille Alessia Mauceri; Spandan Mondal; Jan Tuzlic Offermann; Trevor Russell; Sinan Sagir; Xiaohe Shen; Marko Stamenkovic; Samantha Andrea Sunnarborg; Jessica Tang; Nikhilesh Venkatasubramanian; Ka Tung Lau; Farrah Simpson; Daniel Sunyou Li; Xuli Yan; David Yu; N. Hinton; Yajna Mahabeer
+
+#unit Theoretical particle physics
+parent: Brown
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.brown.edu/academics/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Brown%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marcus Spradlin; Antal Jevicki; JiJi Fan; Wenrong Sun; Anosh Joseph; Lingfeng Li
+

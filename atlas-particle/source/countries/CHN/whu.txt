@@ -1,0 +1,31 @@
+@inst Wuhan University — School of Physics and Technology
+city: wuhan
+type: university
+url: https://en.whu.edu.cn/
+research: BESIII, LHCb, JUNO.
+coverage: limited
+structure: Wuhan University — School of Physics and Technology.
+structureUrl: https://en.whu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Wuhan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Wuhan University
+topics: BESIII
+url: https://en.whu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Wuhan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hao Cai; Yiqi Du; Yu-xuan Hu; Xueyin Liu; Guangbao Sun; Liang Sun; Yu-chang Sun; Ying-Ao Tang; Jianqiao Wang; Yanning Wang; Zhenyu Zhang; Xiang Zhou; Xiang Dong; Baoxin Liu; Zhefei Tian; Houbing Jiang; Panting Ge; Wenhuan Wang
+
+#unit LHCb
+parent: Wuhan University
+topics: LHCb
+url: https://en.whu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Wuhan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chu-cheng Pan; Xiangyu Wu
+
+#unit JUNO
+parent: Wuhan University
+topics: JUNO
+url: https://en.whu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Wuhan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junji Jia; Min Pi
+

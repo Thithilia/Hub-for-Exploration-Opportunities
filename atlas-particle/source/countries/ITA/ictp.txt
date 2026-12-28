@@ -1,0 +1,32 @@
+@city trieste | Trieste | 13.77, 45.65
+
+@inst ICTP — The Abdus Salam International Centre for Theoretical Physics, mảng HECAP
+city: trieste
+type: institute
+url: https://www.ictp.it/hecap
+research: High energy physics, cosmology và astroparticle physics: phenomenology vượt Standard Model, neutrino physics, early-universe cosmology và lạm phát, conformal field theory và bootstrap, string theory; nhóm ATLAS của ICTP cùng INFN Trieste/Udine. ICTP có chương trình Diploma và học bổng dành cho sinh viên các nước đang phát triển, trong đó có Việt Nam.
+coverage: full
+structure: Mảng High energy, Cosmology và Astroparticle physics (HECAP) của ICTP (UNESCO/IAEA); điều phối Bobby Acharya. Giám đốc ICTP Atish Dabholkar là thành viên mảng.
+structureUrl: https://www.ictp.it/hecap/people
+scope: Danh sách đầy đủ theo trang People của HECAP (12/2026). Bỏ thư ký. Không đưa vào khoảng 50 "Associates" vì họ làm việc ở các nước khác và chỉ đến ICTP theo đợt.
+
+#unit HECAP Section
+parent: ICTP
+topics: Phenomenology vượt Standard Model, neutrino, dark matter và axion, early-universe cosmology, conformal field theory, string theory, data analysis ATLAS.
+url: https://www.ictp.it/hecap
+src: https://www.ictp.it/hecap/people
+p: Bobby Acharya | Nhà khoa học nghiên cứu cao cấp; điều phối mảng HECAP
+p: Atish Dabholkar | Giám đốc ICTP
+pp: Nhà khoa học nghiên cứu cao cấp (senior research scientist) | Paolo Creminelli; Giovanni Villadoro
+pp: Nhà khoa học nghiên cứu (research scientist) | Agnese Bissi; Joan Elias Miro; Mehrdad Mirbabayi; Pavel Putrov
+pp: EM | Kumar S. Narain; Seifallah Randjbar-Daemi; Goran Senjanovic; Alexei Smirnov; George Thompson
+pp: PD | Valentin Benedetti; David C. E. Cyncynates; Ziyu Dong; Subham Dutta Chowdury; Tomas Esteban Ferreira Chase; Jesus Gambin Egea; Yanyan Li
+p: Amelia Louise Drew | Nghiên cứu sau tiến sĩ (Marie Curie)
+p: Laura Pintucci | Nghiên cứu sau tiến sĩ (ATLAS)
+pp: Nghiên cứu sinh (ATLAS) | Daria Botsula; Alessandro Codega; Giulia Cossutti; Matteo Filipig; Bernardo Ricci; Parsu Ram Sharma; Leonardo Toffolin
+pp: Nghiên cứu sinh (SISSA / ICTP-SISSA) | Simone Corbo; Mohamed S.M. Khalil; Mohammad Reza Khansari; Michael Mancini; Warin Patrick McBlain; Johann Sebastian Quenta Raygada
+x: John March-Russell | Giáo sư khách mời (Valery Rubakov International Chair)
+x: Cumrun Vafa | Cộng tác viên đặc biệt (distinguished staff associate)
+x: Marina Cobal | Giáo sư khách mời (nhóm ICTP-ATLAS)
+pp: Thành viên nhóm ICTP-ATLAS (nguồn không phân loại) | Mohammed Faraj; Claudia Merlassino; Michele Pinamonti
+xx: Nhà khoa học khách mời dài hạn | Lorenzo Di Pietro; Francesca Ferrari; Edi Gava; Marco Gorghetto; Enrico Morgante; Kate Shaw; Roberto Valandro

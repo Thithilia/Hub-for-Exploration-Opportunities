@@ -1,0 +1,32 @@
+@city blacksburg_va | Blacksburg, VA | -80.41, 37.23 | state=VA
+@inst Virginia Tech — Center for Neutrino Physics và Department of Physics
+city: blacksburg_va
+type: university
+url: https://www.phys.vt.edu/
+research: Neutrino physics (Center for Neutrino Physics, theoretical particle physics, Belle II và GlueX.
+coverage: limited
+structure: Virginia Tech — Center for Neutrino Physics và Department of Physics.
+structureUrl: https://www.phys.vt.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Virginia Tech (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino physics (Center for Neutrino Physics
+parent: Virginia Tech
+topics: Neutrino physics (Center for Neutrino Physics
+url: https://www.phys.vt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Virginia%20Tech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | DUNE, ICARUS, CUORE, COHERENT): Patrick Huber; Camillo Mariani; J.M. Link; Bruce Vogelaar; T. O'Donnell; Ian M. Shoemaker; Shunsaku Horiuchi; Kevin Pitts; Guadalupe Moreno-Granados; Matt Murphy; Promita Roy; Esra Barlas Yucel; Harrison Combs; Axel Manuel Campos Benitez; Rijeesh Keloth; Joseph Camilleri; A. Torres; C.J.W.A. Wengappuliarachchige; K. Alfonso; O. Kyzylova; K. Walkup; Harrison Coombes; Stephen Pordes; Vincenzo Camillo; Vsevolod Ivanov
+
+#unit Theoretical particle physics
+parent: Virginia Tech
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.phys.vt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Virginia%20Tech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eric Sharpe; Djordje Minic; Xingyang Yu; Pinak Banerjee; R. Andrew Gustafson; Innes Bigaran; Xiaolin Qi; Hao Zhang; Gong Cheng; Gonzalo Herrera; Alonso Perez-Lona
+
+#unit Belle II và GlueX
+parent: Virginia Tech
+topics: Belle II và GlueX
+url: https://www.phys.vt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Virginia%20Tech%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | L.E. Piilonen; Tommy Lam; M. Boer; G. Chung
+

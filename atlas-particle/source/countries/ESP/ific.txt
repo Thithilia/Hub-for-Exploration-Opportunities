@@ -1,0 +1,110 @@
+@city valencia | Valencia | -0.38, 39.47
+@inst Instituto de Física Corpuscular (IFIC) — Universitat de València và CSIC
+city: valencia
+type: institute
+url: https://webific.ific.uv.es/web/
+research: Experimental particle physics (ATLAS, LHCb, Belle II, NA64), neutrino physics (DUNE, NEXT, KM3NeT/ANTARES), future colliders và accelerator R&D (CLIC, LUXE), theoretical physics (neutrino phenomenology, flavour physics, QCD, lattice, hadron physics, BSM, dark matter, cosmology, gravitation).
+coverage: partial
+structure: Viện hỗn hợp Universitat de València và CSIC, Parc Científic Paterna; Severo Ochoa Centre of Excellence; các nhóm nghiên cứu thuộc Departamento de Física Atómica, Molecular y Nuclear, Departamento de Física Teórica và CSIC.
+structureUrl: https://webific.ific.uv.es/web/personal
+scope: Danh bạ "Personal por orden alfabético" của IFIC (12/2026) có tên và chức danh nhưng không ghi nhóm. Nhóm của từng người được xác định từ INSPIRE-HEP (collaboration hoặc lĩnh vực arXiv của các bài ghi "Valencia U., IFIC" từ 06/2025) và một số chỉnh tay. Bỏ nuclear physics (n_TOF, ISOLDE, AGATA), medical physics, quantum information, nhân viên kỹ thuật/hành chính và người không khớp được với INSPIRE. "Contratado de proyecto" trong danh bạ gồm cả postdoc lẫn nghiên cứu sinh.
+
+#unit Theoretical Physics (Departamento de Física Teórica / IFIC)
+parent: IFIC
+topics: Neutrino phenomenology, flavour physics, QCD, lattice QCD, hadron physics, BSM, dark matter, cosmology, quantum field theory in curved spacetime, gravitation
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: GS | Gabriela Barenboim Szuchman; José Manuel Bordes Villagrasa; Alessandro Fabbri; Pedro González Marhuenda; Pilar Hernández Gamazo; José Navarro Salas; Antonio Pich Zardoya; Nuria Rius Dionis; Arcadi Santamaría Luna; Verónica Sanz González; Javier Vijande Asenjo; Oscar Vives García
+pp: PGS | Juan Andrés Herrero García; Raquel Molina Peralta; Miguel Nebot Gómez; Gonzalo Olmo Alba; Ioannis Papavassiliou; Mª Amparo Tórtola Baixauli; Manuel Vicente Vacas
+pp: Investigador Científico (CSIC) | Luis Álvarez Ruso; Andrea Donini; Martin Hirsch; Olga Mena Requejo; Juan Miguel Nieves Pamplona; Sergio Pastor Carpi; Germán Rodrigo García
+pp: Científico Titular (CSIC, tenured scientist) | Daniel G. Figueroa; Sergio Palomares Ruiz; Jorge Portolés Ibáñez; Alberto Ramos Martínez; Roberto Ruiz de Austri Bazán; Bryan Zaldívar Montero
+pp: Profesor Permanente Laboral (UV) | Francisco Campanario Pallás; Martín González Alonso; Jacobo López Pavón; Avelino Vicente Montesinos
+pp: Distinguished researcher (GenT/ValER) | Iván Agulló Ródenas; Leandro Javier Cieri; Valentina De Romeri; Chandan Hati; Emilie Passemar; Judit Pérez Romero; Germán Sborlini; Deng Wang
+pp: Ramón y Cajal fellow | Miguel Albaladejo Serrano; Camilo Alfredo García Cely; Stefano Gariazzo; Claudia Hagedorn; Benjamin Stefanek
+pp: Profesor Ad Honorem | José Wagner Furtado Valle
+pp: EM | José Adolfo de Azcárraga Feliu; Francisco J. Botella Olcina; Santiago Noguera Puchol; Eulogio Oset Báguena; José Antonio Peñarrocha Gantes; Miguel Ángel Sanchis Lozano; Vicente Vento Torres; Jorge Vidal Perona
+pp: PD | Maximilian Berbig; Juan Manuel Franco Patiño; Luca Mantani; Bhoomika Shaileshbhai Pandya; Suraj Prakash; Noemi Rocco; Carlo Tasillo; Surabhi Tiwari
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Nicola Barbieri; David Alejandro Barón Ospina; Salvador Centelles Chulia; Daniel Eduardo Conde Villatoro; Pablo Encarnación Villarroya; Eduardo Alberto Feijoo Aliau; Mikel Fernández Barbat; Pablo José Figueroa Falla; Angie Carolina Fonseca Vargas; Guillermo Franco Abellán; Julien Froustey; Miguel García Folgado; Pietro Ghedini; Alessandro Granelli; Anton Kuncinas; Jose Luis López Gómez; Alessandro Lovato; Simone Marciano; Luca Marsili; Ana Martín Galán; Alberto Martinez Perez; Ángel Salvador Miramontes López; José Manuel Morgado Chávez; Ajdin Palavric; Konstantinos Pyretzidis; Alejandro Sáez Gonzalvo; Jesús Sánchez Illana; Isak Stomberg; Agnese Tolino; Nicola Valori; Zejian Zhuang
+pp: NCS | Guillermo García Mir; Antonio Herrero Brocal; Isabella Leone Zimmel; Jaume Moncho Francés; Santiago Paz Castro; Javier Pérez Soler; David Francisco Rentería Estrada; José Ángel Ríos Sánchez; Héctor Sanchis Pérez; Hanchen Yu
+pp: KM | Pablo Muñoz Candela; Pan Pan Shi
+
+#unit ATLAS
+parent: IFIC
+topics: ATLAS, ITk strips, Tile Calorimeter, ATLAS Tier-2, Higgs, top quark, BSM, MoEDAL/ANUBIS
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: GS | Luca Fiorini; Santiago González de la Hoz
+pp: PGS | María Moreno Llácer; Miguel Villaplana Pérez
+pp: Profesor de Investigación (CSIC, research professor) | María José Costa Mezquita; Juan A. Fuster Verdú; Carmen García García; Carlos Lacasta LLacer; José Salt Cairols
+pp: Investigador Científico (CSIC) | Susana Cabrera Urbán; Salvador Marti García; Vasiliki Mitsou; Juan Antonio Valls Ferrer; Marcel Vos
+pp: Científico Titular (CSIC, tenured scientist) | Carlos Escobar Ibáñez; José Enrique Garcia Navarro; Joaquin Poveda Torres; Arantxa Ruiz Martínez; Emma Torró Pastor; José Alberto Valero Biot
+pp: Ramón y Cajal fellow | Josu Cantero García
+pp: Staff (Contratado Fijo Titulado Superior, CSIC) | Fernando Carrió Argos
+pp: EM | Emilio Higón Rodriguez
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Sonakshi Ahuja; Guillem Arbona Ferrer; Ana Arranz Asensi; Clara Carrión Martínez; Mariam Chitishvili; Oihan Elesgaray Susierra; Karla Figueredo Rodríguez; James Philip Iddon; Miguel Jiménez Ortega; Davide Melini; Alejandro Pérez García; Vicente Platero Montagut; Nicolas Rodriguez Cespedosa; Azahara Rubio Padilla; Ryan James Taylor Vara; Eduardo Torres Reoyo; Morvan Vincent; Katinka Wandall-Christensen
+pp: NCS | Declan Daniel Garvey; Ángel Gómez González; Marta Lanzac Berrocal; Francisco Javier Marañón González; Juan Ramírez Alfaro; Deniel Rodríguez Almora
+
+#unit LHCb
+parent: IFIC
+topics: LHCb, flavour physics, CP violation, Upgrade II
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: GS | Fernando Martínez Vidal
+pp: PGS | Arantza Oyanguren Campos
+pp: Ramón y Cajal fellow | Miriam Lucio Martínez
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Miranda Carou Laiño; Simone Libralon; Miguel Rebollo de Miguel; Izaac Gregory Sanderswood; Javier Velilla Serna
+pp: KM | Volodymyr Svintozelskyi; Jiahui Zhuo Gao
+
+#unit Neutrino experiments (DUNE)
+parent: IFIC
+topics: DUNE, neutrino oscillations, liquid argon TPC, ND-GAr
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: PGS | Nadia Yahlali Haddou
+pp: Investigador Científico (CSIC) | Anselmo Cervera Villanueva; Michel Sorel
+pp: Científico Titular (CSIC, tenured scientist) | Justo Martín-Albo Simón; Pau Novella Garijo
+pp: Profesor Permanente Laboral (UV) | Neus Lopez March
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Carlos Gaspar Benítez Montiel; Simón Teruel Pardo; Mirald Tuzi
+pp: NCS | Hamza Amar Es-Sghir; Victoria García Pol; Andrea Roche Fernández; Julio Ureña González
+
+#unit NEXT
+parent: IFIC
+topics: NEXT, neutrinoless double beta decay, high-pressure xenon TPC
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: Doctor Vinculado (CSIC) | Juan José Gómez Cadenas
+pp: Distinguished researcher (GenT/ValER) | Joshua Edward Renner
+pp: Ramón y Cajal fellow | Ander Simón Estevez
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | María Cid Laso; Camilo Andrés Cortés Parra; Fabian Kellerer; Gonzalo Martinez Lema; Marc Querol Segura; Pokhee Saharia; Juan David Villamil Santiago
+
+#unit KM3NeT / ANTARES
+parent: IFIC
+topics: KM3NeT, ANTARES, neutrino astronomy, neutrino oscillations
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: GS | Juan de Dios Zornoza Gómez; Juan Zuñiga Román
+pp: Profesor de Investigación (CSIC, research professor) | Juan Jose Hernández Rey
+pp: Científico Titular (CSIC, tenured scientist) | Francisco Salesa Greus
+pp: Distinguished researcher (GenT/ValER) | Alfonso Andrés García Soto; Sara Rebecca Gozzini; Agustin Sanchez Losa
+pp: PD | Julia Tena Vidal
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Frederik Andersen; Adriana Bariego Quintana; Ivan Burriel Madrona; Amador García Lorenzo; Josu Hernández García; Ricardo Andrés Jaimes Campos; Sriya Madarapu; Mario Manzaneda García; Diego Real Máñez
+pp: NCS | Michalis Chadolias; Guillermo Pascua Ramón; Jorge Prado González; Alberto Sánchez Vargas
+
+#unit Belle II, NA64 và detector R&D
+parent: IFIC
+topics: Belle II, DEPFET/VTX pixel detectors, NA64, dark sector
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: Científico Titular (CSIC, tenured scientist) | Carlos Manuel Mariñas Pardo; Laura Molina Bueno
+
+#unit Future colliders và accelerator R&D
+parent: IFIC
+topics: CLIC, high-gradient RF, LUXE, FCAL, future linear colliders
+url: https://webific.ific.uv.es/web/
+src: https://webific.ific.uv.es/web/personal ; https://inspirehep.net/literature?q=aff%20%22Valencia%20U.%2C%20IFIC%22%20and%20de%20%3E%202025-06
+pp: GS | Benito Gimeno Martinez
+pp: Investigador Científico (CSIC) | Daniel Esperante Pereira
+pp: Distinguished researcher (GenT/ValER) | Nuria Fuster Martinez; Adrian Irles Quiles
+pp: Contratado de proyecto (nguồn không tách postdoc/NCS) | Juan Carlos Fernández Ortega; Daniel Gonzalez Iglesias; Laura Karina Pedraza Motavita
+pp: NCS | Melissa Almanza Soto
+

@@ -1,0 +1,271 @@
+{
+ "cities": [
+  {
+   "id": "tallinn",
+   "city": "Tallinn",
+   "coordinates": [
+    24.75,
+    59.44
+   ],
+   "institutions": [
+    {
+     "name": "National Institute of Chemical Physics and Biophysics (NICPB) — Laboratory of High Energy and Computational Physics",
+     "type": "institute",
+     "research": "CMS (Higgs, tau, machine learning, Tier-2), BSM phenomenology, dark matter, cosmological phase transitions.",
+     "url": "https://kbfi.ee/?lang=en",
+     "coverage": "limited",
+     "structure": "Laboratory of High Energy and Computational Physics, NICPB (Tallinn).",
+     "structureUrl": "https://kbfi.ee/?lang=en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"NICPB, Tallinn\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NICPB",
+       "topics": "CMS",
+       "url": "https://kbfi.ee/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martti Raidal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mario Kadastik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christian Veelken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Joosep Pata",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Laurits Tani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Khawla Jaffel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Torben Lange",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christine Nielsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nalong-Norman Seeba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matheus Macedo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karl Ehataht",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NICPB",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://kbfi.ee/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kristjan Kannike",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Luca Marzola",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Emidio Gabrielli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Enrico Nardi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Carlo Marzo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Clelia Altomonte",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Niko Koivunen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniele Rizzo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ioannis D. Gialamas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kristjan Müürsepp",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleksei Kubarski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NICPB%2C%20Tallinn%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tartu",
+   "city": "Tartu",
+   "coordinates": [
+    26.72,
+    58.38
+   ],
+   "institutions": [
+    {
+     "name": "University of Tartu — Institute of Physics",
+     "type": "university",
+     "research": "CLIC accelerator technology (vacuum arcs, field emission), theoretical particle physics.",
+     "url": "https://www.fi.ut.ee/en",
+     "coverage": "limited",
+     "structure": "Institute of Physics, University of Tartu.",
+     "structureUrl": "https://www.fi.ut.ee/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Tartu U.\" / \"Tartu, Inst. Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CLIC (accelerator technology, vacuum breakdown)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, University of Tartu",
+       "topics": "CLIC (accelerator technology, vacuum breakdown)",
+       "url": "https://www.fi.ut.ee/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Veronika Zadin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Kyritsakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roni Koitermaa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tauno Tiirats",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tartu%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, University of Tartu",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.fi.ut.ee/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefan Groote",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stefania De Matteo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marco Frasca",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Tartu%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Tartu%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "EST",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

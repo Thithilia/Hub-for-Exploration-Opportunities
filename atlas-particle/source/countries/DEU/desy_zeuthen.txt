@@ -1,0 +1,22 @@
+@city zeuthen | Zeuthen (Berlin) | 13.62, 52.35
+
+@inst DESY Zeuthen
+city: zeuthen
+type: institute
+url: https://www.desy.de/about_desy/desy/zeuthen/index_eng.html
+research: Particle theory (ZPPT): lattice QCD, higher-order perturbative calculations, supercomputers; nhóm ATLAS Zeuthen (di-Higgs, luminosity measurement); astroparticle physics: IceCube và kính gamma CTAO.
+coverage: partial
+structure: Cơ sở thứ hai của DESY gần Berlin; khoa particle physics Zeuthen do Cigdem Issever đứng đầu. Thành viên nhóm ATLAS Zeuthen được ghi chung ở mục ATLAS của DESY Hamburg.
+structureUrl: https://zppt.desy.de/members/
+scope: Nhóm lý thuyết ZPPT liệt kê đầy đủ theo trang Members (12/2026). Nhóm astroparticle physics Zeuthen chưa được tra.
+
+#unit Particle theory Zeuthen (ZPPT, NIC)
+parent: DESY Zeuthen
+topics: Lattice QCD và high-performance computing (John von Neumann Institute for Computing), higher-loop calculations, phenomenology chính xác.
+url: https://zppt.desy.de/
+src: https://zppt.desy.de/members/
+p: Jeremy Green | Nhà khoa học biên chế; phát ngôn viên nhóm
+pp: Nhà khoa học biên chế (staff) | Peter Marquard; Stefan Schaefer; Hubert Simma
+pp: PD | Jorge Baeza Ballesteros; Mandeep Kaur; Fernando Perez Panadero
+pp: NCS | Baibhab Ray; Philip Pfohl; Giacomo Ruisi; Andres Stump
+pp: EM | Johannes Blümlein; Fred Jegerlehner; Rainer Sommer

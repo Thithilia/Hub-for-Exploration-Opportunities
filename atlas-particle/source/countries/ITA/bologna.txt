@@ -1,0 +1,22 @@
+@city bologna | Bologna | 11.34, 44.49
+
+@inst Università di Bologna — Khoa Vật lý và Thiên văn "Augusto Righi" (DIFA), mảng Vật lý hạt nhân và hạ hạt nhân (cùng INFN Bologna)
+city: bologna
+type: university
+url: https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+research: ATLAS, CMS, LHCb, ALICE; neutrino (DUNE, KM3NeT, CUORE); MUonE, SHiP; astroparticle physics (AMS-02) và gravitational waves (Virgo, Einstein Telescope); future colliders (FCC/IDEA); tính toán lớn và machine learning (trung tâm CNAF của INFN).
+coverage: full
+structure: Mảng nuclear and subnuclear physics của DIFA, Đại học Bologna, làm việc với INFN Bologna và computing centre quốc gia CNAF.
+structureUrl: https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+scope: Danh sách theo mục People của trang mảng nghiên cứu (12/2026), mỗi người có trang ở unibo.it/sitoweb. Bỏ người chỉ làm nuclear physics thuần (n_TOF, FOOT, nuclear structure). Nghiên cứu viên INFN không thuộc trường chưa có trong danh sách này.
+
+#unit Nhóm experimental particle and astroparticle physics
+parent: DIFA, Đại học Bologna và INFN Bologna
+topics: Higgs, top và new physics tại ATLAS và CMS; flavour và CP violation tại LHCb; quark–gluon plasma tại ALICE; neutrino (DUNE, KM3NeT); trigger, luminosity measurement, tính toán và machine learning; gravitational waves.
+url: https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+src: https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+pp: GS | Daniele Bonacorsi; Elena Cuoco; Alessandro Gabrielli; Gilda Scioli; Nicola Semprini Cesari; Maximiliano Sioli; Maurizio Spurio; Mauro Villa; Iacopo Vivarelli; Antonio Zoccoli
+pp: PGS | Carlo Battilana; Francesca Bellini; Sylvie Braibant; Angelo Carbone; Viviana Cavaliere; Manuel Colocci; Marco Cuffiani; Angelo Di Canto; Laura Fabbri; Alessandra Fanfani; Fabio Ferrari; Matteo Franchini; Domenico Galli; Luigi Guiducci; Annarita Margiotta; Nicoletta Mauri; Claudia Patrignani; Lorenzo Rinaldi; Tiziano Rovelli; Sara Valentinetti
+pp: Trợ lý giáo sư / nghiên cứu viên | Stefano De Castro; Giuseppe Levi; Tommaso Diotalevi; Luca Clissa
+p: Sofia Strazzi | Nghiên cứu viên hợp đồng (research fellow)
+pp: NCS | B Rajesh Achari; Mahmoud Abd Elhay Afifi Ali; Emilio Apicella; Martino Bernuzzi; Federico Andrea Guillaume Corchia; Marco Cruciani; Luca Ferragina; Simone Gasperini; Licia Mozzina; Simone Pasquini; Bianca Sabiu

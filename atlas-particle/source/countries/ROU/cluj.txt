@@ -1,0 +1,18 @@
+@city cluj | Cluj-Napoca | 23.59, 46.77
+@inst National Institute for R&D of Isotopic and Molecular Technologies (INCDTIM), Cluj-Napoca
+city: cluj
+type: institute
+url: https://www.itim-cj.ro/
+research: ATLAS.
+coverage: limited
+structure: Data Center (ATLAS Tier-2 grid site), INCDTIM.
+structureUrl: https://www.itim-cj.ro/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "INCDTIM, Cluj Napoca" / "Babes-Bolyai U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: INCDTIM
+topics: ATLAS
+url: https://www.itim-cj.ro/
+src: https://inspirehep.net/literature?q=aff%20%22INCDTIM%2C%20Cluj%20Napoca%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Babes-Bolyai%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriel Popeneciu; Ioan Bogdan Belean; Iuliu Adrian Nadas
+

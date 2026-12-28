@@ -1,0 +1,30 @@
+@city barcelona | Barcelona | 2.17, 41.39 | 14, 22
+@inst Institut de Ciències del Cosmos, Universitat de Barcelona (ICCUB)
+city: barcelona
+type: university
+url: https://icc.ub.edu/
+research: LHCb (flavour physics, rare decays, CP violation, SciFi tracker và electronics/ASICs), theoretical particle physics (neutrino phenomenology và global fits, effective field theories, QCD và heavy quarkonium, flavour physics), quantum field theory, string theory, holography, black holes và gravitation, theoretical cosmology.
+coverage: partial
+structure: Institute của Universitat de Barcelona (Severo Ochoa/María de Maeztu); gồm astrophysics, cosmology, nuclear và atomic physics, particle physics và technology unit.
+structureUrl: https://icc.ub.edu/people
+scope: Theo trang People của ICCUB (12/2026), chỉ giữ người thuộc mảng particle physics, gravitation và theoretical cosmology. "Field of Research" ghi trên hồ sơ từng người khi có; với người không ghi lĩnh vực (phần lớn nghiên cứu sinh) thì xếp nhóm theo bài trên INSPIRE-HEP (LHCb/hep-ex hoặc hep-th/hep-ph/gr-qc); người không xác định được lĩnh vực đã bỏ. Bỏ astrophysics, observational cosmology, nuclear, atomic physics và nhân viên kỹ thuật/hành chính.
+
+#unit Experimental Particle Physics (LHCb)
+parent: ICCUB
+topics: LHCb, flavour physics, CP violation, SciFi tracker, front-end electronics.
+url: https://icc.ub.edu/
+src: https://icc.ub.edu/people ; https://inspirehep.net/literature?q=aff%20%22ICC%2C%20Barcelona%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ học thuật (academic staff) | Lluís Garrido Beltrán; David Gascón Fora; Eugeni Graugés Pous; Carla Marín Benito; Eduardo Picatoste Olloqui; Ricard Vázquez Gómez
+pp: PD | Felipe Luan Souza de Almeida
+pp: NCS | Paloma Laguarta González; Albert López Huertas; Ernest Olivart Pino; Alejandro Rodriguez Alvarez; Pol Vidrier Villalba; Marc Salvador Carreté; Aniol Lobo Salvia; David Mazzanti Tarancon; Matthias Werner
+p: Sergio Gómez Fernández | Chưa rõ chức danh (nguồn không phân loại)
+
+#unit Theoretical Particle Physics, Gravitation and Cosmology
+parent: ICCUB
+topics: Neutrino phenomenology, EFT, QCD, flavour physics, string theory, holography, black holes, theoretical cosmology.
+url: https://icc.ub.edu/
+src: https://icc.ub.edu/people ; https://inspirehep.net/literature?q=aff%20%22ICC%2C%20Barcelona%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ học thuật (academic staff) | Iñigo Asiáin Jiménez; Pablo Bueno Gomez; Jorge Casalderrey Solana; Roberto Emparan García de Salazar; Miguel Ángel Escobedo Espinosa; Domènec Espriu Climent; Bartomeu Fiol Núñez; Jaume Garriga Torres; Cristiano Germani; María Concepción González García; Sergi González-Solís De La Fuente; Jaume Guasch Inglada; Sofyan Iblisdir; David Mateos Solé; Federico Mescia; Alessio Notari; Jorge G. Russo; Jordi Salvadó Serra; Joan Solà Peracaula; Joan Soto Riera; Josep Taron Roca; Juan Torres Rincón; Javier Virto Iñigo
+p: Joaquím Gomis Torné | Chưa rõ chức danh (nguồn không phân loại)
+pp: PD | Pau Figueras Barnera; Jeremias Aguilera Damia; Bernat Capdevila Soler; Adrià Gómez Valent; Cristobal Laporte; Miguel Vanvlasselaer; Anne Katherine Burns; Javier Moreno Gonzalez
+pp: NCS | Mikaela Salomé Carrasco Hidalgo; Arturo Pérez Roncero; Stefano Trezzi; Pedro Tarancón Álvarez; Matteo Gabriel Marrone; Aitor Vicente Cano; Abel Muñoz Navarro; Stefan Meiser; Pau Solé Vilaró; Pablo Tejerina Pérez; Amanda Green Salinas; Sandra Tomàs Valls; Keyun Wu; Laia Montellà Manuel; Marisol Traforetti; Alex González Fuentes

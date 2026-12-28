@@ -1,0 +1,111 @@
+@city didcot | Didcot (Harwell) | -1.31, 51.57 | -44, 20
+
+@inst STFC Rutherford Appleton Laboratory — Particle Physics Department (PPD)
+city: didcot
+type: institute
+url: https://www.ppd.stfc.ac.uk/
+research: Phòng thí nghiệm quốc gia về particle physics của Vương quốc Anh: ATLAS, CMS, LHCb, neutrino (T2K, Hyper-K, DUNE), dark matter và Phòng thí nghiệm ngầm Boulby, electric dipole moment neutron, tính toán (Tier-1 GridPP), detector R&D; văn phòng liên lạc của Vương quốc Anh tại CERN.
+coverage: full
+structure: Particle Physics Department (PPD) của STFC tại Rutherford Appleton Laboratory, Daresbury và Phòng thí nghiệm ngầm Boulby; giám đốc Sinead Farrington (từ 7/2024). Các nhóm ATLAS, CMS, LHCb, Neutrino, Dark Matter, EDM, Computing, Boulby.
+structureUrl: https://www.ppd.stfc.ac.uk/about/our-team/
+scope: Danh sách đầy đủ theo trang Our team (12/2026); trang chỉ ghi chức danh chung "Physicist" nên không tách postdoc với nhà khoa học biên chế. Bỏ nhân viên hành chính, truyền thông và an toàn.
+
+#unit Particle Physics Department (PPD)
+parent: STFC
+topics: ATLAS, CMS, LHCb, T2K/Hyper-K/DUNE, dark matter (LZ), Boulby, EDM, Tier-1 GridPP, detector.
+url: https://www.ppd.stfc.ac.uk/
+src: https://www.ppd.stfc.ac.uk/about/our-team/
+p: Abanti Ranadhir Sahasransu | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Abdeslem Djaoui | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Alessandra Latham | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Alex Rogovskiy | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Alice Hamer | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Alison Elliot | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Andra Pirvu | Quản lý dự án
+p: Anna Holin | Trưởng nhóm Neutrino
+p: Antonis Papanestis | Trưởng nhóm LHCb
+p: Ashlea Kemp | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Atanu Modak | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Austin Ball | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Ben Smart | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Benjamin Kerridge | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Beth Green | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Bill Murray | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Brij Kishor Jashal | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Bruce Gallop | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Caitlin McCaugherty | Quản lý dự án
+p: Chris Brew | Kỹ sư/kỹ thuật (Grid Site Manager)
+p: Christopher Toth | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Christopher Townsley | Quản lý dự án
+p: Claire Shepherd-Themistocleous | Trưởng nhóm CMS
+p: Craig Sawyer | Trưởng nhóm ATLAS
+p: David Kelsey | Trưởng nhóm Computing
+p: David Petyt | Nhà khoa học cao cấp (senior scientist)
+p: Debra Dewhurst | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Dmitry Emeliyanov | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Edd Dibley | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Emmanuel Olaiya | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Federico Nova | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Fergus Wilson | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Fred Wickens | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Gary Mottershead | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: George Pinkney | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Giulio Villani | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Glenn Patrick | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Henrique Araujo | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Ian Tomalin | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Isobel Sargeant | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Ivana Hristova | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Jacob Linacre | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: James Frost | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Jens Dopke | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Joanna Thompson | Trưởng Văn phòng liên lạc Vương quốc Anh tại CERN
+p: Joe McLaughlin | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Julia Puputti | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Julie Kirk | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Jyoti Prakash Biswal | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Kate Whalen | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Katy Ellis | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Kevin Dunford | Kỹ sư/kỹ thuật (Systems Administrator)
+p: Konstantinos Manolopoulos | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Kristian Harder | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Lei Zhang | Quản lý dự án
+p: Liban Warsame | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Linda Cornwall | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Lisa Wootton | Quản lý dự án
+p: Louise Yeoman | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Luke Pickering | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Maaike Bloem | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Mark Tucker | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Maurits van der Grinten | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Monika Wielers | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Paul Scovell | Nhà khoa học cao cấp (senior scientist)
+p: Pawel Majewski | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Peter Phillips | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Rhys Owen | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Robert Smith | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Robin Middleton | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Sajan Easo | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Sam Harper | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Sammy Valder | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Sandeep Gopalam | Quản lý dự án
+p: Sean Paling | Giám đốc Phòng thí nghiệm ngầm Boulby
+p: Sean Robinson | Kỹ sư/kỹ thuật (System Administrator)
+p: Sergey Balashov | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Sinead Farrington | Giám đốc Particle Physics Department (PPD)
+p: Stefania Ricciardi | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Stephen Burke | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Steve McMahon | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Stewart Martin-Haugh | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Tai-Hua Lin | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Thomas Reis | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Thomas Schuh | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Thomas Williams | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Tim Adye | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Tim Martin | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Toby Cunniffe | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Tom Longman | Kỹ sư/kỹ thuật (System Administrator)
+p: Tomislav Vladisavljevic | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Will Buttinger | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: William Panduro Vazquez | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)
+p: Zhige (Gary) Zhang | Nhà vật lý (physicist; nguồn không phân loại biên chế/postdoc)

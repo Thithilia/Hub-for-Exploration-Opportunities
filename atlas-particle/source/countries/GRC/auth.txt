@@ -1,0 +1,39 @@
+@city thessaloniki | Thessaloniki | 22.94, 40.64
+@inst Aristotle University of Thessaloniki — School of Physics
+city: thessaloniki
+type: university
+url: https://www.physics.auth.gr/en
+research: ATLAS (Micromegas NSW, Higgs, BSM), ESSnuSB, theoretical physics (cosmology-particle interface, holography, inflation), nuclear-matter theory (neutron stars).
+coverage: limited
+structure: Department of Nuclear and Elementary Particle Physics, School of Physics, AUTh (cùng thành viên Hellenic Open University ở ATLAS).
+structureUrl: https://www.physics.auth.gr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Aristotle U., Thessaloniki" / "Thessaloniki U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Aristotle University of Thessaloniki
+topics: ATLAS, Micromegas NSW, Higgs, BSM
+url: https://www.physics.auth.gr/en
+src: https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chariclia Petridou; Dimitrios Sampsonidis; Kostas Kordas; Spyros Tzamarias; Konstantinos Bachas; Spyridon Argyropoulos; Dimitra Amperiadou; Dimitrios Iliadis; Eirini Kasimi; Christos Lampoudis; Antonios Leisos; Alexandros Marantis; Spyros Merianos; Angelos Tsiamis; Apostolos Tsirigotis; Dmitriy Zubov; Maria-Evanthia Tsopoulou
+
+#unit ESSnuSB
+parent: Aristotle University of Thessaloniki
+topics: ESSnuSB, neutrino physics
+url: https://www.physics.auth.gr/en
+src: https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Fasoula; Ioannis Karakoulias
+
+#unit Theoretical physics
+parent: Aristotle University of Thessaloniki
+topics: Holography, inflation, supersymmetric models, BSM
+url: https://www.physics.auth.gr/en
+src: https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anastasios C. Petkou; Constantinos Pallis; Asterios T. Papadopoulos; Evangelos G. Filothodoros; Euaggelos E. Zotos; Songyuan Li
+
+#unit Nuclear and hadronic matter theory
+parent: Aristotle University of Thessaloniki
+topics: Dense matter equation of state, neutron stars
+url: https://www.physics.auth.gr/en
+src: https://inspirehep.net/literature?q=aff%20%22Aristotle%20U.%2C%20Thessaloniki%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Thessaloniki%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Charalampos C. Moustakidis; K. Folias; Pavlos Laskos-Patkos
+

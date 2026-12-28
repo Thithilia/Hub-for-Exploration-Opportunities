@@ -1,0 +1,17 @@
+@inst Sogang University — Department of Physics và CQUeST
+city: seoul
+type: university
+url: https://physics.sogang.ac.kr/
+research: TH (incl. CQUeST).
+coverage: limited
+structure: Sogang University — Department of Physics và CQUeST.
+structureUrl: https://physics.sogang.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sogang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TH (incl. CQUeST)
+parent: Sogang University
+topics: TH (incl. CQUeST)
+url: https://physics.sogang.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bum-Hoon Lee; Jeong-Hyuck Park; Stefano Scopel; Wontae Kim; Sugumi Kanno; Mu-In Park; Y.M. Cho; Soumya Adhikari; Junho Hong; Somyadip Thakur; Sourav Roychowdhury; Abhishek Roy; Prasenjit Sanyal; Sangheon Yun; Chanyoung Joung; Geum Lee; Gaurav Tomar; Sojeong Cheong; Hun Jang; Myungseok Eune; Mungon Nam; Sunghyun Kang
+

@@ -1,0 +1,256 @@
+@inst DESY — Deutsches Elektronen-Synchrotron, Ban Vật lý năng lượng cao (FH), các nhóm thực nghiệm
+city: hamburg
+type: institute
+url: https://particle-physics.desy.de/
+research: ATLAS (Higgs, top quark, new physics, silicon tracker ITk), CMS (top, Higgs, QCD, tracker và calorimeter HGCAL), Belle II (CP violation, rare decays, tau, pixel detector PXD), ALPS II và IAXO/MADMAX (axion và light particles), công nghệ detector cho future colliders (FTX).
+coverage: full
+structure: Particle Physics division (FH) của DESY gồm các nhóm ATLAS (Ingrid-Maria Gregor tại Hamburg, Klaus Mönig tại Zeuthen), CMS (Isabell Melzer-Pellmann), Belle II (Armine Rostomyan), ALPS (Axel Lindner), FTX (Frank Gaede) và Lý thuyết (Christophe Grojean).
+structureUrl: https://particle-physics.desy.de/research/research_groups/index_eng.html
+scope: Danh sách đầy đủ theo trang thành viên của từng nhóm ATLAS, CMS, Belle II và ALPS (12/2026). Bỏ thư ký, sinh viên, thực tập sinh và trợ lý sinh viên. Nhóm ATLAS gồm cả thành viên ở cơ sở Zeuthen.
+
+#unit ATLAS
+parent: DESY FH
+topics: Higgs và di-Higgs, top quark, searches for new physics, Monte Carlo simulation, nâng cấp silicon tracker ITk, Detector R&D silicon.
+url: https://atlas.desy.de/
+src: https://atlas.desy.de/members/
+p: Ingrid-Maria Gregor | Trưởng nhóm; nhà khoa học biên chế
+p: Klaus Moenig | Trưởng nhóm; nhà khoa học biên chế
+p: Krisztian Peters | Trưởng nhóm; nhà khoa học biên chế
+p: Felix Ahlers | NCS
+p: Daiya Akiyama | PD
+p: Ludovica Aperio Bella | Nhà khoa học biên chế (staff); Team Leader SM
+p: Dario Ariza | Kỹ sư
+p: Soeren Ahrens | Kỹ sư
+p: Jan-Hendrik Arling | Nhà khoa học biên chế (staff)
+p: Lukas Bauckhage | NCS
+p: Lukas Bayer | NCS
+p: Mirko Becker | Kỹ thuật viên
+p: Katharina Behr | Nhà khoa học biên chế (staff)
+p: Annika Behrendt | Kỹ thuật viên
+p: Carl Beichert | Kỹ thuật viên
+p: Vlad Dumitru Berlea | PD
+p: Lydia Beresford | Trưởng nhóm nghiên cứu trẻ
+p: Andjela Besir | NCS
+p: Ingo Bloch | Nhà khoa học biên chế (staff)
+p: Johanna Bork | Kỹ thuật viên
+p: Christian Camien | Kỹ thuật viên
+p: Julia Cardoso Silva | PD
+p: Naomi Davis | PD
+p: Sergio Diez Cornell | Nhà khoa học biên chế (staff)
+p: Levi Evans | PD
+p: Ono Feyens | NCS
+p: Luca Franco | PD
+p: Laura Franconi | PD
+p: Max Fusté Costa | NCS
+p: Simran Sunil Gurdasani | PD
+p: John Hallford | PD
+p: Sarah Heim | Nhà khoa học biên chế (staff); Team Leader Higgs analysis, ATLAS Upgrade
+p: Yannik Hoffmann | NCS
+p: Lukas Hoepermann | Kỹ sư
+p: Cedrine Huegli | PD
+p: Eric Hüpel | Kỹ thuật viên
+p: Lennart Huth | Nhà khoa học biên chế (staff)
+p: Cigdem Issever | Nhà khoa học biên chế (staff)
+p: Stefan Katsarov | NCS
+p: Judith Katzy | Nhà khoa học biên chế (staff); Team Leader Top and Top associated Higgs analysis, Monte Carlo Simulation
+p: Finn King | PD
+p: Torsten Külper | Kỹ thuật viên
+p: Thorsten Kuhl | Nhà khoa học biên chế (staff)
+p: Stephan Lachnit | NCS
+p: Peilin Li | NCS
+p: Ewelina Lobodzinska | Nhà khoa học biên chế (staff)
+p: Mihaela Marinescu | PD
+p: Sadia Marium | PD
+p: Konstantin Mauer | NCS
+p: Federico Meloni | Nhà khoa học biên chế (staff); Team Leader SMB
+p: Hagen Moebius | NCS
+p: Chilufya Mwewa | PD
+p: Wandile Nzuza | NCS
+p: Serhat Oerdek | PD
+p: Martina Ojeda | Trưởng nhóm nghiên cứu trẻ
+p: Priscilla Pani | Nhà khoa học biên chế (staff)
+p: Constant Peeters | NCS
+p: Frauke Poblotzki | Kỹ sư
+p: Lucas Pyziak | NCS
+p: Martin Renzmann | Kỹ thuật viên
+p: Lukas Roscher | NCS
+p: Leila Rostamvand | Kỹ thuật viên
+p: David Rousso | PD
+p: Christian Sander | Nhà khoa học biên chế (staff)
+p: Leonor Santos Pereira Trigo | NCS
+p: Anuranjan Sarkar | NCS
+p: Judith Schlaadt | NCS
+p: Stefan Schmitt | Nhà khoa học biên chế (staff)
+p: Claudia Seitz | Nhà khoa học biên chế (staff)
+p: Supriya Sinha | PD
+p: Elizaveta Sitnikova | PD
+p: Henry Jesper van der Smagt | NCS
+p: Annalena Sorhage | Kỹ thuật viên
+p: David South | Nhà khoa học biên chế (staff)
+p: Simon Spannagel | Nhà khoa học biên chế (staff); Team Leader Silicon Detector R&D
+p: Weronika Stanek-Maslouska | PD
+p: Nicholas Styles | Nhà khoa học biên chế (staff)
+p: Kerstin Tackmann | Nhà khoa học biên chế (staff)
+p: Yuma Uematsu | PD
+p: Anastasiia Velyka | PD
+p: Gianpiero Vignola | PD
+p: Mariana Isabel Vivas Albornoz | NCS
+p: Chen Wang | PD
+p: Xilin Wang | NCS
+p: Daniel Werner | NCS
+
+#unit CMS
+parent: DESY FH
+topics: Top quark physics và toponium, Higgs, QCD và parton distribution functions, searches for new physics, nâng cấp tracker và calorimeter HGCAL, luminosity measurement (BRIL), quantum machine learning.
+url: https://cms.desy.de/
+src: https://cms.desy.de/cms_members/
+p: Aenne Abel | NCS
+p: Abbas Agah | Kỹ thuật viên
+p: Efstathios Agrafiotis | NCS
+p: Aviral Akhil | NCS
+p: Dennis Albrecht | Kỹ sư
+p: Maria Aldaya Martín | Nhà khoa học biên chế (staff)
+p: Juliette Alimena | Nhà khoa học biên chế (staff)
+p: Iakov Andreev | NCS
+p: Mads Baattrup | NCS
+p: Ole Arnt Bach | Kỹ sư
+p: Saurav Bania | NCS
+p: Jasmin Becks | NCS
+p: Olaf Behnke | Nhà khoa học biên chế (staff)
+p: Freya Blekman | Nhà khoa học biên chế (staff)
+p: Kerstin Borras | Nhà khoa học biên chế (staff)
+p: Rasmus Bouncken | Kỹ sư
+p: Letícia Braga da Rosa | NCS
+p: Alan Campbell | EM
+p: Cesare Cazzaniga | PD
+p: Suman Chatterjee | PD
+p: Lucia Coll Saravia | NCS
+p: Malinda De Silva | PD
+p: Svenja Diekmann | PD
+p: Doris Eckstein | Nhà khoa học biên chế (staff)
+p: Apranik Fatehi | NCS
+p: Frank Gaede | Trưởng nhóm; nhà khoa học biên chế
+p: Elisabetta Gallo | Nhà khoa học biên chế (staff)
+p: Yura Gavrikov | Nhà khoa học biên chế (staff)
+p: Achim Geiser | Nhà khoa học biên chế (staff)
+p: Max Goblirsch-Kolb | Nhà khoa học biên chế (staff)
+p: Moritz Guthoff | Nhà khoa học biên chế (staff)
+p: Nina Herfort | NCS
+p: Andreas Hinzmann | Nhà khoa học biên chế (staff)
+p: Hannes Jung | EM
+p: Matthias Kasemann | EM
+p: Oliver King | NCS
+p: Roman Kogler | Nhà khoa học biên chế (staff)
+p: Dirk Krücker | EM
+p: Katja Krüger | Nhà khoa học biên chế (staff)
+p: Finn Labe | PD
+p: Joschua Lähn | Kỹ thuật viên
+p: Wolfgang Lange | EM
+p: Antoine Laudrain | PD
+p: Junsu Lee | NCS
+p: Ming-Yan Lee | PD
+p: Daina Leyva Pernia | PD
+p: Katerina Lipka | Nhà khoa học biên chế (staff)
+p: Wolfgang Lohmann | EM
+p: Thomas Madlener | PD
+p: Yehia Mahmoud | NCS
+p: Jacopo Malvaso | NCS
+p: Rainer Mankel | EM
+p: Ingo Martens | Nhà khoa học biên chế (staff)
+p: Holger Maser | Kỹ thuật viên
+p: Isabell Melzer-Pellmann | Trưởng nhóm; nhà khoa học biên chế
+p: Mikel Mendizabal Morentin | PD
+p: Andreas Meyer | Trưởng nhóm; nhà khoa học biên chế
+p: Mohammad Nasir Jan Momed | NCS
+p: Saverio Monaco | NCS
+p: Andreas Mussgiller | Trưởng nhóm; nhà khoa học biên chế
+p: Lakshmi Priya Nair | PD
+p: Andreas Nürnberg | Nhà khoa học biên chế (staff)
+p: Jiwon Park | PD
+p: Florent Préau | NCS
+p: Anna Przybyl | NCS
+p: Alexei Raspereza | Nhà khoa học biên chế (staff)
+p: Oskar Reichelt | Kỹ sư
+p: Mathias Reinecke | Kỹ sư
+p: Thomas Schörner | Nhà khoa học biên chế (staff)
+p: Paul Schütze | PD
+p: Christian Schwanenberger | Nhà khoa học biên chế (staff)
+p: Dennis Schwarz | PD
+p: Felix Sefkow | Nhà khoa học biên chế (staff)
+p: Daria Selivanova | NCS
+p: Jamal Slim | Nhà khoa học biên chế (staff)
+p: Rosalía Soto Rey | NCV
+p: Anurag Sritharan | NCS
+p: Matin Torkian | NCS
+p: Soumyaa Vashishtha | NCS
+p: Christian Voss | Nhà khoa học biên chế (staff)
+p: Haoyu Wang | NCS
+p: Yuxiao Wang | NCS
+p: Roberval Walsh | Nhà khoa học biên chế (staff)
+x: Rainer Wallny | KM
+p: Christian Wessel | PD
+p: Katarzyna Wichmann | Nhà khoa học biên chế (staff)
+p: Christoph Wissing | Nhà khoa học biên chế (staff)
+p: Ran Xue | PD
+p: Stepan Zakharov | PD
+p: Adam Zuber | Kỹ thuật viên
+
+#unit Belle II
+parent: DESY FH
+topics: CP violation phụ thuộc thời gian, rare B decays, tau physics, pixel detector PXD và tracking CDC.
+url: https://belle2.desy.de/
+src: https://belle2.desy.de/belle_ii_members/
+p: Andrea Aguirre Polo | NCS
+p: Matilde Carminati | NCS
+p: Tia Crane | NCS
+p: Xu Dong | NCS
+p: Mengchuan Du | PD
+p: Andreas Gellrich | Nhà khoa học biên chế (staff)
+p: Debjit Ghosh | PD
+p: Alexander Glazov | Nhà khoa học biên chế (staff)
+p: Xiantao Hou | PD
+p: Thibaud Humair | Trưởng nhóm nghiên cứu trẻ
+p: Meihong Liu | PD
+p: Junli Ma | PD
+p: Riccardo Manfredi | PD
+p: Michele Mantovano | PD
+p: Ana Luisa Moreira de Carvalho | PD
+p: Carsten Niebuhr | EM
+p: Daniel Pitzl | Nhà khoa học biên chế (staff)
+p: Sebastiano Raiz | PD
+p: Dennis Rodermund | NCS
+p: Ami Rostomyan | Trưởng nhóm; nhà khoa học biên chế
+p: Niharika Rout | PD
+p: Justin Skorupa | PD
+p: Petros Stavroulakis | PD
+p: Kerstin Tackmann | Nhà khoa học biên chế (staff)
+p: Maiko Takahashi | Nhà khoa học biên chế (staff)
+p: Richard Volk | NCS
+
+#unit ALPS — light particle searches (axion)
+parent: DESY FH
+topics: Thí nghiệm ánh sáng xuyên tường ALPS II, IAXO, MADMAX, single-photon detectors, gravitational waves tần số cao.
+url: https://alps.desy.de/
+src: https://alps.desy.de/our_group/
+p: Axel Lindner | Trưởng nhóm; nhà khoa học biên chế
+p: Friederike Januschek | Trưởng nhóm; nhà khoa học biên chế
+p: Louis Helary | Nhà khoa học biên chế (staff)
+p: Jörn Schaffran | Nhà khoa học biên chế (staff)
+p: Aaron Spector | Nhà khoa học biên chế (staff)
+p: Christoph Reinhardt | Nhà khoa học biên chế (staff)
+p: Jacob Egge | PD
+p: Ali Farzanehpoor Alwars | PD
+p: Daniel Hartwig | PD
+p: Katinka Horn | PD
+p: Ruth Jacobs | PD
+p: Elmeri Rivasto | PD
+p: Lovisa Rygaard | PD
+p: Jose Alejandro Rubiera Gimeno | PD
+p: Henry Frädrich | NCS
+p: David Leppla-Weber | NCS
+p: Bastien Smette | NCS
+p: Laura Roberts | NCS
+p: Sandy Croatto | Kỹ sư
+p: David Reuther | Kỹ sư
+p: Sven Karstensen | Kỹ sư
+x: Uwe Schneekloth | KM

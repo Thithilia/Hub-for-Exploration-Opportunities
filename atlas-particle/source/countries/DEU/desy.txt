@@ -1,0 +1,27 @@
+@city hamburg | Hamburg | 9.99, 53.55
+
+@inst DESY — Deutsches Elektronen-Synchrotron (Hamburg), Nhóm Lý thuyết (T)
+city: hamburg
+type: institute
+url: https://theory-hamburg.desy.de/
+research: Trung tâm nghiên cứu accelerator lớn nhất nước Đức (thuộc Hiệp hội Helmholtz). Nhóm lý thuyết: Higgs và physics beyond the Standard Model, QCD và effective theories SCET, particle cosmology và gravitational waves, dark matter và quantum sensors, string theory và mathematical physics. Thực nghiệm: ATLAS, CMS, Belle II, ALPS II (axion), future colliders.
+coverage: full
+structure: Nhóm Lý thuyết DESY Hamburg (trưởng nhóm Christophe Grojean), gắn với Cụm xuất sắc "Quantum Universe" cùng Đại học Hamburg. Các nhóm thực nghiệm của Particle Physics division (FH) được ghi ở mục riêng; cơ sở Zeuthen ghi ở mục DESY Zeuthen.
+structureUrl: https://theory-hamburg.desy.de/members/index_eng.html
+scope: Nhóm Lý thuyết Hamburg đủ danh sách theo trang Members (12/2026). Bỏ thư ký.
+
+#unit DESY Theory Group (Hamburg)
+parent: DESY
+topics: Higgs và physics beyond the Standard Model, QCD và SCET, collider phenomenology, particle cosmology và gravitational waves, dark matter, string theory và mathematical physics.
+url: https://theory-hamburg.desy.de/
+src: https://theory-hamburg.desy.de/members/index_eng.html
+p: Christophe Grojean | Nhà khoa học biên chế; trưởng nhóm lý thuyết
+pp: Nhà khoa học biên chế (staff) | Rafael Aoude; Abhishek Banerjee; Till Bargheer; Simone Blasi; Johannes Braathen; Markus Diehl; Elina Fuchs; Thomas Konstandin; Zoltan Nagy; Aditya Pathak; Elli Pomoni; Jürgen Reuter; Kai Schmidt-Hoberg; Volker Schomerus; Geraldine Servant; Frank Tackmann; Jörg Teschner; Georg Weiglein; Alexander Westphal
+pp: Nghiên cứu sau tiến sĩ (DESY fellow) | Lukas Allwicher; Francisco Arco; Roger Balsach; Giulio Barni; Arindam Bhattacharya; Pieter Bomans; Davide Bonomi; John Carlton; Sauro Carlotti; Felix Egle; Gonzalo Fernandez Casas; Xucheng Gan; Waltraut Knop; Qiuyue Liang; Enrico Marchetto; Gabriel Massoni Salla; Adriana Menkara; Shota Nagakawa; Wrishik Naskar; Emanuelle Pinsard; Ana L. Retore; Paul Ryan; Torben Skrzypek; Nika Sokolova; Matthias Weißwange; Mitchell Woolley; Zhen Xu
+pp: NCS | Damiano Barcaro; Matteo Baroni; Nabeen Bhusal; Sara Bianco; Guido Bonori; Lucas Cesinger; Matan Kaufman; Julie M. Knudsen; Francesco Mangialardi; Fabio Mantegazza; Giacomo Micheli; Riccardo Natale; Debankana Nath; Nicole Oberth; Enrico Perboni; Paolo Pianizzola; Giovanni Ravazzini; Jonas Scheibler; Tabea Siebrecht; Bruno Siqueira Eduardo; Rita L. Vadala
+pp: EM | Ahmed Ali; Wilfried Buchmüller; Hans Kastrup; István Montvay; Andreas Ringwald; Gerrit Schierholz; Barbara Schrempp; Fridger Schrempp
+x: Rafael Porto | Trưởng nhóm GWAT (liên kết)
+x: Samuel Witte | Royal Society Fellow (liên kết)
+x: Felix Kling | Nghiên cứu sau tiến sĩ liên kết (UC Irvine)
+xx: Nghiên cứu sinh liên kết (Đại học Hamburg) | Martina Cataldi; Benedetta Russo; Riccardo Sacerdoti
+xx: Nghiên cứu sau tiến sĩ liên kết (chương trình OCPC) | Yan Luo; Hao Sun

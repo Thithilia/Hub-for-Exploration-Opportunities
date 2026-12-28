@@ -1,0 +1,18 @@
+@city rostov | Rostov-on-Don | 39.72, 47.23
+@inst Southern Federal University — Faculty of Physics
+city: rostov
+type: university
+url: https://sfedu.ru/www/stat_pages22.show?p=ENG/main/M
+research: Dark matter phenomenology, cosmology-particle interface.
+coverage: limited
+structure: Faculty of Physics, SFedU (Rostov-on-Don).
+structureUrl: https://sfedu.ru/www/stat_pages22.show?p=ENG/main/M
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Southern Federal U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Southern Federal University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://sfedu.ru/www/stat_pages22.show?p=ENG/main/M
+src: https://inspirehep.net/literature?q=aff%20%22Southern%20Federal%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Timur Bikbaev; Artem Kharakhashyan; Vladimir Korchagin; Danila Sopin
+

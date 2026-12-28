@@ -1,0 +1,18 @@
+@inst TU Wien — Institute for Theoretical Physics, Fundamental Interactions Group
+city: vienna
+type: university
+url: https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group
+research: Gravity, asymptotic symmetries và black holes (flat-space và Carrollian holography), QCD, quark-gluon plasma và heavy-ion collisions (glasma, kinetic theory, lattice machine learning), string theory, supergravity và holography, string phenomenology, compactifications, cosmology và gravitational waves.
+coverage: full
+structure: Fundamental Interactions Group thuộc Institute for Theoretical Physics (E136), Faculty of Physics, TU Wien.
+structureUrl: https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group
+scope: Theo trang Fundamental Interactions Group của ITP (12/2026; trang wiki ghi bản sửa cũ nên danh sách có thể chưa cập nhật). Trang không tách giáo sư và các staff khác, không tách nghiên cứu sinh với học viên thạc sĩ.
+
+#unit Fundamental Interactions Group
+parent: Institute for Theoretical Physics, TU Wien
+topics: Gravity, black holes, asymptotic symmetries, QCD, quark-gluon plasma, string theory, holography, string phenomenology.
+url: https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group
+src: https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group
+pp: Senior, junior và associated staff | Herbert Balasin; Kirill Boguslavski; Daniel Grumiller; Andreas Ipp; Benjamin Koch; Radoslav Rashkov; Anton Rebhan; Harald Skarke; Timm Wrase
+pp: PD | Adrien Fiorucci; Iva Lovrekovic; Daniel Junghans; David Müller; Rohan Poojary; Romain Ruzziconi
+pp: Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách) | Florian Ecker; Matteo Favoni; Ludwig Horer; Paul Hotzy; Josef Leutgeb; Markus Leuthner; Florian Lindenbauer; Jonas Mager; Christoph Roupec; Daniel Schuh

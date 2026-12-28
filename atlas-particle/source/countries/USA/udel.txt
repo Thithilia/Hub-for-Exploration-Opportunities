@@ -1,0 +1,25 @@
+@city newark_de | Newark, DE | -75.75, 39.68 | state=DE
+@inst University of Delaware — Department of Physics and Astronomy
+city: newark_de
+type: university
+url: https://www.physics.udel.edu/
+research: IceCube (Bartol Research Institute), theoretical particle physics.
+coverage: limited
+structure: University of Delaware — Department of Physics and Astronomy.
+structureUrl: https://www.physics.udel.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Delaware (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit IceCube (Bartol Research Institute)
+parent: Delaware
+topics: IceCube (Bartol Research Institute)
+url: https://www.physics.udel.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Delaware%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. Stanev; D. Seckel; P.A. Evenson; J.G. Gonzalez; S. Tilav; Abdul Rehman; Spencer N. Axani; Miles Garcia; C. Lin; N.M. Amin; Aswathi Balagopal V.; R. Koirala; Paras Koundal; A. Leszczyńska; H. Pandya; Masooma Sarfraz
+
+#unit Theoretical particle physics
+parent: Delaware
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.udel.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Delaware%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qaisar Shafi; Marianna S. Safronova; Jason Arakawa; Juan P. Luengas; Harikrishnan Ramani; Muhammad Hani Zaheer
+

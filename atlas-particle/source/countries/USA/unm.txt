@@ -1,0 +1,32 @@
+@city albuquerque_nm | Albuquerque, NM | -106.65, 35.08 | state=NM
+@inst University of New Mexico — Department of Physics and Astronomy
+city: albuquerque_nm
+type: university
+url: https://physics.unm.edu/
+research: ATLAS, PHENIX và CCM, theoretical particle physics.
+coverage: limited
+structure: University of New Mexico — Department of Physics and Astronomy.
+structureUrl: https://physics.unm.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UNM (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UNM
+topics: ATLAS
+url: https://physics.unm.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UNM%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sally Seidel; Andrew Donald Gentry; Mohamed Hijas Mohamed Farook; Saheed Akintunde Oyeniran; Josef Daniel Sorenson; Yinmiao Wang; Radek Novotny
+
+#unit PHENIX và CCM
+parent: UNM
+topics: PHENIX và CCM
+url: https://physics.unm.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UNM%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | D.E. Fields; M. Gold; S. Butsyk; A. Datta; J.A. Key; I. Younus
+
+#unit Theoretical particle physics
+parent: UNM
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.unm.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UNM%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rouzbeh Allahverdi; Huaiyu Duan; Anson Kost
+

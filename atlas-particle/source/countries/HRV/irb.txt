@@ -1,0 +1,43 @@
+@city zagreb | Zagreb | 15.98, 45.81
+@inst Ruđer Bošković Institute — Laboratory for Particle Physics và Division of Theoretical Physics
+city: zagreb
+type: institute
+url: https://www.irb.hr/eng
+research: CMS (tracker, Higgs, BSM, top), ESSnuSB (neutrino physics), theoretical particle physics (hadron physics, flavour physics, perturbative QCD, string theory, noncommutative field theory, supergravity).
+coverage: partial
+structure: Laboratory for Particle Physics (Division of Experimental Physics) và Laboratory for Particle Physics and Cosmology / Laboratory for Theoretical Physics (Division of Theoretical Physics), Ruđer Bošković Institute (Zagreb).
+structureUrl: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees
+scope: CMS: đủ theo danh sách nhân viên Laboratory for Particle Physics (12/2026). Theory: chức danh theo trang Employees của Division of Theoretical Physics (chỉ đọc được trang đầu, A–I, phân trang không truy cập được); người còn lại từ INSPIRE-HEP. ESSnuSB: từ INSPIRE (Stipčević thuộc Photonics and Quantum Optics).
+
+#unit Laboratory for Particle Physics (CMS)
+parent: Division of Experimental Physics, Ruđer Bošković Institute
+topics: CMS, silicon tracker, Higgs, BSM, top quark, hadron spectroscopy
+url: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics
+src: https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees ; https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06
+pp: Head of laboratory | Vuko Brigljević
+pp: Senior scientist | Pedrame Bargassa
+pp: Senior research associate | Dinko Ferenček; Tatjana Šuša; Saša Ceci
+pp: Research associate | Krešimir Jakovčić; Antonija Utrobičić; Patrick Asenov
+pp: PD | Kuldeep Deka
+pp: Project associate | Sacha Samson Nohan Cormenier
+pp: NCS | Erwan Sebastien Larie-Kerboull
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrei Starodumov; Bhakti Kanulal Chitroda; Tania Robens
+
+#unit ESSnuSB và neutrino physics
+parent: Division of Experimental Physics, Ruđer Bošković Institute
+topics: ESSnuSB, neutrino beams, CP violation
+url: https://www.irb.hr/eng
+src: https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Budimir Kliček; Mario Stipčević; Doris Barčot; E. Abad Díaz; Monojit Ghosh; Leon Halić; Mahesh Jakkapu; B. Kovač
+
+#unit Theoretical particle physics
+parent: Division of Theoretical Physics, Ruđer Bošković Institute
+topics: Hadron physics, flavour physics, perturbative QCD, string theory, higher gauge theory, noncommutative field theory, supergravity, BSM
+url: https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics
+src: https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees ; https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06
+pp: Head of laboratory | Blaženka Melić; Athanasios Chatzistavrakidis
+pp: Senior research associate | Goran Duplančić; Anđelo Samsarov; Ivan Nišandžić
+pp: Research associate | Alexandros Spyridon Arvanitakis; Danijel Jurman
+pp: PD | Andrea Gurgone; Anjali Abirami Kugarajh
+pp: Chưa rõ chức danh (nguồn không phân loại) | Oleg Antipin; Jan Rosseel; Rakhi Mahbubani; Milivoj Uroić; Mohamed Ouchemhou
+

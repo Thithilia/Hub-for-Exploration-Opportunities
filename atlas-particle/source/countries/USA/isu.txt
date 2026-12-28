@@ -1,0 +1,39 @@
+@city ames_ia | Ames, IA | -93.62, 42.03 | state=IA
+@inst Iowa State University — Department of Physics and Astronomy
+city: ames_ia
+type: university
+url: https://www.physics.iastate.edu/
+research: ATLAS, Neutrino physics (DUNE, NOvA, ANNIE), PHENIX và sPHENIX, theoretical particle physics.
+coverage: limited
+structure: Iowa State University — Department of Physics and Astronomy.
+structureUrl: https://www.physics.iastate.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Iowa State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Iowa State
+topics: ATLAS
+url: https://www.physics.iastate.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James Herbert Cochran; Soeren Andre Prell; Nils Erik Krumnack; John Michael Hauptman
+
+#unit Neutrino physics (DUNE, NOvA, ANNIE)
+parent: Iowa State
+topics: Neutrino physics (DUNE, NOvA, ANNIE)
+url: https://www.physics.iastate.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mayly Sanchez; Matthew Wetstein; Amanda Weinstein; Frank Krennrich; Marvin Ascencio; Steven Doran; Sijith Edayath; Yue Feng; Avik Ghosh; Navaneeth Poonthottathil; Hariom Sogarwal; Cathal Sweeney; M. Martinez-Casales; Sebastián de Jesús Sánchez Falero; E. Tiras; A. Back; E. Pottebaum; V. Veeraraghavan
+
+#unit PHENIX và sPHENIX
+parent: Iowa State
+topics: PHENIX và sPHENIX
+url: https://www.physics.iastate.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.G. Lajoie; M. Rosati; C.A. Ogilvie; J.C. Hill; A. Lebedev; D.M. Anderson; N. Apadula; S. Campbell; L. Ding; S.H. Lee; J. Perry; A. Sen; A. Shaver; M. Shimomura; A. Timilsina; S. Whitaker; M. Patel
+
+#unit Theoretical particle physics
+parent: Iowa State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.iastate.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Iowa%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James P. Vary; Kirill Tuchin; Siqi Xu; Jonathan David Kroth; Steven P. Harris
+

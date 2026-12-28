@@ -1,0 +1,41 @@
+@city siegen | Siegen | 8.02, 50.87
+
+@inst Universität Siegen (Center for Particle Physics Siegen, CPPS)
+city: siegen
+type: university
+url: https://cpps.physik.uni-siegen.de/
+research: Thực nghiệm: ATLAS (top quark, Higgs, B physics, flavour tagging, pixel detector ITk), Đài quan sát Pierre Auger, SHiP, IAXO, Compton camera; lý thuyết: flavour physics và QCD (sum rules, effective theories), precision calculations cho LHC và Belle II, Monte Carlo simulation.
+coverage: full
+structure: Center for Particle Physics Siegen điều phối nhóm Experimental particle and astroparticle physics (Cristinziani, Fleck, Hamer, Risse) và nhóm Elementary particle theory (TP1); thành viên cụm xuất sắc "Color meets Flavor" cùng Bonn, Dortmund và FZ Jülich.
+structureUrl: https://cpps.physik.uni-siegen.de/
+scope: Nhóm thực nghiệm liệt kê đầy đủ theo trang Current Group Members (12/2026), bỏ thư ký, sinh viên và trợ lý. Nhóm lý thuyết TP1 liệt kê đầy đủ theo trang Mitarbeiter trên website mới của nhóm (tp1.physik.uni-siegen.de, 12/2026), bỏ thư ký và học viên thạc sĩ.
+
+#unit Experimental particle and astroparticle physics
+parent: CPPS
+topics: ATLAS: top quark, Higgs, B physics, flavour tagging, detector upgrade pixel ITk; Pierre Auger; SHiP; Compton camera.
+url: https://www.hep.physik.uni-siegen.de/
+src: https://www.hep.physik.uni-siegen.de/staff/current-group-members
+p: Markus Cristinziani | GS (ATLAS)
+p: Ivor Fleck | GS (ATLAS, Compton camera)
+p: Matthias Hamer | GS (ATLAS, SHiP)
+p: Markus Risse | GS (Pierre Auger)
+p: Carmen Diez Pardos | Privatdozentin
+pp: Nhà khoa học (nguồn không phân loại biên chế/postdoc) | Diptaparna Biswas; Manuel Alejandro Del Rio Viera; Qader Dorosti; Vadim Kostyukhin; Oliver Lantwin; Denise Müller; Marcus Niechciol; Elisabeth Schopf; Dennis Sperlich; Wolfgang Walkowiak; Ulrich Werthenbach
+pp: NCS | Yazeed Balasmeh; Eric-Teunis de Boone; Carolina Costa; Tom Davids; Tim Fehler; Mara Fries; Jan-Joachim Hahn; Nikolaos Kamaras; Nils Krengel; Lars Maczey; Emeline Olson; Chiara Papior; Inês Pinto; Diego Wallace Eisenberg; Adam Warnerbring
+p: Michael Ziolkowski | Trưởng electronics lab
+
+#unit Theoretical elementary particle physics (TP1)
+parent: CPPS
+topics: Flavour physics và heavy hadrons, QCD sum rules, effective field theory, precision calculations cho LHC và Belle II, lattice QCD, Monte Carlo simulation (WHIZARD, Herwig).
+url: https://tp1.physik.uni-siegen.de/
+src: https://tp1.physik.uni-siegen.de/mitarbeiter/professoren-und-projektleiter-professors-and-pis/ ; https://tp1.physik.uni-siegen.de/mitarbeiter/postdocs/ ; https://tp1.physik.uni-siegen.de/mitarbeiter/doktoranden-phd-students/
+p: Thomas Mannel | GS
+p: Alexander Lenz | GS
+p: Guido Bell | GS
+p: Thorsten Feldmann | GS
+p: Wolfgang Kilian | Trưởng nhóm (Monte Carlo simulation)
+p: Alexander Khodjamirian | Giáo sư (QCD sum rules)
+pp: Giáo sư và trưởng dự án (professors and PIs) | Tobias Huber; Björn O. Lange; Rusa Mandal; Alexei Pivovarov; Simon Plätzer; Vladyslav Shtabovenko; Oliver Witzel
+pp: PD | Prem Agarwal; Aritra Biswas; Pia Bredt; Felix Erben; Jack Jenkins; Sandra Kvedaraite; Martin Lang; Dayanand Mishra; Ali Mohamed; Dominic Stafford; Gilberto Tetlalmatzi-Xolocotzi; Francesco Ucci; Jian-Peng Wang
+pp: NCS | Jaime del Palacio Lirola; Sebastian Edelmann; Xue-Ying Han; Mohamad ElMahdi Houmani; Nils Kreher; Tom Mockenhaupt; Daniel Vladimirov
+p: Claus Grupen | EM

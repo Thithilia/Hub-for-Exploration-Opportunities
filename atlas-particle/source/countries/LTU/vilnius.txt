@@ -1,0 +1,32 @@
+@city vilnius | Vilnius | 25.28, 54.69
+@inst Vilnius University — Faculty of Physics
+city: vilnius
+type: university
+url: https://www.ff.vu.lt/en/
+research: CMS (Higgs, scintillators/fast timing), LHCb, theoretical particle physics.
+coverage: limited
+structure: Institute of Photonics and Nanotechnology và Institute of Theoretical Physics and Astronomy, Faculty of Physics, Vilnius University.
+structureUrl: https://www.ff.vu.lt/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Vilnius U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Faculty of Physics, Vilnius University
+topics: CMS
+url: https://www.ff.vu.lt/en/
+src: https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrius Juodagalvis; Gintautas Tamulaitis; Aurelijus Rinkevicius; Marijus Ambrozas; Saulius Nargelas; Samarendra Nayak; Saswati Nandan; V. Tamosiunas
+
+#unit LHCb
+parent: Faculty of Physics, Vilnius University
+topics: LHCb
+url: https://www.ff.vu.lt/en/
+src: https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Morris; Ramunas Aleksiejunas; Oleg Kravcov; Ruta Racz; Mindaugas Šarpis; Augustas Vaitkevicius
+
+#unit Theoretical particle physics
+parent: Faculty of Physics, Vilnius University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.ff.vu.lt/en/
+src: https://inspirehep.net/literature?q=aff%20%22Vilnius%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Simonas Draukšas
+

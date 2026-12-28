@@ -1,0 +1,32 @@
+@city chengdu | Chengdu | 104.07, 30.67 | state=Sichuan
+@inst Sichuan University — College of Physics
+city: chengdu
+type: university
+url: https://en.scu.edu.cn/
+research: Theoretical particle physics, CDEX, BESIII.
+coverage: limited
+structure: Sichuan University — College of Physics.
+structureUrl: https://en.scu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sichuan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Sichuan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.scu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Sichuan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Han-Qing Zheng; Bingwei Long; Xin Gao; Takaaki Nomura; Xu Deng; Rao Zhang; Panyinyan Li; Haitang Yang; Guo-He Li; Li-Lin Zhu; Zhiguang Xiao; Zirong Chen; Lin Zuo; Jinmian Li
+
+#unit CDEX
+parent: Sichuan University
+topics: CDEX
+url: https://en.scu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Sichuan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jing-Jun Zhu; Hao-Yang Xing; Ren-Ming-Jie Li; Qin Wang; Han-Yu Li; Chang-Hao Fang; Qian-Yun Li; Yu Liu; Hao-Yu Shi; Yu-Lu Yan; Ming Wei
+
+#unit BESIII
+parent: Sichuan University
+topics: BESIII
+url: https://en.scu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Sichuan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yongfei Liang; Changjian Tang
+

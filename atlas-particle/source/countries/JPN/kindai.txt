@@ -1,0 +1,18 @@
+@city higashiosaka | Higashiosaka | 135.59, 34.65 | state=Osaka
+@inst Kindai University — Department of Physics
+city: higashiosaka
+type: university
+url: https://www.kindai.ac.jp/english/
+research: Theoretical particle physics.
+coverage: limited
+structure: Kindai University — Department of Physics.
+structureUrl: https://www.kindai.ac.jp/english/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kindai University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Kindai University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.kindai.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Kindai%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tatsuhiro Misumi; Yudai Hamada; Yuji Omura
+

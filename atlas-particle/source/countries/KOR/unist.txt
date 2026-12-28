@@ -1,0 +1,25 @@
+@city ulsan | Ulsan | 129.19, 35.57 | state=Ulsan
+@inst Ulsan National Institute of Science and Technology (UNIST) — Department of Physics
+city: ulsan
+type: university
+url: https://physics.unist.ac.kr/
+research: Theoretical particle physics, DUNE.
+coverage: limited
+structure: Ulsan National Institute of Science and Technology (UNIST) — Department of Physics.
+structureUrl: https://physics.unist.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UNIST, Ulsan (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: UNIST
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.unist.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rak-Kyeong Seong; Juno Kwon; Benjamin Suzzoni; Minsung Kho
+
+#unit DUNE
+parent: UNIST
+topics: DUNE
+url: https://physics.unist.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M. Chung
+

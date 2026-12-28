@@ -1,0 +1,32 @@
+@city gainesville_fl | Gainesville, FL | -82.32, 29.65 | state=FL
+@inst University of Florida — Department of Physics
+city: gainesville_fl
+type: university
+url: https://www.phys.ufl.edu/
+research: CMS, Neutrino và dark matter (ICARUS, DUNE, SuperCDMS), TH và Belle II.
+coverage: limited
+structure: University of Florida — Department of Physics.
+structureUrl: https://www.phys.ufl.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Florida (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Florida
+topics: CMS
+url: https://www.phys.ufl.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Guenakh Mitselmakher; Jacobo Konigsberg; Andrey Korytov; Paul Ralph Avery; Richard Dryden Field; Konstantin Matchev; Dimitri Bourilkov; Caterina Aruta; Chiara Basile; Philip Chang; Vladimir Cherepanov; Matthew Edwin Dittrich; Changgi Huh; Evan Armstrong Koenig; Marina Kolosova; Kelci Ann Mohrman; Arun Muthirakalayil Madhu; Neha Rawal; Suzanne Rosenzweig; Yuta Takahashi; Jian Wang; Nicholas Menendez; Valentin Sulimov
+
+#unit Neutrino và dark matter (ICARUS, DUNE, SuperCDMS)
+parent: Florida
+topics: Neutrino và dark matter (ICARUS, DUNE, SuperCDMS)
+url: https://www.phys.ufl.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Heather Ray; Tarek Saab; Ivan Furic; Matthew J. Wilson; B. Carlson; C. Fan; Varuna Crishan Nimalasooriya Meddage; M. Elwan; L. Rosado Del Rio; David Sadek; H. Sun
+
+#unit TH và Belle II
+parent: Florida
+topics: TH và Belle II
+url: https://www.phys.ufl.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jeff A. Dror; Wei Xue; Christos Litos; Guido Mueller; John Yelton
+

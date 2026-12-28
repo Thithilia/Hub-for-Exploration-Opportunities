@@ -1,0 +1,50 @@
+@city cambridge | Cambridge | 0.12, 52.20 | 30, -12
+
+@inst University of Cambridge (Cavendish HEP, DAMTP HEP)
+city: cambridge
+type: university
+url: https://www.hep.phy.cam.ac.uk/
+research: Thực nghiệm: ATLAS, LHCb, DUNE/MicroBooNE, AION/MAGIS, ANUBIS, collider tuyến tính; lý thuyết: phenomenology new physics và perturbative QCD, parton distribution functions, máy phát Monte Carlo (Cavendish); string theory, quantum field theory, cosmology, lattice QCD, quantum gravity (DAMTP).
+coverage: full
+structure: Nhóm High energy physics tại Phòng thí nghiệm Cavendish (trưởng Tina Potter) gồm nhóm Thực nghiệm và nhóm Lý thuyết (trưởng Ben Gripaios); nhóm High-energy particle theory tại Khoa Toán ứng dụng và Theoretical physics (DAMTP).
+structureUrl: https://www.hep.phy.cam.ac.uk/contact/experiment
+scope: Danh sách đầy đủ theo trang Contact của nhóm HEP Cavendish (Experiment, Theory) và trang People của nhóm HEP DAMTP (12/2026). Bỏ nhân viên hỗ trợ và các dự án medical physics (VoxTox, RadNet).
+
+#unit Cavendish HEP — Experiment
+parent: Cavendish Laboratory
+topics: ATLAS, LHCb, DUNE và MicroBooNE, AION/MAGIS (atom interferometry), ANUBIS (long-lived particles), CALICE và collider tuyến tính.
+url: https://www.hep.phy.cam.ac.uk/
+src: https://www.hep.phy.cam.ac.uk/contact/experiment
+p: Tina Potter | Giáo sư; trưởng nhóm HEP (ATLAS)
+pp: GS | Oleg Brandt; Matthew Kenzie; Mark Thomson
+pp: Giáo sư nghiên cứu (research professor) | John Chapman; Chris Jones; Dave Robinson; Leigh Whitehead; Stephen Wotton
+p: Chris Lester | Senior Lecturer (tương đương phó giáo sư)
+p: Sarah Williams | TrGS
+p: Harry Cliff | Ernest Rutherford Fellow (LHCb)
+pp: PD | Nikolai Fomin; Tianqi Gao; Jack Gargan; Radoslaw Grabarczyk; Shuhui Huang; Jeremiah Mitchell; Matthew Monk; Michael Revering; Mary Richardson-Slipper; Aashaq Shah; JingYuan Shi
+pp: Electronics engineer | Philip Garsed; Joeal Subash
+pp: NCS | Shameer Ahmad; Alice Cartridge; Jessica Cooke; Cayetano Fernandez Ruiz; Samuel Haken; Magnus Handley; Daniel Keane; Thomas Long; Minerva Maheshwari; Ritwik Mangrulkar; Noam Mouelle; Kleio Pervaina; Alberto Plebani; Poppy Savory; Samuel Shelton; Francesca Swystun; Raymond Sørensen; Julian Wack; Callum White; Jeremy Wilkinson; Ella Wood; Karolina Wresilo; Yucheng Zhang
+pp: EM | Janet Carter; Val Gibson; Andy Parker; David Ward
+xx: KM | Mukesh Bansal; Quentin Fuehring; Holly Pacey
+
+#unit Cavendish HEP — Theory
+parent: Cavendish Laboratory
+topics: Physics beyond the Standard Model, perturbative QCD và precision calculations, parton distribution functions, máy phát Monte Carlo.
+url: https://www.hep.phy.cam.ac.uk/
+src: https://www.hep.phy.cam.ac.uk/contact/theory
+p: Ben Gripaios | Giáo sư; trưởng nhóm lý thuyết
+p: Alexander Mitov | GS
+p: Terry Generet | PD
+p: William Liu | NCS
+p: Bryan Webber | EM
+
+#unit DAMTP — Theoretical High Energy Particle Physics Group
+parent: DAMTP
+topics: String theory và M-theory, quantum field theory và gauge theory supersymmetry, holography, cosmology, lattice QCD, phenomenology new physics (Allanach) và parton distribution functions (Ubiali), soliton.
+url: https://www.damtp.cam.ac.uk/research/hep/
+src: https://www.damtp.cam.ac.uk/research/hep/people
+pp: GS | Ben Allanach; Daniel Baumann; Benjamin Beri; Miranda Cheng; Nicholas Dorey; Maciej Dunajski; Sean Hartnoll; Enrico Pajer; Harvey Reall; Jorge E. Santos; David Skinner; David Stuart; Christopher Thomas; David Tong; Maria Ubiali; Matthew Wingate
+pp: Giảng viên/nhà khoa học biên chế (Dr) | Alejandra Castro Anich; Jonathan Evans; Sven Krippendorf; Ron Reid-Edwards
+pp: PD | Dimitrios Bachtis; Nina Elmer; Andrea E. V. Ferrari; Eren Firat; Diksha Jain; Joel Karlsson; Ioanna Kourkoulou; Laurens Lootens; Eleftheria Malami; Angel Murcia Gil; Klaas Parmentier; Max Velásquez Cotini Hutt
+pp: NCS | Adam Bac; Luis Bonanad-Estarlich; Robert Bourne; Ella Cole; Alex Colling; Mark Costantini; Oisín Davey; Francesca Di Cecio; Bartosz Dlubak; Alexander Farren; Elias Fink; Yi Gu; Oliver Knight; George Koundouros; Khoi Le Nguyen Nguyen; Jun Liu; Zhimei Liu; Daisy Matthews; Pablo Morandé; Jeffrey Opreij; Valentina Schutze; Floria Wang; Hangzhi Wang; Natan Wiegenfeld; Ming Yang; Agla Þórarinsdóttir
+pp: EM | Anne Christine Davis; Ian Drummond; Michael Green; Ronald Raymond Horgan; Peter Landshoff; Alan James Macfarlane; Nicholas Stephen Manton; Hugh Osborn; Malcolm John Perry; John Taylor; Paul Kingsley Townsend; Ruth Margaret Williams

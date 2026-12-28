@@ -1,0 +1,37 @@
+@city uppsala | Uppsala | 17.64, 59.86
+@inst Uppsala University — Department of Physics and Astronomy (High Energy Physics, Theoretical Physics)
+city: uppsala
+type: university
+url: https://www.uu.se/en/department/physics-and-astronomy/research/high-energy-physics
+research: ATLAS (Higgs, BSM, ITk), IceCube và RNO-G (neutrino astronomy, radio detection), FASER, theoretical particle physics và phenomenology (BSM, Higgs, collider physics), string theory, AdS/CFT và integrability, scattering amplitudes, string cosmology, mathematical physics.
+coverage: full
+structure: Hai division của Department of Physics and Astronomy (Ångström Laboratory): High Energy Physics (32.1.8) và Theoretical Physics (32.1.4).
+structureUrl: https://www.uu.se/en/contact-and-organisation/organisation?query=X208
+scope: Theo danh bạ tổ chức của Uppsala University (12/2026) cho hai division; bỏ research engineers.
+
+#unit High Energy Physics
+parent: Department of Physics and Astronomy, Uppsala University
+topics: ATLAS, IceCube, RNO-G, FASER, BSM phenomenology.
+url: https://www.uu.se/en/department/physics-and-astronomy/research/high-energy-physics
+src: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:17
+pp: GS | Olga Botner; Richard Brenner; Rikard Enberg; Arnaud Ferrari; Allan Hallgren; Stefano Moretti; Carlos Perez de los Heros
+pp: Senior lecturer / associate professor | Elin Bergeås Kuutmann; Christian Glaser; Rebeca Gonzalez Suarez; Erin O'Sullivan
+pp: Researcher | Petar Bokan; Thorsten Glüsenkamp; Geoffrey Mullier
+pp: PD | Atri Dey; Thomas Dingley; Maciej Kierkla; Giulia Ripellino; Timea Vitos Andersson; Harri Mikael Waltari
+pp: NCS | Jakob Beise; Axel Gallén; Nils Heyer; Yong Sheng Koay; Jacob Persson; Axel Pontén; Martin Ravn; Philipp Rincke
+pp: EM | Gunnar Ingelman
+pp: KM | Yasar Hicyilmaz; Johan Löfgren
+
+#unit Theoretical Physics
+parent: Department of Physics and Astronomy, Uppsala University
+topics: String theory, AdS/CFT, integrability, scattering amplitudes, string cosmology, supersymmetric gauge theories, mathematical physics.
+url: https://www.uu.se/en/department/physics-and-astronomy/research/theoretical-physics
+src: https://www.uu.se/en/contact-and-organisation/organisation?query=X208:3
+pp: GS | Ulf Danielsson; Magdalena Larfors; Ulf Lindström; Joseph Minahan; Antti Niemi; Maxim Zabzine
+pp: Senior lecturer / associate professor | Agnese Bissi; Michele Del Zotto; Guido Festuccia; Lisa Freyhult; Pietro Longhi; Jian Qiu; Oliver Schlotterer; Dmytro Volin
+pp: Senior lecturer | Henrik Johansson
+pp: Researcher | Marco Chiodaroli; Suvendu Giri; Ingrid Holm; Chia-Hsien Shen
+pp: PD | Konstantin Baune; Tommaso Canneti; Maria Derda; Simon Ekhammar; Matijn François; Lucas Tsun Yin Leung; Zijun Li; Andrea Sangiovanni; Michele Santagata; Philine Van Vliet
+pp: NCS | Ludvig Chen; Kunal Gupta; Yacoub Hendi; Elizabeth Kelauridze; Enrico Perron Cabus; Lorenzo Pietrini; Sofiya Sianiuta; Gustav Ström; Moritz Walden
+pp: EM | Staffan Yngve
+pp: Giáo sư thỉnh giảng (visiting professor) | Ezra Getzler; Nikita Nekrasov

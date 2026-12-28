@@ -1,0 +1,32 @@
+@city ann_arbor_mi | Ann Arbor, MI | -83.74, 42.28 | state=MI
+@inst University of Michigan — Department of Physics và LCTP
+city: ann_arbor_mi
+type: university
+url: https://lsa.umich.edu/physics
+research: ATLAS, LHCb và PHENIX, Precision và rare processes (Muon g-2, LZ, DUNE).
+coverage: limited
+structure: University of Michigan — Department of Physics và LCTP.
+structureUrl: https://lsa.umich.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Michigan (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Michigan
+topics: ATLAS
+url: https://lsa.umich.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jianming Qian; Bing Zhou; Dante Amidei; Thomas Andrew Schwarz; Claudio Ferretti; Edward Diehl; Shawn Mc Kee; Tamas Marton Baer; Evan Matthew Carpenter; Tiesheng Dai; Shaghayegh Emami; Philipp Fleischmann; Liang Guan; Yuxiang Guo; Christian Herwig; Dustyn Dean Hofer; Aurora Van Buren Kiefer; Chihao Li; Hsing Wen Lin; Greg Myers; Kunlin Ran; Giovanna Salvi; Can Suslu; Runxuan Wang; Tairan Xu; Xinmeng Ye; Jessaly Zhu; Kevin Michael Nelson; Man Yuan; Jem Aizen Mendiola Guhit; Zhichen Wang; Christopher Robyn Hayes; Meng-Ju Tsai
+
+#unit LHCb và PHENIX
+parent: Michigan
+topics: LHCb và PHENIX
+url: https://lsa.umich.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christine Angela Aidala; Dillon Scott Fitzgerald; Esteban Felipe Molina Cardenas; Desmond Mzamo Shangase; Ruide Xu; D.A. Loomis
+
+#unit Precision và rare processes (Muon g-2, LZ, DUNE)
+parent: Michigan
+topics: Precision và rare processes (Muon g-2, LZ, DUNE)
+url: https://lsa.umich.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Michigan%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Timothy Chupp; W. Lorenzon; Joshua Spitz; Scott Haselschwardt; David Aguillard; Midhat Farooq; Joseph Grange; Eva Kraegeloh; Alexander Tewsley-Booth; E.B. Leon; G.R.C. Rischbieter; K. Shi; Benjamin Bogart
+

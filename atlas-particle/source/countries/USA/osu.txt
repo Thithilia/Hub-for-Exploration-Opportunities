@@ -1,0 +1,46 @@
+@city columbus_oh | Columbus, OH | -83.00, 39.96 | state=OH
+@inst Ohio State University — Department of Physics (CCAPP)
+city: columbus_oh
+type: university
+url: https://physics.osu.edu/
+research: CMS, ATLAS, Neutrino và astroparticle (CCAPP, Heavy-ion (STAR, ALICE), theoretical particle physics.
+coverage: limited
+structure: Ohio State University — Department of Physics (CCAPP).
+structureUrl: https://physics.osu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ohio State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Ohio State
+topics: CMS
+url: https://physics.osu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christopher Scott Hill; Brian Lee Winer; Lloyd Stanley Durkin; Michael William Carrigan; Ryan Daniel De Los Santos; Matthew Joyce; Lucas Nestor; Derek Albert Wenzl; Brent Yates; Aashwin Basnet; Martha Estefany Nunez Ornelas
+
+#unit ATLAS
+parent: Ohio State
+topics: ATLAS
+url: https://physics.osu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Harris Kagan; Kock Kiam Gan; Antonio Boveia; Alex Gekow; Roshan Joshi; Marco Montella; Neil Andrew Pohl; Zachary Pollock; Alessandro Sala; Suyog Shrestha; Osip Surdutovich; Rachel Christine Rosten; Benjamin Cote; Natalie Harrison
+
+#unit Neutrino và astroparticle (CCAPP
+parent: Ohio State
+topics: Neutrino và astroparticle (CCAPP
+url: https://physics.osu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | IceCube, NOvA, DUNE): John F. Beacom; J.J. Beatty; A. Connolly; W. Luszczak; Zoya Vallari; K.J. Vockerodt
+
+#unit Heavy-ion (STAR, ALICE)
+parent: Ohio State
+topics: Heavy-ion (STAR, ALICE)
+url: https://physics.osu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Humanic; James Daniel Brandenburg; Samuel Corey; N. Jindal; Analyce Bella Soto-Hernandez
+
+#unit Theoretical particle physics
+parent: Ohio State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.osu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Ohio%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eric Braaten; Samir D. Mathur; Fareed Alasiri; Roberto Bruschini
+

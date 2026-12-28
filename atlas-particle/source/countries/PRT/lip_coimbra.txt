@@ -1,0 +1,94 @@
+@city coimbra | Coimbra | -8.42, 40.21
+@inst LIP Coimbra — Laboratory of Instrumentation and Experimental Particle Physics
+city: coimbra
+type: institute
+url: https://www.lip.pt/
+research: Dark matter (LUX-ZEPLIN), liquid xenon và gaseous detector R&D, RPC R&D (timing RPCs, muon tomography), ATLAS, SNO+, Pierre Auger, SWGO, phenomenology.
+coverage: full
+structure: Pólo Coimbra của LIP, gắn với Department of Physics, Universidade de Coimbra.
+structureUrl: https://www.lip.pt/?section=research&page=groups
+scope: Theo tab "Pessoas" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.
+
+#unit ATLAS
+parent: LIP Coimbra
+topics: ATLAS, Higgs, top quark, Tile Calorimeter, trigger
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador estudante (research student) | Carlos Brito; Daniel Pushmin
+pp: NCS | Esteban Chalbaud
+pp: Investigador (researcher) | Ricardo Gonçalo
+
+#unit Phenomenology
+parent: LIP Coimbra
+topics: Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: NCS | Esteban Chalbaud
+pp: Investigador (researcher) | Miguel Fiolhais
+
+#unit FCC
+parent: LIP Coimbra
+topics: FCC feasibility study, future colliders
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | Filipe Veloso
+
+#unit Pierre Auger
+parent: LIP Coimbra
+topics: Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | Luís Lopes
+
+#unit SWGO
+parent: LIP Coimbra
+topics: SWGO, gamma-ray astronomy, water Cherenkov detectors
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: NCS | Lidia Lappo
+pp: Investigador (researcher) | Luís Lopes
+
+#unit Dark matter (LUX-ZEPLIN)
+parent: LIP Coimbra
+topics: LUX-ZEPLIN, dark matter direct detection, liquid xenon
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Isabel Lopes
+pp: Investigador (researcher) | Alexandre Lindote; Cláudio Silva; Francisco Neves; José Pinto da Cunha; Paulo Brás; Vladimir Solovov
+pp: NCS | Cécilia Russo; Kai Jenkins; Sandro Saltão
+
+#unit Neutrino physics (SNO+, DUNE)
+parent: LIP Coimbra
+topics: SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | Francisco Neves; Vladimir Solovov
+
+#unit RPC R&D
+parent: LIP Coimbra
+topics: Resistive plate chambers, timing RPCs, muon tomography
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Alberto Blanco
+pp: NCS | Ana Luísa Lopes
+pp: Investigador estudante (research student) | Cayetano Soneira Landín
+pp: Cộng tác viên bên ngoài (external collaborator) | Juan A. Garzon
+pp: Investigador (researcher) | Miguel Couceiro; Paulo Crespo; Susete Fetal
+
+#unit Gaseous detectors R&D
+parent: LIP Coimbra
+topics: Gaseous detectors, electroluminescence, photon detection
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Filomena Santos
+pp: Investigador (researcher) | Afonso Paixão Marques; Filipa Borges; João Barata; José Escada; Pedro Costa e Silva
+
+#unit Liquid xenon R&D
+parent: LIP Coimbra
+topics: Liquid xenon detectors, scintillation
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Vitaly Chepel
+pp: Investigador (researcher) | Francisco Neves; Vladimir Solovov
+pp: Cộng tác viên bên ngoài (external collaborator) | João Veloso
+

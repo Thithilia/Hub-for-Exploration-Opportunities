@@ -1,0 +1,53 @@
+@city novosibirsk | Novosibirsk | 82.92, 55.03
+@inst Budker Institute of Nuclear Physics (BINP), Siberian Branch of the Russian Academy of Sciences
+city: novosibirsk
+type: institute
+url: https://www.inp.nsk.su/
+research: e+e- annihilation into hadrons (CMD-3, SND at VEPP-2000, hadronic contribution to muon g-2), BESIII, Belle II, LHCb, detector R&D, accelerator physics, QED theory.
+coverage: limited
+structure: Budker Institute of Nuclear Physics (Novosibirsk): VEPP-2000 và VEPP-4M colliders, detectors CMD-3, SND, KEDR; tham gia BESIII, Belle II, LHCb, Super Charm-Tau Factory.
+structureUrl: https://www.inp.nsk.su/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Novosibirsk, IYF" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit e+e- colliders VEPP-2000 (SND)
+parent: BINP SB RAS
+topics: e+e- colliders VEPP-2000 (SND)
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | S. Serednyakov; V. P. Druzhinin; Z. K. Silagadze; Yu. M. Shatunov; I. A. Koop; E.A. Perevedentsev; A. A. Korol; T. Dimova; V. Zhulanov; A. E. Alizzi; Alexander Barnyakov; K. Beloborodov; A. Berdyugin; Dmitriy Berkaev; A. G. Bogdanchikov; A. A. Botov; V.S. Denisov; R. A. Efremov; E.A. Eminov; L. Kardapoltsev; A. A. Kattsin; Alexey Kharlamov; D. P. Kovrizhin; A. P. Kryukov; Andrey Kupich; N. A. Melnikova; A. E. Obrazovsky; A. A. Oorzhak; E. Pakhtusova; I. A. Polomoshnov; K. Pugachev; Yu. A. Rogovsky; V.A. Romanov; A. I. Senchenko; Dmitry Shtol; K. D. Sungurov; I. K. Surin; M. Timoshenko; Yu. V. Usov; I.M. Zemlyansky; Viktor Zhabin; E. V. Bedarev; D. E. Chistyakov; Alexey Kasaev; S. A. Rastigeev; L.B. Fomin
+
+#unit e+e- colliders VEPP-2000 (CMD-3)
+parent: BINP SB RAS
+topics: e+e- colliders VEPP-2000 (CMD-3)
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander E. Bondar; E.P. Solodov; Boris Shwartz; Pavel Krokovny; F.V. Ignatov; G.V. Fedotovich; Alexander Kuzmin; V.M. Titov; A.A. Grebenuk; K.Yu. Mikhailov; A.V. Semenov; V.E. Shebalin; R.R. Akhmetshin; A.N. Amirkhanov; A.V. Anisenkov; N.S. Bashtovoy; A.V. Bragin; D.A. Epifanov; L.B. Epshteyn; A.L. Erofeev; A.O. Gorkovenko; S.S. Gribanov; D.N. Grigoriev; Vladislav Ivanov; S.V. Karpov; V.F. Kazanin; Alexandr Korobov; A.N. Kozyrev; P.A. Lukin; I.V. Obraztsov; A.S. Popov; A.A. Ruban; A.E. Ryzhenenkov; D.N. Shemyakin; A.A. Talyshev; S.S. Tolmachev; A.I. Vorobiov; D.S. Zhadan; Yu. V. Yudin
+
+#unit BESIII, Belle II và LHCb
+parent: BINP SB RAS
+topics: BESIII, Belle II và LHCb
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mikhail N. Achasov; Nikolai Yu. Muchnoi; Korneliy Todyshev; I. Ovtin; Ivan Nikolaev; Alexander Bobrov; Kirill Chilikin; Vasiliy Kudryavtsev; L.I. Shekhtman; Timofei Maltsev
+
+#unit DET
+parent: BINP SB RAS
+topics: DET
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | E.A. Kravchenko; V.S. Bobrovnikov; I.A. Kuyanov; A.D. Ofitserov; A.R. Buzykaev; A.V. Chepelev
+
+#unit ACC
+parent: BINP SB RAS
+topics: ACC
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anton Bogomyagkov
+
+#unit Theoretical particle physics
+parent: BINP SB RAS
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.inp.nsk.su/
+src: https://inspirehep.net/literature?q=aff%20%22Novosibirsk%2C%20IYF%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A.I. Milstein; Roman N. Lee; Peter A. Krachkov
+

@@ -1,0 +1,50 @@
+@city groningen | Groningen | 6.57, 53.22
+
+@inst Rijksuniversiteit Groningen — Van Swinderen Institute for Particle Physics and Gravity (VSI)
+city: groningen
+type: university
+url: https://www.rug.nl/research/vsi/
+research: Ba hướng nghiên cứu: High Energy Frontier (LHCb, flavour physics, lattice QCD, QCD và hadron structure), Cosmic Frontier (cosmology, inflation, CMB, gravitational waves, dark matter với XENONnT/XLZD, string theory và supergravity), Precision Frontier (electric dipole moment của electron với phân tử BaF, fundamental symmetries, relativistic quantum chemistry cho tìm kiếm new physics).
+coverage: full
+structure: Viện thuộc Faculty of Science and Engineering; giám đốc khoa học Diederik Roest; các nhóm thực nghiệm LHCb và eEDM là thành viên Nikhef.
+structureUrl: https://www.rug.nl/research/vsi/people/?lang=en
+scope: Theo trang People của VSI (12/2026): các mục Staff, Postdocs, PhD Students hiện tại và Visiting Scientists và Emeriti; bỏ nhân viên hỗ trợ và mục "Former members". Hướng nghiên cứu (research line) theo cột của trang.
+
+#unit High Energy Frontier
+parent: Van Swinderen Institute
+topics: LHCb, flavour physics, lattice QCD, QCD và hadron structure.
+url: https://www.rug.nl/research/vsi/
+src: https://www.rug.nl/research/vsi/people/?lang=en
+pp: GS | Daniel Boer; Elisabetta Pallante
+p: Antonio Pellegrino | Giáo sư danh dự (honorary professor)
+pp: TrGS | Kristof De Bruyn; Ann-Kathrin Perrevoort
+pp: EM | David Atkinson; Mees de Roo
+pp: NCS | Floris Fassin; Daniel Guillermo Martinez Gomez; Sophia Pennuttis; Andrej Sarnatskiy
+
+#unit Cosmic Frontier
+parent: Van Swinderen Institute
+topics: Cosmology và inflation, CMB, gravitational waves, dark matter (XENONnT, XLZD), string theory và supergravity.
+url: https://www.rug.nl/research/vsi/
+src: https://www.rug.nl/research/vsi/people/?lang=en
+p: Diederik Roest | Giáo sư; giám đốc khoa học VSI
+pp: PGS | Ema Dimastrogiovanni; Daan Meerburg
+p: Jelle Aalbers | TrGS
+p: Eric A. Bergshoeff | Giáo sư danh dự (emeritus)
+pp: PD | Dionysios Karagiannis; Nadine Nussbaumer; Margherita Putti
+pp: NCS | Agya Alam; Matteo Barbon; Keyi Ding; Kwanit Gangopadhyay; Ramy Izzah; Lena Janssen; Ryan Rizaldy; Diogo Severino Gorgulho; Tian Wang; Qian (Kein) Xiang; Xunliang Yang; Shipeng Yin; Tian Zhou
+p: Anupam Mazumdar | KM
+
+#unit Precision Frontier
+parent: Van Swinderen Institute
+topics: Electric dipole moment của electron (eEDM, phân tử BaF), fundamental symmetries, relativistic quantum chemistry cho tìm kiếm new physics, nuclear và atomic physics chính xác.
+url: https://www.rug.nl/research/vsi/
+src: https://www.rug.nl/research/vsi/people/?lang=en
+p: Steven Hoekstra | Giáo sư; giám đốc đào tạo VSI
+pp: GS | Anastasia Borschevsky; Rob Timmermans
+p: Rick Bethlem | Giáo sư (professor by special appointment)
+pp: PGS | Julia Even; Lorenz Willmann
+p: Steve Jones | TrGS
+pp: PD | Adam McCarter; William Miyahira; Jan Richter
+pp: NCS | Nithesh Balasubramanian; Jennifer Cipagauta Mora; Nikolaos Efthymiadis; Ties Fikkers; Briain Hartigan; Felix Hermsen; Jelmer Levenga; Heleen Mulder; Bastiaan Nijman; Isabella Pham; Eifion Prinsen; Bart Schellenberg; Lucas van Sloten; Arif Soylu; Izabella Thompson; Jasper Westbroek; Marianne Westerhof
+p: Daan van Eijk | KM
+pp: EM | Klaus Jungmann; Alexander Lande; Hans Wilschut

@@ -1,0 +1,39 @@
+@city chongqing | Chongqing | 106.55, 29.56 | state=Chongqing
+@inst Chongqing University — Department of Physics
+city: chongqing
+type: university
+url: https://english.cqu.edu.cn/
+research: Theoretical particle physics, STAR, CEPC, JUNO.
+coverage: limited
+structure: Chongqing University — Department of Physics.
+structureUrl: https://english.cqu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chongqing U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Chongqing University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.cqu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Chongqing%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xing-Gang Wu; Tai-Fu Feng; Li-Gong Bian; Wei Cheng; Yao Yu; Jin-Ming Liu; Hai-Jiang Tian; Si-xue Qin; Jun-Zhang Wang; Xu-Dong Huang; Xue-Wen Chen; Jia-Wei Zhang; Cheng-Yang Lee; Siyi Zhou; Yanlin Zhang; Chang-Xin Liu; Xiangwei Yin; Renhui Qin
+
+#unit STAR
+parent: Chongqing University
+topics: STAR
+url: https://english.cqu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Chongqing%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sheng-Hui Zhang
+
+#unit CEPC
+parent: Chongqing University
+topics: CEPC
+url: https://english.cqu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Chongqing%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xu-Chang Zheng
+
+#unit JUNO
+parent: Chongqing University
+topics: JUNO
+url: https://english.cqu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Chongqing%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dongmei Xia
+

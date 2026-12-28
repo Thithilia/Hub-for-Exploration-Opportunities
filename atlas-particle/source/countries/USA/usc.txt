@@ -1,0 +1,17 @@
+@inst University of Southern California — Department of Physics and Astronomy
+city: los_angeles_ca
+type: university
+url: https://dornsife.usc.edu/physics/
+research: theoretical particle physics.
+coverage: limited
+structure: University of Southern California — Department of Physics and Astronomy.
+structureUrl: https://dornsife.usc.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation USC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: USC
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://dornsife.usc.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22USC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nicholas P. Warner; Itzhak Bars; Haoyu Zhang; Nathan Benjamin; Ho Tat Lam; Conghuan Luo
+

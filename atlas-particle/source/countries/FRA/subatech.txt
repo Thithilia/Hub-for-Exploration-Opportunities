@@ -1,0 +1,89 @@
+@city nantes | Nantes | -1.55, 47.22
+
+@inst Subatech — Laboratoire de physique subatomique et des technologies associées (CNRS/IN2P3, IMT Atlantique, Nantes Université)
+city: nantes
+type: institute
+url: https://www-subatech.in2p3.fr/
+research: Neutrino (JUNO, KM3NeT), dark matter bằng liquid xenon (XENONnT/XLZD), quark–gluon plasma (ALICE), lý thuyết QCD high energy; ngoài ra hạt nhân, hoá phóng xạ và nuclear medicine.
+coverage: full
+structure: Phòng thí nghiệm hỗn hợp của CNRS/IN2P3, IMT Atlantique và Nantes Université, đặt tại khuôn viên IMT Atlantique ở Nantes.
+structureUrl: https://www-subatech.in2p3.fr/
+scope: Danh sách theo trang "Membres" của bốn nhóm gần particle physics (12/2026). Một số người không ghi chức danh. Bỏ nhóm hạt nhân (SEN), hoá phóng xạ và y học.
+
+#unit Nhóm Neutrino
+parent: Subatech
+topics: Reactor neutrinos và mass hierarchy với JUNO, neutrino telescope KM3NeT.
+url: https://www-subatech.in2p3.fr/recherche/equipes/neutrino/membres
+src: https://www-subatech.in2p3.fr/recherche/equipes/neutrino/membres
+p: Frédéric Yermia | Giảng viên – nghiên cứu viên
+p: Laurent Aphecetche | Nhà nghiên cứu (chercheur)
+p: Mathieu Bongrand | Nghiên cứu viên CNRS (chargé de recherche)
+p: Jonas Buchholz | Thành viên (nguồn không ghi chức danh)
+p: Richard Dallier | Giảng viên – nghiên cứu viên
+p: Valentin Decoene | Giảng viên (maître de conférences)
+p: Mo Jia | Thành viên (nguồn không ghi chức danh)
+p: Ugo Laine | NCS
+p: Lilian Martin | Nghiên cứu viên CNRS (chargé de recherche)
+p: Mathis Roinsard | NCS
+p: Mariangela Settimo | Nhà nghiên cứu (chercheur)
+p: Diego Stocco | Nghiên cứu viên CNRS
+p: Hajar Yacine | NCS
+
+#unit Nhóm Xenon
+parent: Subatech
+topics: Detector liquid xenon cho dark matter (XENONnT, XLZD) và chụp ảnh y học 3γ (XEMIS).
+url: https://www-subatech.in2p3.fr/recherche/equipes/xenon/membres
+src: https://www-subatech.in2p3.fr/recherche/equipes/xenon/membres
+p: Dominique Thers | Giảng viên – nghiên cứu viên
+p: Nicolas Beaupere | Giảng viên – nghiên cứu viên
+p: Sara Diglio | Nhà nghiên cứu (chercheur)
+p: Kaushik Gupta | Thành viên (nguồn không ghi chức danh)
+p: Pascal Lautridou | Nhà nghiên cứu (chercheur)
+p: Julien Masbou | Giảng viên – nghiên cứu viên
+p: Eric Morteau | Kỹ sư / kỹ thuật viên
+p: Didier Quingare | Thành viên (nguồn không ghi chức danh)
+p: Yohann Ramsi | Thành viên (nguồn không ghi chức danh)
+p: Ananthakrishnan Ravindran | Thành viên (nguồn không ghi chức danh)
+p: Denis Yusufov | Thành viên (nguồn không ghi chức danh)
+
+#unit Nhóm Plasma (ALICE)
+parent: Subatech
+topics: Quark–gluon plasma trong heavy-ion collisions với ALICE, forward muon spectrometer.
+url: https://www-subatech.in2p3.fr/recherche/equipes/plasma/membres
+src: https://www-subatech.in2p3.fr/recherche/equipes/plasma/membres
+p: Maxime Guilbaud | Giảng viên – nghiên cứu viên
+p: Alice Anger | Thành viên (nguồn không ghi chức danh)
+p: Guilhem Baranger | Thành viên (nguồn không ghi chức danh)
+p: Guillaume Batigne | Giảng viên – nghiên cứu viên (IMT Atlantique)
+p: Barbara Erazmus | Nhà nghiên cứu (chercheur)
+p: Marie Germain | Nghiên cứu viên CNRS
+p: Manuel Guittiere | Kỹ sư – nghiên cứu viên CNRS
+p: Stanislas Lambert | NCS
+p: Gines Martinez | Nghiên cứu viên CNRS
+p: Kara Mattioli | Giảng viên (Nantes Université)
+p: Philippe Pillot | Nhà nghiên cứu (chercheur)
+p: Alexandre Shabetai | Nhà nghiên cứu (chercheur)
+
+#unit Nhóm High-energy theory
+parent: Subatech
+topics: QCD ở năng lượng và mật độ cao, quark–gluon plasma, jet và quarkonium in nuclear matter.
+url: https://www-subatech.in2p3.fr/recherche/equipes/theorie/membres
+src: https://www-subatech.in2p3.fr/recherche/equipes/theorie/membres
+p: Francois Arleo | Nhà nghiên cứu; trưởng nhóm
+p: Pietro Benzoni | NCS
+p: Marcus Bluhm | PD
+p: Kirill Boguslavski | Giảng viên – nghiên cứu viên
+p: Djessy Bourgeais | NCS
+p: Killian Bouzoud | NCS
+p: Paul Caucal | Giảng viên – nghiên cứu viên
+p: Philippe Eudes | Giảng viên – nghiên cứu viên
+p: Jacopo Ghiglieri | Nhà nghiên cứu (chercheur)
+p: Thierry Gousset | Giảng viên – nghiên cứu viên
+p: Christoph Hartnack | Giảng viên – nghiên cứu viên
+p: Simon Metayer | Thành viên (nguồn không ghi chức danh)
+p: Binu Muraleedharan Nair | Thành viên (nguồn không ghi chức danh)
+p: Fabrizio Murgana | PD
+p: Marlène Nahrgang | Giảng viên – nghiên cứu viên
+p: Stephane Peigne | Nhà nghiên cứu (chercheur)
+p: Eliott Petiteau | Thành viên (nguồn không ghi chức danh)
+p: Jakub Sterba | Thành viên (nguồn không ghi chức danh)

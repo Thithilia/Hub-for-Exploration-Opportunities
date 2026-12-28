@@ -1,0 +1,35 @@
+@city dublin | Dublin | -6.26, 53.35
+@inst Trinity College Dublin — School of Mathematics (Theoretical Physics)
+city: dublin
+type: university
+url: https://www.maths.tcd.ie/
+research: Lattice QCD (hadron spectroscopy, TrinLat), string theory, integrability, AdS/CFT, scattering amplitudes, conformal field theory.
+coverage: full
+structure: Discipline of Applied Mathematics and Theoretical Physics (AMTP), School of Mathematics, Trinity College Dublin; Hamilton Mathematics Institute cùng toà nhà. TCD không có nhóm thực nghiệm particle physics.
+structureUrl: https://www.maths.tcd.ie/people/
+scope: Theo danh sách School of Mathematics Staff (12/2026): chỉ ghi giảng viên, postdoc và emeritus làm theoretical physics (lĩnh vực đối chiếu INSPIRE); nghiên cứu sinh chỉ ghi người có bài hep trên INSPIRE từ 06/2025 (danh sách postgraduate không phân ngành).
+
+#unit Lattice QCD (TrinLat)
+parent: School of Mathematics, Trinity College Dublin
+topics: Lattice QCD, hadron spectroscopy, heavy-quark physics, HPC
+url: https://www.maths.tcd.ie/~trinlat/
+src: https://www.maths.tcd.ie/people/
+pp: GS | Sinéad Ryan; Michael Peardon
+pp: PGS | Stefan Sint
+pp: GV | Patrick Fritzsch
+pp: PD | Ryan Bignell; Matteo Bresciani; Juan Andrés Urrea Niño
+pp: NCS | Ruaidhrí Campion
+
+#unit Mathematical Physics (string theory, integrability, amplitudes)
+parent: School of Mathematics, Trinity College Dublin
+topics: String theory, integrability, AdS/CFT, holography, scattering amplitudes, CFT, BPS states
+url: https://www.maths.tcd.ie/people/
+src: https://www.maths.tcd.ie/people/
+pp: GS | Samson Shatashvili; Ruth Britto; Sergey Frolov; Jan Manschot; Andrei Parnachev
+pp: PGS | Marius de Leeuw; Tristan McLoughlin
+pp: GV | Manuela Kulaxizi
+pp: PD | Filippo Baroni; Ilija Burić; Nejc Čeplak; Luke Corcoran; Andrea Fontanella; Tommaso Franzini; Juan Miguel Nieto García; David Grabovsky; Elizabeth Helfenberger; Juan Hernandez; Adolfo Holguin; Felix Tellander
+pp: NCS | Ivan Gusev; Joshua Jones; Koen Schouten
+pp: EM | Nigel Buttimore
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ana L. Retore; Yueke Jia; Oliver Payne
+

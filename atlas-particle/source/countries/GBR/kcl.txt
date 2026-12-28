@@ -1,0 +1,39 @@
+@inst King's College London — Department of Physics (TPPC và EPAP)
+city: london
+type: university
+url: https://www.kcl.ac.uk/research/theoretical-particle-physics-cosmology
+research: Lý thuyết: phenomenology beyond the Standard Model (supersymmetry, extra dimensions, strings), particle astrophysics và cosmology, gravitational waves, dark matter, axion, general relativity. Thực nghiệm: neutrino oscillations và neutrino mass (T2K, Hyper-K, SNO+), Super-Kamiokande, dark matter direct detection (LZ, XLZD), MoEDAL (magnetic monopoles), machine learning.
+coverage: full
+structure: Hai nhóm thuộc Department of Physics: Theoretical Particle Physics and Cosmology (TPPC, trưởng nhóm Malcolm Fairbairn) và Experimental Particle and Astroparticle Physics (EPAP, trưởng nhóm Francesca Di Lodovico).
+structureUrl: https://www.kcl.ac.uk/research/experimental-particle-astroparticle-physics
+scope: Theo trang People của hai nhóm trên kcl.ac.uk (12/2026; danh sách mở rộng bằng nút "Show more people" và tab "PhD, Postdoc and Technical Staff"). Website riêng của EPAP (epap.nms.kcl.ac.uk) trả lỗi 403 nên không dùng. Graham Wynn (phó hiệu trưởng phụ trách đào tạo) và Jeffrey Grube (giảng viên giáo dục vật lý) có tên trong nhóm TPPC nhưng được ghi đúng chức vụ.
+
+#unit Theoretical Particle Physics and Cosmology (TPPC)
+parent: Department of Physics, King's College London
+topics: Phenomenology beyond the Standard Model, particle astrophysics, cosmology, gravitational waves, dark matter, axion, quantum gravity.
+url: https://www.kcl.ac.uk/research/theoretical-particle-physics-cosmology
+src: https://www.kcl.ac.uk/research/theoretical-particle-physics-cosmology
+p: Malcolm Fairbairn | Giáo sư; trưởng nhóm TPPC
+pp: GS | Jean Alexandre; Ruth Gregory; Eugene Lim; Nick Mavromatos; Mairi Sakellariadou; Sarben Sarkar
+p: Christopher McCabe | Reader
+p: Keir Rogers | Giảng viên cao cấp (proleptic senior lecturer)
+p: Furqaan Yusaf | Giảng viên cao cấp (senior lecturer)
+pp: GV | Sebastian Ellis; Tevong You; Gordon (Kai Hou) Yip
+pp: Giảng viên (proleptic lecturer) | Lionel London; David Marsh
+p: Jeffrey Grube | Giảng viên cao cấp (physics education)
+p: Graham Wynn | Giáo sư; phó hiệu trưởng (Education & Student Success)
+p: Lucien Heurtier | PD
+pp: NCS | Clelia Altomonte; Damon Cleaver; Maximilian Detering; C.Melize Ferrus; Panagiotis Giannadakis; Ansh Gupta; Michelle Gurevich; Lucas Vicente García-Consuegra; Miguel Luque Canete; Davina Nwachukwu; George Parish; Claire Rigouzzo; Benjamin Sutton; Ana Villarrubia Palacín; Tailong Zhang
+
+#unit Experimental Particle and Astroparticle Physics (EPAP)
+parent: Department of Physics, King's College London
+topics: Neutrino oscillations (T2K, Hyper-K, Super-Kamiokande), SNO+, solar và supernova neutrinos, dark matter direct detection và rare-event searches (LZ, XLZD), quantum sensors.
+url: https://www.kcl.ac.uk/research/experimental-particle-astroparticle-physics
+src: https://www.kcl.ac.uk/research/experimental-particle-astroparticle-physics
+p: Francesca Di Lodovico | Giáo sư; trưởng nhóm EPAP
+p: Jeanne Wilson | GS
+p: Teppei Katori | Reader
+pp: GV | Jim Dobson; Thiago Sogo Bezerra
+pp: PD | Albert Baker; Ferdos Dastgiri; Sophie King; Robert Kralik; Nick Latham; Stefano Vergani
+pp: NCS | Anthony Au; Zeyuan Feng; Jasmine Ghamsari; Srishti Kashyap; Kate Lawes; Sania Lewis; Virginia Siccardi; Jed Young
+pp: Kỹ sư | Shingo Hayashida; Karen Hayrapetyan

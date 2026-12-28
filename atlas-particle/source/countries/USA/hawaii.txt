@@ -1,0 +1,32 @@
+@city honolulu_hi | Honolulu, HI | -157.82, 21.30 | state=HI
+@inst University of Hawaiʻi at Mānoa — Department of Physics and Astronomy
+city: honolulu_hi
+type: university
+url: https://www.phys.hawaii.edu/
+research: Belle II, Neutrino physics (DUNE, COHERENT, Super-K), DET (instrumentation) và others.
+coverage: limited
+structure: University of Hawaiʻi at Mānoa — Department of Physics and Astronomy.
+structureUrl: https://www.phys.hawaii.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hawaii (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Belle II
+parent: Hawaii
+topics: Belle II
+url: https://www.phys.hawaii.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Hawaii%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Earl Browder; Sven Einar Vahsen; Alexei Sibidanov; Yubo Han; Horacio Crotte Ledesma; Harsh Purwar; Shahab Kohani; Martin Bessner; Keisuke Yoshihara; Qingyuan Liu; Boyang Zhang
+
+#unit Neutrino physics (DUNE, COHERENT, Super-K)
+parent: Hawaii
+topics: Neutrino physics (DUNE, COHERENT, Super-K)
+url: https://www.phys.hawaii.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Hawaii%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jelena Maricic; Radovan Milincic; John G. Learned; Jason Kumar; Danny Marfatia; Ranjan Dharmapalan; Letrell Harris; Kurtis Nishimura; Zepeng Li; Jackson D. Seligman
+
+#unit DET (instrumentation) và others
+parent: Hawaii
+topics: DET (instrumentation) và others
+url: https://www.phys.hawaii.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Hawaii%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gary Varner; Philip von Doetinchem; Frederick A. Harris; Matthew Andrew; Cody Driver; Brian C. Crow; Max A.A. Dornfest; Nathan S. Sibert; Jeffrey G. Yepez; A. Shukla; Sosuke Horikawa; Kevin Thieme; Brian Henning
+

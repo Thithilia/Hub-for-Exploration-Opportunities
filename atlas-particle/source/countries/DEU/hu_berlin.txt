@@ -1,0 +1,49 @@
+@city berlin | Berlin | 13.40, 52.52
+
+@inst Humboldt-Universität zu Berlin (Institut für Physik)
+city: berlin
+type: university
+url: https://www.physik.hu-berlin.de/
+research: Thực nghiệm ATLAS (searches for new physics: vector-like quarks, Charged Higgs, Majorana neutrinos; silicon tracker ITk), SHiP và SND@LHC, astroparticle physics neutrino (IceCube); lý thuyết: phenomenology beyond the Standard Model và collider, lattice gauge theory, quantum field theory, scattering amplitudes và gravitational waves, string theory, mathematical physics (integrability, cấu trúc đại số của tích phân Feynman).
+coverage: partial
+structure: Viện Vật lý tại campus Adlershof; mảng trọng tâm Particle physics gồm các nhóm thực nghiệm (Lacker, Lohse, Issever) và lý thuyết (Uwer, Schulze, Patella, Plefka, Hohm, Malek, Kreimer, Staudacher, van Tongeren); hợp tác chặt với DESY Zeuthen.
+structureUrl: https://www.physik.hu-berlin.de/de/studium/studienbeginn/vorstellung_teilchen
+scope: Website khoa vật lý đặt trang kiểm tra chống bot. Trưởng nhóm lấy theo bài giới thiệu mảng Particle physics; các thành viên khác dựng lại từ INSPIRE-HEP (12/2026): người ghi HU Berlin làm nơi công tác trên ít nhất 2 bài báo từ 06/2025 (bài thực nghiệm ATLAS tính từng bài), chức danh lấy từ hồ sơ INSPIRE nếu có. Nhiều người có hai nơi công tác (HU Berlin và DESY). Có thể thiếu người mới đến hoặc còn người vừa rời đi; chưa tách được thành viên lý thuyết theo từng nhóm.
+
+#unit Experimental particle physics (ATLAS, SHiP, SND@LHC)
+parent: Institut für Physik
+topics: ATLAS: searches for new physics, nâng cấp silicon tracker cho HL-LHC; thí nghiệm hidden sector SHiP và SND@LHC.
+url: https://www.physik.hu-berlin.de/de/eephys
+src: https://www.physik.hu-berlin.de/de/eephys/ATLAS/atlas_lacker/atlas-ag-lacker ; https://inspirehep.net/literature?q=aff%20%22Humboldt%20U.%2C%20Berlin%22%20and%20de%20%3E%202025-06
+p: Heiko Lacker | GS (ATLAS)
+p: Thomas Lohse | GS (ATLAS)
+p: Clara Elisabeth Leitgeb | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Teng Jian Khoo; Christian Scharf
+pp: NCS | Alessia Brignoli
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cigdem Issever; Marzieh Bahmani; Daariimaa Battulga; Alessandro Guida; Jon Hoxha; Abdullah Nayaz; Victor Hugo Ruelas Rivera; Hannsjorg Weber; Dan Guest; Katrin Albrecht; A. Reghunath; E. Ursov; I.M. Wöstheinrich
+
+#unit Astroparticle physics neutrino (IceCube)
+parent: Institut für Physik
+topics: Neutrino telescope IceCube.
+url: https://www.physik.hu-berlin.de/
+src: https://inspirehep.net/literature?q=aff%20%22Humboldt%20U.%2C%20Berlin%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marek Kowalski; H. Kolanoski; Nora Feigl
+
+#unit Theoretical particle physics, field theory và mathematical physics
+parent: Institut für Physik
+topics: Phenomenology beyond the Standard Model (Uwer), collider phenomenology (Schulze), lattice gauge theory (Patella), quantum field theory, scattering amplitudes và gravitational waves (Plefka), field theory và string theory (Hohm, Malek), mathematical physics (Kreimer, Staudacher, van Tongeren).
+url: https://www.physics.hu-berlin.de/pep
+src: https://www.physik.hu-berlin.de/de/studium/studienbeginn/vorstellung_teilchen ; https://inspirehep.net/literature?q=aff%20%22Humboldt%20U.%2C%20Berlin%22%20and%20de%20%3E%202025-06
+p: Peter Uwer | GS (phenomenology beyond the Standard Model) | https://www.physics.hu-berlin.de/pep
+p: Markus Schulze | Trưởng nhóm (collider phenomenology)
+p: Agostino Patella | GS (lattice gauge theory)
+p: Jan Plefka | GS (quantum field theory và gravity)
+p: Olaf Hohm | GS (field theory và string theory)
+p: Emanuel Malek | Trưởng nhóm (string theory)
+p: Dirk Kreimer | GS (mathematical physics)
+p: Matthias Staudacher | GS (mathematical physics)
+p: Stijn van Tongeren | Trưởng nhóm (mathematical physics)
+p: Valentina Forini | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Lara Bohnenblust; Gustav Uhre Jakobsen; Kays Haddad; Gustav Mogull; Federico Castellani
+pp: NCS | Carl Jordan Eriksen; Jitze Hoogeveen; Mathias Driesse; Andres Stump; Lucine Tabatt
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christophe Grojean; Rainer Sommer; Roberto Bonezzi; Christoph Chiaffrino; Maria Foteini Kallimani; Georgios Itsios; Johann Usovitsch; Rob Klabbers; Raj Patil; Benjamin Sauer; Johannes Heinrich Weber

@@ -1,0 +1,31 @@
+@inst Georgian Technical University — CMS group
+city: tbilisi
+type: university
+url: https://gtu.ge/eng/
+research: CMS (HCAL, endcap muon), DUNE.
+coverage: limited
+structure: Georgian Technical University (CMS group with JINR collaboration).
+structureUrl: https://gtu.ge/eng/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "GTU, Tbilisi" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Georgian Technical University
+topics: CMS
+url: https://gtu.ge/eng/
+src: https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zviadi Tsamalaidze; Iuri Bagaturia; Irakli Lomidze; Alexi Mestvirishvili; Romani Abramishvili; Arsen Khvedelidze; George Adamov; David Chokheli; Tengizi Toriashvili; D. Gurgenidze; T. Lominadze
+
+#unit DUNE
+parent: Georgian Technical University
+topics: DUNE
+url: https://gtu.ge/eng/
+src: https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nikolozi Tsverava; Otari Kemularia
+
+#unit ATLAS
+parent: Georgian Technical University
+topics: ATLAS
+url: https://gtu.ge/eng/
+src: https://inspirehep.net/literature?q=aff%20%22GTU%2C%20Tbilisi%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexi Gongadze
+

@@ -1,0 +1,39 @@
+@city college_park_md | College Park, MD | -76.94, 38.99 | state=MD
+@inst University of Maryland — Department of Physics và MCFP
+city: college_park_md
+type: university
+url: https://umdphysics.umd.edu/
+research: CMS, TH (MCFP), IceCube, LZ.
+coverage: limited
+structure: University of Maryland — Department of Physics và MCFP.
+structureUrl: https://umdphysics.umd.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Maryland (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Maryland
+topics: CMS
+url: https://umdphysics.umd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Maryland%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sarah Eno; Nicholas Hadley; Drew Baden; Alberto Belloni; Alice Louise Cox Mignerey; Richard Kellogg; Shabnam Jabeen; Zachary Alton; Timothy William Koeth; Braden Kronheim; Jong Yeon Lee; Peter Major; Christopher Palmer; Christos Papageorgakis; Mekhala Mahesh Paranjpe; Elena Popova; Alexey Shevelev; Matthew Michael Wrotny; Licheng Johnson Zhang; Joshua Bistany Riebman; Samuel Andrew Lascio
+
+#unit TH (MCFP)
+parent: Maryland
+topics: TH (MCFP)
+url: https://umdphysics.umd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Maryland%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Raman Sundrum; Kaustubh Agashe; Zackaria Chacko; Paulo F. Bedaque; Anson Hook; Zohreh Davoudi; Joseph Moscoso; Jinchen He; Anthony V. Grebe; Abhishek Banerjee; Richard Eager; Shourya Mukherjee; Parameshwar R. Pasnoori
+
+#unit IceCube
+parent: Maryland
+topics: IceCube
+url: https://umdphysics.umd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Maryland%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | G.W. Sullivan; K.D. Hoffman; E. Blaufuss; D. Berley; B. Brinson; Brian A. Clark; J. Evans; K.L. Fan; S.J. Gray; M.J. Larson; A. Olivas; R. Procter-Murphy; T. Schmidt; S. Sclafani; Aishwarya Vijai
+
+#unit LZ
+parent: Maryland
+topics: LZ
+url: https://umdphysics.umd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Maryland%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.R. Hall; J.E. Armstrong; A. Bhatti; E. Ritchey; B. Shafer; D. Yeum; Ho Jung Paik
+

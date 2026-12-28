@@ -1,0 +1,18 @@
+@city sudbury_on | Sudbury, ON | -80.99, 46.49 | state=ON
+@inst Laurentian University — School of Natural Sciences (Physics)
+city: sudbury_on
+type: university
+url: https://laurentian.ca/
+research: Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide).
+coverage: limited
+structure: Laurentian University — School of Natural Sciences (Physics).
+structureUrl: https://laurentian.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Laurentian (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide)
+parent: Laurentian
+topics: Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide)
+url: https://laurentian.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Laurentian%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.J. Virtue; D. Hallman; U. Wichoski; M. Batygov; E. Caden; B.T. Cleveland; R.J. Ford; A. Bialek; J. Deloye; C. Lake; L.J. Nolan; K. Paleshi; P. Ravi; S. Daugherty; S. Langrock; T.R. Pollmann; P. Gorel; B. Jigmeddorj; A. Der Mesrobian-Kabakian; A. Perna; A.L. Robinson; T. Vallivilayil John; M. Walent; R. Bunker; J. Hall; B. Zatschler; S. Zatschler; Chris Jillings; Szymon Manecki
+

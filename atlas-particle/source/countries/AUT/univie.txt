@@ -1,0 +1,21 @@
+@inst University of Vienna — Particle Physics Group (Faculty of Physics)
+city: vienna
+type: university
+url: https://particle.univie.ac.at/
+research: Theoretical particle physics: precision predictions cho collider (top quark mass, effective field theories, SCET, parton showers), QCD và hadronic contributions (muon g-2), new physics và dark matter phenomenology, neutrino và flavour physics.
+coverage: full
+structure: Particle Physics Group thuộc Faculty of Physics, Universität Wien; hợp tác chặt với MBI (ÖAW) và TU Wien qua Vienna Doctoral School/joint theory seminar.
+structureUrl: https://particle.univie.ac.at/members/
+scope: Theo trang Members của nhóm (bản lưu 10/2026): staff, associated researchers, PhD students, emeriti; bỏ master students, nhân viên hành chính và kỹ thuật. Trang staff của khoa (12/2026) còn ghi Rudi Rahn, Florian Reindl và Wolfgang Waltenberger (hai người sau thuộc MBI).
+
+#unit Particle Physics Group
+parent: Faculty of Physics, University of Vienna
+topics: Top quark, EFT, SCET, parton showers, QCD, muon g-2, dark matter, BSM.
+url: https://particle.univie.ac.at/
+src: https://particle.univie.ac.at/members/ ; https://physik.univie.ac.at/en/about-us/staff/particle-physics
+p: André H. Hoang | Univ.-Prof. (trưởng nhóm)
+pp: Assoz. Prof. | Josef Pradler; Massimiliano Procura
+pp: Staff scientist | Alessandro Broggio; Tyler Corbett; Rudi Rahn
+pp: Nhà nghiên cứu liên kết (associated researcher) | Gerald Kelnhofer; Dmitri Melikhov; Simon Plätzer
+pp: NCS | Garance Lankester-Broche; Sergio Leal Gomez; Emilis Kaziukenas
+pp: EM | Alfred Bartl; Reinhold Bertlmann; Gerhard Ecker; Walter Grimus; Helmuth Hüffel; Helmut Neufeld; Herbert Pietschmann

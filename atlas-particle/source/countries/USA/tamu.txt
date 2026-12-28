@@ -1,0 +1,39 @@
+@city college_station_tx | College Station, TX | -96.33, 30.63 | state=TX
+@inst Texas A&M University — Mitchell Institute và Department of Physics and Astronomy
+city: college_station_tx
+type: university
+url: https://physics.tamu.edu/
+research: CMS, Dark matter (SuperCDMS, TESSERACT), STAR, TH (Mitchell Institute).
+coverage: limited
+structure: Texas A&M University — Mitchell Institute và Department of Physics and Astronomy.
+structureUrl: https://physics.tamu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Texas A&M (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Texas A&M
+topics: CMS
+url: https://physics.tamu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Texas%20A&M%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Teruki Kamon; Alexei N. Safonov; Ricardo Eusebi; Jason Gilmore; Othmane Bouhali; Devin Michael Aebi; Muhammad Ahmad; Towsifa Akhter; Konstantin Androsov; Aashwin Basnet; Artem Bolshov; Antimo Cagnotta; Valeria D'Amante; Patrick Flanagan; Yumeng Guo; Ryan Dalrymple Mueller; Giorgio Pizzati; Hyunyong Kim; Sifu Luo; Tao Huang; David Overton
+
+#unit Dark matter (SuperCDMS, TESSERACT)
+parent: Texas A&M
+topics: Dark matter (SuperCDMS, TESSERACT)
+url: https://physics.tamu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Texas%20A&M%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rupak Mahapatra; N. Mirabolfathi; D. Toback; Mark Platt; Keith Hunter; I. Ataee Langroudy; R. Bhattacharyya; J.-H. Chen; G. Gonzalez; M.H. Kelsey; Mahdi Mirzakhani; D. Monteiro; M.D. Osborne; N. Tenpas; Lei Zheng
+
+#unit STAR
+parent: Texas A&M
+topics: STAR
+url: https://physics.tamu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Texas%20A&M%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carl Gagliardi; Saskia Mioduszewski; Bassam Aboona; J.E. Tyler
+
+#unit TH (Mitchell Institute)
+parent: Texas A&M
+topics: TH (Mitchell Institute)
+url: https://physics.tamu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Texas%20A&M%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bhaskar Dutta; Louis E. Strigari; Dimitri V. Nanopoulos; Katrin Becker; Ergin Sezgin; Kevin J. Kelly; Doojin Kim; Austin Schneider; Sarah Choate; Cameron Gibson; Deepak Sathyan; Monica Jinwoo Kang; Qi You; Souvik Das; Mudit Rai; Aparajitha Karthikeyan; Nityasa Mishra
+

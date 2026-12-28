@@ -1,0 +1,25 @@
+@city kunming | Kunming | 102.71, 25.04 | state=Yunnan
+@inst Yunnan University — School of Physics and Astronomy
+city: kunming
+type: university
+url: https://www.ynu.edu.cn/
+research: Theoretical particle physics, BESIII.
+coverage: limited
+structure: Yunnan University — School of Physics and Astronomy.
+structureUrl: https://www.ynu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yunnan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Yunnan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ynu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Yunnan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hai-Jun Li; Yu Zhang; Guang-Peng Zhang; Chun-Qiu Zhao; Xin-Heng Guo
+
+#unit BESIII
+parent: Yunnan University
+topics: BESIII
+url: https://www.ynu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Yunnan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Ping Dai; Ziyang Li
+

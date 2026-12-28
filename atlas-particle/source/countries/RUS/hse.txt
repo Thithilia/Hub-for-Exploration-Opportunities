@@ -1,0 +1,31 @@
+@inst HSE University (Higher School of Economics) — Faculty of Physics và Laboratory of Methods for Big Data Analysis
+city: moscow
+type: university
+url: https://www.hse.ru/en/
+research: Belle II, LHCb (machine learning, data analysis), mathematical physics.
+coverage: limited
+structure: Faculty of Physics và LAMBDA laboratory (machine learning for LHCb), HSE University.
+structureUrl: https://www.hse.ru/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Higher Sch. of Economics, Moscow" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách LHCb/CMS trên INSPIRE lẫn nhiều tác giả ITEP, PNPI, JINR ghi HSE là affiliation phụ — chỉ giữ nhóm LAMBDA và Belle II.
+
+#unit LHCb (Laboratory of Methods for Big Data Analysis)
+parent: HSE University
+topics: LHCb (Laboratory of Methods for Big Data Analysis)
+url: https://www.hse.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Higher%20Sch.%20of%20Economics%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrey Ustyuzhanin; Fedor Ratnikov; Denis Derkach; Vladimir Bocharnikov; Alexey Boldyrev; Mikhail Hushchyn; Aleksandr Iniukhin; Alexander Rogachev; Artem Ryzhikov; Aleksei Andreianov; Alexander Inglessi; Dmitrii Karpenkov; Evgenia Kulikova; Vasilisa Guliaeva
+
+#unit Belle II
+parent: HSE University
+topics: Belle II
+url: https://www.hse.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Higher%20Sch.%20of%20Economics%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pavel Pakhlov; Galina Pakhlova; Timofey Uglov; Tagir Aushev; Denis Bodrov
+
+#unit Theoretical particle physics
+parent: HSE University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.hse.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Higher%20Sch.%20of%20Economics%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrei Marshakov; Mikhail Alfimov; Alexey Bychkov; Alena Mufazalova
+

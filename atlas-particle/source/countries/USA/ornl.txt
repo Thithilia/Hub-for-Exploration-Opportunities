@@ -1,0 +1,53 @@
+@city oak_ridge_tn | Oak Ridge, TN | -84.27, 36.01 | state=TN
+@inst Oak Ridge National Laboratory — Physics Division
+city: oak_ridge_tn
+type: institute
+url: https://www.ornl.gov/division/phy
+research: ALICE, PHENIX và sPHENIX, COHERENT, Fundamental neutron physics và DET, LEGEND, accelerator physics.
+coverage: limited
+structure: Oak Ridge National Laboratory — Physics Division.
+structureUrl: https://www.ornl.gov/division/phy
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation ORNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ALICE
+parent: ORNL
+topics: ALICE
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kenneth Francis Read; Constantinos Loizides; Friederike Bock; Norbert Novitzky; Johann Joachim Schambach; Markus Fasel; Martin Poghosyan; Nicolas Schmidt; C.L. Britton
+
+#unit PHENIX và sPHENIX
+parent: ORNL
+topics: PHENIX và sPHENIX
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T.C. Awes; V. Cianciolo; D. Silvermyr; P.W. Stankus; M. Wysocki; J.G. Lajoie
+
+#unit COHERENT
+parent: ORNL
+topics: COHERENT
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y.V. Efremenko; Lorenzo Fabris; A. Galindo-Uribarri; J.R. Newby; M.P. Green; B. Hackett; M.R. Heath; H. McLaurin
+
+#unit Fundamental neutron physics và DET
+parent: ORNL
+topics: Fundamental neutron physics và DET
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Leah J. Broussard; John C. Ramsey; Alexander Saunders; Francisco M. Gonzalez; Seppo I. Penttilä; Wolfgang Schreyer; Amanda L. Steinhebel; Corey Gilbert; Sean Hollander; David G. Mathews
+
+#unit LEGEND
+parent: ORNL
+topics: LEGEND
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.F. Wilkerson; C.-H. Yu
+
+#unit Accelerator physics
+parent: ORNL
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.ornl.gov/division/phy
+src: https://inspirehep.net/literature?q=aff%20%22ORNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fulvia Pilat; Vasiliy Morozov
+

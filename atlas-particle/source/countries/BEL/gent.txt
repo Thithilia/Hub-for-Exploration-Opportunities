@@ -1,0 +1,32 @@
+@city ghent | Ghent (Gent) | 3.72, 51.05
+@inst Ghent University — Department of Physics and Astronomy
+city: ghent
+type: university
+url: https://www.ugent.be/we/physics-astronomy/en/research
+research: Experimental Particle Physics and Gravity: CMS (top quark, electroweak supersymmetry, heavy Higgs bosons, sterile neutrinos, Phase-2 muon upgrade), IceCube và RNO-G (astrophysical neutrinos, neutrino flavour), Project 8 (neutrino mass), SoLid, Virgo, ETpathfinder và Einstein Telescope. Theoretical High Energy Physics: holography, quantum gravity và JT gravity, black hole horizons, complexity trong QFT, hydrodynamic attractors, nonthermal fixed points, scattering amplitudes và Feynman integrals.
+coverage: partial
+structure: Hai research group trong Department of Physics and Astronomy, Faculty of Sciences: Experimental Particle Physics and Gravity (campus Proeftuin) và Theoretical High Energy Physics (campus Sterre).
+structureUrl: https://www.ugent.be/we/physics-astronomy/en/research
+scope: Nhóm lý thuyết: theo trang People của hepth.ugent.be (12/2026), đủ faculty, postdoc, PhD. Nhóm thực nghiệm: trang khoa chỉ ghi giáo sư; các thành viên khác dựng lại từ INSPIRE-HEP (người có ≥2 bài ghi affiliation "Gent U." từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có). Michael Tytgat và Yanwen Hong cũng ghi Gent nhưng đã nằm trong mục IIHE nên không ghi lại.
+
+#unit Experimental Particle Physics and Gravity
+parent: Department of Physics and Astronomy, UGent
+topics: CMS, IceCube, RNO-G, Project 8, SoLid, Virgo, Einstein Telescope, ETpathfinder.
+url: https://www.ugent.be/we/physics-astronomy/en/research
+src: https://www.ugent.be/we/physics-astronomy/en/research ; https://inspirehep.net/literature?q=aff%20%22Gent%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Didar Dobur; Archisman Ghosh; Juliana Stachurska
+p: Filip Moortgat | Giáo sư thỉnh giảng (visiting professor)
+p: Dirk Ryckbosch | EM
+p: Kirill Skovpen | Cán bộ cấp cao (senior, theo INSPIRE)
+p: Matthias Vereecken | PD
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Maarten De Coen; Amber Kristin Cauwels; Cristina Giordano; Gul Gokbulut; Karam Kaspar; David Kavtaradze; David Marcus E. Marckx; Ankita Mehta; Adina Maria Tomaru; Jan van der Linden; Jules Vandenbroeck; Beatriz Ribeiro Lopes; Matei Climescu; Joscha Ahauser; Niels Van Den Bossche; Liam Wezenbeek; Kevin Mota Amarilo; Amrutha Samalan; Luka Lambrecht; C. Eldridge; Freija Beirnaert; J. De Bolle; Robin Chan
+
+#unit Theoretical High Energy Physics
+parent: Department of Physics and Astronomy, UGent
+topics: Holography, quantum gravity, JT gravity, black holes, quantum complexity, relativistic hydrodynamics, scattering amplitudes.
+url: https://hepth.ugent.be/
+src: https://hepth.ugent.be/#people
+pp: GS | Michal P. Heller; Thomas Mertens; Ben Page
+p: Henri Verschelde | EM
+pp: PD | Xin An; Panos Betzios; Federico Coro; Bruno de Souza Leão Torres; Simone Devoto; Victor Franken; Pavel Novichkov; Jacopo Papalini; Alexandre Serantes; Sirui Shuai; Qian Song; Clemens Werthmann
+pp: NCS | Andreas Belaey; Robbe Brants; Zhi Cong Chan; Matisse De Lescluze; Francesca Mariani; Fabio Ori; Daniel Schieber; Tim Schumann; Thomas Tappeiner; Meng-Ting Wang; Qi-Feng Wu

@@ -1,0 +1,39 @@
+@city riverside_ca | Riverside, CA | -117.40, 33.95 | state=CA
+@inst University of California, Riverside — Department of Physics and Astronomy
+city: riverside_ca
+type: university
+url: https://physics.ucr.edu/
+research: CMS, STAR và CLAS, Neutrino và dark matter (DUNE, DarkSide), theoretical particle physics.
+coverage: limited
+structure: University of California, Riverside — Department of Physics and Astronomy.
+structureUrl: https://physics.ucr.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Riverside (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UC Riverside
+topics: CMS
+url: https://physics.ucr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Riverside%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J. William Gary; Robert Clare; Gail Gulledge Hanson; Owen Rosser Long; Michael Chang Gordon; Georgia Karapostoli; Weinan Si
+
+#unit STAR và CLAS
+parent: UC Riverside
+topics: STAR và CLAS
+url: https://physics.ucr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Riverside%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kenneth Barish; Richard Seto; Miguel Arratia; Ding Chen; E.M. Loyd; Ananya Paul; David Kapukchyan; Xilin Liang; Cameron Racz; R. Milton; S.J. Paul
+
+#unit Neutrino và dark matter (DUNE, DarkSide)
+parent: UC Riverside
+topics: Neutrino và dark matter (DUNE, DarkSide)
+url: https://physics.ucr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Riverside%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shawn Westerdale; Yanou Cui; Veronika Shalamova; Taisiia Smirnova; Iftikhar Ahmad; Alec Peck; Aras Repond
+
+#unit Theoretical particle physics
+parent: UC Riverside
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.ucr.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Riverside%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ernest Ma; Jose Wudka; Fengyi Li
+

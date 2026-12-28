@@ -1,0 +1,24 @@
+@city utrecht | Utrecht | 5.12, 52.09
+
+@inst Universiteit Utrecht — Institute for Theoretical Physics (ITP)
+city: utrecht
+type: university
+url: https://www.uu.nl/en/research/institute-for-theoretical-physics
+research: String theory và string compactifications, quantum gravity và black holes, cosmology (inflation, quantum fields trong curved spacetime, large-scale structure), gravitational waves từ neutron stars, QCD và precision collider physics, holography, machine learning trong theoretical physics.
+coverage: partial
+structure: Viện thuộc Department of Physics, Faculty of Science; mảng "String Theory, Cosmology and Elementary Particles" (trưởng chương trình Thomas Grimm) bên cạnh mảng Condensed-Matter Theory. Thực nghiệm heavy-ion (ALICE) của Utrecht thuộc Institute for Gravitational and Subatomic Physics, đã ghi trong mục Nikhef.
+structureUrl: https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0
+scope: Cán bộ mảng String Theory, Cosmology and Elementary Particles theo trang People của ITP (12/2026). Danh sách postdoc và nghiên cứu sinh của viện không ghi mảng, nên chỉ giữ người có bài hep-th/hep-ph/gr-qc trên INSPIRE-HEP hoặc đã có tên trong nhóm lý thuyết Nikhef; có thể thiếu.
+
+#unit String Theory, Cosmology and Elementary Particles
+parent: Institute for Theoretical Physics, Universiteit Utrecht
+topics: String theory, quantum gravity, cosmology, QCD và collider physics, gravitational waves.
+url: https://www.uu.nl/en/research/institute-for-theoretical-physics
+src: https://www.uu.nl/en/research/institute-for-theoretical-physics/people-0
+p: Thomas Grimm | Giáo sư; trưởng chương trình (programme director)
+pp: GS | Eric Laenen; Stefan Vandoren
+pp: PGS | Elisa Chisari; Tanja Hinderer; Tom Prokopec
+pp: TrGS | Ro Jefferson; Wilke van der Schee
+pp: Giáo sư danh dự (emeritus) | Gerard 't Hooft; Bernard de Wit
+pp: PD | Drazen Glavan; Nava Gaddam; Tuna Demircik; Thorsten Schimannek
+pp: NCS | Pedro Vicente Marto; Mick van Vliet; Shradha Ramakrishnan; Maaike Bakker

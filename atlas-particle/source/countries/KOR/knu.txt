@@ -1,0 +1,53 @@
+@city daegu | Daegu | 128.61, 35.89 | state=Daegu
+@inst Kyungpook National University — Department of Physics
+city: daegu
+type: university
+url: https://physics.knu.ac.kr/
+research: CMS, COSINE, Theoretical particle physics, ePIC, Detector R&D và instrumentation, Belle II.
+coverage: limited
+structure: Kyungpook National University — Department of Physics.
+structureUrl: https://physics.knu.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyungpook Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Kyungpook National University
+topics: CMS
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chang-Seong Moon; Young Do Oh; Sezen Sekmen; Seokhyeon Lee; Joon-Bin Lee; Deokhyeong Lee; Sunil Manohar Dogra; Jieun Hong; Bongho Tae; Yu Chul Yang; Jongyeob Kim; Taiwoo Kim; Hakseong Lee; Min Sang Ryu
+
+#unit COSINE
+parent: Kyungpook National University
+topics: COSINE
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hongjoo Kim; Jaeyoung Cho; Nguyen Thanh Luan; Jungsic Park; Sedong Park; L.T. Truc
+
+#unit Theoretical particle physics
+parent: Kyungpook National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Changhyun Ahn; Ho-Meoyng Choi; Kyu Jung Bae; Minsu Kang; Seokhoon Yun; Kirill M. Semenov-Tian-Shansky; Yongwoo Choi; Bhoomika Pandya
+
+#unit ePIC
+parent: Kyungpook National University
+topics: ePIC
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shin Hyung Kim; Changhui Lee; T. Song
+
+#unit Detector R&D và instrumentation
+parent: Kyungpook National University
+topics: Detector development, instrumentation
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dongwoo Jeong; Wonjun Ko; Junseop Shin; SeoBeom Hong
+
+#unit Belle II
+parent: Kyungpook National University
+topics: Belle II
+url: https://physics.knu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kookhyun Kang
+

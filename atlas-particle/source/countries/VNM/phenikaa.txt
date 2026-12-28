@@ -1,0 +1,24 @@
+@inst Phenikaa University — Phenikaa Institute for Advanced Study
+city: ha_noi
+type: university
+url: https://phenikaa-uni.edu.vn/en
+research: Theoretical particle physics, PandaX.
+coverage: limited
+structure: Phenikaa University — Phenikaa Institute for Advanced Study.
+structureUrl: https://phenikaa-uni.edu.vn/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Phenikaa U., Hanoi (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Phenikaa University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://phenikaa-uni.edu.vn/en
+src: https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Phung Van Dong; Duc Ninh Le; Duong Van Loi; Thi Nhung Dao; Tran N. Hung; Van Cuong Le; Cao H. Nam; Doan Minh Luong
+
+#unit PandaX
+parent: Phenikaa University
+topics: PandaX
+url: https://phenikaa-uni.edu.vn/en
+src: https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Viet-Hung Tran
+

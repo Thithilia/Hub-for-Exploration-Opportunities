@@ -1,0 +1,53 @@
+@city oslo | Oslo | 10.75, 59.91
+@inst University of Oslo — Department of Physics (High Energy Physics và Theory)
+city: oslo
+type: university
+url: https://www.mn.uio.no/fysikk/english/
+research: ATLAS, ALICE, accelerator physics (plasma wakefield, HALHF, CLIC, AWAKE), theoretical particle physics và astroparticle theory (dark matter, BSM, GAMBIT global fits, heavy-ion theory).
+coverage: partial
+structure: Section for High Energy Physics (HEP) và Section for Theoretical Physics, Department of Physics, Faculty of Mathematics and Natural Sciences, University of Oslo.
+structureUrl: https://www.mn.uio.no/fysikk/english/people/aca/
+scope: Thành viên xác định từ INSPIRE-HEP (≥2 bài ghi "Oslo U." từ 06/2025, xếp nhóm theo collaboration/arXiv); chức danh đối chiếu với danh sách Academic staff của Department of Physics (12/2026, không ghi section). Người không có hoặc không ghi chức danh trong danh sách để "chưa rõ". Bỏ cosmology (CMB), nuclear physics.
+
+#unit ATLAS
+parent: Department of Physics, University of Oslo
+topics: ATLAS, Higgs, BSM searches, machine learning, ITk
+url: https://www.mn.uio.no/fysikk/english/
+src: https://www.mn.uio.no/fysikk/english/people/aca/ ; https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Farid Ould-Saada; Alexander Lincoln Read; Heidi Sandaker
+pp: Researcher | James Richard Catmore; Eirik Gramstad; Ole Myren Røhne
+pp: PD | Even Simonsen Håland; Alessio Pizzini
+pp: NCS | Ruben Guevara; Jan Malamant
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Foll; Sohaib Hassan; David Richard Shope; Ievgen Sliusar; Maiken Pedersen; Oda Kristin Berg Langrekken; Viktor Ananiev; Andreas Lokken Heggelund; Eli Baeverfjord Rye
+
+#unit ALICE
+parent: Department of Physics, University of Oslo
+topics: ALICE, heavy-ion collisions, quark-gluon plasma, detector electronics
+url: https://www.mn.uio.no/fysikk/english/
+src: https://www.mn.uio.no/fysikk/english/people/aca/ ; https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Trine Spedstad Tveter; Ketil Røed
+pp: Researcher | Ionut Cristian Arsene
+pp: NCS | Magnus Thøgersen; Christina Tsolanta
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sigurd Nese; Toralf Bernhard Skaali; Ida Torkjellsdatter Storehaug; Alexandra Neagu; Emilie Haugland Solheim; Jon Wikne
+
+#unit Accelerator physics (CLIC, HALHF, AWAKE)
+parent: Department of Physics, University of Oslo
+topics: Plasma wakefield acceleration, HALHF, CLIC, AWAKE, ESS
+url: https://www.mn.uio.no/fysikk/english/
+src: https://www.mn.uio.no/fysikk/english/people/aca/ ; https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Erik Adli; Steinar Stapnes
+pp: Researcher | Carl Andreas Lindstrøm; Felipe Peña; Kyrre Ness Sjøbæk
+pp: PD | Pierre Drobniak; Juergen Pfingstner
+pp: NCS | Daniel Kalvik
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ole Gunnar Finnerud; Jian Bin Ben Chen; Gevy J. Cao
+
+#unit Theoretical particle physics (dark matter, BSM, heavy ions)
+parent: Department of Physics, University of Oslo
+topics: Dark matter, astroparticle theory, BSM, global fits (GAMBIT), supersymmetry, heavy-ion theory
+url: https://www.mn.uio.no/fysikk/english/
+src: https://www.mn.uio.no/fysikk/english/people/aca/ ; https://inspirehep.net/literature?q=aff%20%22Oslo%20U.%22%20and%20de%20%3E%202025-06
+pp: GS | Torsten Bringmann; Are Raklev; Larissa Bravina
+pp: Researcher | Anders Kvellestad
+pp: PD | Yongheng Xu
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tore Klungland; Lucia Angel; Marcos M. Flores; Christopher Chang
+

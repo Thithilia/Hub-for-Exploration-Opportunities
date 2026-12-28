@@ -1,0 +1,24 @@
+@inst Kavli Institute for the Physics and Mathematics of the Universe, University of Tokyo (Kavli IPMU)
+city: kashiwa
+type: institute
+url: https://www.ipmu.jp/en
+research: Theoretical particle physics, Super-Kamiokande / Hyper-Kamiokande.
+coverage: limited
+structure: Kavli Institute for the Physics and Mathematics of the Universe (Kavli IPMU), University of Tokyo.
+structureUrl: https://www.ipmu.jp/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kavli IPMU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Kavli IPMU
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ipmu.jp/en
+src: https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hitoshi Murayama; Tsutomu T. Yanagida; Fuminobu Takahashi; Masahiro Ibe; Satoshi Shirai; Keisuke Harigaya; Masahito Yamazaki; Shigeki Sugimoto; Mihoko Nojiri; Tetsuo Hatsuda; Junji Hisano; Shigeki Matsumoto; Tadashi Takayanagi; Taizan Watari; Jie Sheng; Anamaria Hell; Victoria Venken; Shota Saito; Volodymyr Takhistov; Mianqi Wang; Shunsaku Horiuchi; Koji Tsumura; Sunjin Choi; Sergei Ketov; Kai Schmitz; Yasunori Nomura; Jia Liu
+
+#unit Super-Kamiokande / Hyper-Kamiokande
+parent: Kavli IPMU
+topics: Super-Kamiokande / Hyper-Kamiokande
+url: https://www.ipmu.jp/en
+src: https://inspirehep.net/literature?q=aff%20%22Kavli%20IPMU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark Vagins; Patrick de Perio; Y. Nakajima; K. Martens; Ll. Marti; Andrew D. Santos; K.M. Tsui; C. Jesús-Valls; S. Fujita
+

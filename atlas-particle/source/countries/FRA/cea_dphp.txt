@@ -1,0 +1,51 @@
+@inst CEA — Irfu, Département de Physique des Particules (DPhP)
+city: saclay
+type: institute
+url: https://irfu.cea.fr/dphp/en/index.php
+research: ATLAS và CMS tại LHC và HL-LHC, future colliders (FCC, ILC, muon collider); accelerator neutrinos (T2K/Hyper-K, DUNE) và từ reactor; antimatter và gravity (GBAR); astroparticle physics và cosmology; Detector R&D (calorimetry 5D, muon tomography ScanPyramids).
+coverage: partial
+structure: Department of Particle Physics (DPhP) của Viện Irfu (CEA, Đại học Paris-Saclay), khoảng 100 nhân viên trong 9 phòng thí nghiệm; trưởng khoa Nathalie Besson, phó trưởng khoa Georges Vasseur.
+structureUrl: https://irfu.cea.fr/dphp/en/Phocea/Vie_des_labos/Ast/index.php
+scope: Website Irfu không mở được (12/2026, cả bằng trình duyệt). Ban lãnh đạo khoa và các nhà nghiên cứu được nhắc tên trong bài giới thiệu của Đại học Paris-Saclay; thành viên các phòng thí nghiệm dựng lại từ INSPIRE-HEP: người ghi Irfu Saclay làm nơi công tác trên ít nhất 2 bài báo thuộc các thí nghiệm particle physics từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Không tách được người của DPhP với các khoa khác của Irfu (DACM, DEDIP) cùng ký bài; bỏ các nhóm nuclear physics, thiên văn và cosmology.
+
+#unit Ban lãnh đạo và nhà nghiên cứu được giới thiệu
+parent: DPhP, Irfu, CEA
+topics: Vật lý tại collider, neutrino physics, fundamental interactions, dark universe, cosmology.
+url: https://irfu.cea.fr/dphp/en/index.php
+src: https://irfu.cea.fr/dphp/en/Phocea/Vie_des_labos/Ast/index.php ; https://www.universite-paris-saclay.fr/actualites/sara-bolognesi-explorer-linvisible-du-boson-de-higgs-aux-neutrinos ; https://www.universite-paris-saclay.fr/actualites/le-neutrino-vers-la-physique-et-au-dela
+p: Nathalie Besson | Trưởng khoa DPhP
+p: Georges Vasseur | Phó trưởng khoa DPhP
+p: Sara Bolognesi | Nhà nghiên cứu (neutrino, T2K/Hyper-K) | https://www.universite-paris-saclay.fr/actualites/sara-bolognesi-explorer-linvisible-du-boson-de-higgs-aux-neutrinos
+p: Matthieu Vivier | Nhà nghiên cứu (reactor neutrinos) | https://www.universite-paris-saclay.fr/actualites/le-neutrino-vers-la-physique-et-au-dela
+
+#unit Phòng thí nghiệm ATLAS
+parent: DPhP, Irfu, CEA
+topics: ATLAS: W boson mass, top, Higgs, muon spectrometer và New Small Wheel, chuẩn bị HL-LHC.
+url: https://irfu.cea.fr/dphp/en/index.php
+src: https://inspirehep.net/literature?q=aff%20%22IRFU%2C%20Saclay%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henri Bachacou; Fabrice Balli; Mohamed Berkat; Maarten Boonekamp; Leo Boudet; Emilien Chapon; Laurent Chevalier; Frederic Deliot; Andrea Formica; Pierre-Francois Giraud; Eleanor Jones; Doriane Oceane Le Guennec; Tanguy Lucas Marsault; Jean-Pierre Meyer; Rosy Nikolaidou; Hao Pang; Matthias Saimpert; Laurent Olivier Schoeffel; Philippe Schune; Philippe Schwemling; Johann Christoph Voigt; Marianna Liberatore; Peter Michael Fitzhugh
+
+#unit Phòng thí nghiệm CMS
+parent: DPhP, Irfu, CEA
+topics: CMS: electromagnetic calorimeter, Higgs, searches for new physics, timing detector MTD.
+url: https://irfu.cea.fr/dphp/en/index.php
+src: https://inspirehep.net/literature?q=aff%20%22IRFU%2C%20Saclay%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Jean-Louis Faure; Fabrice Guilloux; Mehmet Özgür Sahin
+p: Victor Lohezic | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marc Besancon; Fabrice Couderc; Marc Dejardin; Daniel Denegri; Paul Lucas Devouge; Federico Ferri; Paul Gaigne; Serguei Ganjour; Philippe Gras; Gautier Hamel de Monchenault; Mukesh Kumar; Yuliia Maidannyk; Julie Malcles; Francesco Orlandi; Louis Portales; Samuele Ronchi; Polina Simkina; Maksym Titov; Andre Rosowsky; Aurore Savoy-Navarro; Marta Tornago; Bruno Lenzi
+
+#unit Neutrino (T2K/Hyper-K, DUNE, reactor) và rare events
+parent: DPhP, Irfu, CEA
+topics: Neutrino oscillations từ accelerator (T2K, Hyper-K, DUNE), reactor neutrinos (STEREO, NUCLEUS), bolometric detectors cho dark matter và double beta decay.
+url: https://irfu.cea.fr/dphp/en/index.php
+src: https://inspirehep.net/literature?q=aff%20%22IRFU%2C%20Saclay%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | G. Eurin; D. Lhuillier; C. Nones
+pp: NCS | P.M.M. Boistier; T. Daret
+pp: Chưa rõ chức danh (nguồn không phân loại) | S. Emery-Schrenk; Samira Hassani; D. Henaff; Jean-Francois Laporte; A. Leclerc; C. Winterstein; Alain Delbart; Fabien Jeanneau; Sotiris Loucatos; Th. Stolarczyk; E. Bossio; L. McCallin; H. Neyrial; L. Scola; D. Calvet; C. Goupy; T. Lasserre; R. Martin; L. Peters; Gabrielle Soum-Sidikov; B. Schmidt; A.S. Zolotarova
+
+#unit Antimatter và gravity (GBAR)
+parent: DPhP, Irfu, CEA
+topics: Đo free-fall acceleration của antihydrogen (GBAR).
+url: https://irfu.cea.fr/dphp/en/index.php
+src: https://inspirehep.net/literature?q=aff%20%22IRFU%2C%20Saclay%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | I. Belosevic; P. Comini; P. Debu; L. Liszkay; Bruno Mansoulie; P. Pérez; Jean-Yves Roussé; B. Vallage; Boris Tuchming

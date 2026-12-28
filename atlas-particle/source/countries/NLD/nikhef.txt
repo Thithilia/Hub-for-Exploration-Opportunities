@@ -1,0 +1,89 @@
+@city amsterdam | Amsterdam | 4.90, 52.37
+
+@inst Nikhef — Dutch National Institute for Subatomic Physics
+city: amsterdam
+type: institute
+url: https://www.nikhef.nl/en/
+research: ATLAS, LHCb và ALICE tại LHC; neutrino telescope KM3NeT; dark matter (XENONnT, DARWIN/XLZD); cosmic rays (Pierre Auger Observatory); electric dipole moment của electron (eEDM); detector R&D; scientific computing (grid, Physics Data Processing); theoretical physics (QCD, flavour physics, Higgs, effective field theory, cosmology). Nhóm gravitational waves (Virgo, Einstein Telescope) không đưa vào danh sách thành viên.
+coverage: full
+structure: Viện quốc gia (NWO-I) đặt tại Amsterdam Science Park, hợp tác với sáu trường đại học: UvA, VU Amsterdam, Radboud Universiteit Nijmegen, Universiteit Utrecht, Rijksuniversiteit Groningen và Universiteit Maastricht; giám đốc Jorgen D'Hondt. Mỗi chương trình nghiên cứu có trưởng chương trình (programme leadership).
+structureUrl: https://www.nikhef.nl/en/research/research-themes-nikhef/
+scope: Theo danh bạ "Find an employee" của Nikhef, lọc theo từng department (12/2026). Danh bạ không ghi chức danh nên chỉ trưởng chương trình (theo trang từng chương trình nghiên cứu) có vai trò riêng; nhiều thành viên đồng thời là cán bộ của các trường đối tác. Bỏ các bộ phận hành chính, kỹ thuật cơ khí, điện tử, IT và nhóm gravitational waves.
+
+#unit ATLAS
+parent: Nikhef
+topics: ATLAS: Higgs, top quark, searches for new physics, muon spectrometer, ITk, machine learning.
+url: https://www.nikhef.nl/en/research/research-themes/atlas-known-and-unknown-particles/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=atlas
+pp: Trưởng chương trình ATLAS | Flavia de Almeida Dias; Frank Filthaut; Ivo van Vulpen
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Dylan van Arneman; Marten Barel; Jurjan Bootsma; Lydia Brenner; Greta Brianti; Sascha Caron; Elizaveta Cherepanova; Kobe Degeetere; Vincenzo Del Piano; Nadia Dobreva; Mark Donszelmann; Luke van Duren Watak; Caspar van Eck; Marta Fernandes da Silva; Pamela Ferrari; Andrea Garcia Alonso; Lieke Gijsen; Nicolo de Groot; Oussama Hajji; Robin Hayes; Maria Hernandez Sanz; Malin Horstmann; Samuel Jankovych; Osama Karkout; Lisa Marie Lehmann; Walter Leinonen; Siang-Yuan Lin; Niels ter Linden; Andrea Maria; Polina Moskvitina; Clara Nellist; Antonio Pellegrino; Inge van Rens; Sebastien Rettie; Oliver Rieger; Varsha Senthilkumar; Eugene Shalugin; Sukanya Sinha; Petja Skomina; Hella Snoek; Mattia Stefanelli; Wouter Verkerke; Andrea Visibile; Ambre Visive; Marcel Vreeswijk; Karel de Vries; Tao Wang; Mengqing Wu; Tristan du Pree
+
+#unit LHCb
+parent: Nikhef
+topics: LHCb: CP violation, rare decays, flavour anomalies, VELO và scintillating fibre tracker, real-time analysis.
+url: https://www.nikhef.nl/en/research/research-themes/lhcb-matter-and-antimatter/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=lhcb
+pp: Trưởng chương trình LHCb | Mara Senghi Soares; Niels Tuning
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Suzan Basegmez-du Pree; Kristof de Bruijn; Marta Burgos; Kazu Carvalho Akiba; Xenofon Chiotopoulos; Pierfrancesco Cifra; Koen Denekamp; Tim Evans; Floris Fassin; Wouter Hulsbergen; Patrick Koppenburg; Daniel Magdalinski; Daniel Guillermo Martinez Gomez; Marcel Merk; Wouter Morren; Mick Mulder; Davide Nicotra; Ella Noomen; Chris Pawley; Sophia Pennuttis; Ann-Kathrin Perrevoort; Gerhard Raven; Joan Ruiz Vidal; Andrej Sarnatskiy; George Scriven; Zhihong Shen; Andrii Usachov; Maarten van Veghel; Rens Verkade; Keri Vos; Jacco de Vries; Mark Waterlaat; Max Wiegertjes
+
+#unit ALICE
+parent: Nikhef
+topics: ALICE: quark–gluon plasma, heavy-ion collisions, ITS3 và FoCal.
+url: https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=alice
+pp: Trưởng chương trình ALICE | Marco van Leeuwen; Raimond Snellings
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Somadutta Bhatta; Pierfrancesco Butti; Panos Christakoglou; Elena Dall Occo; Preeti Dhankher; Alica Enderich; Alessandro Grelli; Isis Hobus; Noor Koster; Johanna Lomker; Olaf Massen; Thomas Peitzmann; Justus Rudolph; Mike Sas; Sergei Solokhin; Jory Sonneveld; Rik Spijkers; Nick Sundstrom; Marta Verweij; Gijs van Weelden; Hakan Wennlof
+
+#unit Neutrino physics (KM3NeT)
+parent: Nikhef
+topics: Neutrino telescope KM3NeT (ARCA và ORCA) dưới Địa Trung Hải: neutrino astronomy và neutrino oscillations.
+url: https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=neutrino-physics
+pp: Trưởng chương trình Neutrino physics | Dorothea Samtleben; Aart Heijboer
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Caroline van Bergen; Ronald Bruijn; Frederiek de Bruine; Ernst-Jan Buis; Emanuel van Campenhout; Victor Carretero Cuenca; Daan van Eijk; Bouke Jisse Jung; Paul de Jong; Maarten de Jong; Vincent Kueviakoe; Luc Voorend
+
+#unit Dark Matter
+parent: Nikhef
+topics: Dark matter direct detection bằng liquid xenon (XENONnT, DARWIN/XLZD).
+url: https://www.nikhef.nl/en/research/research-themes/dark-matter-the-invisible-universe/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=dark-matter
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Jelle Aalbers; Auke-Pieter Colijn; Michal Patrick Decowski; Saad El Morabit; Carlo Fuselli; Pravita Hallur; Anna Hurhina; Pranati Kharbanda; Marjolein van Nuland-Troost; Maxime Pierre; Tina Pollmann; Jose Soto; Kelly Weerman
+
+#unit Cosmic Rays (Pierre Auger)
+parent: Nikhef
+topics: Ultra-high-energy cosmic rays tại Pierre Auger Observatory, radio detection.
+url: https://www.nikhef.nl/en/research/research-themes/auger-cosmic-particle-accelerators/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=cosmic-rays
+p: Charles Timmermans | Trưởng chương trình Cosmic Rays
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Juan Ammerman Yebra; Teresa Bister; Lorenzo Casata; Liya Charlaganova; Kevin Cheminant; Pim van Dillen; Cristina Galea; Sijbrand de Jong; Katharine Mulrey; Bjarni Pont; Mohit Saharan; Harm Schoorlemmer
+
+#unit eEDM
+parent: Nikhef (cùng Rijksuniversiteit Groningen)
+topics: Đo electric dipole moment của electron bằng phân tử BaF lạnh.
+url: https://www.nikhef.nl/en/research/research-themes/eedm-asymmetry-in-the-electron/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=eedm
+p: Steven Hoekstra | Trưởng chương trình eEDM
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Jason Arzinos; Nithesh Balasubramanian; Rick Bethlem; Nikolaos Efthymiadis; Ties Fikkers; Steven Jones; Jelmer Levenga; William Miyahira; Heleen Mulder; Bastiaan Nijman; Eifion Prinsen; Bart Schellenberg; Lucas van Sloten; Izabella Thompson; Marianne Westerhof; Lorenz Willmann
+
+#unit Theoretical Physics
+parent: Nikhef
+topics: QCD và parton distribution functions, flavour physics, Higgs và effective field theory, jet physics, cosmology và particle physics.
+url: https://www.nikhef.nl/en/research/research-themes/theory-a-better-standard-model/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=theoretical-physics
+pp: Trưởng chương trình Theoretical Physics | Marieke Postma; Wouter Waalewijn
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Maximilian Attems; Maaike Bakker; Melissa van Beekveld; Robin van Bijleveld; Daniel Boer; Henning Bröker; Ankita Budhraja; Juan Fernandez Molinero; Robert Fleischer; Lemonia Gialidi; Tommaso Giani; Jelle Groot; Elie Hammou; Mila Keijer; Philipp Klose; Jelle Koorn; Peter Krack; Eric Laenen; Kamil Laurent; Coenraad Marinissen; Daan Meerburg; Johannes Michel; Maryam Mourad; Pavlos Oikonomou; Martijn Pellegrom; Vu Phan; Vaisakh Plakkot; Radonirina Rabemananjara; Diederik Roest; Juan Rojo; Tommaso Saracco; Marvin Schnubel; Alessio Vorona; Jordy de Vries; Susanne Westhoff; Yagmur Zubaroglu
+
+#unit Detector R&D và Physics Data Processing
+parent: Nikhef
+topics: Detector R&D (pixel detectors, Timepix, gaseous detectors, spin-off ASI), scientific computing và grid (Physics Data Processing).
+url: https://www.nikhef.nl/en/research/research-themes/detector-rd-faster-and-more-accurate-detectors/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=detector-r-and-d ; https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=physics-data-processing
+p: Niels van Bakel | Trưởng chương trình Detector R&D
+pp: Thành viên (danh bạ Nikhef không ghi chức danh) | Martin van Beuzekom; Tjip Bischoff; Evridiki Chatzianagnostou; Chun Cheng; Martin Fransen; Joshua Gray; Kevin Heijhoff; Daan Oppenhuis; Matteo Tacca; Roel Aaij; David Groep; Jeff Templon
+
+#unit Ban giám đốc
+parent: Nikhef
+topics: Điều hành viện.
+url: https://www.nikhef.nl/en/
+src: https://www.nikhef.nl/en/contact/find-an-employee/?personnel_group=directie-nikhef
+p: Jorgen D'Hondt | Giám đốc Nikhef

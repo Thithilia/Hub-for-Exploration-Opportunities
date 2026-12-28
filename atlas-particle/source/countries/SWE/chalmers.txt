@@ -1,0 +1,18 @@
+@city gothenburg | Gothenburg (Göteborg) | 11.97, 57.71
+@inst Chalmers University of Technology — Department of Physics (Subatomic, High Energy and Plasma Physics)
+city: gothenburg
+type: university
+url: https://www.chalmers.se/en/departments/physics/
+research: Theoretical particle physics: string theory và supergravity, BSM (composite Higgs), dark matter theory, neutrino-nucleus interactions, teleparallel gravity.
+coverage: limited
+structure: Division of Subatomic, High Energy and Plasma Physics, Department of Physics, Chalmers (Gothenburg).
+structureUrl: https://www.chalmers.se/en/departments/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Chalmers U. Tech." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear theory, radio astronomy và Event Horizon Telescope. Không có chức danh.
+
+#unit Theoretical high energy physics
+parent: Chalmers
+topics: String theory, supergravity, composite Higgs, dark matter, neutrino-nucleus scattering
+url: https://www.chalmers.se/en/departments/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Chalmers%20U.%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Martin Cederwall; Gabriele Ferretti; Riccardo Catena; Joanna Ewa Sobczyk; Taylor R. Gray; Daniel Blixt
+

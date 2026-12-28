@@ -1,0 +1,16 @@
+@inst Universidad Complutense de Madrid — IPARCOS và Departamento de Física Teórica
+city: madrid
+type: university
+url: https://www.ucm.es/iparcos
+research: Hadron physics và effective theories của QCD (chiral perturbation theory, dispersive methods, TMDs), lattice-related QCD phenomenology, gravitation và cosmology (modified gravity, dark energy, quantum gravity phenomenology, analogue gravity), quantum field theory.
+coverage: limited
+structure: Instituto de Física de Partículas y del Cosmos (IPARCOS) của UCM, gồm thành viên Departamento de Física Teórica và Departamento de Estructura de la Materia, Física Térmica y Electrónica.
+structureUrl: https://www.ucm.es/iparcos
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "Madrid U." từ 06/2025, chỉ giữ hep-ph, hep-th, hep-lat, gr-qc; bỏ gamma-ray astronomy (MAGIC, CTAO), nuclear physics và astrophysics. Không có chức danh.
+
+#unit Theoretical particle physics và gravitation
+parent: IPARCOS, UCM
+topics: Hadron physics, chiral perturbation theory, TMDs, gravitation, cosmology, quantum gravity.
+url: https://www.ucm.es/iparcos
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | José Ramón Peláez; Ángel Gómez Nicola; Felipe J. Llanes-Estrada; Jacobo Ruiz de Elvira; Juan José Sanz-Cillero; Alexey Vladimirov; Ignazio Scimemi; Carmelo P. Martín; Francisco Navarro-Lérida; Antonio L. Maroto; Luis J. Garay; Jose A. R. Cembranos; Prado Martín-Moruno; Diego Rubiera-García; Daniele Oriti; José Luis Blázquez-Salcedo; Juan José Gálvez-Viruet; Pablo Rabán; A. Reyes-Torrecilla; Alexandre Salas-Bernárdez; Rodrigo Carmo Terin; Andrea Calcinari; Adrià Delhom; Darío Jaramillo-Garrido; Diego Tessainer; Eugenia Colafranceschi; Álvaro Parra-López; Teodor Borislavov Vasilev; Álvaro Cendal; João Luís Rosa; Fech Scen Khoo

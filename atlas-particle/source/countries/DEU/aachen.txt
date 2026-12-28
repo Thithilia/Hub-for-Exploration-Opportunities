@@ -1,0 +1,177 @@
+@city aachen | Aachen | 6.08, 50.78
+
+@inst RWTH Aachen University (TTK, I. và III. Physikalisches Institut)
+city: aachen
+type: university
+url: https://www.physik.rwth-aachen.de/
+research: Particle theory và cosmology (TTK): precision calculations QCD cho LHC, Higgs, phenomenology new physics, cosmology và CLASS, cosmic rays; thực nghiệm: CMS, AMS-02, neutrino (Double Chooz, JUNO, IceCube), Pierre Auger, detector.
+coverage: partial
+structure: Institute for Theoretical Particle Physics and Cosmology (TTK); thực nghiệm tại I. Physikalisches Institut B và III. Physikalisches Institut A/B.
+structureUrl: https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/~ggbj/Groupmembers-TTK/lidx/1/
+scope: TTK liệt kê đầy đủ theo trang Group members (12/2026); các viện thực nghiệm theo danh bạ RWTHcontacts (12/2026). Bỏ thư ký, sinh viên, phòng thí nghiệm và nhóm medical physics. Danh bạ RWTH ghi chung "wissenschaftliche Mitarbeiter" nên không tách postdoc với biên chế; người có học vị M.Sc. thường là nghiên cứu sinh.
+
+#unit Institute for Theoretical Particle Physics and Cosmology (TTK)
+parent: Fachgruppe Physik
+topics: Higher-order calculations QCD và electroweak cho LHC (Czakon, Harlander, Worek), phenomenology new physics và dark matter (Krämer), cosmology lý thuyết và mã CLASS (Lesgourgues), cosmic rays thiên hà (Mertsch), lattice QCD (Shindler).
+url: https://www.particle-theory.rwth-aachen.de/
+src: https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/~ggbj/Groupmembers-TTK/lidx/1/
+p: Michał Czakon | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~ggbp/Czakon-Michael/lidx/1/
+p: Robert Harlander | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~jtni/Harlander-Robert/lidx/1/
+p: Michael Krämer | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~ggbq/Kraemer-Michael/lidx/1/
+p: Julien Lesgourgues | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~gufe/Lesgourgues-Julien/lidx/1/
+p: Philipp Mertsch | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~nrej/Mertsch-Philipp/lidx/1/
+p: Alexander van Meegen | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~bryzvd/Alexander-van-Meegen/lidx/1/
+p: Małgorzata Worek | GS | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Professoren/~ggbz/Worek-Malgorzata/lidx/1/
+p: Alexander Mück | Nhà khoa học biên chế | https://www.particle-theory.rwth-aachen.de/cms/particle-theory/Das-Institut/Groupmembers-TTK/Permanente-Mitarbeiter/~ggbx/Mueck-Alexander/lidx/1/
+pp: PD | Samuel Brieden; Thorsten Buss; Santiago Casas Castro; Eugenia Celada; Christian Fidler; Paul Chong Wa Lai; Markus Mosbech; Vo Hong Minh Phan; Christian Preuß; Humberto Reyes Gonzalez; Nikita Schmal; Andrea Shindler; Aline Vitrier
+pp: NCS | Manal Alsairafi; Pugazhendhi Arul Devi; Ruben Bartel; Mareike Berkner; Marco Bigazzi; Lars Bündgen; Erik de la Haye; Mark Fanselow; Elyas Farah; Lars Georg; Benedikt Gurdon; Richa Halder; Matthias Hübl; Lucas Karwatzki; Lukas Lang; Leon Mans; Antonia Mattes; Philipp Nattland; Fabian Polnitzky; Johannes Welter; Henry Werthenbach; Max Wollgarten; Maximilian Wrabetz
+pp: EM | Werner Bernreuther; Jiří Jersák; Hans Kastrup; Gert Roepstorff; Lalit M. Sehgal; Peter Zerwas
+
+#unit III. Physikalisches Institut B (Stahl, Wiebusch)
+parent: Fachgruppe Physik
+topics: CMS (silicon tracker), neutrino: JUNO, Double Chooz, T2K, IceCube; kính gravitational waves Einstein Telescope; electric dipole moment proton (JEDI); detector băng EnEx.
+url: https://www.institut3b.physik.rwth-aachen.de/
+src: https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+p: Achim Stahl | Giáo sư; trưởng viện (CMS, JUNO, Einstein Telescope)
+p: Christopher Wiebusch | Giáo sư (IceCube, JUNO)
+p: Oliver Pooth | Giáo sư ngoài biên chế (apl. Prof.; CMS, Einstein Telescope)
+p: Jörg Pretz | Giáo sư (EDM)
+p: Stefan Roth | Giáo sư ngoài biên chế (apl. Prof.; T2K)
+p: Andreas Lehrach | Giáo sư (accelerator physics, FZ Jülich)
+p: Günter Flügge | EM
+p: Peter Besting | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Thilo Birkenfeld | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Paramita Dey | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Andrea Hanke | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Dirk Heinen | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Nina Höflich | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Robert Joppe | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Thomas Kreß | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Michael Kubocz | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Andreas Nowack | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Philipp Soldin | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Jochen Steinmann | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Marius Waldvogel | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Simon Zierke | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Tamer Tolba | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Tim Kuhlbusch | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Jürgen Borowka | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Jan Audehm | NCS
+p: Markus Bachlechner | NCS
+p: Max Beckers | NCS
+p: Charlotte Benning | NCS
+p: Shuyang Deng | NCS
+p: Mia Do | NCS
+p: Philipp Fürst | NCS
+p: Jonas Häußler | NCS
+p: Lars Heuermann | NCS
+p: Elisabeth Neuerburg | NCS
+p: Tom Niggemann | NCS
+p: Niklas Nippe | NCS
+p: Andreas Nöll | NCS
+p: David Smyczek | NCS
+p: Stefan Krischer | NCS
+p: Valentin Tempel | NCS
+p: Hsiang-Chieh Hsu | NCS
+p: Patrick Kersten | NCS
+p: Sönke Schwirn | NCS
+p: Wolfgang Feldhäuser | Kỹ thuật viên
+p: Eric Bock | Kỹ thuật viên
+p: Benjamin Walla | Kỹ thuật viên
+p: Carsten Westhofen | Kỹ thuật viên
+p: Wioletta Wyszkowska | Kỹ thuật viên
+
+#unit III. Physikalisches Institut A (Schmidt; Erdmann M.; Erdmann J.)
+parent: Fachgruppe Physik
+topics: CMS (buồng muon, searches for new physics), Đài quan sát cosmic rays Pierre Auger, data analysis lớn và deep learning trong vật lý.
+url: https://www.institut3a.physik.rwth-aachen.de/
+src: https://rwthcontacts.rwth-aachen.de/organization/ORG-89USC ; https://rwthcontacts.rwth-aachen.de/organization/ORG-57SZX ; https://rwthcontacts.rwth-aachen.de/organization/ORG-84XMV
+p: Alexander Schmidt | Giáo sư; trưởng viện (CMS)
+p: Martin Erdmann | Giáo sư (Pierre Auger, deep learning)
+p: Johannes Erdmann | Giáo sư (data analysis lớn, ATLAS)
+p: Thomas Hebbeker | EM
+p: Dmitry Eliseev | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Kerstin Höpfner | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Arnd Meyer | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Markus Merschmeyer | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Andrey Pozdnyakov | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Hans Reithler | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Archana Sharma | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Shawn Zaleski | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Benjamin Fischer | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Bernardo Ary dos Santos Garcia | NCS
+p: Dominik Bergermann | NCS
+p: Erik Ehlert | NCS
+p: Nils Esper | NCS
+p: Lucas Karwatzki | NCS
+p: Leon Kerner | NCS
+p: Valentina Sarkisovi | NCS
+p: Jan Schulz | NCS
+p: Joseph Schumacher | NCS
+p: Chinmay Seth | NCS
+p: Jan Terörde | NCS
+p: Valentyn Vaulin | NCS
+p: Haotian Wang | NCS
+p: Ulrich Willemsen | NCS
+p: Frederik Krieger | NCS
+p: Alex Reuzki | NCS
+p: Josina Schulte | NCS
+p: Maximilian Straub | NCS
+p: Felix Zinn | NCS
+p: Josie Altenhövel | NCS
+p: Caio Daumann | NCS
+p: Nitish Kumar Kasaraguppe Veerappa Gowda | NCS
+p: Jan Kelleter | NCS
+p: Jonathan Kuckert | NCS
+p: Johannes Merten | NCS
+p: Alexander Pesch Berrocal | NCS
+p: Tobias Reike | NCS
+p: Patrick Schillings | NCS
+p: Jan Lukas Späh | NCS
+p: Peter Wissmann | NCS
+p: Maximilian Wrabetz | NCS
+
+#unit I. Physikalisches Institut B (Schael, Feld)
+parent: Fachgruppe Physik
+topics: Cosmic-ray spectrometer AMS-02 trên ISS và AMS-100, LHCb (tracker scintillating fibres), CMS (silicon tracker, nâng cấp HL-LHC).
+url: https://www1b.physik.rwth-aachen.de/en
+src: https://rwthcontacts.rwth-aachen.de/organization/ORG-64AJA ; https://rwthcontacts.rwth-aachen.de/organization/ORG-58ENF
+p: Stefan Schael | Giáo sư; trưởng viện (AMS-02, LHCb)
+p: Lutz Feld | Giáo sư (CMS)
+p: Christoph Berger | EM
+p: Kerstin Borras | Giáo sư (chức danh chung DESY, CMS)
+p: Valeria Botta | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Chan Hoon Chung | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Sofia Chouridou | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Henning Gast | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Thomas Kirn | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Katja Klein | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Martin Lipinski | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Daniel Moise | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Valery Zhukov | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Halime Sazak | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Sandra Consuegra Rodriguez | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Danyer Perez Adan | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Christian von Byern | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Hendrik Jage | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Tim Kappe | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Thomas Oeser | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Dominik Pridöhl | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: David Fehr | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Yibo Zhu | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Vanessa Oppenländer | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Kai Adamowicz | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Lukas Reuter | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Nicolas Röwert | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Joëlle Savelberg | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Keitlin Sejdarasi | Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS)
+p: Philipp Nattland | NCS
+p: Johannes Heuel | NCS
+p: Daniel Louis | Kỹ thuật viên
+p: Irfan Özen | Kỹ thuật viên
+p: Stefan Schmitz | Kỹ thuật viên
+p: Michael Wlochal | Kỹ thuật viên
+p: Clara Ebisch | Kỹ thuật viên
+p: Frank Gillessen | Kỹ thuật viên
+p: Dirk Jansen | Kỹ thuật viên
+p: Ramón Ollesch | Kỹ thuật viên

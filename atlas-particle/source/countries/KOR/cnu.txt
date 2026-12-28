@@ -1,0 +1,53 @@
+@city gwangju | Gwangju | 126.91, 35.18 | state=Gwangju
+@inst Chonnam National University — Department of Physics
+city: gwangju
+type: university
+url: https://physics.jnu.ac.kr/
+research: CMS, Super-Kamiokande, Theoretical particle physics, Detector R&D và instrumentation, SND, Belle II.
+coverage: limited
+structure: Chonnam National University — Department of Physics.
+structureUrl: https://physics.jnu.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chonnam Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Chonnam National University
+topics: CMS
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dong Ho Moon; Gyeonghwan Bak; Piljun Gwak; Hyunchul Kim; Hakseong Lee; Seonghak Lee; Junhu Seo
+
+#unit Super-Kamiokande
+parent: Chonnam National University
+topics: Super-Kamiokande
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Da Eun Jung; Ryeong Gyoon Park; Byeongsu Yang; M.C. Jang
+
+#unit Theoretical particle physics
+parent: Chonnam National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.S. Kim; Jae Sik Lee; Chan Beom Park
+
+#unit Detector R&D và instrumentation
+parent: Chonnam National University
+topics: Detector development, instrumentation
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cheong Heo; Junkyo Oh; Eungyu Yun; Insung Yeo; Myoung Youl Pac
+
+#unit SND
+parent: Chonnam National University
+topics: SND
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y.G. Kim
+
+#unit Belle II
+parent: Chonnam National University
+topics: Belle II
+url: https://physics.jnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kyung Kwang Joo
+

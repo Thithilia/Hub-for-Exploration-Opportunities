@@ -1,0 +1,326 @@
+{
+ "cities": [
+  {
+   "id": "belgrade",
+   "city": "Belgrade",
+   "coordinates": [
+    20.46,
+    44.82
+   ],
+   "institutions": [
+    {
+     "name": "University of Belgrade — Faculty of Physics",
+     "type": "university",
+     "research": "CMS (ECAL, Higgs), theoretical particle physics và quantum gravity.",
+     "url": "https://www.ff.bg.ac.rs/en/",
+     "coverage": "limited",
+     "structure": "Faculty of Physics, University of Belgrade.",
+     "structureUrl": "https://www.ff.bg.ac.rs/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Belgrade U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Belgrade",
+       "topics": "CMS",
+       "url": "https://www.ff.bg.ac.rs/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter Adzic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Predrag Milenovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lazar Markovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vukasin Milosevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Belgrade",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.ff.bg.ac.rs/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marko Vojinovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dušan Đorđević",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Djordje Bogdanovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Belgrade%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Physics Belgrade",
+     "type": "institute",
+     "research": "ATLAS (Higgs, top, muon NSW), QCD và quark-gluon plasma theory (jet energy loss), holography, QFT.",
+     "url": "https://www.ipb.ac.rs/en/",
+     "coverage": "limited",
+     "structure": "High Energy Physics Laboratory (ATLAS) và Laboratory for Gravitation and Particle Physics, Institute of Physics Belgrade (national institute of the Republic of Serbia).",
+     "structureUrl": "https://www.ipb.ac.rs/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Belgrade, Inst. Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên ATLAS cũng ghi affiliation \"Belgrade U.\" — chỉ đặt ở IPB.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics Belgrade",
+       "topics": "ATLAS",
+       "url": "https://www.ipb.ac.rs/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dorde Sijacki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lidija Zivkovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nenad Vranjes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marija Vranjes Milosavljevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jelena Jovicevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Evelin Bakos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lars Beemster",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Veljko Maksimovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ema Maricic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andjela Paunovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics Belgrade",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.ipb.ac.rs/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Magdalena Djordjevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Igor Salom",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mihailo Čubrović",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dusan Zigic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladan Djukić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Vinča Institute of Nuclear Sciences — Laboratory of Physics",
+     "type": "institute",
+     "research": "CMS (ECAL, Higgs, heavy ions), future e+e- colliders (CEPC, CLIC, FCC-ee) physics studies.",
+     "url": "https://www.vin.bg.ac.rs/",
+     "coverage": "limited",
+     "structure": "Laboratory of Physics (010), Vinča Institute of Nuclear Sciences, University of Belgrade.",
+     "structureUrl": "https://www.vin.bg.ac.rs/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"VINCA Inst. Nucl. Sci., Belgrade\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Vinča Institute",
+       "topics": "CMS",
+       "url": "https://www.vin.bg.ac.rs/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vladimir Rekovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Milos Dordevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jovan Milosevic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Milan Stojanovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damir Devetak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Laslo Nadderd",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Future colliders (CEPC, CLIC, FCC-ee)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Vinča Institute",
+       "topics": "Future colliders (CEPC, CLIC, FCC-ee)",
+       "url": "https://www.vin.bg.ac.rs/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ivanka Bozovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Smiljanić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Natasa Vukasinovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivana Vidakovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Goran Kačarević",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SRB",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

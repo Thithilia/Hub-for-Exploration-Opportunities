@@ -1,0 +1,25 @@
+@city belgrade | Belgrade | 20.46, 44.82
+@inst Institute of Physics Belgrade
+city: belgrade
+type: institute
+url: https://www.ipb.ac.rs/en/
+research: ATLAS (Higgs, top, muon NSW), QCD và quark-gluon plasma theory (jet energy loss), holography, QFT.
+coverage: limited
+structure: High Energy Physics Laboratory (ATLAS) và Laboratory for Gravitation and Particle Physics, Institute of Physics Belgrade (national institute of the Republic of Serbia).
+structureUrl: https://www.ipb.ac.rs/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Belgrade, Inst. Phys." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên ATLAS cũng ghi affiliation "Belgrade U." — chỉ đặt ở IPB.
+
+#unit ATLAS
+parent: Institute of Physics Belgrade
+topics: ATLAS
+url: https://www.ipb.ac.rs/en/
+src: https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dorde Sijacki; Lidija Zivkovic; Nenad Vranjes; Marija Vranjes Milosavljevic; Jelena Jovicevic; Evelin Bakos; Lars Beemster; Veljko Maksimovic; Ema Maricic; Andjela Paunovic
+
+#unit Theoretical particle physics
+parent: Institute of Physics Belgrade
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.ipb.ac.rs/en/
+src: https://inspirehep.net/literature?q=aff%20%22Belgrade%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Magdalena Djordjevic; Igor Salom; Mihailo Čubrović; Dusan Zigic; Vladan Djukić
+

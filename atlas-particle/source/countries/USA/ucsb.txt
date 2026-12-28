@@ -1,0 +1,39 @@
+@city santa_barbara_ca | Santa Barbara, CA | -119.70, 34.42 | state=CA
+@inst University of California, Santa Barbara — Department of Physics và KITP
+city: santa_barbara_ca
+type: university
+url: https://www.physics.ucsb.edu/
+research: CMS, Neutrino physics (MicroBooNE, SBND), LZ và LDMX, TH (incl. KITP).
+coverage: limited
+structure: University of California, Santa Barbara — Department of Physics và KITP.
+structureUrl: https://www.physics.ucsb.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Santa Barbara (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UC Santa Barbara
+topics: CMS
+url: https://www.physics.ucsb.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joseph Incandela; Claudio Campagnari; Jeffrey Richman; David Stuart; Anders Gytis Barzdukas; Liam Robert Brennan; Sebastian Fernando Carron Montero; Keegan Everett Downham; Chiara Grieco; Jason Situ Guo; Mohd Meraj Hussain; Dariush Garvin Imani; Amrutha Krishna; Man Wai Katherine Lai; Jeremiah Jin Hwan Ockenfuss; Sai Neha Santpur; Tamas Almos Vami; Xuli Yan; Danyi Zhang; Phillip Tyler Masterson; Jeonghwa Kim; Amina Jinzi Li; Hualin Mei; Ulascan Sarica; Ryan Schmitz; Francesco Setti; James Thomas Sheplock; Shannon Wang; Prasanna Siddireddy
+
+#unit Neutrino physics (MicroBooNE, SBND)
+parent: UC Santa Barbara
+topics: Neutrino physics (MicroBooNE, SBND)
+url: https://www.physics.ucsb.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | David Caratelli; Xiao Luo; Alexander Antonakis; Sabrina Brickner; V.C.L. Nguyen; Chuyue Fang; Fan Gao; Lan Nguyen; Christopher Sauer; D. Totani; E. Yandel
+
+#unit LZ và LDMX
+parent: UC Santa Barbara
+topics: LZ và LDMX
+url: https://www.physics.ucsb.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Walter Hugh Lippincott; H.N. Nelson; C.S. Amarasinghe; J.W. Bargemann; M. Trask; L. Weeldreyer; T.J. Whitis; Jihoon Yoo
+
+#unit TH (incl. KITP)
+parent: UC Santa Barbara
+topics: TH (incl. KITP)
+url: https://www.physics.ucsb.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Barbara%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nathaniel Craig; Donald Marolf; Gary T. Horowitz; Steven B. Giddings; David Berenstein; Xi Dong; Clifford Johnson; Prateek Agrawal; Victor A. Rodriguez; Zhenghan Wang; Wasif Ahmed; Krishan Saraswat; Hiroki Kawai; Timothy Trott; Jiuci Xu; P.N. Thomas Lloyd; Maciej Kolanowski; João Rodrigues; Jesse Held; Mai Qi; Bruno Scheihing-Hitschfeld; Xiaoyi Liu
+

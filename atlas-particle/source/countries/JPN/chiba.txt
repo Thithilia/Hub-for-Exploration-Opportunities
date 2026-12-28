@@ -1,0 +1,32 @@
+@city chiba | Chiba | 140.10, 35.63 | state=Chiba
+@inst Chiba University — International Center for Hadron Astrophysics (ICEHAP) và Department of Physics
+city: chiba
+type: university
+url: https://www.icehap.chiba-u.jp/en/
+research: IceCube (ICEHAP), FASER, Theoretical particle physics.
+coverage: limited
+structure: Chiba University — International Center for Hadron Astrophysics (ICEHAP) và Department of Physics.
+structureUrl: https://www.icehap.chiba-u.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chiba University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit IceCube (ICEHAP)
+parent: Chiba University
+topics: IceCube (ICEHAP)
+url: https://www.icehap.chiba-u.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Chiba%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shigeru Yoshida; Aya Ishihara; Ramy Hmaid; A. Hollnagel; Wataru Iwakiri; Yukiho Kobayashi; Maximilian Meier; Koji Noda; Aske Rosted; Nobuhiro Shimizu; N. Moller; Kareem Ramadan Farrag; Yasutsugu Morii; Colton Hill; A. Obertacke Pollmann
+
+#unit FASER
+parent: Chiba University
+topics: FASER
+url: https://www.icehap.chiba-u.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Chiba%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Akitaka Ariga; Haruhi Fujimori; Daiki Hayakawa; Ken Ohashi; Yuma Ohara; Kohei Chinone
+
+#unit Theoretical particle physics
+parent: Chiba University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.icehap.chiba-u.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Chiba%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kei-Ichi Kondo; Teppei Kitahara; Kota Sasaki
+

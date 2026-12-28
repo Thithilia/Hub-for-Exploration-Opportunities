@@ -1,0 +1,25 @@
+@city rez | Řež (Husinec) | 14.36, 50.18 | 18, -14
+@inst Nuclear Physics Institute of the Czech Academy of Sciences (NPI), Řež
+city: rez
+type: institute
+url: https://www.ujf.cas.cz/en/
+research: Ultrarelativistic heavy-ion physics (ALICE, STAR), HADES, KATRIN (neutrino mass), lattice QCD và hadron theory.
+coverage: limited
+structure: Department of Nuclear Spectroscopy và Department of Theoretical Physics, NPI CAS (Řež near Prague).
+structureUrl: https://www.ujf.cas.cz/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Rez, Nucl. Phys. Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure và nuclear astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Heavy-ion và hadron experiments (ALICE, STAR, HADES)
+parent: NPI CAS
+topics: ALICE, STAR, HADES, quark-gluon plasma
+url: https://www.ujf.cas.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Michal Sumbera; Filip Krizek; Svetlana Kushpil; Ekaterina Grecka; Artem Kotliarov; Jitka Mrazkova; Monika Robotkova; Michal Svoboda; Robert Licenik; A. Kugler; P. Tlusty; V. Wagner; O. Svoboda; L. Chlad
+
+#unit Neutrino mass (KATRIN) và theory
+parent: NPI CAS
+topics: KATRIN, lattice QCD, hadron theory
+url: https://www.ujf.cas.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ondřej Lebeda; Ivan Horváth; Vladimir Sauli; N. V. Shevchenko; Dražen Glavan
+

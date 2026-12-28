@@ -1,0 +1,39 @@
+@city stony_brook_ny | Stony Brook, NY | -73.12, 40.91 | state=NY
+@inst Stony Brook University — Department of Physics and Astronomy và YITP
+city: stony_brook_ny
+type: university
+url: https://www.physics.stonybrook.edu/
+research: ATLAS, Neutrino physics (DUNE, T2K, Super-K, IceCube), Heavy-ion và nuclear physics (STAR, PHENIX, sPHENIX, EIC), TH (incl. YITP, Simons Center).
+coverage: limited
+structure: Stony Brook University — Department of Physics and Astronomy và YITP.
+structureUrl: https://www.physics.stonybrook.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Stony Brook (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Stony Brook
+topics: ATLAS
+url: https://www.physics.stonybrook.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John David Hobbs; Dmitri Tsybychev; Michael Rijssenbeek; Robert Dean Schamberger; Giacinto Piacquadio; Jiangyong Jia; Neal Patrick Anderson; Egor Antipov; Hannah Arnold; Chris Bee; Somadutta Bhatta; Keyi Chen; Valerio Dao; Aman Dimri; Minori Fujimoto; Yeonju Go; Yesenia Hernandez Jimenez; Storm Lin; Mars Lyukova; Martino Tanasini; Chamathka Nirmani Thotamuna Wijewardhana; Fang-Ying Tsai; Yufeng Wang; Shanjia Liu; Andrei Akimov; Etienne Marie Fortin
+
+#unit Neutrino physics (DUNE, T2K, Super-K, IceCube)
+parent: Stony Brook
+topics: Neutrino physics (DUNE, T2K, Super-K, IceCube)
+url: https://www.physics.stonybrook.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chang Kee Jung; Clark McGrew; Robert Shrock; C. Yanagisawa; J. Kiryluk; Flynn Guo; Alex Heindel; Rado Fanantenana Razakamiandra; Ciro Riccio; Jacob Smith; Guang Yang; Uladzislava Yevarouskaya; Kyle Conway; Tristan Doyle; Wei Shi; Junjie Jiang; M. Jia; Shivam Joshi; J.Y. Ji; K.K. Mahtani; Abraham Meles Teklu; H. Zheng; Z. Chen; Z. Zhang
+
+#unit Heavy-ion và nuclear physics (STAR, PHENIX, sPHENIX, EIC)
+parent: Stony Brook
+topics: Heavy-ion và nuclear physics (STAR, PHENIX, sPHENIX, EIC)
+url: https://www.physics.stonybrook.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Abhay Deshpande; Roy Lacey; Axel Drees; T.K. Hemmick; Shengli Huang; Peifeng Liu; Charles Naim; Souvik Paul; Benjamin Schweid; Zhengxi Yan; Roli Esha; D. Chen; R. Corliss; G. David; D. Firak; M. Mitrankova; Iu. Mitrankov; Ethan Cline
+
+#unit TH (incl. YITP, Simons Center)
+parent: Stony Brook
+topics: TH (incl. YITP, Simons Center)
+url: https://www.physics.stonybrook.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Stony%20Brook%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zohar Komargodski; Ismail Zahed; Zhong-Bo Kang; Ahmed Almheiri; Kazuki Ikeda; Haotian Cao; Fedor K. Popov; Alexander Frenkel; Megan H. McDuffie; Andrey Tarasov; Víctor Martínez-Fernández
+

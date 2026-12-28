@@ -1,0 +1,24 @@
+@inst Peter the Great St. Petersburg Polytechnic University
+city: spb
+type: university
+url: https://english.spbstu.ru/
+research: PHENIX, heavy-ion physics, strong-field QED.
+coverage: limited
+structure: Department of Experimental Nuclear Physics, SPbPU.
+structureUrl: https://english.spbstu.ru/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "St. Petersburg Polytechnic Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit PHENIX và heavy-ion physics
+parent: SPbPU
+topics: PHENIX và heavy-ion physics
+url: https://english.spbstu.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yaroslav Berdnikov; A. Berdnikov; E.V. Bannikov; Dmitry Kotov; Sergei Antsupov; V. Borisov; M. Mitrankova; Iu. Mitrankov; Y. Riabov; A. Seleznev; Daria Larionova
+
+#unit Theoretical particle physics
+parent: SPbPU
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://english.spbstu.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%20Polytechnic%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.P. Roshchupkin; M.V. Shakhov; Victor Victorovich Dubov
+

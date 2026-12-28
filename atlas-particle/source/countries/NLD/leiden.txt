@@ -1,0 +1,45 @@
+@city leiden | Leiden | 4.49, 52.16
+
+@inst Universiteit Leiden — Instituut-Lorentz (Particle physics & cosmology)
+city: leiden
+type: university
+url: https://ilorentz.org/research/research.html
+research: Particle và astroparticle physics: dark matter (sterile neutrinos), neutrino masses, matter–antimatter asymmetry, hidden sector tại SHiP; early universe: inflation trong supergravity và string theory, cosmic strings; particle cosmology: CMB spectral distortions, gravitational wave backgrounds; late universe: dark energy và modified gravity.
+coverage: partial
+structure: Instituut-Lorentz là viện lý thuyết của Leiden Institute of Physics (LION); mảng "Particle physics & cosmology" gồm các nhóm Achúcarro, Boiarskyi, Patil, Silvestri; hợp tác với Utrecht và Amsterdam trong Delta Institute for Theoretical Physics.
+structureUrl: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter
+scope: Theo trang Members của từng nhóm (12/2026). Trang nhóm Boiarskyi chỉ ghi trưởng nhóm, nên postdoc của nhóm này bổ sung từ INSPIRE-HEP (người ghi Leiden làm nơi công tác trên ít nhất 2 bài hep/gr-qc từ 06/2025).
+
+#unit Particle and Astroparticle Physics (nhóm Boiarskyi)
+parent: Instituut-Lorentz, LION
+topics: Dark matter, sterile neutrinos, neutrino masses, baryogenesis, SHiP, cosmic magnetic fields, X-ray và gamma-ray data.
+url: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group
+src: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members ; https://inspirehep.net/literature?q=aff%20%22Leiden%20U.%22%20and%20de%20%3E%202025-06
+p: Alexey Boiarskyi | GS | https://www.universiteitleiden.nl/en/staffmembers/alexey-boiarskyi
+p: Vincent Alexander Croft | PD
+
+#unit The Early Universe (nhóm Achúcarro)
+parent: Instituut-Lorentz, LION
+topics: Inflation trong supergravity và string theory, cosmic strings, quantum field theory.
+url: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group
+src: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/achucarro-group/members
+p: Ana Achúcarro | Giáo sư (astroparticle physics và quantum field theory) | https://universiteitleiden.nl/en/staffmembers/ana-achucarro
+p: Filipe da Lopes Costa Freire | Postdoc / khách mời
+p: Oksana Iarygina | KM
+
+#unit Particle Cosmology (nhóm Patil)
+parent: Instituut-Lorentz, LION
+topics: CMB spectral distortions, gravitational wave backgrounds và early universe.
+url: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group
+src: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/patil-group/members
+p: Subodh Patil | TrGS
+pp: NCS | Tom Daman; Fiammetta Rosenblatt
+
+#unit The Late Universe (nhóm Silvestri)
+parent: Instituut-Lorentz, LION
+topics: Dark energy, modified gravity, cosmological surveys.
+url: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group
+src: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/silvestri-group/members
+p: Alessandra Silvestri | GS
+pp: NCS | Dani de Boe; Maria Luisa Gallavotti; Mattia Pantiri; Stan Verhoeve
+p: Jan-Willem van Holten | EM

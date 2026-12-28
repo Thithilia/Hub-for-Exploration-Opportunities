@@ -1,0 +1,31 @@
+@inst Harvard University — Department of Physics (LPPC)
+city: cambridge_ma
+type: university
+url: https://www.physics.harvard.edu/
+research: theoretical particle physics, IceCube và neutrino phenomenology, ATLAS.
+coverage: limited
+structure: Harvard University — Department of Physics (LPPC).
+structureUrl: https://www.physics.harvard.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Harvard (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: Harvard
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.harvard.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Harvard%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lisa Randall; Matthew Reece; Matthew D. Schwartz; Andrew Strominger; Xiaoyuan Zhang; Huangyu Xiao; Hao Geng; Zekai Wang; Carolina Figueiredo; Christian Ferko; Michael Nee; Joydeep Chakravarty; Diego García-Sepúlveda; Taewook Youn; Aurélien Dersy; Zixia Wei; Walker Melton
+
+#unit IceCube và neutrino phenomenology
+parent: Harvard
+topics: IceCube và neutrino phenomenology
+url: https://www.physics.harvard.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Harvard%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carlos A. Argüelles; J.Y. Book Motzkin; Kiara Carloni; Diyaselis Delgado; S. Eulig; A. Garcia; E. Genton; M. Hostert; M. Jin; Tanvi Krishnan; M. Macdonald; I. Martinez-Soler; William G. Thompson; Alex Y. Wen; Felix J. Yu; Pavel Zhelnin; A. Burgos Mondéjar; S. Shefali; Philip L.R. Weigel
+
+#unit ATLAS
+parent: Harvard
+topics: ATLAS
+url: https://www.physics.harvard.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Harvard%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masahiro Morii; Jerry Jiahong Ling; Alexis Mulski; Reuben R.W. Wang; Laura Elaine Bruce; Michael Steven Farrington
+

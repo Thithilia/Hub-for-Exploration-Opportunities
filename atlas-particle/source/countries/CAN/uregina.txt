@@ -1,0 +1,25 @@
+@city regina_sk | Regina, SK | -104.59, 50.42 | state=SK
+@inst University of Regina — Department of Physics
+city: regina_sk
+type: university
+url: https://www.uregina.ca/science/physics/
+research: GlueX, Theoretical particle physics.
+coverage: limited
+structure: University of Regina — Department of Physics.
+structureUrl: https://www.uregina.ca/science/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Regina (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit GlueX
+parent: Regina
+topics: GlueX
+url: https://www.uregina.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Regina%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zisis Papandreou; A. Teymurazyan; Stjepan Oresic; H. Singh; M. Thomson; J. Zarling
+
+#unit Theoretical particle physics
+parent: Regina
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.uregina.ca/science/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Regina%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gojko Vujanovic; Lukas Opitz; Amit Kumar; Hemanth Regi; Pierre-Philippe A. Ouimet
+

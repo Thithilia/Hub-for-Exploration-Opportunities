@@ -1,0 +1,53 @@
+@city guangzhou | Guangzhou | 113.30, 23.10 | state=Guangdong
+@inst Sun Yat-sen University — School of Physics
+city: guangzhou
+type: university
+url: https://www.sysu.edu.cn/sysuen/
+research: BESIII, ATLAS, Theoretical particle physics, Accelerator physics, COMET, PandaX.
+coverage: limited
+structure: Sun Yat-sen University — School of Physics.
+structureUrl: https://www.sysu.edu.cn/sysuen/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SYSU, Guangzhou (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Sun Yat-sen University
+topics: BESIII
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhengyun You; Yonghua Zhan; Hong-Hao Zhang; Zikang Chen; Zhuojuan Dong; Kaixin Fan; Jin Fang; Cong Geng; Zhongmin Hu; Kaixuan Huang; Yongsheng Huang; Jiaqiang Li; Xuze Li; Yucheng Li; Zhijun Li; Zhenzhuo Liang; Li-Bo Liao; Minghua Liao; Jingquan Luo; Tianzi Song; Jian Tang; Wenhui Tian; Bo Wang; Fukai Wang; Wei Wang; Yujie Zeng; Jiawei Zhang; Yun-Chuan Zhang; Chuangjie Xu
+
+#unit ATLAS
+parent: Sun Yat-sen University
+topics: ATLAS
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lei Guo; Bingxuan Liu; Yang Liu; Liaoshan Shi; Minlin Wu; Huayu Liu
+
+#unit Theoretical particle physics
+parent: Sun Yat-sen University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Guo-Fa Yang; Liangqi Zhang; Tian-Wei Wu; Cheng Li; Ming-Lei Xiao; Jiajun Liao; Jie Feng
+
+#unit Accelerator physics
+parent: Sun Yat-sen University
+topics: Accelerator science
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuanjie Bi
+
+#unit COMET
+parent: Sun Yat-sen University
+topics: COMET
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Chen
+
+#unit PandaX
+parent: Sun Yat-sen University
+topics: PandaX
+url: https://www.sysu.edu.cn/sysuen/
+src: https://inspirehep.net/literature?q=aff%20%22SYSU%2C%20Guangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yi Tao
+

@@ -1,0 +1,878 @@
+{
+ "cities": [
+  {
+   "id": "debrecen",
+   "city": "Debrecen",
+   "coordinates": [
+    21.63,
+    47.53
+   ],
+   "institutions": [
+    {
+     "name": "HUN-REN Institute for Nuclear Research (ATOMKI)",
+     "type": "institute",
+     "research": "CMS (muon barrel alignment), particle physics phenomenology (X17 anomaly searches).",
+     "url": "https://www.atomki.hu/",
+     "coverage": "limited",
+     "structure": "Section of Particle Physics, HUN-REN ATOMKI (Debrecen).",
+     "structureUrl": "https://www.atomki.hu/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Debrecen, Inst. Nucl. Res.\" / \"KLTE-ATOMKI\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ nuclear physics (ISOLDE, nuclear structure).",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "HUN-REN ATOMKI",
+       "topics": "CMS, muon alignment",
+       "url": "https://www.atomki.hu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sándor Czellár",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "György Bencze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "József Molnár",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zoltán Szillasi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Teyssier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dezső Horváth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Debrecen%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22KLTE-ATOMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Debrecen — Institute of Physics",
+     "type": "university",
+     "research": "CMS (muon detectors, alignment, NNLO QCD), QCD phenomenology (CoLoRFulNNLO), functional renormalization group, lattice QCD.",
+     "url": "https://physics.unideb.hu/en",
+     "coverage": "limited",
+     "structure": "Department of Experimental Physics và Department of Theoretical Physics, Institute of Physics, University of Debrecen.",
+     "structureUrl": "https://physics.unideb.hu/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"U. Debrecen, Inst. Phys.\" / \"Debrecen U.\" / \"Kossuth Lajos U., Debrecen\" / \"MTA-DE, Debrecen\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, University of Debrecen",
+       "topics": "CMS, muon alignment, QCD",
+       "url": "https://physics.unideb.hu/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Balázs Ujvári",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gyula Zilizi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Balázs Gyöngyösi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "László Oláh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dávid Baranyai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Debrecen%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, University of Debrecen",
+       "topics": "NNLO QCD, functional renormalization group, lattice QCD",
+       "url": "https://physics.unideb.hu/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zoltán László Trócsányi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ádám Kardos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zsolt Szép",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Attila Pásztor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22U.%20Debrecen%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Debrecen%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "budapest",
+   "city": "Budapest",
+   "coordinates": [
+    19.04,
+    47.5
+   ],
+   "institutions": [
+    {
+     "name": "Eötvös Loránd University (ELTE) — Institute of Physics and Astronomy",
+     "type": "university",
+     "research": "CMS (Higgs, top, QCD, PPS/TOTEM, heavy ions), LHCb, DUNE, NA61/SHINE, lattice QCD (QCD thermodynamics, muon g-2 HVP), NNLO QCD calculations, PHENIX/sPHENIX femtoscopy.",
+     "url": "https://physics.elte.hu/",
+     "coverage": "limited",
+     "structure": "Department of Atomic Physics và Department of Theoretical Physics, Institute of Physics and Astronomy, ELTE.",
+     "structureUrl": "https://physics.elte.hu/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Eotvos U.\" / \"Eotvos Lorand U., Budapest, Inst. Theor. Phys.\" / \"Eotvos U., Dept. Atomic Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Atomic Physics, ELTE",
+       "topics": "CMS, Higgs, top, QCD, PPS, heavy ions, femtoscopy",
+       "url": "https://physics.elte.hu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gabriella Pásztor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gábor István Veres",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Máté Csanád",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zoltán László Trócsányi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Péter Major",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olivér Surányi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gergely Bálint",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Krisztián Farkas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna Fehérkuti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mahmoud Moussa Abdelkhalek Gadallah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Moises David Leon Coello",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ádám Kardos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dorottya Judit Cynolter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Armin Kadlecsik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Attila József Rádl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tamás Csörgő",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Frigyes János Nemes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tamás Novák",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "István Szanyi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dóra Bíró",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sándor Lökös",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dániel Kincses",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Atomic Physics, ELTE",
+       "topics": "LHCb, heavy flavour, CP violation",
+       "url": "https://physics.elte.hu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Biplab Dey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ali Bavarchee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Senjuti Bhattacharya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Racha Cheaib",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Abdussamad Mangalasseri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Debashis Sahoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mrityunjoy Singha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Youhua Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ozgur Durmus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "DUNE và NA61/SHINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Atomic Physics, ELTE",
+       "topics": "DUNE, neutrino physics, NA61/SHINE",
+       "url": "https://physics.elte.hu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoshikazu Nagai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Munkhjargal Lkhagvadorj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Barnabás Pórfy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics (lattice QCD)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, ELTE",
+       "topics": "Lattice QCD, QCD thermodynamics, muon g-2, BSM lattice, functional methods",
+       "url": "https://physics.elte.hu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zoltán Fodor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Attila Pásztor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gergely Endrődi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dániel Nógrádi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gergely Markó",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gergely Fejős",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "László Kovács",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Károly Seller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aris Spourdalakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sebestyén Nagy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tímea Vitos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Levente Fekésházy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mátyás Molnár",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Apor Roth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "HUN-REN Wigner Research Centre for Physics — Institute for Particle and Nuclear Physics",
+     "type": "institute",
+     "research": "CMS (Higgs, BSM, pixel tracker), ALICE (identified hadrons, high-multiplicity pp, jets), NA61/SHINE, gaseous detector R&D (MWPC, muography), lattice QCD, holographic QFT và integrability, heavy-ion theory, femtoscopy và diffraction (TOTEM/CMS).",
+     "url": "https://wigner.hu/en",
+     "coverage": "partial",
+     "structure": "Department of High Energy Experimental Particle and Heavy Ion Physics và Department of Theoretical Physics, HUN-REN Wigner RCP (Csillebérc, Budapest).",
+     "structureUrl": "https://wigner.hu/en/researchgroups",
+     "scopeNote": "Trưởng nhóm và thành viên nhóm REGARD theo trang Research Groups của Wigner (12/2026; các trang nhóm khác không liệt kê thành viên); thành viên còn lại từ INSPIRE-HEP (≥2 bài ghi \"Wigner RCP, Budapest\" từ 06/2025). Bỏ nuclear materials science, space physics, gravitational physics.",
+     "units": [
+      {
+       "name": "Standard Model and New Physics Research Group (CMS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP",
+       "topics": "CMS, Higgs, BSM searches, pixel detector, trigger",
+       "url": "https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/standard-model-and-new-physics-research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Viktor Veszprémi",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Ferenc Siklér",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Dezső Horváth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Csaba Hajdu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Armin Kadlecsik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Claire Alexandra Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Attila József Rádl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Anna Fehérkuti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Dmitry Druzhkin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Hadron Physics Research Group (ALICE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP",
+       "topics": "ALICE, identified hadron spectra, high-multiplicity small systems, jets, NA61/SHINE",
+       "url": "https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/hadron-physics-research-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Róbert Vértesi",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Gergely Gábor Barnaföldi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Péter Lévai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Gyula Bencedi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Gábor Bíró",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "László Boldizsár",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "László Gyulai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Zsófia Jólesz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Suraj Prasad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Barnabás Pórfy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Innovative Gaseous Detector Development Research Group (REGARD)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP",
+       "topics": "MWPC, gaseous detectors, muography, ALICE TPC upgrade",
+       "url": "https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/lendulet-innovative-gaseous-detector",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dezső Varga",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "György Bencze",
+          "role": "Chưa rõ chức danh (thành viên nhóm)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Tivadar Kiss",
+          "role": "Chưa rõ chức danh (thành viên nhóm)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "András László",
+          "role": "Chưa rõ chức danh (thành viên nhóm)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Tamás Tölyhi",
+          "role": "Chưa rõ chức danh (thành viên nhóm)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Gábor Kiss",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Krisztina Márton",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "László Oláh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Éva Oláh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Femtoscopy Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, HUN-REN Wigner RCP",
+       "topics": "Femtoscopy, Bose–Einstein correlations, elastic scattering, TOTEM/CMS diffraction",
+       "url": "https://wigner.hu/en/theoretical-physics/femtoscopy-research-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tamás Csörgő",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Frigyes János Nemes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Particle Physics and Field Theory Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, HUN-REN Wigner RCP",
+       "topics": "Lattice QCD, QCD thermodynamics, BSM lattice, effective theories",
+       "url": "https://wigner.hu/en/theoretical-physics/particle-physics-and-field-theory-research-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gyula Fodor",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Vakhtang Gogokhia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Sam Van Thurenhout",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Holographic Quantum Field Theory Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, HUN-REN Wigner RCP",
+       "topics": "Integrability, AdS/CFT, form factors, boundary QFT",
+       "url": "https://wigner.hu/en/theoretical-physics/mta-momentum-holographic-quantum-field-theory-research-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zoltán Bajnok",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Árpád Hegedűs",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Máté Lencsés",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Gábor Somogyi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Apor Roth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Bercel Boldis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Dennis le Plat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Heavy-ion Physics Research Group (theory)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, HUN-REN Wigner RCP",
+       "topics": "Heavy-ion theory, QCD phase diagram, effective models, transport (CBM)",
+       "url": "https://wigner.hu/en/theoretical-physics/heavy-ion-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Péter Ván",
+          "role": "Group leader",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "György Wolf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Péter Kovács",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         },
+         {
+          "name": "Győző Kovács",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://wigner.hu/en/researchgroups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/researchgroups",
+         "https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HUN",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://wigner.hu/en/researchgroups"
+}

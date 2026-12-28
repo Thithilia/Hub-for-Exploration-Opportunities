@@ -1,0 +1,32 @@
+@city urbana_il | Urbana, IL | -88.21, 40.11 | state=IL
+@inst University of Illinois Urbana-Champaign — Department of Physics
+city: urbana_il
+type: university
+url: https://physics.illinois.edu/
+research: ATLAS, Muon g-2 và PHENIX, theoretical particle physics.
+coverage: limited
+structure: University of Illinois Urbana-Champaign — Department of Physics.
+structureUrl: https://physics.illinois.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UIUC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UIUC
+topics: ATLAS
+url: https://physics.illinois.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UIUC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark S. Neubauer; Anne Marie Sickles; Benjamin Henry Hooberman; Debjani Banerjee; Kartik Deepak Bhide; Prathik Reddy Boyella; Jared Dynes Burleson; Anthony Hodges; Matthew Caleb Hoppesch; Mason Ray Housenga; David Jiang; Joel Isaiah Kelsey; Chad Stephen Lantz; Yang Liu; Ying Wun Yvonne Ng; Santosh Parajuli; Mina Savic; Xiaoning Wang; Dewen Zhong; Davide Cremonini; Yumeng Cao; Jiancong Zeng; Cunwei Fan; Riccardo Longo; Anabel Romero; Aric Tate; Kai Zheng; Rafet Kavak
+
+#unit Muon g-2 và PHENIX
+parent: UIUC
+topics: Muon g-2 và PHENIX
+url: https://physics.illinois.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UIUC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kevin Pitts; Paul Debevec; Jen-Chieh Peng; Esra Barlas-Yucel; Murong Cheng; Cristina Schlesier
+
+#unit Theoretical particle physics
+parent: UIUC
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.illinois.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UIUC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aida El-Khadra; Patrick Draper; Tanner Trickle; Christian Farina; Yuntai Song; Zhencheng Wang
+

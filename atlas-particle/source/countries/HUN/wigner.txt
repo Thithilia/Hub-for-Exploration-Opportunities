@@ -1,0 +1,68 @@
+@city budapest | Budapest | 19.04, 47.50
+@inst HUN-REN Wigner Research Centre for Physics — Institute for Particle and Nuclear Physics
+city: budapest
+type: institute
+url: https://wigner.hu/en
+research: CMS (Higgs, BSM, pixel tracker), ALICE (identified hadrons, high-multiplicity pp, jets), NA61/SHINE, gaseous detector R&D (MWPC, muography), lattice QCD, holographic QFT và integrability, heavy-ion theory, femtoscopy và diffraction (TOTEM/CMS).
+coverage: partial
+structure: Department of High Energy Experimental Particle and Heavy Ion Physics và Department of Theoretical Physics, HUN-REN Wigner RCP (Csillebérc, Budapest).
+structureUrl: https://wigner.hu/en/researchgroups
+scope: Trưởng nhóm và thành viên nhóm REGARD theo trang Research Groups của Wigner (12/2026; các trang nhóm khác không liệt kê thành viên); thành viên còn lại từ INSPIRE-HEP (≥2 bài ghi "Wigner RCP, Budapest" từ 06/2025). Bỏ nuclear materials science, space physics, gravitational physics.
+
+#unit Standard Model and New Physics Research Group (CMS)
+parent: Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP
+topics: CMS, Higgs, BSM searches, pixel detector, trigger
+url: https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/standard-model-and-new-physics-research
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Viktor Veszprémi
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ferenc Siklér; Dezső Horváth; Csaba Hajdu; Armin Kadlecsik; Claire Alexandra Lee; Attila József Rádl; Anna Fehérkuti; Dmitry Druzhkin
+
+#unit Hadron Physics Research Group (ALICE)
+parent: Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP
+topics: ALICE, identified hadron spectra, high-multiplicity small systems, jets, NA61/SHINE
+url: https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/hadron-physics-research-group
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Róbert Vértesi
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gergely Gábor Barnaföldi; Péter Lévai; Gyula Bencedi; Gábor Bíró; László Boldizsár; László Gyulai; Zsófia Jólesz; Suraj Prasad; Barnabás Pórfy
+
+#unit Innovative Gaseous Detector Development Research Group (REGARD)
+parent: Department of High Energy Experimental Particle and Heavy Ion Physics, HUN-REN Wigner RCP
+topics: MWPC, gaseous detectors, muography, ALICE TPC upgrade
+url: https://wigner.hu/en/high-energy-experimental-particle-and-heavy-ion-physics/lendulet-innovative-gaseous-detector
+src: https://wigner.hu/en/researchgroups
+pp: Group leader | Dezső Varga
+pp: Chưa rõ chức danh (thành viên nhóm) | György Bencze; Tivadar Kiss; András László; Tamás Tölyhi
+pp: NCS | Gábor Kiss; Krisztina Márton; László Oláh; Éva Oláh
+
+#unit Femtoscopy Research Group
+parent: Department of Theoretical Physics, HUN-REN Wigner RCP
+topics: Femtoscopy, Bose–Einstein correlations, elastic scattering, TOTEM/CMS diffraction
+url: https://wigner.hu/en/theoretical-physics/femtoscopy-research-group
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Tamás Csörgő
+pp: Chưa rõ chức danh (nguồn không phân loại) | Frigyes János Nemes
+
+#unit Particle Physics and Field Theory Research Group
+parent: Department of Theoretical Physics, HUN-REN Wigner RCP
+topics: Lattice QCD, QCD thermodynamics, BSM lattice, effective theories
+url: https://wigner.hu/en/theoretical-physics/particle-physics-and-field-theory-research-group
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Gyula Fodor
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vakhtang Gogokhia; Sam Van Thurenhout
+
+#unit Holographic Quantum Field Theory Research Group
+parent: Department of Theoretical Physics, HUN-REN Wigner RCP
+topics: Integrability, AdS/CFT, form factors, boundary QFT
+url: https://wigner.hu/en/theoretical-physics/mta-momentum-holographic-quantum-field-theory-research-group
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Zoltán Bajnok
+pp: Chưa rõ chức danh (nguồn không phân loại) | Árpád Hegedűs; Máté Lencsés; Gábor Somogyi; Apor Roth; Bercel Boldis; Dennis le Plat
+
+#unit Heavy-ion Physics Research Group (theory)
+parent: Department of Theoretical Physics, HUN-REN Wigner RCP
+topics: Heavy-ion theory, QCD phase diagram, effective models, transport (CBM)
+url: https://wigner.hu/en/theoretical-physics/heavy-ion-physics
+src: https://wigner.hu/en/researchgroups ; https://inspirehep.net/literature?q=aff%20%22Wigner%20RCP%2C%20Budapest%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Budapest%2C%20RMKI%22%20and%20de%20%3E%202025-06
+pp: Group leader | Péter Ván
+pp: Chưa rõ chức danh (nguồn không phân loại) | György Wolf; Péter Kovács; Győző Kovács
+

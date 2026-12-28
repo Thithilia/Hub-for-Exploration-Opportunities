@@ -1,0 +1,32 @@
+@city hachioji | Hachioji | 139.38, 35.62 | state=Tokyo
+@inst Tokyo Metropolitan University — Department of Physics
+city: hachioji
+type: university
+url: https://www.tmu.ac.jp/english/
+research: T2K, ATLAS và Belle II, Theoretical particle physics.
+coverage: limited
+structure: Tokyo Metropolitan University — Department of Physics.
+structureUrl: https://www.tmu.ac.jp/english/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tokyo Metropolitan University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit T2K
+parent: Tokyo Metropolitan University
+topics: T2K
+url: https://www.tmu.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Tokyo%20Metropolitan%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hidekazu Kakuno; T. Arihara; Y. Asami; Y. Furui; A. Kamata; T. Sekiya; Y. Awataguchi; T. Koto
+
+#unit ATLAS và Belle II
+parent: Tokyo Metropolitan University
+topics: ATLAS và Belle II
+url: https://www.tmu.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Tokyo%20Metropolitan%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuro Kumita; Risa Ushioda; Shunsuke Kurokawa
+
+#unit Theoretical particle physics
+parent: Tokyo Metropolitan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.tmu.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Tokyo%20Metropolitan%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wen Yin; Yuma Narita; Yasuhiro Yamaguchi; Sergei Ketov; Wakutaka Nakano; Manato Sakai; Katsuyoshi Sone
+

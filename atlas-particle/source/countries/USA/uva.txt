@@ -1,0 +1,32 @@
+@city charlottesville_va | Charlottesville, VA | -78.48, 38.03 | state=VA
+@inst University of Virginia — Department of Physics
+city: charlottesville_va
+type: university
+url: https://physics.virginia.edu/
+research: CMS, Neutrino và precision physics (NOvA, Muon g-2), TH và hadron physics.
+coverage: limited
+structure: University of Virginia — Department of Physics.
+structureUrl: https://physics.virginia.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UVA (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UVA
+topics: CMS
+url: https://physics.virginia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UVA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bradley Cox; Robert Hirosky; Christopher Neu; Alexander Ledovskoy; Sebastian White; Bryan Cardwell; Hee-Won Chung; John Charles Hakala; Gabriela Hamilton Ilha Machado; Maria Jose; Cristina Ana Mantilla Suarez; Reshma Menon Raghunandanan; Clara Ramon Alvarez; Zhenyu Wu
+
+#unit Neutrino và precision physics (NOvA, Muon g-2)
+parent: UVA
+topics: Neutrino và precision physics (NOvA, Muon g-2)
+url: https://physics.virginia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UVA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Craig Dukes; R. Group; Dinko Počanić; Stefan Baeßler; Ralf Ehrlich; Tyler Horoho; Kyun Woo Hong; Anuruddha Rathnayake; John Boyd; Siyu Jian; Peter N. Dow
+
+#unit TH và hadron physics
+parent: UVA
+topics: TH và hadron physics
+url: https://physics.virginia.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UVA%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Simonetta Liuti; Diana Vaman; Julian Heeck; Dustin Keller; Brandon B. Le; Kemal Tezgin; Saraswati Pandey; Douglas Q. Adams; Zaki Panjsheeri; Brannon Semp; Ravisankar Rajagopal; I.P. Fernando; Yu Zhi
+

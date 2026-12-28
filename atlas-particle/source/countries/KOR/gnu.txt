@@ -1,0 +1,32 @@
+@city jinju | Jinju | 128.10, 35.15 | state=South Gyeongsang
+@inst Gyeongsang National University — Department of Physics
+city: jinju
+type: university
+url: https://www.gnu.ac.kr/eng/
+research: SND, Theoretical particle physics, Belle II.
+coverage: limited
+structure: Gyeongsang National University — Department of Physics.
+structureUrl: https://www.gnu.ac.kr/eng/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Gyeongsang Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit SND
+parent: Gyeongsang National University
+topics: SND
+url: https://www.gnu.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.H. Kim; K.Y. Lee; J.Y. Sohn; C.S. Yoon
+
+#unit Theoretical particle physics
+parent: Gyeongsang National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.gnu.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chilong Lin
+
+#unit Belle II
+parent: Gyeongsang National University
+topics: Belle II
+url: https://www.gnu.ac.kr/eng/
+src: https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | E.-J. Jang
+

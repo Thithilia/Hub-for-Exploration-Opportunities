@@ -1,0 +1,60 @@
+@city qingdao | Qingdao | 120.38, 36.07 | state=Shandong
+@inst Shandong University — Institute of Frontier and Interdisciplinary Science và School of Physics
+city: qingdao
+type: university
+url: https://www.en.sdu.edu.cn/
+research: BESIII, ATLAS, STAR, Theoretical particle physics, JUNO, PandaX, Detector R&D và instrumentation.
+coverage: limited
+structure: Shandong University — Institute of Frontier and Interdisciplinary Science và School of Physics.
+structureUrl: https://www.en.sdu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shandong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Shandong University
+topics: BESIII
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xingtao Huang; Zhiqing Liu; Lianliang Ma; Hao Guo; Mengjiao Guo; Xu Guo; Xiaoqian Jia; Jianbin Jiao; Jingwen Li; Mengting Li; Q. Li; Teng Li; Xiaoling Li; Peilian Liu; Yan Niu; Xiaoshuai Qin; Zhentian Sun; Maiyu Wang; Yong Xie; Zhipeng Yao; Fanrui Zeng; Yuncong Zhai; Xueyao Zhang; Hang Zhou; Ming Zhuge; Rupan Guo; Shaojie Wang; Jiajia Cui
+
+#unit ATLAS
+parent: Shandong University
+topics: ATLAS
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cunfeng Feng; Chengguang Zhu; Zhiqing Philippe Zhang; Mourad Hidaoui; Boyun Li; Haifeng Li; Shanjia Liu; Xiaotian Liu; Yanhui Ma; Lu Zheng; Yujing Jin; Tongbin Zhao; Kun Hu; Chao Wang; Dengfeng Zhang; Jingyi Han; Chen Jia
+
+#unit STAR
+parent: Shandong University
+topics: STAR
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qinghua Xu; Chi Yang; Maowu Nie; Jiabin Wang; Xianwen Bao; Tong Fu; Taoya Gao; Ting Lin; Li-ke Liu; Dandan Shen; Gaoguo Yan; L. Yi; Yingnan Xu; Xiaofeng Wang; Xingrui Gou; Qian Yang; Yingying Shi; Yang He; Yi Yu
+
+#unit Theoretical particle physics
+parent: Shandong University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zong-Guo Si; Ya-jin Zhou; Long Chen; Shi-Yuan Li; Jian Zhou; Peng-Cheng Lu; Zhe Li; Shuo Lin; Dong Liu; Guang-Shang Chen; Xuan Chen; Jun Jiang; Hong Zhang; Shu-Yi Wei; Jing Zhao; Ke Yang; Wen-Hao Yao; Yan-Rui Liu; Jian-Hui Zhang
+
+#unit JUNO
+parent: Shandong University
+topics: JUNO
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yaoguang Wang; Qianqian Wu; Hongyue Duyang; Bangzheng Ma; Wing Yan Ma; Xiaohan Tan; Wenyuan Wang; Jushang Wei; Xiaoyu Ding
+
+#unit PandaX
+parent: Shandong University
+topics: PandaX
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiangxiang Ren; Anqing Wang; Binyu Pang
+
+#unit Detector R&D và instrumentation
+parent: Shandong University
+topics: Detector development, instrumentation
+url: https://www.en.sdu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Shandong%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Weizhi Xiong; Tianbo Liu; Xikun Sun; Leyi Li; Yuan Li
+

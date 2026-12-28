@@ -1,0 +1,46 @@
+@city magurele | Măgurele (Bucharest) | 26.03, 44.35
+@inst Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering (IFIN-HH) — Department of Elementary Particle Physics
+city: magurele
+type: institute
+url: https://www.nipne.ro/
+research: ATLAS (Micromegas NSW, Tier-2 grid), LHCb (computing, upgrade), ALICE (TRD, CBM), NA62, CMS.
+coverage: limited
+structure: Department of Elementary Particle Physics (DFPE) và Department of Hadron Physics (DFH), IFIN-HH (Măgurele).
+structureUrl: https://www.nipne.ro/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Bucharest, IFIN-HH" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ nuclear physics (n_TOF, ISOLDE, ELI-NP).
+
+#unit ATLAS
+parent: IFIN-HH
+topics: ATLAS
+url: https://www.nipne.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Calin Alexa; Gabriel Stoicea; Sorin Martoiu; Dorel Pietreanu; Otilia Anamaria Ducu; Julien Maurer; Adrian Chitan; Matei Stefan Filip; Adam Jinaru; Hammad Rasheed; Marina Rotaru; Alexandra Tudorache; Valentina Tudorache; Matei Vasile; Dan Andrei Ciubotaru; Ioan-Mihail Dinu; Ana Elena Dumitriu; Michele Renda; Monica Dobre
+
+#unit LHCb
+parent: IFIN-HH
+topics: LHCb
+url: https://www.nipne.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Florin Maciuc; Lucian Cojocariu; Alexandru Ene; Alexandru Tudor Grecu; Roxana Maria Mocanu; Vlad-Mihai Placinta
+
+#unit ALICE
+parent: IFIN-HH
+topics: ALICE
+url: https://www.nipne.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mihai Petrovici; Cristian Andrei; Iosif-Charles Legrand; Amalia Pop; Claudiu Cornel Schiaua; Madalina-Gabriela Tarzila
+
+#unit NA62
+parent: IFIN-HH
+topics: NA62
+url: https://www.nipne.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexandru Mario Bragadireanu; Petre Boboc; Stefan Alexandru Ghinescu; Ovidiu Emanuel Hutanu
+
+#unit CMS
+parent: IFIN-HH
+topics: CMS
+url: https://www.nipne.ro/
+src: https://inspirehep.net/literature?q=aff%20%22Bucharest%2C%20IFIN-HH%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sorina Popescu
+

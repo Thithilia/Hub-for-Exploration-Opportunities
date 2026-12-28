@@ -1,0 +1,38 @@
+@inst National Research Nuclear University MEPhI
+city: moscow
+type: university
+url: https://eng.mephi.ru/
+research: STAR (flow, heavy ions), BM@N, DarkSide, theory (dense matter, dark matter, strong-field QED).
+coverage: limited
+structure: Institute of Nuclear Physics and Engineering, NRNU MEPhI.
+structureUrl: https://eng.mephi.ru/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Moscow Phys. Eng. Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit STAR
+parent: NRNU MEPhI
+topics: STAR
+url: https://eng.mephi.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%20Phys.%20Eng.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Arkadiy Taranenko; Mikhail Strikhanov; Igor Alekseev; Egor Alpatov; Andrei Brandin; Leonid Kochenda; A.Yu. Kraeva; Petr Kravtsov; Vitalii Okorokov; Alexey Povarov; P.E. Parfenov
+
+#unit BM@N
+parent: NRNU MEPhI
+topics: BM@N
+url: https://eng.mephi.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%20Phys.%20Eng.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mikhail Mamaev; Oleg Golosov; V.V. Troshin; A.E. Demanov; Irina Zhavoronkova
+
+#unit Dark matter (DarkSide)
+parent: NRNU MEPhI
+topics: Dark matter (DarkSide)
+url: https://eng.mephi.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%20Phys.%20Eng.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dmitrii Rudik; A.O. Nozdrina
+
+#unit Theoretical particle physics
+parent: NRNU MEPhI
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://eng.mephi.ru/
+src: https://inspirehep.net/literature?q=aff%20%22Moscow%20Phys.%20Eng.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | D.N. Voskresensky; Konstantin M. Belotsky; A.M. Fedotov; Andrey Georgievich Mayorov; Timur Bikbaev; Danila Sopin
+

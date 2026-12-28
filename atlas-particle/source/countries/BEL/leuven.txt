@@ -1,0 +1,29 @@
+@city leuven | Leuven | 4.70, 50.88
+@inst KU Leuven — Institute for Theoretical Physics (ITF)
+city: leuven
+type: university
+url: https://itf.fys.kuleuven.be/
+research: High Energy Physics và Relativistic Field Theory: string theory, holography, supergravity, black holes, de Sitter space và quantum cosmology, swampland, string phenomenology; gravitational waves (ETpathfinder, Einstein Telescope, LIGO-Virgo-KAGRA data analysis).
+coverage: limited
+structure: Institute for Theoretical Physics thuộc Department of Physics and Astronomy, Faculty of Science (Celestijnenlaan 200D); nhóm High Energy Physics and Relativistic Field Theory là một phần của ITF.
+structureUrl: https://itf.fys.kuleuven.be/
+scope: Website ITF (itf.fys.kuleuven.be) không mở được cả bằng trình duyệt lẫn công cụ fetch (12/2026). Danh sách dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Leuven U." hoặc "KU Leuven, Dept. Phys. Astron." từ 06/2025, chỉ giữ người có bài hep-th/gr-qc hoặc thuộc nhóm gravitational waves; bỏ nuclear physics (IKS) và người không xác định được lĩnh vực. Chức danh theo hồ sơ INSPIRE nếu có.
+
+#unit High Energy Physics and Relativistic Field Theory
+parent: Institute for Theoretical Physics, KU Leuven
+topics: String theory, holography, supergravity, black holes, quantum cosmology, de Sitter, swampland.
+url: https://itf.fys.kuleuven.be/
+src: https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Nikolay Bobev; Thomas Hertog; Thomas Van Riet
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dionysios Anninos; David Dudal; Gongrui Cheng; Philipe De Fabritiis; Igal Arav; Ali Seraj; Hynek Paul; Lihan Guo; Maxim D. Jockwer; Marina David; Ludovico Machet; Llibert Aresté Saló; Seppe J. Staelens
+pp: PD | Filippo Revello; Niccolò Cribiori; Siyul Lee
+p: Tom van der Steen | NCS
+
+#unit Gravitational waves (ETpathfinder, Einstein Telescope)
+parent: Department of Physics and Astronomy, KU Leuven
+topics: Gravitational waves, LIGO-Virgo-KAGRA, ETpathfinder, Einstein Telescope.
+url: https://www.kuleuven.be/
+src: https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06
+p: Tjonnie G.F. Li | Chưa rõ chức danh (nguồn không phân loại)
+p: Isaac C.F. Wong | PD
+pp: Chưa rõ chức danh (nguồn không phân loại) | W.-F. Hsu; Simon Maenaut; S. Mellaerts

@@ -1,0 +1,25 @@
+@city durham | Durham | -1.57, 54.77
+
+@inst Durham University — Institute for Particle Physics Phenomenology (IPPP)
+city: durham
+type: institute
+url: https://www.ippp.dur.ac.uk/
+research: Phenomenology particle physics: precision calculations QCD và electroweak cho LHC, máy phát sự kiện Monte Carlo (Herwig, Sherpa), parton distribution functions, flavour physics, physics beyond the Standard Model, dark matter, axion, neutrino, gravitational waves và particle cosmology, machine learning và quantum computing trong particle physics.
+coverage: partial
+structure: Viện quốc gia về phenomenology particle physics của Vương quốc Anh, thuộc Khoa Vật lý Đại học Durham; giám đốc Valentin V. Khoze, phó giám đốc Jeppe R. Andersen và Daniel Maître.
+structureUrl: https://www.ippp.dur.ac.uk/academic-staff/
+scope: Cán bộ giảng dạy và nghiên cứu viên liệt kê đầy đủ theo trang Academic Staff và Research Staff (12/2026). Trang web IPPP không công bố danh sách nghiên cứu sinh.
+
+#unit Institute for Particle Physics Phenomenology
+parent: Durham University
+topics: Precision calculations cho LHC, máy phát sự kiện Monte Carlo, flavour physics, physics beyond the Standard Model, dark matter và axion, neutrino, particle cosmology, machine learning.
+url: https://www.ippp.dur.ac.uk/
+src: https://www.ippp.dur.ac.uk/academic-staff/ ; https://www.ippp.dur.ac.uk/research-staff/
+p: Valentin V. Khoze | Giáo sư; giám đốc IPPP
+p: Jeppe Rosenkrantz Andersen | Giáo sư; phó giám đốc
+p: Daniel Maître | Giáo sư; phó giám đốc
+pp: GS | Steven Abel; Martin Bauer; Nigel Glover; Frank Krauss; Benjamin Pecjak; Peter Richardson; Marek Schönherr
+pp: PGS | Rodrigo Alonso; Francesca Chadha-Day; Djuna Croon; Stephen Jones; Jessica Turner; Danny van Dyk
+p: Stefan Schacht | Ernest Rutherford Fellow; trợ lý giáo sư (nghiên cứu)
+pp: PD | Sreemanti Chakraborti; Martha Correa-Delval; Arturo De Giorgi; Matthew Kirk; Aidin Masouminia; Anton Olsson; Tanmay Poddar; Shakeel Rahaman; Miguel Romão; Kajal Samanta; Federico Silvetti; Qian Song; Jonas Spinner; Gavin Woolman; Jie Xiao
+pp: EM | Keith Ellis; Valery A. Khoze; Alan Martin

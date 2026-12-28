@@ -1,0 +1,639 @@
+{
+ "cities": [
+  {
+   "id": "bratislava",
+   "city": "Bratislava",
+   "coordinates": [
+    17.11,
+    48.15
+   ],
+   "institutions": [
+    {
+     "name": "Comenius University Bratislava — Faculty of Mathematics, Physics and Informatics",
+     "type": "university",
+     "research": "ATLAS (tile calorimeter, top quark), NA62 (rare kaon decays), ALICE (TPC), neutrino physics (double-beta decay theory, JUNO, KM3NeT, LEGEND), low-background physics, theoretical particle physics.",
+     "url": "https://fmph.uniba.sk/en/",
+     "coverage": "limited",
+     "structure": "Department of Nuclear Physics and Biophysics và Department of Theoretical Physics, FMPH, Comenius University.",
+     "structureUrl": "https://fmph.uniba.sk/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Comenius U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "ATLAS",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Astalos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pavol Bartos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adriana Dohnalova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Dubovsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Barbora Eckerova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lucia Keszeghova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matus Kostov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Sykora",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stano Tokar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tibor Zenis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Suchy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino physics (JUNO, KM3NeT, LEGEND)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "Neutrino physics (JUNO, KM3NeT, LEGEND)",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fedor Šimkovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Amina Khatun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrej Babic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukas Fajt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladko Fekete",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matej Karas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dušan Štefánik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Z. Beňušová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "R. Dvornický",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "E. Eckerová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Kaizer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "NA62",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "NA62",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomas Blazek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladimir Cerny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomas Velas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roberta Volpe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zuzana Kucerova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "ALICE",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marian Ivanov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Meres",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslav Pikna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Branislav Sitar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Natalia Dzalaiova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Low-background physics (CRESST)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "Low-background physics (CRESST)",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "P.P. Povinec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "R. Breier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Ješkovský",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMPH, Comenius University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://fmph.uniba.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Samuel Kováčik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarína Magdolenová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Matej Hrmo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrik Rusnák",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna Zuzana Dubničková",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Comenius%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Physics, Slovak Academy of Sciences",
+     "type": "institute",
+     "research": "theoretical particle physics.",
+     "url": "https://www.fu.sav.sk/",
+     "coverage": "limited",
+     "structure": "Department of Theoretical Physics, Institute of Physics SAS (Bratislava).",
+     "structureUrl": "https://www.fu.sav.sk/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Bratislava, Inst. Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics SAS",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.fu.sav.sk/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erik Bartoš",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bratislava%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stanislav Dubnička",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bratislava%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrej Liptaj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bratislava%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Noel Vincze",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Bratislava%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Bratislava%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kosice",
+   "city": "Košice",
+   "coordinates": [
+    21.26,
+    48.72
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Experimental Physics, Slovak Academy of Sciences (IEP SAS)",
+     "type": "institute",
+     "research": "ATLAS (tile calorimeter, trigger), ALICE (central trigger processor), QCD phenomenology.",
+     "url": "https://uef.saske.sk/en/",
+     "coverage": "limited",
+     "structure": "Department of Subnuclear Physics, IEP SAS (Košice).",
+     "structureUrl": "https://uef.saske.sk/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Kosice, IEF\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEP SAS",
+       "topics": "ATLAS",
+       "url": "https://uef.saske.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dominik Babal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Olena Mezhenska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Filomena Sopkova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pavol Strizenec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Josef Urban",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEP SAS",
+       "topics": "ALICE",
+       "url": "https://uef.saske.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter Kalinak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Kralik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Musinsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marian Krivda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEP SAS",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://uef.saske.sk/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Nemchik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kosice%2C%20IEF%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technical University of Košice — Department of Cybernetics and Artificial Intelligence (ALICE)",
+     "type": "university",
+     "research": "ALICE.",
+     "url": "https://www.tuke.sk/",
+     "coverage": "limited",
+     "structure": "Faculty of Electrical Engineering and Informatics, TUKE (ALICE detector control system).",
+     "structureUrl": "https://www.tuke.sk/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Kosice Tech. U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ các thành viên ALICE trùng với UPJŠ.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TUKE",
+       "topics": "ALICE",
+       "url": "https://www.tuke.sk/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Jadlovska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Slavka Jadlovska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mikulas Kozlej",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dominika Liskova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Jadlovsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Pavol Jozef Šafárik University in Košice — Institute of Physics",
+     "type": "university",
+     "research": "ALICE.",
+     "url": "https://www.upjs.sk/en/faculty-of-science/",
+     "coverage": "limited",
+     "structure": "Department of Nuclear and Subnuclear Physics, Institute of Physics, Faculty of Science, UPJŠ.",
+     "structureUrl": "https://www.upjs.sk/en/faculty-of-science/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Kosice U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, UPJŠ",
+       "topics": "ALICE",
+       "url": "https://www.upjs.sk/en/faculty-of-science/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Veronika Barbasova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Bombara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adela Kravcakova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lucia Anna Tarasovicova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martin Vala",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Janka Vrlakova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ishaan Ahuja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Klaudia Tropp",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Sajdakova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kosice%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SVK",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

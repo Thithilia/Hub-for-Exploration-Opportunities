@@ -1,0 +1,59 @@
+@inst Chung-Ang University — Department of Physics
+city: seoul
+type: university
+url: https://physics.cau.ac.kr/
+research: DUNE, CMS, IceCube, BESIII, COSINE, Theoretical particle physics, Detector R&D và instrumentation.
+coverage: limited
+structure: Chung-Ang University — Department of Physics.
+structureUrl: https://physics.cau.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chung-Ang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit DUNE
+parent: Chung-Ang University
+topics: DUNE
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kim Siyeon; Sunwoo Gwon; Suhyeon Kim; Mehedi Masud; Hokyeong Nam; Juseong Park; Yujin Park
+
+#unit CMS
+parent: Chung-Ang University
+topics: CMS
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kyeongpil Lee; Younghoon Lee
+
+#unit IceCube
+parent: Chung-Ang University
+topics: IceCube
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chang Hyon Ha; Hani Kimku
+
+#unit BESIII
+parent: Chung-Ang University
+topics: BESIII
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stephen Lars Olsen; Seonghyun Choi; Amit Pathak
+
+#unit COSINE
+parent: Chung-Ang University
+topics: COSINE
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jinyoung Kim; Byoung-cheol Koh
+
+#unit Theoretical particle physics
+parent: Chung-Ang University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hyun Min Lee; Jun-Ho Song; Rojalin Padhan; Sarif Khan
+
+#unit Detector R&D và instrumentation
+parent: Chung-Ang University
+topics: Detector development, instrumentation
+url: https://physics.cau.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jaemin Seo; Jongseok Chung; TongZhou Huang; Minsu Kwak; Sihyun Lee
+

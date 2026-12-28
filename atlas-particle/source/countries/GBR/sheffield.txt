@@ -1,0 +1,23 @@
+@city sheffield | Sheffield | -1.47, 53.38
+
+@inst University of Sheffield — Particle Physics and Particle Astrophysics Group
+city: sheffield
+type: university
+url: https://www.sheffield.ac.uk/physics/research/particle
+research: ATLAS, neutrino (T2K, Super-K, Hyper-K, DUNE, SBND, BUTTON, WATCHMAN), dark matter (LZ, XLZD), axion (ADMX) và quantum sensors (QSHS), muon tomography, LIGO; gắn với Phòng thí nghiệm ngầm Boulby.
+coverage: full
+structure: Nhóm Particle physics và Particle astrophysics thuộc Trường Khoa học Toán và Vật lý.
+structureUrl: https://www.sheffield.ac.uk/physics/research/particle/people
+scope: Danh sách đầy đủ theo trang Group members (12/2026). Thành viên danh dự ghi là liên kết.
+
+#unit Particle Physics and Particle Astrophysics Group
+parent: School of Mathematical and Physical Sciences
+topics: ATLAS, T2K/Super-K/Hyper-K, DUNE/SBND, LZ/XLZD, ADMX/QSHS, muon tomography.
+url: https://www.sheffield.ac.uk/physics/research/particle
+src: https://www.sheffield.ac.uk/physics/research/particle/people
+pp: GS | Davide Costanzo; Ed Daw; Vitaly Kudryavtsev; Dan Tovey
+pp: Giảng viên/nhà khoa học biên chế (Dr) | Christos Anastopoulos; Adam Brown; Susan Cartwright; Rhiannon Jones; Kristin Lohwasser; Patrick Stowell; Trevor Vickey
+pp: Nghiên cứu viên (research staff; nguồn không phân loại postdoc/biên chế) | Oana Boeriu; Anthony Ezeribe; Rob Foster; Mark Hodgkinson; Per Johansson; Liz Kneale; Elena Korolkova; Henry Lay; Alexandra Moor; Mitch Perry; Nathan Readioff; Lewis Sexton; Paul Smith; Matthew Thiesse; Cenk Turkoglu; Steve Wilson; Dengfeng Zhang; Theo Zorbas
+pp: NCS | Ian Hollows; Helen Maguire; Jonathan Orpwood; Jemima Tranter; Harry Scott; Jack Fannon; Qiaodan Li; Lucy Lewitt; Claudius Mostyn; Tom Peacock; Piotr Krawczun; Anna Beever; Sudev Pradhan; Ellie O'Brien
+pp: Kỹ thuật viên/kỹ sư | David Banner; Sam Edwards; Trevor Gamble; Paul Kemp-Russell; Mitch Norfolk; Shaun Smith; Alan Wong
+pp: LK | Lee Thompson; Sean Paling

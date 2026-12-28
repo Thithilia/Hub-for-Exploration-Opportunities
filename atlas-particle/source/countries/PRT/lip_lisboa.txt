@@ -1,0 +1,106 @@
+@city lisbon | Lisbon (Lisboa) | -9.14, 38.72
+@inst LIP Lisboa — Laboratory of Instrumentation and Experimental Particle Physics
+city: lisbon
+type: institute
+url: https://www.lip.pt/
+research: ATLAS, CMS (PPS, MTD), phenomenology (jet quenching, heavy ions, top quark), FCC, hadron physics, AMS, Pierre Auger, SWGO, SNO+ và DUNE, SHiP/SND@LHC.
+coverage: full
+structure: LIP là associate laboratory tư nhân phi lợi nhuận với ba pólo (Lisboa, Coimbra, Minho); pólo Lisboa đặt tại campus Alameda (IST) và TagusLIP.
+structureUrl: https://www.lip.pt/?section=research&page=groups
+scope: Theo tab "Pessoas" (membros actuais) trên trang từng research group của LIP (12/2026), lọc theo pólo. Bỏ technicians, interns, học viên cử nhân và thạc sĩ; giữ researchers, research students, nghiên cứu sinh, external collaborators và visitors. Một người có thể thuộc nhiều nhóm. Chỉ giữ các nhóm particle physics, astroparticle, hadron physics và detector R&D; bỏ biomedical, space radiation, computing và nuclear astrophysics.
+
+#unit ATLAS
+parent: LIP Lisboa
+topics: ATLAS, Higgs, top quark, Tile Calorimeter, trigger
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Patricia Conde
+pp: NCS | Ademar Delgado; Inês Moreira; Nuno Fernandes; Rui Fernandez; Rui Vieira
+pp: Investigador (researcher) | Agostinho Gomes; Guiomar Evans; Helena Santos; João Gentil; Pedro Assis; Rute Pedro
+
+#unit CMS
+parent: LIP Lisboa
+topics: CMS, PPS (precision proton spectrometer), top quark, B physics, MTD và ECAL upgrade
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Michele Gallinaro
+pp: Investigador (researcher) | Alessio Boletti; Cristóvão Silva; João Varela; Jonathan Hollar; Tiziano Camporesi
+pp: Cộng tác viên bên ngoài (external collaborator) | Eliza Costa; Pietro Vischia
+pp: NCS | Giacomo Da Molin; Henrique Legoinha; Johan Wulff
+pp: Investigador estudante (research student) | Pedro Chan
+pp: KM | Sebastian White
+
+#unit Phenomenology
+parent: LIP Lisboa
+topics: Collider phenomenology, jet quenching, heavy-ion physics, top quark, BSM, small-x QCD
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Liliana Apolinário
+pp: NCS | Afonso Guerreiro; Dario Vaccaro; Diogo Costa; João Martins da Silva; Marco Leitão; Nuno Olavo
+pp: Investigador (researcher) | Ankita Budhraja; Balbeer Singh; Grigorios Chachamis; Guilherme Milhano; Helena Santos; João Nuno Pires
+pp: Cộng tác viên bên ngoài (external collaborator) | João Arruda Gonçalves; Pablo Guerrero
+
+#unit FCC
+parent: LIP Lisboa
+topics: FCC feasibility study, future colliders
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Cộng tác viên bên ngoài (external collaborator) | Cibrán Ríos
+pp: Investigador (researcher) | Grigorios Chachamis
+
+#unit NPStrong (hadron physics)
+parent: LIP Lisboa
+topics: Hadron physics, strong interaction, relativistic bound states
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Investigador (researcher) | Ana Arriaga; Elmar Biernat
+pp: NCS | André Torcato
+pp: Cộng tác viên bên ngoài (external collaborator) | Catarina Quintans; Raúl Torres
+
+#unit AMS
+parent: LIP Lisboa
+topics: AMS-02, cosmic rays
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Fernando Barão
+
+#unit Pierre Auger
+parent: LIP Lisboa
+topics: Pierre Auger Observatory, AugerPrime, ultra-high-energy cosmic rays
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Ruben Conceição
+pp: Investigador (researcher) | Bernardo Tomé; Luís Mendes; Mário Pimenta; Pedro Abreu; Pedro Assis
+pp: Investigador estudante (research student) | David Dias
+pp: NCS | Guilherme Neves; Luís Afonso; Milton Freitas
+
+#unit SWGO
+parent: LIP Lisboa
+topics: SWGO, gamma-ray astronomy, water Cherenkov detectors
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Mário Pimenta
+pp: NCS | André Neves; Vincenzo Grieco
+pp: Investigador (researcher) | Bernardo Tomé; Lucio Gibilisco; Ruben Conceição
+pp: Cộng tác viên bên ngoài (external collaborator) | Clecio Bom; Ulisses Barres
+
+#unit Neutrino physics (SNO+, DUNE)
+parent: LIP Lisboa
+topics: SNO+, DUNE, neutrinoless double beta decay, neutrino oscillations
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | José Maneira
+pp: Investigador (researcher) | Ana Sofia Inácio; Cristóvão Vilela; Sofia Andringa; Valentina Lozza
+pp: NCS | Joan Kladnik; Joana Vences; Manuel Abreu; Wallison Campanelli
+pp: Investigador estudante (research student) | Leonor Gonçalves
+
+#unit SHiP / SND@LHC
+parent: LIP Lisboa
+topics: SHiP, SND@LHC, hidden sector, collider neutrinos
+url: https://www.lip.pt/?section=research&page=groups
+src: https://www.lip.pt/?section=research&page=groups
+pp: Trưởng nhóm (responsável de grupo) | Nuno Leonardo
+pp: Investigador (researcher) | Cristóvão Vilela; Tiziano Camporesi
+pp: NCS | Guilherme Soares
+pp: Cộng tác viên bên ngoài (external collaborator) | Petr Gorbounov
+

@@ -1,0 +1,38 @@
+@inst Eötvös Loránd University (ELTE) — Institute of Physics and Astronomy
+city: budapest
+type: university
+url: https://physics.elte.hu/
+research: CMS (Higgs, top, QCD, PPS/TOTEM, heavy ions), LHCb, DUNE, NA61/SHINE, lattice QCD (QCD thermodynamics, muon g-2 HVP), NNLO QCD calculations, PHENIX/sPHENIX femtoscopy.
+coverage: limited
+structure: Department of Atomic Physics và Department of Theoretical Physics, Institute of Physics and Astronomy, ELTE.
+structureUrl: https://physics.elte.hu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Eotvos U." / "Eotvos Lorand U., Budapest, Inst. Theor. Phys." / "Eotvos U., Dept. Atomic Phys." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Department of Atomic Physics, ELTE
+topics: CMS, Higgs, top, QCD, PPS, heavy ions, femtoscopy
+url: https://physics.elte.hu/
+src: https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriella Pásztor; Gábor István Veres; Máté Csanád; Zoltán László Trócsányi; Péter Major; Olivér Surányi; Gergely Bálint; Krisztián Farkas; Anna Fehérkuti; Mahmoud Moussa Abdelkhalek Gadallah; Moises David Leon Coello; Ádám Kardos; Dorottya Judit Cynolter; Armin Kadlecsik; Attila József Rádl; Tamás Csörgő; Frigyes János Nemes; Tamás Novák; István Szanyi; Dóra Bíró; Sándor Lökös; Dániel Kincses
+
+#unit LHCb
+parent: Department of Atomic Physics, ELTE
+topics: LHCb, heavy flavour, CP violation
+url: https://physics.elte.hu/
+src: https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Biplab Dey; Ali Bavarchee; Senjuti Bhattacharya; Racha Cheaib; Abdussamad Mangalasseri; Debashis Sahoo; Mrityunjoy Singha; Youhua Yang; Ozgur Durmus
+
+#unit DUNE và NA61/SHINE
+parent: Department of Atomic Physics, ELTE
+topics: DUNE, neutrino physics, NA61/SHINE
+url: https://physics.elte.hu/
+src: https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoshikazu Nagai; Munkhjargal Lkhagvadorj; Barnabás Pórfy
+
+#unit Theoretical particle physics (lattice QCD)
+parent: Department of Theoretical Physics, ELTE
+topics: Lattice QCD, QCD thermodynamics, muon g-2, BSM lattice, functional methods
+url: https://physics.elte.hu/
+src: https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20Lorand%20U.%2C%20Budapest%2C%20Inst.%20Theor.%20Phys.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22Eotvos%20U.%2C%20Dept.%20Atomic%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zoltán Fodor; Attila Pásztor; Gergely Endrődi; Dániel Nógrádi; Gergely Markó; Gergely Fejős; László Kovács; Károly Seller; Aris Spourdalakis; Sebestyén Nagy; Tímea Vitos; Levente Fekésházy; Mátyás Molnár; Apor Roth
+

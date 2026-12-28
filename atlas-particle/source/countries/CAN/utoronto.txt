@@ -1,0 +1,39 @@
+@city toronto_on | Toronto, ON | -79.40, 43.66 | state=ON
+@inst University of Toronto — Department of Physics
+city: toronto_on
+type: university
+url: https://www.physics.utoronto.ca/
+research: ATLAS, SuperCDMS, DUNE và T2K, Theoretical particle physics.
+coverage: limited
+structure: University of Toronto — Department of Physics.
+structureUrl: https://www.physics.utoronto.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Toronto (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Toronto
+topics: ATLAS
+url: https://www.physics.utoronto.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Toronto%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pekka Sinervo; Robert Orr; Peter Krieger; Richard Teuscher; Pierre Savard; W.J. Murray; Kyle Amirie; Cameron Clarry; Luca Sesto Colangeli; Carolina De Almeida Rossi; Alessandro Gabrielli; Ewan Hill; Nikolina Ilic; Timothy Michael Knight; Tom Kresse; Eesha Lodhi; Margaret Lutz; Laurelle Maria Veloce; Kaijie Wang; Chonghao Wu; Jerry Wu; Christopher Andrew Garner; Davide Mungo; Jia Jian Teoh; Benjamin Matthew Crick; Uri Epstein; Michael John Vansteenkiste; Patrick Mccafferty Wishart; Joel Hengwei Foo; Ovidiu Miu; Sebastien Roy-Garand
+
+#unit SuperCDMS
+parent: Toronto
+topics: SuperCDMS
+url: https://www.physics.utoronto.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Toronto%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Miriam Deborah Joy Diamond; Ziqing Hong; Madeleine J. Zurowski; I. Alkhatib; M. Buchanan; R. Cyna; G. Godden; C.A.S. Harms; V. Iyer; P.C. McNamara; W. Peng; W.L. Perry; A. Rehberg; T. Reynolds; A. Sattari; B. Zatschler; S. Zatschler; E. Zhang; A. Zuniga; Elspeth Cudmore; A. Kubik
+
+#unit DUNE và T2K
+parent: Toronto
+topics: DUNE và T2K
+url: https://www.physics.utoronto.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Toronto%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert-Mihai Amarinei; Wen Chao Chen; William Dallaway; Matthew Man; Ushak Rahaman; Xin Yue Yu
+
+#unit Theoretical particle physics
+parent: Toronto
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.physics.utoronto.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Toronto%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Erich Poppitz; Bob Holdom; David Curtin; Yonatan Kahn; Benoît Assi; Steven Ferrante; Michael Imseis; Micah Mellors; Ibrahim Elsharkawy; Yannick Kluth
+

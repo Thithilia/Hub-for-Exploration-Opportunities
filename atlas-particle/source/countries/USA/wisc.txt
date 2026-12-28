@@ -1,0 +1,46 @@
+@city madison_wi | Madison, WI | -89.40, 43.07 | state=WI
+@inst University of Wisconsin–Madison — Department of Physics (WIPAC, Pheno)
+city: madison_wi
+type: university
+url: https://www.physics.wisc.edu/
+research: CMS, ATLAS, IceCube (WIPAC), Neutrino physics (NOvA, DUNE, PROSPECT), TH (Pheno).
+coverage: limited
+structure: University of Wisconsin–Madison — Department of Physics (WIPAC, Pheno).
+structureUrl: https://www.physics.wisc.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UW–Madison (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UW–Madison
+topics: CMS
+url: https://www.physics.wisc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sridhara Dasu; Wesley H. Smith; Tulika Bose; Matthew Herndon; Kevin Black; Sunanda Banerjee; Richard Loveless; Alain Herve; Alexander Savin; Pieter Everaerts; Anagha Aravind; Elise Marianna Chavez; Roy Cruz Candelaria; Camilla Galloni; Charis Kleio Koraka; Shivani Sanjay Lomte; Justin Marquez; Abdollah Mohammadi; Susmita Mondal; Trevor Nelson; Ganesh Parida; Deborah Pinna; Varun Sharma; Ryan Patrick Simeon; Dylan Oliver Teague; Mitanshu Thakore; Ameya Thete; Lael Verace; Abigail Catherine Warden; Muhammad Ansar Iqbal; He He; Abhishikth Mallampalli; Laurent Petre; Victor Shang; Ho Fung Tsoi; Wren Vetens
+
+#unit ATLAS
+parent: UW–Madison
+topics: ATLAS
+url: https://www.physics.wisc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sau Lan Wu; Kyle Stuart Cranmer; Werner Wiedenmann; Matthew Feickert; Alexander Held; Wasikul Islam; Minh Tuan Pham; Jay Ajitbhai Sandesara; Shaojun Sun; Alkaid Cheng
+
+#unit IceCube (WIPAC)
+parent: UW–Madison
+topics: IceCube (WIPAC)
+url: https://www.physics.wisc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | F. Halzen; Albrecht Karle; J. Vandenbroucke; K. Hanson; John L. Kelley; Dan Hooper; Paolo Desiati; D. Chirkin; J. Braun; D. Butterfield; M.A. DuVernois; H. Erpenbeck; K. Fang; J. Gallagher; S. Griffin; S. Griswold; D. Guevel; S. Hori; K. Hoshina; Samyak Jain; M. Kauer; Arifa Khatee Zathul; C. Li; L. Lu; Y. Makino; A. Mand; K. Meagher; M. Nakos; V. O'Dell; J. Osborn; C. Parisel; J. Peterson; Z. Rechav; B. Riedel; Leo W. Seen; R. Snihur; M. Thiesmeyer; Delia Tosi; C. Wendt; Y. Yao; E. Yildizci; T. Yuan; Perri Zilberman; Juan Carlos Díaz-Vélez; W. Tian; S. Coutino de Leon
+
+#unit Neutrino physics (NOvA, DUNE, PROSPECT)
+parent: UW–Madison
+topics: Neutrino physics (NOvA, DUNE, PROSPECT)
+url: https://www.physics.wisc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Brian Rebel; A. Baha Balantekin; Adam Lister; Jozef Trokan-Tenorio; T.J. Carroll; A. Cooleybeck; Franklin Miller; Jake Nesbit
+
+#unit TH (Pheno)
+parent: UW–Madison
+topics: TH (Pheno)
+url: https://www.physics.wisc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UW–Madison%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vernon Barger; Gary Shiu; Yang Bai; Daniel J.H. Chung; Joshua W. Foster; Alessandro Mininno; Jakob Moritz; Bjoern Hassfeld; Nidhi Sudhir; Caleb Gemmell; Fabrizio Vassallo; Robert Wiley Deal
+

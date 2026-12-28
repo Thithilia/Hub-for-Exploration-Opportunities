@@ -1,0 +1,17 @@
+@inst Nordita — Nordic Institute for Theoretical Physics
+city: stockholm
+type: institute
+url: https://www.nordita.org/
+research: High energy theory: string theory, holography, integrability, non-relativistic strings và Newton-Cartan geometry, scattering amplitudes và gravitational waves, BSM và cosmology.
+coverage: limited
+structure: Viện Bắc Âu đặt tại AlbaNova (Stockholm), do KTH và Stockholm University đồng tổ chức; nhóm Subatomic Physics and Astrophysics.
+structureUrl: https://www.nordita.org/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Nordita" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; nhiều người cũng thuộc KTH, Stockholm University hoặc NBI. Không có chức danh.
+
+#unit High energy theory
+parent: Nordita
+topics: String theory, holography, integrability, non-relativistic strings, amplitudes, cosmology
+url: https://www.nordita.org/
+src: https://inspirehep.net/literature?q=aff%20%22Nordita%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Konstantin Zarembo; Niels A. Obers; Paolo Di Vecchia; Troels Harmark; Watse Sybesma; Ziqi Yan; Parameshwar R. Pasnoori; Diego Hidalgo; Fabiano Feleppa
+

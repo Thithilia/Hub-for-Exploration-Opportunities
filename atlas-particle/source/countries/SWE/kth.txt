@@ -1,0 +1,22 @@
+@inst KTH Royal Institute of Technology — Division of Particle Physics, Astrophysics and Medical Imaging
+city: stockholm
+type: university
+url: https://www.kth.se/
+research: ATLAS (muon system, HGTD, Higgs, BSM), neutrino phenomenology (ESSnuSB, neutrino oscillations), astroparticle physics (X-ray/gamma-ray polarimetry, gamma-ray bursts).
+coverage: partial
+structure: Division of Particle Physics, Astrophysics and Medical Imaging, Department of Physics, KTH (AlbaNova University Centre).
+structureUrl: https://www.kth.se/directory/s/sh/shr?l=en
+scope: Theo danh bạ của division (12/2026); bỏ medical imaging (Mats Danielsson, Mats Persson, Erik Fredenberg, Gavin Poludniowski và các nghiên cứu sinh industry), research engineers, teaching assistants. Danh bạ không ghi nhóm nên một số nghiên cứu sinh có thể thuộc medical imaging.
+
+#unit Particle and Astroparticle Physics
+parent: Department of Physics, KTH
+topics: ATLAS, HGTD, neutrino phenomenology, ESSnuSB, astroparticle physics, gamma-ray polarimetry.
+url: https://www.kth.se/
+src: https://www.kth.se/directory/s/sh/shr?l=en
+pp: GS | Jonas Strandberg; Mark Pearce; Felix Ryde; Josefin Larsson; Tommy Ohlsson; Mattias Blennow; Sandhya Choubey
+pp: Associate professor | Christian Ohm
+pp: Researcher | Filip Alamaa; Mózsi Kiss; Alexander Leopold; Moa Yveborg Tamm
+pp: PD | Christina Dimitriadi; Janette Suherli; Varun
+pp: NCS | Filip af Malmborg; Julia Ahlvind; Andreas Lund; Anita Isabel Schwaiger; Truls Svensson; Christos Tegkelidis; Luca Terenzi; Magdalena Vande Voorde; Renske Wierda; Oscar Wistemar; Emil Zaya; Joel Wållberg
+pp: EM | Per Johan Fritz Carlson; Thomas Lindblad; Elisabeth Rachlew; Karl Håkan Snellman
+pp: KM | Rolf Karl Otto Behling

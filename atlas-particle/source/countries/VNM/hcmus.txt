@@ -1,0 +1,18 @@
+@city tp_ho_chi_minh | TP. Hồ Chí Minh | 106.68, 10.76
+@inst VNU-HCM University of Science — Faculty of Physics and Engineering Physics
+city: tp_ho_chi_minh
+type: university
+url: https://hcmus.edu.vn/
+research: Theoretical particle physics.
+coverage: limited
+structure: VNU-HCM University of Science — Faculty of Physics and Engineering Physics.
+structureUrl: https://hcmus.edu.vn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ho Chi Minh City U. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: VNU-HCM US
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://hcmus.edu.vn/
+src: https://inspirehep.net/literature?q=aff%20%22Ho%20Chi%20Minh%20City%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vo Quoc Phong; Van Dung Le; Thanh Huy Nguyen
+

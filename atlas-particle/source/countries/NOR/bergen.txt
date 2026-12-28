@@ -1,0 +1,32 @@
+@city bergen | Bergen | 5.32, 60.39
+@inst University of Bergen — Department of Physics and Technology (Subatomic Physics)
+city: bergen
+type: university
+url: https://www.uib.no/en/ift
+research: ATLAS (BSM searches, pixel detectors, ITk), ALICE (TPC readout, FoCal, ultraperipheral collisions, O2 computing), theoretical particle physics (multi-Higgs models, neutrino physics, BSM).
+coverage: limited
+structure: Subatomic Physics group, Department of Physics and Technology, University of Bergen; cùng Western Norway University of Applied Sciences (HVL).
+structureUrl: https://www.uib.no/en/ift
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Bergen U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: University of Bergen
+topics: ATLAS, BSM searches, pixel/ITk, trigger
+url: https://www.uib.no/en/ift
+src: https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anna Lipniacka; Bjarne Stugu; Gerald Eigen; Trygve Buanes; Bertrand Martin dit Latour; Steffen Mæland; Therese Sjursen; Dag Larsen; Simen Hellesund; Tarje Solberg Hillersøy; Simon Kristian Huiberts; Bilal Javed Mughal; Igor Slazyk; Erlend Aakvaag; Justas Zalieckas; Aurora Singstad Grefsrud
+
+#unit ALICE
+parent: University of Bergen
+topics: ALICE, TPC, FoCal, ultraperipheral collisions, O2
+url: https://www.uib.no/en/ift
+src: https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dieter Röhrich; Joakim Ingemar Nystrand; Kjetil Ullaland; Johan Alme; Håvard Helstrup; Kristin Fanebust Hetland; Matthias Rudolph Richter; Shiming Yang; Maksim Melnik Storetvedt; Bendik Husa; Bjarte Wang-Kileng; Andreas Ulveseth Mikalsen; Lars Fintad Opgard; Attiq Ur Rehman; Tea Bodova; Ingrid McKibben Lofnes; Max Philip Rauch; Aleksandr Bylinkin; Haakon Andre Reme-Ness; Øystein Djuvsland; Jon-Are Sætre
+
+#unit Theoretical particle physics
+parent: University of Bergen
+topics: Multi-Higgs models, CP violation, neutrino physics, BSM
+url: https://www.uib.no/en/ift
+src: https://inspirehep.net/literature?q=aff%20%22Bergen%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Per Osland; Odd Magne Ogreid; Jörn Kersten
+

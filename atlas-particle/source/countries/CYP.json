@@ -1,0 +1,297 @@
+{
+ "cities": [
+  {
+   "id": "nicosia",
+   "city": "Nicosia",
+   "coordinates": [
+    33.38,
+    35.15
+   ],
+   "institutions": [
+    {
+     "name": "The Cyprus Institute — Computation-based Science and Technology Research Center (CaSToRC)",
+     "type": "institute",
+     "research": "Lattice QCD, quantum computing for lattice field theory.",
+     "url": "https://www.cyi.ac.cy/",
+     "coverage": "limited",
+     "structure": "CaSToRC, The Cyprus Institute.",
+     "structureUrl": "https://www.cyi.ac.cy/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Cyprus Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "The Cyprus Institute",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.cyi.ac.cy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Karl Jansen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Giannis Koutsou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Athenodorou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yan Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ferenc Pittler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bhavna Prasad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Luis Alberto Rodriguez Chacon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bolun Hu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Cyprus — Department of Physics",
+     "type": "university",
+     "research": "CMS (Higgs, charged Higgs, tracker), lattice QCD (hadron structure), perturbative QCD, SMEFT, string theory.",
+     "url": "https://www.ucy.ac.cy/phy/",
+     "coverage": "limited",
+     "structure": "High Energy Physics Laboratory và Theoretical Physics group, Department of Physics, University of Cyprus.",
+     "structureUrl": "https://www.ucy.ac.cy/phy/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Cyprus U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Cyprus",
+       "topics": "CMS",
+       "url": "https://www.ucy.ac.cy/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Panos A. Razis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Fotios Ptochos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandros Attikis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Halil Saka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sotiroulla Konstantinou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christos A. Leonidou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leonidas Paizanos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anton Stepennov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Irene Andreou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Konstantinos Christoforou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andreas Ioannis Hadjiagapiou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jehad Mousa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Charalambos Nicolaou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hans Rykaczewski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Cyprus",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.ucy.ac.cy/phy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Constantia Alexandrou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Haralambos Panagopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nicolaos Toumbas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eleni Vryonidou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jonathan R. Gaunt",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Simone Bacchio",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Antonio Evangelista",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gregoris Spanoudes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Srijit Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christos Iona",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rebeca Beltrán",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christian Schneider",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eugenia Celada",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Christian Kummer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dibyashree Sengupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Priyajit Jana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Stavros Christodoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Panagiotis Stylianou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CYP",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

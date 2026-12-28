@@ -1,0 +1,32 @@
+@city medford_ma | Medford, MA | -71.11, 42.42 | state=MA
+@inst Tufts University — Department of Physics and Astronomy
+city: medford_ma
+type: university
+url: https://as.tufts.edu/physics/
+research: ATLAS, Neutrino physics (DUNE, MicroBooNE, NOvA), TH (Cosmology và particle theory).
+coverage: limited
+structure: Tufts University — Department of Physics and Astronomy.
+structureUrl: https://as.tufts.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tufts (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Tufts
+topics: ATLAS
+url: https://as.tufts.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Tufts%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pierre-Hugues Beauchemin; Krzysztof Jan Sliwa; Eimear Isobel Conroy; Nicoletta Garelli; Veritas Katharina Gassmann; Camila Pazos; William Sorger; Samuel Hugo Venetianer; Colette Kaya; Martin Klassen; Camilla Vittori
+
+#unit Neutrino physics (DUNE, MicroBooNE, NOvA)
+parent: Tufts
+topics: Neutrino physics (DUNE, MicroBooNE, NOvA)
+url: https://as.tufts.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Tufts%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hugh Gallagher; Taritree Wongjirad; W.A. Mann; Jeremy Wolcott; Omar A. Alterkait; Jessie Micallef; Trung Le; Anthony Mann; P. Abratenko; M. Rosenberg; C. Sullivan; V.S. Syrotenko; V. da Silva; Elizabeth Panner
+
+#unit TH (Cosmology và particle theory)
+parent: Tufts
+topics: TH (Cosmology và particle theory)
+url: https://as.tufts.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Tufts%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark P. Hertzberg; Gary R. Goldstein; Soubhik Kumar; Alexander P. Cassem; Kamil Serafin; Carter M. Gustin; Daniel Jiménez-Aguilar
+

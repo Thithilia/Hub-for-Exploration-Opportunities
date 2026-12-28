@@ -1,0 +1,25 @@
+@city miami_fl | Miami, FL | -80.19, 25.76 | state=FL
+@inst Florida International University — Department of Physics
+city: miami_fl
+type: university
+url: https://physics.fiu.edu/
+research: Hadron physics (GlueX, CLAS, ePIC), theoretical particle physics.
+coverage: limited
+structure: Florida International University — Department of Physics.
+structureUrl: https://physics.fiu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation FIU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Hadron physics (GlueX, CLAS, ePIC)
+parent: FIU
+topics: Hadron physics (GlueX, CLAS, ePIC)
+url: https://physics.fiu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22FIU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joerg Reinhold; W. Boeglin; B.A. Raue; Lei Guo; V. Arroyave; B. Gualtieri; S.J. Paul; J.C. Carvajal; T. Reed
+
+#unit Theoretical particle physics
+parent: FIU
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.fiu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22FIU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rajamani Narayanan; Wim Cosyn; Ray Romero
+

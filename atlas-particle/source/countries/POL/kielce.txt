@@ -1,0 +1,18 @@
+@city kielce | Kielce | 20.63, 50.87
+@inst Jan Kochanowski University of Kielce — Institute of Physics
+city: kielce
+type: university
+url: https://www.ujk.edu.pl/
+research: NA61/SHINE (onset of deconfinement, strong interactions), hadron phenomenology, chiral models, Tsallis statistics.
+coverage: limited
+structure: Institute of Physics, Faculty of Natural Sciences, Jan Kochanowski University.
+structureUrl: https://www.ujk.edu.pl/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Jan Kochanowski U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit NA61/SHINE và hadron physics
+parent: Jan Kochanowski University of Kielce
+topics: NA61/SHINE, heavy-ion collisions, hadron phenomenology
+url: https://www.ujk.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Jan%20Kochanowski%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marek Gazdzicki; Grzegorz Stefanek; Maciej Rybczyński; A. Bazgir; Oleksandra Panova; Yehor Bondar; Milena Piotrowska; Francesco Giacosa; Zbigniew Włodarczyk; Trambak Bhattacharyya; Arthur Vereijken; Martin Rohrmoser
+

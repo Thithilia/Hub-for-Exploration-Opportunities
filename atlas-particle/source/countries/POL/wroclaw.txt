@@ -1,0 +1,18 @@
+@city wroclaw | Wrocław | 17.04, 51.11
+@inst University of Wrocław — Institute of Theoretical Physics
+city: wroclaw
+type: university
+url: https://www.ift.uni.wroc.pl/en/
+research: Neutrino-nucleus interactions (NuWro, T2K), QCD phase diagram và dense matter, heavy-ion theory, quantum gravity và noncommutative spacetimes, string theory và generalized geometry.
+coverage: limited
+structure: Institute of Theoretical Physics, Faculty of Physics and Astronomy, University of Wrocław.
+structureUrl: https://www.ift.uni.wroc.pl/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Wroclaw U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical high energy và neutrino physics
+parent: University of Wrocław
+topics: NuWro, T2K, QCD phase diagram, dense matter, quantum gravity, string theory
+url: https://www.ift.uni.wroc.pl/en/
+src: https://inspirehep.net/literature?q=aff%20%22Wroclaw%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Krzysztof Redlich; Chihiro Sasaki; David Blaschke; Jan T. Sobczyk; Krzysztof M. Graczyk; Artur M. Ankowski; Pasi Huovinen; Jerzy Kowalski-Glikman; Falk Hassler; Zbigniew Haba; Remigiusz Durka; Michał Marczenko; Oleksii Ivanytskyi; Aneta Wojnar; Pok Man Lo; Beata E. Kowal; Jose Luis Bonilla; Aritra Bandyopadhyay; Győző Kovács; Michał Szymański; Bithika Karmakar; Rwik Dharmapal Banerjee; Hemant Prasad; Achilleas Gitsis; Tadeusz Adach; Eric Lescano; David Osten; Aleksander Głódkowski; Marcin Postolak; Davood Rafiei Karkevandi; Alexander Ayriyan; Mahboubeh Shahrbaf
+

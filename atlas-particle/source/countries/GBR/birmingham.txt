@@ -1,0 +1,29 @@
+@city birmingham | Birmingham | -1.89, 52.48
+
+@inst University of Birmingham — Particle Physics Group
+city: birmingham
+type: university
+url: https://www.hep.ph.bham.ac.uk/
+research: ATLAS (Higgs, trigger L1Calo, silicon detectors), NA62 (rare kaon decays), LHCb và CODEX-b, light dark matter (NEWS-G, DarkSide-20k, MIGDAL), collider electron–ion EIC và LHeC, quantum sensors (QSNET), Detector R&D silicon và BILPA.
+coverage: full
+structure: Nhóm Particle physics của Trường Vật lý và Thiên văn, trưởng nhóm Cristina Lazzeroni.
+structureUrl: https://www.hep.ph.bham.ac.uk/who_we_are.html
+scope: Danh sách đầy đủ theo trang Who We Are (bản lưu đọc 12/2026); bỏ thư ký và những người đã rời đi. Thành viên danh dự ghi là liên kết.
+
+#unit Particle Physics Group
+parent: School of Physics and Astronomy
+topics: ATLAS, NA62, LHCb, CODEX-b, NEWS-G, DarkSide-20k, MIGDAL, EIC, LHeC, QSNET, R&D silicon.
+url: https://www.hep.ph.bham.ac.uk/
+src: https://www.hep.ph.bham.ac.uk/who_we_are.html
+p: Cristina Lazzeroni | Giáo sư; trưởng nhóm (NA62)
+pp: GS | Dave Charlton; Evgueni Goudzovski; Paul Newman; Kostas Nikolopoulos; Nigel Watson
+pp: PGS | Lorenzo Paolozzi; Miriam Watson
+p: Alan Watson | Reader (tương đương phó giáo sư)
+pp: TrGS | Andy Chisholm; Dan Johnson; Patrick Knights; Karol Krizka
+p: Aleksandra Dimitrievska | Royal Society Newton International Fellow
+pp: Nghiên cứu viên (research fellow) | Rajat Gupta; Steve Hillier; Eric Liu; Li Long; Stephen Maple; Lachlan Milligan; Niladri Sahoo; Artem Shepelev; Eleni Skorda; Mark Slater; Juergen Thomas; Paul Thompson; Daniel Thompson; Adam Tomczak; Felicia Volle
+pp: Kỹ sư | James Glover; Francesco Gonnella
+pp: Kỹ thuật viên | Max Dillinstone; Amelia Hunter; Simon Pyatt; Che Sum Tse
+pp: NCS | Ilyas Benaoumeur; Matilda Donlan; Trish Humpris; Chanka Jayaweera; Ethan Kao; Richard Mole; Athavan Ramalingam; Tom Reddel; Giovanni Rogers; Will Rose; Ceyhan Sam; Jessica Sneddon; Thomas Thory-Rao; Amber Threlfall; Vlad Tir; Peter Walters; Reily Wheble; Ellie Whiter
+pp: EM | Phil Allport; John Dowell; Peter Watkins
+pp: LK | Anju Bhasin; Riccardo Fantechi; John Fry; Laura Gonella; Chris Hawkes; Tomas Husek; Phil Ilten; Ioannis Katsioulas; Andrew Kirk; Josh Lomas; Ioannis Manthos; Angela Romano; Dimitra Spathara; Gron Tudor Jones; John Wilson; Steve Worm

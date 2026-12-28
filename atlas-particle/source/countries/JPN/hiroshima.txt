@@ -1,0 +1,25 @@
+@city higashi_hiroshima | Higashi-Hiroshima | 132.71, 34.40 | state=Hiroshima
+@inst Hiroshima University — Department of Physics
+city: higashi_hiroshima
+type: university
+url: https://www.hiroshima-u.ac.jp/en/sci
+research: ALICE và PHENIX, Theoretical particle physics.
+coverage: limited
+structure: Hiroshima University — Department of Physics.
+structureUrl: https://www.hiroshima-u.ac.jp/en/sci
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hiroshima University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE và PHENIX
+parent: Hiroshima University
+topics: ALICE và PHENIX
+url: https://www.hiroshima-u.ac.jp/en/sci
+src: https://inspirehep.net/literature?q=aff%20%22Hiroshima%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kenta Shigaki; Yorito L. Yamaguchi; Kensuke Homma; T. Sugitate; Shunsuke Kurita; Masahiro Oida; Motomi Oya; Keisuke Tomohiro; Satoshi Yano; Ryoka Tokumoto; Kento Kimura; T. Hoshino; K.M. Kijima; Y. Nakamiya; M. Nihashi; D. Watanabe
+
+#unit Theoretical particle physics
+parent: Hiroshima University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.hiroshima-u.ac.jp/en/sci
+src: https://inspirehep.net/literature?q=aff%20%22Hiroshima%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomohiro Inagaki; Ken-Ichi Ishikawa; Muneto Nitta; Chiho Nonaka; Chihiro Sasaki; Yuko Murakami; Shonosuke Takeshita; Parada T.P. Hutauruk
+

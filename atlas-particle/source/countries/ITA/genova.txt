@@ -1,0 +1,59 @@
+@city genova | Genova | 8.93, 44.41
+
+@inst Università di Genova — Khoa Vật lý (DIFI), cùng INFN Genova
+city: genova
+type: university
+url: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions
+research: ATLAS (pixel detector, trigger, b/c-tagging bằng machine learning, Higgs và supersymmetry), CMS (superconducting magnets, top quark), LHCb, neutrino (DUNE, ICARUS, Borexino/JUNO), neutrino telescope KM3NeT, dark matter (DarkSide-20k), MEG, NA64; lý thuyết: phenomenology fundamental interactions (QCD, jet, physics beyond the Standard Model), fields and strings.
+coverage: partial
+structure: Khoa Vật lý (DIFI), Đại học Genova, chia thành các nhóm thực nghiệm theo thí nghiệm và nhóm high-energy theory; làm việc cùng INFN Genova.
+structureUrl: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions
+scope: Trang thí nghiệm của DIFI không hiện danh sách thành viên. Giảng viên ATLAS theo trang cá nhân ở DIFI; các thành viên khác dựng lại từ INSPIRE-HEP (12/2026): người ghi Đại học Genova hoặc INFN Genova làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, chức danh lấy từ hồ sơ INSPIRE nếu có. Bỏ các nhóm gravitational waves, cosmology và nuclear physics (CLAS, ePIC). Có thể thiếu người mới đến hoặc còn người vừa rời đi.
+
+#unit Nhóm ATLAS Genova
+parent: DIFI, Đại học Genova và INFN Genova
+topics: Silicon pixel detector ITk, trigger, b/c-jet tagging bằng machine learning, Higgs (H→ττ), searches for new physics.
+url: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions/atlas-experiment
+src: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions/atlas-experiment ; https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Genoa%22%20and%20de%20%3E%202025-06
+p: Fabrizio Parodi | Giảng viên; điều phối khoá học | https://www.difi.unige.it/en/department/people/fabrizio-parodi
+p: Federico Sforza | Giảng viên | https://www.difi.unige.it/en/department/people/federico-sforza
+p: Francesco Armando Di Bello | Giảng viên | https://www.difi.unige.it/en/department/people/francesco-armando-di-bello
+p: Claudia Gemme | Giảng viên | https://www.difi.unige.it/en/department/people/claudia-gemme
+p: Dario Barberis | Giảng viên | https://www.difi.unige.it/en/department/people/dario-barberis
+p: Andrea Coccaro | Nghiên cứu viên INFN
+p: Mario Sannino | Nhà khoa học (staff, theo INSPIRE)
+pp: PD | Romain Bouquet; Claudia Caterina Delogu; Martina Ressegotti; Semen Turchikhin
+pp: NCS | Lucrezia Boccardo; Michele D'Andrea
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lucio Derin; Guido Gagliardi; Paolo Morettini; Stefano Passaggio; Lucrezia Rambelli; Simone Ravera; Carlo Schiavi; Alessandro Zaio; Fabrizio Salerno; Nanni Darbo; Andrea Favareto; Andrea Gaudiello; Alessandro Lapertosa; Hideyuki Oide; Bianca Osculati-Becchi; Leonardo Rossi; Carlo Varni; Giuseppe Gariano; Matteo Ventura; Andrea Milici; M.J. Da Cunha Sargedas De Sousa; Alberto Rescia
+
+#unit Nhóm CMS và LHCb
+parent: DIFI, Đại học Genova và INFN Genova
+topics: CMS (top quark, superconducting magnets), LHCb.
+url: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Genoa%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Enrico Robutti; Alessandro Petrolini
+p: Miguel Alves Gallo Pereira | PD
+pp: NCS | Anna Gianatti; Roberta Cardinale
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fabrizio Ferro; Simon Ghizzo; Serena Pezzulo; Antonino Sergi; Elisabetta Spadaro Norella; Ilia Belov; Youhua Yang
+
+#unit Neutrino, KM3NeT và dark matter
+parent: DIFI, Đại học Genova và INFN Genova
+topics: DUNE và ICARUS, neutrino telescope dưới biển KM3NeT, dark matter DarkSide-20k.
+url: https://www.difi.unige.it/en/research/experimental-physics-of-fundamental-interactions
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Genoa%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Marco Pallavicini; Andrea Bersani
+pp: PD | Venugopal Ellajosyula; Saradindu Samanta
+pp: NCS | Martina Marconi; Francesco Polleri; Silvia Repetto; M. Sotgia
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alessio Caminata; Alice Campani; F. Badaracco; L. Bariglione; Barbara Caiffi; Vladimir Kulikovskiy; L. Malerba; B.Ó. Fearraigh; V. Parisi; M. Sanguineti; M. Taiuti; S. Zavatarelli; Bianca Bottino; Lea Di Noto; Stefano Durando; S. Copello; C. Guidi; G. Vannoye; A. Romanov; Paolo Musico; Saverio Minutoli; M. Rossi
+
+#unit High-energy theory
+parent: DIFI, Đại học Genova và INFN Genova
+topics: QCD và jet physics, phenomenology beyond the Standard Model, quantum field theory và string theory, gravity, hadron physics.
+url: https://www.difi.unige.it/
+src: https://inspirehep.net/literature?q=aff%20%22Genoa%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Nicola Maggiore; Simone Marzani; Riccardo Torre; Andrea Amoretti; Carla Biggio; Elena Santopinto; V. Vitagliano
+pp: Cán bộ trẻ (junior, theo INSPIRE) | Bernardo Zan; Marco Benini; Luca Fabbri; Nicodemo Magnoli
+p: E. Di Salvo | Nhà khoa học (staff, theo INSPIRE)
+pp: PD | Giovanni Stagnitto; Giorgos Batzios; Daniel K. Brattan; Marco Letizia
+pp: NCS | Giuseppe De Maria; Matteo Anselmi
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giovanni Ridolfi; Stefano Giusto; Lorenzo Mai; Sante Carloni; Jonas Rongen; Faizan Bhat; Xu Li; Gabriel Schmid

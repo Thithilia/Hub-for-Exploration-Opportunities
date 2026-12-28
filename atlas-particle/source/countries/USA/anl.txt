@@ -1,0 +1,67 @@
+@city lemont_il | Lemont, IL | -87.98, 41.71 | state=IL
+@inst Argonne National Laboratory — High Energy Physics Division
+city: lemont_il
+type: institute
+url: https://www.anl.gov/hep
+research: ATLAS, STAR, theoretical particle physics, CLAS và ePIC, DUNE, MicroBooNE và NOvA, accelerator physics, TESSERACT.
+coverage: limited
+structure: Argonne National Laboratory — High Energy Physics Division.
+structureUrl: https://www.anl.gov/hep
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Argonne (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Argonne
+topics: ATLAS
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sergei Chekanov; Ian Dyckes; Walter Hopkins; Joaquin Hoya; Doyeong Kim; Nicholas Luongo; Jessica Metcalfe; Alaettin Serhan Mete; Polina Moskvitina; Alexander Paramonov; Jimmy Proudfoot; Liana Simpson; Peter Van Gemmeren; Luke Martin Vaughan; Runxuan Wang; Jinlong Zhang; Dewen Zhong; Christine Angela Mclean
+
+#unit STAR
+parent: Argonne
+topics: STAR
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | F.A. Flor; D.G. Underwood
+
+#unit Theoretical particle physics
+parent: Argonne
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yong Zhao; Supratim Das Bakshi; Kyle Lee; Ian C. Cloët; Emil Constantinescu; Arkaprabha Ganguli; John Terry; T.J. Hobbs; Brandon Kriesten; Navin McGinnis; André L.C. de Gouvêa; Ian Low; Lian-Tao Wang; Patrick Barry; Subhojit Roy; Carlos E.M. Wagner; Yang Bai; Joseph Delmar; Rui Zhang
+
+#unit CLAS và ePIC
+parent: Argonne
+topics: CLAS và ePIC
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhiwan Xu; Whitney Armstrong; K. Hafidi; Sylvester Joosten; Henry T. Klest; V. Klimenko; Maria Zurek; Zein-Eddine Meziani; N. Pilleux
+
+#unit DUNE
+parent: Argonne
+topics: DUNE
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Barnali Chowdhury; Xiao-Yong Jin; Andrew Olivier; Peter Winter; John Anderson; Patrick De Lurgio; Victor Guarino; Michael Oberling
+
+#unit MicroBooNE và NOvA
+parent: Argonne
+topics: MicroBooNE và NOvA
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zelimir Djurcic; Aleena Rafique; A. Papadopoulou; Maury Goodman; Steve Magill
+
+#unit Accelerator physics
+parent: Argonne
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xueying Lu; Thomas Reid; P. Piot; Ben Guilfoyle
+
+#unit TESSERACT
+parent: Argonne
+topics: TESSERACT
+url: https://www.anl.gov/hep
+src: https://inspirehep.net/literature?q=aff%20%22Argonne%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Clarence Chang; Gensheng Wang; Volodymyr Yefremenko
+

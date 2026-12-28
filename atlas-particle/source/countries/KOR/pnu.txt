@@ -1,0 +1,39 @@
+@city busan | Busan | 129.08, 35.23 | state=Busan
+@inst Pusan National University — Department of Physics
+city: busan
+type: university
+url: https://physics.pusan.ac.kr/
+research: ALICE, Theoretical particle physics, Detector R&D và instrumentation, ePIC.
+coverage: limited
+structure: Pusan National University — Department of Physics.
+structureUrl: https://physics.pusan.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Pusan Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: Pusan National University
+topics: ALICE
+url: https://physics.pusan.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | In Kwon Yoo; Sanghoon Lim; Junbeom Park; Changhwan Choi; Meike Charlotte Danisch; Su-Jeong Ji; Minjae Kim; Hyunji Lim; Jongho Oh; Jaehyeok Ryu; Krista Lizbeth Smith; Jeongsu Bok; Chong Kim; Jongin Jeong; Jihye Song
+
+#unit Theoretical particle physics
+parent: Pusan National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.pusan.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Deog Ki Hong
+
+#unit Detector R&D và instrumentation
+parent: Pusan National University
+topics: Detector development, instrumentation
+url: https://physics.pusan.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hangil Jang; Kyungrim Woo
+
+#unit ePIC
+parent: Pusan National University
+topics: ePIC
+url: https://physics.pusan.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoonha Hong
+

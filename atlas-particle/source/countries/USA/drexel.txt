@@ -1,0 +1,17 @@
+@inst Drexel University — Department of Physics
+city: philadelphia_pa
+type: university
+url: https://drexel.edu/physics/
+research: Neutrino physics (IceCube, DUNE, nEXO).
+coverage: limited
+structure: Drexel University — Department of Physics.
+structureUrl: https://drexel.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Drexel (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino physics (IceCube, DUNE, nEXO)
+parent: Drexel
+topics: Neutrino physics (IceCube, DUNE, nEXO)
+url: https://drexel.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Drexel%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Naoko Kurahashi; Michelle J. Dolinski; Charles Lane; R. Neilson; Woosik Kang; Christy Love; Riya Shah; S. Yun-Cárcamo; Michael Campana; Xinyue Kang; Beryl Bell; Ian Kotler; Adrian Lozano Sanchez; B. Eckert; P. Gautam; E. Hansen; Y.H. Lin; A.K. Soma; Y.-R. Yen; Ariella Atencio; B. Burnell; Mouftahou Bakary Latif
+

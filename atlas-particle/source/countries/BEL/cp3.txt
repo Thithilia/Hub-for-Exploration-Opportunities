@@ -1,0 +1,24 @@
+@city lln | Louvain-la-Neuve | 4.61, 50.67
+@inst Centre for Cosmology, Particle Physics and Phenomenology (CP3) — UCLouvain
+city: lln
+type: university
+url: https://uclouvain.be/en/research-institutes/irmp/cp3
+research: Thực nghiệm: CMS (Higgs, top quark, BSM searches, tracker upgrade, Belgian Tier-2), NA62 (kaon decays), gravitational waves (Virgo, Einstein Telescope), muography. Lý thuyết và phenomenology: collider phenomenology, effective field theories (SMEFT), NLO computations, MadGraph5_aMC@NLO, Delphes, machine learning cho event generation (MadNIS), neutrino physics và leptogenesis, dark matter, cosmology.
+coverage: full
+structure: CP3 là một centre của Institut de recherche en mathématique et physique (IRMP), UCLouvain; gồm các nhóm thực nghiệm và lý thuyết làm việc chung.
+structureUrl: https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres
+scope: Theo trang CP3 Members (12/2026): đủ academic staff, research scientists, emeriti, postdocs, PhD students, visitors; bỏ học viên thạc sĩ, intern, nhân viên kỹ thuật và hành chính. Trang không ghi trưởng centre.
+
+#unit CP3 (thực nghiệm và lý thuyết)
+parent: IRMP, UCLouvain
+topics: CMS, NA62, Virgo, Einstein Telescope, muography, collider phenomenology, SMEFT, MadGraph, neutrino physics, dark matter, cosmology.
+url: https://uclouvain.be/en/research-institutes/irmp/cp3
+src: https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres
+pp: Cán bộ học thuật (academic staff) | Anna Benecke; Agni Bethani; Giacomo Bruno; Eduardo Cortina Gil; Céline Degrande; Christophe Delaere; Marco Drewes; Gauthier Durieux; Justin Janquart; Vincent Lemaitre; Fabio Maltoni; Gwenhaël Wilberts Dewasseige
+pp: Nhà khoa học nghiên cứu (research scientist) | Jérôme de Favereau; Andrea Giammanco; Aaron Goodwin-Jones; Olivier Mattelaer
+pp: Điều phối dự án nghiên cứu (research project coordinator) | Chiara Arina
+pp: Physicist, engineer, computer scientist | Pavel Demin; Andres Tanasijczuk
+pp: EM | Jean-Marc Gérard; Jan Govaerts
+pp: PD | Samuel Alibocus; Edoardo Alviani; Hamid Basiri; Alice Biolchini; Luigi Bresciani; Ricardo Cabrita; Rogan Clark; Luigi Favaro; Christopher Flett; Theo Heimel; Matti Jansson; Priyanka Lamba; Zak Lawrence; Yuanzhen Li; Jindrich Lidrych; Yang Ma; Spyros Merianos; Gábor Nyitrai; Aitor Orio; Henriette Petersen; Christoph Raab; Zhe Ren; Lena Saurenhaus; Roy Soumen; Joel Swallow; Semra Turkcapar; Luca Wiggering; Jue Zhang
+pp: NCS | Omar Ajroud; Murad Ali; Waël Aoun; Tommaso Armadillo; Luca Beccatini; Charlotte Bragard; Francisco Casalinho; Noemie Deplechin; Swapnil Dhage; Valentin Durupt; Khalil El Achi; Vincent Ernst; Muhammad Fahmi Fauzi; Martin Gerini; Axel Guerlus; Disha Hegde; Jef Heynen; Majid Hussain; Sumaira Ikram; Karlijn Kruiswijk; Jonathan Mauro; Emile Moyaux; Sylvain Raaijmakers; Leonardo Ricca; Leonardo Satrioni; Marco Scarnera; Per Arne Sevle Myhr; Guillaume Suchet-Bernard; Virgile Teillet; Simone Tentori; Stavros Venikoudis; Valentin Weber; Zonghuan Ye; Zahraa Zaher; Morgane Zeoli; Zifan Zheng
+pp: KM | Brigitte Bloch-Devaux; Julie Bouhy; Michele Dradi; Zeynep Kahraman; Narayan Rana; Artur Shaikhiev; Ayman Youssef; Haochen Zhu

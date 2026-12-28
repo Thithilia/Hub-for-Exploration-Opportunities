@@ -1,0 +1,66 @@
+@inst Korea University — Department of Physics
+city: seoul
+type: university
+url: https://physics.korea.ac.kr/
+research: CMS, Hadron physics (J-PARC E-experiments), Theoretical particle physics, Belle II, ALICE, PHENIX / sPHENIX, COSINE, Detector R&D và instrumentation.
+coverage: limited
+structure: Korea University — Department of Physics.
+structureUrl: https://physics.korea.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Korea University
+topics: CMS
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sung Wook Choi; Sang-Wook Han; Seungkyu Ha; Byeong Jin Hong; Joongheon Kim; Kyong Sei Lee; Seungkwon Lee; Jayashri Padmanaban; Bayu Adi Nugraha Putra; Jae Hyeok Yoo; Hoyong Jeong; Sungwoong Cho
+
+#unit Hadron physics (J-PARC E-experiments)
+parent: Korea University
+topics: Hadron physics (J-PARC E-experiments)
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jung Keun Ahn; Hyun-Yong Lee; D.H. Choi; Byung Min Kang; Seongbae Yang
+
+#unit Theoretical particle physics
+parent: Korea University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junegone Chay; Hyukjung Kim; Soo-hyeon Nam; Alexander Rothkopf
+
+#unit Belle II
+parent: Korea University
+topics: Belle II
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eunil Won; YongHeon Ahn
+
+#unit ALICE
+parent: Korea University
+topics: ALICE
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seungcheol Oh; Seungwoo Kim; Naseem Bouchhar; Adrian Fereydon Nassirpour
+
+#unit PHENIX / sPHENIX
+parent: Korea University
+topics: PHENIX / sPHENIX
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sung Keun Park; Chaeyeon Kim; Jaein Hwang
+
+#unit COSINE
+parent: Korea University
+topics: COSINE
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Byeong Rok Ko; Hyangkyu Park
+
+#unit Detector R&D và instrumentation
+parent: Korea University
+topics: Detector development, instrumentation
+url: https://physics.korea.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eun-San Kim
+

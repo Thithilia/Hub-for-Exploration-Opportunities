@@ -1,0 +1,127 @@
+@city geneve | Genève (Meyrin) | 6.05, 46.23
+
+@inst CERN — Department of Theoretical Physics (TH)
+city: geneve
+type: institute
+url: https://theory.cern/
+research: Theoretical physics elementary particles: collider phenomenology (precision QCD, Higgs), physics beyond the Standard Model, vị (flavour), lattice field theory, heavy ions, particle cosmology, string theory và quantum gravity.
+coverage: full
+structure: Theoretical Physics Department (TH) thuộc CERN, phòng thí nghiệm particle physics lớn nhất thế giới. CERN còn có Khoa Vật lý Thực nghiệm (EP) với hàng nghìn người, chưa đưa vào đây.
+structureUrl: https://theory.cern/people
+scope: Danh sách đầy đủ theo trang People của CERN TH (12/2026), mỗi người có trang riêng. Bỏ nhân viên hành chính. Ghi chú trong ngoặc là nguồn tài trợ hoặc vị trí kiêm nhiệm (MSCA, ERC, CERN/UNIGE…).
+
+#unit Theoretical Physics Department
+parent: CERN
+topics: QCD và phenomenology LHC, Higgs và electroweak, flavour và CP, neutrino physics, lattice field theory, quark–gluon plasma, dark matter và early-universe cosmology, gravitational waves, string theory và holography.
+url: https://theory.cern/
+src: https://theory.cern/people
+p: Chiara Caprini | Nhà khoa học biên chế (CERN/UNIGE) | https://theory.cern/caprini-chiara-cern-unige/
+p: Valerie Domcke | Nhà khoa học biên chế | https://theory.cern/domcke-valerie-2/
+p: Miguel Escudero Abenza | Nhà khoa học biên chế | https://theory.cern/escudero-abenza-miguel-3/
+p: Monica Guica | Nhà khoa học biên chế (CERN/EPFL) | https://theory.cern/guica-monica-cern-epfl-2/
+p: Gudrun Hiller | Nhà khoa học biên chế | https://theory.cern/hiller-gudrun-3/
+p: Andreas Juttner | Nhà khoa học biên chế (Next-Gen Triggers) | https://theory.cern/juttner-andreas-next-gen-triggers/
+p: Matthew Lewandowski | Nhà khoa học biên chế | https://theory.cern/lewandowski-matthew/
+p: Matthew McCullough | Nhà khoa học biên chế | https://theory.cern/mccullough-matthew-2/
+p: Harvey Meyer | Nhà khoa học biên chế | https://theory.cern/meyer-harvey-2/
+p: Pier Francesco Monni | Nhà khoa học biên chế | https://theory.cern/monni-pier-francesco-2/
+p: Miguel Montero Muñoz | Nhà khoa học biên chế | https://theory.cern/montero-munoz-miguel-3/
+p: Clara Murgui Gálvez | Nhà khoa học biên chế (QTI) | https://theory.cern/murgui-galvez-clara-qti/
+p: Kyriakos Papadodimas | Nhà khoa học biên chế | https://theory.cern/papadodimas-kyriakos-2/
+p: René Poncelet | Nhà khoa học biên chế | https://theory.cern/poncelet-rene-2/
+p: Enrique Rico Ortega | Nhà khoa học biên chế (Next-Gen Triggers) | https://theory.cern/rico-ortega-enrique-next-gen-triggers/
+p: Marc Riembau | Nhà khoa học biên chế (CERN/EPFL) | https://theory.cern/riembau-marc-cern-epfl/
+p: Irene Valenzuela | Nhà khoa học biên chế | https://theory.cern/valenzuela-irene-3/
+p: Wilke van der Schee | Nhà khoa học biên chế | https://theory.cern/van-der-schee-wilke-3/
+p: Gherardo Vita | Nhà khoa học biên chế | https://theory.cern/vita-gherardo-3/
+p: Urs Achim Wiedemann | Nhà khoa học biên chế | https://theory.cern/wiedemann-urs-achim-2/
+p: Alexander Zhiboedov | Nhà khoa học biên chế | https://theory.cern/zhiboedov-alexander-2/
+p: Thomas Bakx | Nghiên cứu sau tiến sĩ | https://theory.cern/bakx-thomas-2/
+p: Suzanne Bintanja | Nghiên cứu sau tiến sĩ | https://theory.cern/bintanja-suzanne-2/
+p: Philipp Boeer | Nghiên cứu sau tiến sĩ | https://theory.cern/boeer-philipp/
+p: Matteo Braglia | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/braglia-matteo-msca/
+p: Federico Buccioni | Nghiên cứu sau tiến sĩ | https://theory.cern/buccioni-federico-2/
+p: Zeno Capatti | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/capatti-zeno-msca-2/
+p: Carissa Joyce Cesarotti | Nghiên cứu sau tiến sĩ | https://theory.cern/cesarotti-carissa-joyce-2/
+p: Aleksandr Chatrchyan | Nghiên cứu sau tiến sĩ (ERC) | https://theory.cern/chatrchyan-aleksandr-erc/
+p: Sean Colin-Ellerin | Nghiên cứu sau tiến sĩ | https://theory.cern/colin-ellerin-sean-2/
+p: Marina David | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/david-marina-msca/
+p: Giuseppe De Laurentis | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/de-laurentis-giuseppe-msca/
+p: Maximilian Delto | Nghiên cứu sau tiến sĩ (ERC) | https://theory.cern/delto-maximilian-erc/
+p: Avital Dery | Nghiên cứu sau tiến sĩ | https://theory.cern/dery-avital-2/
+p: June-Haak Ee | Nghiên cứu sau tiến sĩ (CKC) | https://theory.cern/ee-june-haak-ckc/
+p: Silvia Gasparotto | Nghiên cứu sau tiến sĩ | https://theory.cern/gasparotto-silvia-2/
+p: Giuliano Giacalone | Nghiên cứu sau tiến sĩ | https://theory.cern/giacalone-giuliano-3/
+p: Guilherme Guedes | Nghiên cứu sau tiến sĩ (Next-Gen Triggers) | https://theory.cern/guedes-guilherme-next-gen-triggers/
+p: Patrick Hager | Nghiên cứu sau tiến sĩ | https://theory.cern/hager-patrick-2/
+p: Johan Henriksson | Nghiên cứu sau tiến sĩ | https://theory.cern/henriksson-johan-2/
+p: Laura Herold | Nghiên cứu sau tiến sĩ | https://theory.cern/herold-laura/
+p: Florian Herren | Nghiên cứu sau tiến sĩ | https://theory.cern/herren-florian-2/
+p: Jack Holguin | Nghiên cứu sau tiến sĩ | https://theory.cern/holguin-jack/
+p: Nikolai Husung | Nghiên cứu sau tiến sĩ | https://theory.cern/husung-nikolai-2/
+p: James Allan Ingoldby | Nghiên cứu sau tiến sĩ | https://theory.cern/ingoldby-james-allan-2/
+p: Keisuke Inomata | Nghiên cứu sau tiến sĩ | https://theory.cern/inomata-keisuke-2/
+p: Jung-Wook Kim | Nghiên cứu sau tiến sĩ (CKC) | https://theory.cern/kim-jung-wook-ckc/
+p: Robert Knighton | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/knighton-robert-msca/
+p: Seth Koren | Nghiên cứu sau tiến sĩ | https://theory.cern/koren-seth-2/
+p: Dimitrios Kosmopoulos | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/kosmopoulos-dimitrios-msca/
+p: Eunwoo Lee | Nghiên cứu sau tiến sĩ | https://theory.cern/lee-eunwoo-2/
+p: Sung Mook Lee | Nghiên cứu sau tiến sĩ (CKC) | https://theory.cern/lee-sung-mook-ckc/
+p: Alessandro Lupo | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/lupo-alessandro-msca/
+p: Vitaly Magerya | Nghiên cứu sau tiến sĩ (ERC) | https://theory.cern/magerya-vitaly-erc/
+p: Matteo Marcoli | Nghiên cứu sau tiến sĩ | https://theory.cern/marcoli-matteo-2/
+p: Tomas Mari Surkau | Nghiên cứu sau tiến sĩ (ERC) | https://theory.cern/mari-surkau-tomas-erc-2/
+p: Gregoire Mathys | Nghiên cứu sau tiến sĩ | https://theory.cern/mathys-gregoire-2/
+p: Cristina Mondino | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/mondino-cristina-msca/
+p: Maksym Ovchynnikov | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/ovchynnikov-maksym-msca/
+p: Petja Paakkinen | Nghiên cứu sau tiến sĩ | https://theory.cern/paakkinen-petja-3/
+p: Maria Laura Piscopo | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/piscopo-maria-laura-msca/
+p: Ryan Plestid | Nghiên cứu sau tiến sĩ (Neutrino Platform) | https://theory.cern/plestid-ryan-neutrino-platform/
+p: Pablo Quilez Lasanta | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/quilez-lasanta-pablo-msca/
+p: Maria Ramos | Nghiên cứu sau tiến sĩ | https://theory.cern/ramos-maria-2/
+p: Daniel Reichelt | Nghiên cứu sau tiến sĩ | https://theory.cern/reichelt-daniel-2/
+p: Tom Reichert | Nghiên cứu sau tiến sĩ (Branco Weiss) | https://theory.cern/reichert-tom-branco-weiss/
+p: Mario Reig Lopez | Nghiên cứu sau tiến sĩ (Physics Beyond Colliders) | https://theory.cern/reig-lopez-mario-physics-beyond-collider/
+p: Tomas Reis | Nghiên cứu sau tiến sĩ | https://theory.cern/reis-tomas-2/
+p: Lorenzo Ricci | Nghiên cứu sau tiến sĩ | https://theory.cern/ricci-lorenzo-2/
+p: Ignacio Ruiz Garcia | Nghiên cứu sau tiến sĩ (ERC) | https://theory.cern/ruiz-garcia-ignacio-erc/
+p: Christiane Scherb | Nghiên cứu sau tiến sĩ | https://theory.cern/scherb-christiane-2/
+p: Kay Schönwald | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/schonwald-kay-msca/
+p: Nudzeim Selimovic | Nghiên cứu sau tiến sĩ | https://theory.cern/selimovic-nudzeim-2/
+p: Chiara Signorile-Signorile | Nghiên cứu sau tiến sĩ | https://theory.cern/signorile-signorile-chiara-2/
+p: Adam Takacs | Nghiên cứu sau tiến sĩ | https://theory.cern/takacs-adam-2/
+p: Luigi Tizzano | Nghiên cứu sau tiến sĩ | https://theory.cern/tizzano-luigi-2/
+p: Marija Tomasevic | Nghiên cứu sau tiến sĩ | https://theory.cern/tomasevic-marija-2/
+p: Damian van de Heisteeg | Nghiên cứu sau tiến sĩ | https://theory.cern/van-de-heisteeg-damian-2/
+p: Jorinde van de Vis | Nghiên cứu sau tiến sĩ | https://theory.cern/van-de-vis-jorinde-2/
+p: Christopher Waddell | Nghiên cứu sau tiến sĩ | https://theory.cern/waddell-christopher-2/
+p: Hantian Zhang | Nghiên cứu sau tiến sĩ (MSCA) | https://theory.cern/zhang-hantian-msca/
+p: Yu Jiao Zhu | Nghiên cứu sau tiến sĩ | https://theory.cern/zhu-yu-jiao-2/
+x: Guillermo Ballesteros Martinez | Cộng tác viên khoa học / khách mời | https://theory.cern/ballesteros-martinez-guillermo/
+x: Nils Per Gustav Berglund | Cộng tác viên khoa học / khách mời | https://theory.cern/berglund-nils-per-gustav-2/
+x: Luca Buonocore | Cộng tác viên khoa học / khách mời | https://theory.cern/buonocore-luca-2/
+x: Andrea Caputo | Cộng tác viên khoa học / khách mời (ERC) | https://theory.cern/caputo-andrea-2/
+x: Philippe de Forcrand | Cộng tác viên khoa học / khách mời | https://theory.cern/de-forcrand-philippe-2/
+x: Vittorio Del Duca | Cộng tác viên khoa học / khách mời | https://theory.cern/del-duca-vittorio/
+x: Stefano Frixione | Cộng tác viên khoa học / khách mời | https://theory.cern/frixione-stefano-2/
+x: Einan Gardi | Cộng tác viên khoa học / khách mời | https://theory.cern/gardi-einan-3/
+x: David Elazzar Kaplan | Cộng tác viên khoa học / khách mời | https://theory.cern/kaplan-david-elazzar-2/
+x: Leif Lönnblad | Cộng tác viên khoa học / khách mời | https://theory.cern/lonnblad-leif-2/
+x: Vivian Poulin | Cộng tác viên khoa học / khách mời | https://theory.cern/poulin-vivian-2/
+x: Eliezer Z. Rabinovici | Cộng tác viên khoa học / khách mời | https://theory.cern/rabinovici-eliezer-z-2/
+x: Emeri Sokatchev | Cộng tác viên khoa học / khách mời | https://theory.cern/sokatchev-emeri-2/
+x: José Guilherme Milhano | Cộng tác viên khoa học / khách mời | https://theory.cern/teixeira-de-almeida-milhano-jose-guilherme-2/
+x: David Tong | Cộng tác viên khoa học / khách mời | https://theory.cern/tong-david-2/
+p: Elisabetta Armanini | Nghiên cứu sinh | https://theory.cern/armanini-elisabetta/
+p: Anders Wallberg Heide | Nghiên cứu sinh | https://theory.cern/wallberg-heide-anders-3/
+p: Jeong-Myeong Bae | Nghiên cứu sinh | https://theory.cern/bae-jeong-myeong-3/
+p: Luis Alvarez-Gaumé | Danh dự (emeritus) | https://theory.cern/alvarez-gaume-luis/
+p: Álvaro De Rújula | Danh dự (emeritus) | https://theory.cern/de-rujula-alvaro/
+p: John R. Ellis | Danh dự (emeritus) | https://theory.cern/ellis-jonathan-r-2/
+p: Torleif Ericson | Danh dự (emeritus) | https://theory.cern/ericson-torleif-2/
+p: Sergio Ferrara | Danh dự (emeritus) | https://theory.cern/ferrara-sergio-2/
+p: Gian Francesco Giudice | Danh dự (emeritus) | https://theory.cern/giudice-gian-francesco/
+p: Wolfgang Lerche | Danh dự (emeritus) | https://theory.cern/lerche-wolfgang-2/
+p: Martin Lüscher | Danh dự (emeritus) | https://theory.cern/luescher-martin-2/
+p: Michelangelo Mangano | Danh dự (emeritus) | https://theory.cern/mangano-michelangelo-2/
+p: Gabriele Veneziano | Danh dự (emeritus) | https://theory.cern/veneziano-gabriele-2/

@@ -1,0 +1,32 @@
+@city guilin | Guilin | 110.29, 25.27 | state=Guangxi
+@inst Guangxi Normal University — School of Physical Science and Technology
+city: guilin
+type: university
+url: https://en.gxnu.edu.cn/
+research: BESIII, Theoretical particle physics, STAR.
+coverage: limited
+structure: Guangxi Normal University — School of Physical Science and Technology.
+structureUrl: https://en.gxnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Guangxi Normal U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Guangxi Normal University
+topics: BESIII
+url: https://en.gxnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Guangxi%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lingying Lan; Guangrui Liao; Cai-Ying Pang; Liqing Qin; Dai-Hui Wei; Peng Zhang
+
+#unit Theoretical particle physics
+parent: Guangxi Normal University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.gxnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Guangxi%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eulogio Oset; Wei-Hong Liang; Qun Wang; Nan Bai; Mao-Zhong Shao; Zigeng Ding; Xin-Yang Wang; Ming-Da Cai; Yun Guo; Qian-Qian Du; Wen-Hao Jia; Dao-Chong Lin; Hong-Hao Ma; Juan-Juan Niu; Chu-Wen Xiao; Huan-Yu Wei; Mamiya Kawaguchi; Rui-Xiang Shi; Fan Lin; Jing Song; Pei-Shen Su
+
+#unit STAR
+parent: Guangxi Normal University
+topics: STAR
+url: https://en.gxnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Guangxi%20Normal%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Qian Chen; Hai-Sheng Li; Yufu Lin; Yingxun Zhang
+

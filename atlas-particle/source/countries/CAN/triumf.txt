@@ -1,0 +1,60 @@
+@city vancouver_bc | Vancouver, BC | -123.23, 49.25 | state=BC
+@inst TRIUMF — Canada's particle accelerator centre
+city: vancouver_bc
+type: institute
+url: https://www.triumf.ca/
+research: ATLAS, Rare decays (NA62, PIONEER), Neutrino physics (Hyper-K/Super-K, T2K, SNO+), Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO), Fundamental symmetries (TUCAN, ALPHA), Theoretical particle physics, Accelerator physics.
+coverage: limited
+structure: TRIUMF — Canada's particle accelerator centre.
+structureUrl: https://www.triumf.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation TRIUMF (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: TRIUMF
+topics: ATLAS
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Isabel Trigger; Reda Tafirout; Oliver Stelzer-Chilton; Matthew Joseph Basso; Leesa Brown; Gregorio Falsetti; Emily Kathleen Filmer; Nigel Hessey; Leonid Kurchaninov; Katherine Pachal; Dilia Maria Portillo Quintero; Maximilian J. Swiatlowski; Stergios Tsigaridas; Laura Miller; Sergey Chekulaev; Anne-Luise Poley; Estel Perez Codina
+
+#unit Rare decays (NA62, PIONEER)
+parent: TRIUMF
+topics: Rare decays (NA62, PIONEER)
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Douglas Bryman; Toshio Numao; Yevgeniy Petrov; Bob Velghe; Vincent Wai Sum Wong; Victor Shang
+
+#unit Neutrino physics (Hyper-K/Super-K, T2K, SNO+)
+parent: TRIUMF
+topics: Neutrino physics (Hyper-K/Super-K, T2K, SNO+)
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Akira Konaka; M. Hartz; Felix Cormier; Xiang Li; B.W. Pointon; R. Gaur; B.R. Smithers; A. Ali; V. Gousy-Leblanc; J. Zhang; R.L. Helmer
+
+#unit Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)
+parent: TRIUMF
+topics: Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fabrice Retiere; Pierre-André Amaudruz; Konstantin Olchanski; Ben Smith; J.B. McLaughlin; Wolfgang Rau; Eleanor Fascione; Ryan Underwood; M.F. Albakry; R. Soni; A.J. Mayer; T. Brunner; R. Gornea; H. Lewis; M. Marquis; D. Ray; Chloé Malbrunot
+
+#unit Fundamental symmetries (TUCAN, ALPHA)
+parent: TRIUMF
+topics: Fundamental symmetries (TUCAN, ALPHA)
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Picker; T. Momose; W.T.H. van Oers; T. Lindner; P. Giampa; A. Brossard; R. Matsumiya; W. Schreyer; S. Vanbergen; D. Anthony; J. Chak; C. Davis; K. Drury; D. Fujimoto; N. Lo; J. Malcolm; C. Marshall; S. Sidhu; N. Yazdandoost; Andrea Capra; Ina Carli
+
+#unit Theoretical particle physics
+parent: TRIUMF
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | David McKeen; Douglas Tuckler; R.T. Kleiv; Javier F. Acevedo; Carlos Henrique de Lima; Afif Omar; Gopolang Mohlabeng
+
+#unit Accelerator physics
+parent: TRIUMF
+topics: Accelerator science (arXiv physics.acc-ph)
+url: https://www.triumf.ca/
+src: https://inspirehep.net/literature?q=aff%20%22TRIUMF%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Laxdal; Philipp Kolb
+

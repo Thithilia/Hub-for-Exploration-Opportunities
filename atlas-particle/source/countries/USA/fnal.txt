@@ -1,0 +1,88 @@
+@city batavia_il | Batavia, IL | -88.26, 41.84 | state=IL
+@inst Fermi National Accelerator Laboratory (Fermilab)
+city: batavia_il
+type: institute
+url: https://www.fnal.gov/
+research: CMS, theoretical particle physics, DUNE, SBND, Muon g-2, detector R&D, ADMX, NOvA, MicroBooNE, accelerator physics, Other experiments (FASER, LZ, MINERvA).
+coverage: limited
+structure: Fermi National Accelerator Laboratory (Fermilab).
+structureUrl: https://www.fnal.gov/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation Fermilab (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Fermilab
+topics: CMS
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nicola Bacchetta; Michael Albrow; Maral Alyari; Oz Amram; Giorgio Apollinari; Artur Apresyan; Lothar A.T. Bauerdick; Douglas Ryan Berry; Jeffrey Berryhill; Pushpa Bhat; Kevin Burkett; Joel Butler; Anadi Canepa; Giuseppe Cerati; Harry Cheung; Frank Chlebana; Christopher Cosby; Grace Cummings; Irene Dutta; Victor Daniel Elvira; John Freeman; Abhijith Gandrakota; Zoltan Gecse; Lindsey Gray; Dan Green; Aidan Grummer; Stefan Gruenendahl; Daniel Fernando Guerrero Ibarra; Oliver Gutsche; Robert Harris; James Francis Hirschauer; Vincenzo Innocente; Bo Jayatilaka; Sergo Jindariani; Marvin Johnson; Ryan Sangwoo Kim; Stephan Lammel; Don Lincoln; Ronald Lipton; Tiehui Ted Liu; Kaori Maeshima; David Alexander Mason; Patricia Mc Bride; Petra Merkel; Stephen Mrenna; Steve Nahn; Jennifer Ngadiuba; Danny Noonan; Scarlet Rachel Norberg; Vaia Papadimitriou; Nathaniel Joseph Pastika; Kevin Pedro; Cristian Ignacio Pena Herrera; Vasilije Perovic; Fabio Ravera; Allison Reinsvold Hall; Luciano Frances Ristori; Murtaza Safdari; Elizabeth Sexton-Kennedy; Emily Ann Smith; Nicholas Smith; Aron Soha; Lenny Spiegel; Stoyan Emilov Stoynev; Jim Strait; Lucas Taylor; Slawomir Marek Tkaczyk; Nhan Viet Tran; Lorenzo Uplegger; Eric Wayne Vaandering; Christina Wenlu Wang; Irene Zoi; Carlos Eugenio Perez Lara
+
+#unit Theoretical particle physics
+parent: Fermilab
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henry Lamm; Edison M. Murairi; Tony Menzo; Jinchen He; John M. Campbell; Daniel C. Hackett; Michael L. Wagman; Jinyuan Wu; Gordan Krnjaic; Max Knobbe; Amartya Sengupta; George T. Fleming
+
+#unit DUNE
+parent: Fermilab
+topics: DUNE
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Minerba Betancourt; Stephen Brice; Flavio Cavanna; Olivia Dalager; Steven Gardiner; Bruce Howard; Thomas Junk; Wes Ketchum; Pedro A.N. Machado; Claudio Montanari; Justin Mueller; Ornella Palamara; Vishvas Pandey; Josephine Paton; Zarko Pavlovic; Francesco Pietropaolo; Anne Schukraft; Seon-Hee Seo; Michelle Stancari; Thomas Strauss; Matthew Toups; Linyan Wan; Joseph Zennamo; Jacob Zettlemoyer; Kenneth Herner; Sudeshna Ganguly; Katsuya Yonehara; Jason Crnkovic; Thomas Kobilarcik; Mark Adamowski; Michael P. Andrews; Manuel Arroyave; Linda Bagby; Supraja Balasubramanian; Bruce Baller; Vincent Basque; Meghna Bhattacharya; Kurt Biery; Flor Blaszczyk; Alan Bross; David Christian; Taylor Contreras; Michael Crisler; Pengfei Ding; Jonathan Eisch; Carlos O. Escobar; Kevin Fahey; Stu Fuess; Keith Gollwitzer; Alan Hahn; Thomas Hamernik; Deborah Harris; Robert Hatcher; Anne Heavey; Alexander Himmel; Maxine Hronek; Robert Illingworth; Eric James; Min Jeong Kim; Bonnie King; Alexander Kish; Sarah Lockwitz; Jolie R. Macier; Miquel Marchan; Alberto Marchionni; Maria Martinez-Casales; Carrie McGivern; Ting Miao; Andrew Mogan; David Montanari; Wei Mu; Marzio Nessi; Evan Niner; Andrew Norman; Anne Norrick; Sungbin Oh; Jonathan Paley; Stephen J. Parke; Ajib Paudel; William Pellico; Jennifer L. Raaf; Igor Rakhno; Bryan Ramson; Ron Ray; Brian Rebel; Ronald Rechenmacher; S.D. Reitzner; Paola Sala; Geoffrey Savage; Heidi Schellman; Philip Schlabach; Peter Shanahan; Terri Shaw; Erica Snider; Mônica Soares Nunes; Louise Suter; Salman Tariq; Steven C. Timm; Marco Verzocchi; Kurt Vetter; Tammy Walton; M.H.L.S. Wang; Xiaoran Wang; Alfons Weber; Lauren Yates; Geralyn Zeller; Robert Zwaska
+
+#unit SBND
+parent: Fermilab
+topics: SBND
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | B. Bogart; M. Del Tutto; S. Dytman; G. Fricano; Cat James; Jiaoyang Li; Liang Liu; F.J. Nicolas-Arnaldos; J. Plows; G. Putnam; P. Wilson; Juan Estrada; R. Acciarri
+
+#unit Muon g-2
+parent: Fermilab
+topics: Muon g-2
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Matthew Bressler; Hogan Nguyen; Diktys Stratakis
+
+#unit Detector R&D và instrumentation
+parent: Fermilab
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giuseppe Di Guglielmo; Guillermo Fernández Moroni; Davide Braga; Agustin Javier Lapi; Miqueas Ezequiel Gamero; Farah Fahim
+
+#unit ADMX
+parent: Fermilab
+topics: ADMX
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Rakshya Khatiwada; Andrew Sonnenschein
+
+#unit NOvA
+parent: Fermilab
+topics: NOvA
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. Lackey; P. Adamson; P.F. Derwent; M. Strait; D.A. Wickremasinghe
+
+#unit MicroBooNE
+parent: Fermilab
+topics: MicroBooNE
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. Yang; H. Greenlee; Ralitsa Sharankova
+
+#unit Accelerator physics
+parent: Fermilab
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Grigory V. Eremeev; Ivan Gonin; Vyacheslav Yakovlev; Abhishek Pathak; Mattia Parise
+
+#unit Other experiments (FASER, LZ, MINERvA)
+parent: Fermilab
+topics: FASER, LZ, MINERvA
+url: https://www.fnal.gov/
+src: https://inspirehep.net/literature?q=aff%20%22Fermilab%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriel N. Perdue; C.E. Dahl; Max H. Fieg
+

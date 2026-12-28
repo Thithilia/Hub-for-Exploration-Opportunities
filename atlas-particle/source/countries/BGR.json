@@ -1,0 +1,352 @@
+{
+ "cities": [
+  {
+   "id": "sofia",
+   "city": "Sofia",
+   "coordinates": [
+    23.32,
+    42.7
+   ],
+   "institutions": [
+    {
+     "name": "Institute for Nuclear Research and Nuclear Energy (INRNE), Bulgarian Academy of Sciences",
+     "type": "institute",
+     "research": "CMS (HCAL, muon RPC, tracker), ATLAS, JINR experiments, theoretical physics.",
+     "url": "https://www.inrne.bas.bg/en/",
+     "coverage": "limited",
+     "structure": "Elementary Particle Physics Division và Theoretical Physics Division, INRNE-BAS (Sofia).",
+     "structureUrl": "https://www.inrne.bas.bg/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Sofiya, Inst. Nucl. Res.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INRNE-BAS",
+       "topics": "CMS",
+       "url": "https://www.inrne.bas.bg/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gueorgui Antchev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roumyana Mileva Hadjiiska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Plamen Stoianov Iaydjiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mariana Shopova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gueorgui Soultanov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Georgi Sultanov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Milena Hristova Misheva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petar Mladenov Danev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleksandar Aleksandrov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS và JINR experiments (BM@N)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INRNE-BAS",
+       "topics": "ATLAS và JINR experiments (BM@N)",
+       "url": "https://www.inrne.bas.bg/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mariya Shiyakova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V.K. Velichkov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INRNE-BAS",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.inrne.bas.bg/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vasil Dimitrov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%2C%20Inst.%20Nucl.%20Res.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sofia University \"St. Kliment Ohridski\" — Faculty of Physics",
+     "type": "university",
+     "research": "CMS (ECAL, Higgs), ALICE, ESSnuSB, PADME, SND@LHC, theoretical physics (string theory, holography, supergravity).",
+     "url": "https://www.phys.uni-sofia.bg/",
+     "coverage": "limited",
+     "structure": "Department of Atomic Physics và Department of Theoretical Physics, Faculty of Physics, Sofia University.",
+     "structureUrl": "https://www.phys.uni-sofia.bg/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Sofiya U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Sofia University",
+       "topics": "CMS",
+       "url": "https://www.phys.uni-sofia.bg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leandar Litov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Borislav Pavlov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Peicho Petkov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anton Dimitrov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anton Petrov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Elton Shumka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Sofia University",
+       "topics": "ALICE",
+       "url": "https://www.phys.uni-sofia.bg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Venelin Valeriev Kozhuharov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Momchil Nikolaev Naydenov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Valentin Dimitrov Buchakchiev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kalina Dimitrova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martin Vasilev Makariev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Radoslav Simeonov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino physics (ESSnuSB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Sofia University",
+       "topics": "Neutrino physics (ESSnuSB)",
+       "url": "https://www.phys.uni-sofia.bg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. Tsenov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Bogomilov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G. Petkov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Galina Vankova-Kirilova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Fixed-target và beam-dump experiments (PADME, SND@LHC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Sofia University",
+       "topics": "Fixed-target và beam-dump experiments (PADME, SND@LHC)",
+       "url": "https://www.phys.uni-sofia.bg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katerina Kostova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. Ilieva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivaylo Dionisov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Verguilov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, Sofia University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.phys.uni-sofia.bg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Radoslav C. Rashkov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kiril Hristov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sofiya%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BGR",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

@@ -1,0 +1,25 @@
+@city lincoln_ne | Lincoln, NE | -96.68, 40.81 | state=NE
+@inst University of Nebraska–Lincoln — Department of Physics and Astronomy
+city: lincoln_ne
+type: university
+url: https://www.unl.edu/physics/
+research: CMS, theoretical particle physics.
+coverage: limited
+structure: University of Nebraska–Lincoln — Department of Physics and Astronomy.
+structureUrl: https://www.unl.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nebraska (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Nebraska
+topics: CMS
+url: https://www.unl.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Nebraska%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kenneth Bloom; Daniel Robert Claes; Ilya Kravchenko; Andrew Wightman; Sneha Vireshwar Dixit; Grace Haza; Jahid Hossain; Changwoo Joo; Ka Hei Martin Kwok; Yashaswi Mehra; Jake Morris; Aman Rohilla; Joaquin Siado Castaneda; Antonio Vagnerini; William Tabb; Furong Yan; David Yu
+
+#unit Theoretical particle physics
+parent: Nebraska
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.unl.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Nebraska%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Peisi Huang
+

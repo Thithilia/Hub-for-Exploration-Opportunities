@@ -1,0 +1,36 @@
+@inst Universiteit van Amsterdam — Institute for Theoretical Physics Amsterdam (ITFA) và GRAPPA
+city: amsterdam
+type: university
+url: https://iop.uva.nl/itfa
+research: String theory và holography, quantum gravity và black holes, quantum field theory, mathematical physics (moonshine, topological strings), theoretical particle physics (QCD, jet physics, effective field theory), cosmology; astroparticle physics tại GRAPPA (dark matter theory, gamma-ray astronomy, gravitational waves). Thực nghiệm của UvA (ATLAS, dark matter, KM3NeT) thuộc Institute for High Energy Physics (IHEF), làm việc tại Nikhef và đã ghi trong mục Nikhef.
+coverage: partial
+structure: ITFA (trưởng Jan de Boer) và IHEF là hai division của Institute of Physics (IoP), Faculty of Science; GRAPPA (GRavitation AstroParticle Physics Amsterdam) là trung tâm liên viện.
+structureUrl: https://iop.uva.nl/itfa/staff
+scope: Cán bộ ITFA theo trang "Staff at IoP-ITFA" (12/2026), chỉ giữ người làm high-energy theory, cosmology và astroparticle physics; bỏ nhóm condensed matter theory, history and philosophy of physics. Trang theme của ITFA không hiện danh sách thành viên, nên postdoc, nghiên cứu sinh và một số cán bộ khác (kể cả GRAPPA) dựng lại từ INSPIRE-HEP: người ghi UvA làm nơi công tác trên ít nhất 2 bài hep/gr-qc/astro-ph từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Người đã có trong nhóm lý thuyết Nikhef không ghi lại, trừ cán bộ chính thức của ITFA.
+
+#unit ITFA — string theory, quantum gravity và theoretical particle physics
+parent: Institute of Physics, Universiteit van Amsterdam
+topics: String theory và holography, black holes và quantum gravity, quantum field theory, mathematical physics, QCD và jet physics.
+url: https://iop.uva.nl/itfa/themes
+src: https://iop.uva.nl/itfa/staff ; https://inspirehep.net/literature?q=aff%20%22Amsterdam%20U.%22%20and%20de%20%3E%202025-06
+p: Jan de Boer | Giáo sư; trưởng ITFA
+pp: GS | Erik Verlinde; Eric Laenen
+pp: Cán bộ (Dr; trang ITFA không ghi chức danh) | Jácome Armas; Lorenz Eberhardt; Tamara Kohler; Marcel Vonk; Wouter Waalewijn
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Andrea Puhm; Sebastian De Haro; Jan Pieter van der Schaar
+p: Diego M. Hofman | Cán bộ trẻ (junior, theo INSPIRE)
+p: Sander Bais | Giáo sư danh dự (emeritus)
+pp: PD | Richard M. Myers; Andrzej Pokraka; Brandon Robinson; Nat Levine; Upamanyu Moitra; Jiajie Mei; Kamran Salehi Vaziri
+pp: NCS | Jingxin Tu; Pim van den Heuvel; Filip Herček; Alessandro Fumagalli; Ameya Kadhe; Luka Vinck; Nathan Meurrens; Mattia Arundine; Marco Maria Baccianti; Theophanes Karydas
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Miranda C.N. Cheng; Ben Freivogel; Sangmin Choi; Gianbattista-Piero Nicosia; Juraj Klarić; Max Jaarsma; Marija Tomašević
+
+#unit GRAPPA — astroparticle physics và cosmology
+parent: Universiteit van Amsterdam
+topics: Dark matter theory và indirect detection, gamma-ray astronomy, cosmology và inflation, gravitational waves và black holes.
+url: https://iop.uva.nl/itfa/themes/app
+src: https://iop.uva.nl/itfa/staff ; https://inspirehep.net/literature?q=aff%20%22U.%20Amsterdam%2C%20GRAPPA%22%20and%20de%20%3E%202025-06
+p: Gianfranco Bertone | GS
+p: Christoph Weniger | Cán bộ (Dr; trang ITFA không ghi chức danh)
+p: Daniel Baumann | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Antony Speranza; Francisco Duque; Angelo Caravano; Rodrigo Vicente
+pp: NCS | Fabian Zimmer; Yves Kini
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Oscar Macias; Guillermo Franco Abellán; Laura Olivera-Nieto

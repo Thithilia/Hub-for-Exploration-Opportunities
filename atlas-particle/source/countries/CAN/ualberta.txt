@@ -1,0 +1,32 @@
+@city edmonton_ab | Edmonton, AB | -113.52, 53.52 | state=AB
+@inst University of Alberta — Department of Physics
+city: edmonton_ab
+type: university
+url: https://www.ualberta.ca/physics/
+research: ATLAS và MoEDAL, Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE), Theoretical particle physics.
+coverage: limited
+structure: University of Alberta — Department of Physics.
+structureUrl: https://www.ualberta.ca/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Alberta (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS và MoEDAL
+parent: Alberta
+topics: ATLAS và MoEDAL
+url: https://www.ualberta.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James L. Pinfold; Douglas M. Gingrich; Furong Yan; Jack Lindon; Nishu Nishu; Marc de Montigny; Abhinab Mukhopadhyay; Ameir Shaa; Richard Soluk; Jack Adam Tuszynski
+
+#unit Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)
+parent: Alberta
+topics: Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)
+url: https://www.ualberta.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aksel Hallin; C.E. Bina; C.B. Krauss; M.-C. Piro; Roger Moore; Juan Pablo Yañez; D. Durnford; A. Katil; M. Liubarska; David J. Auty; Danial Papi; Byungju Park; Jie Hu; B. Beltran; J.F. Bueno; S.S. Farahani; M. Khoshraftar Yazdi; T. McElroy; Courtney T. Mielnichuk; C. Ng; S. Pal; J. Soukup; J. Tang; M. Rangen; T. Martin; A. Maunder; N. Molberg; B. Veenstra; M.S. Esmaeilian; A. Gaur; M. Mubasher; J.D. Wilson; S. Yang; Marvin Hirschel; Steven H. Robertson
+
+#unit Theoretical particle physics
+parent: Alberta
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ualberta.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Alberta%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrzej Czarnecki; Alexander A. Penin; Nassim Bozorgnia; Wan-Li Ju; Artem O. Davydov; Ting Gao; A. Rehman; Federica Fragomeno; Jorden Roberts; Shafakat Arifeen; Michael Staelens; Rongchao Ma
+

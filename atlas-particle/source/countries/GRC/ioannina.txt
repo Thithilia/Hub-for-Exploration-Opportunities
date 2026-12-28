@@ -1,0 +1,25 @@
+@city ioannina | Ioannina | 20.85, 39.66
+@inst University of Ioannina — Department of Physics
+city: ioannina
+type: university
+url: https://www.physics.uoi.gr/en/
+research: CMS (tracker, ECAL, trigger, top/Higgs), theoretical physics (string phenomenology, F-theory, neutrinos).
+coverage: limited
+structure: High Energy Physics Laboratory và Theoretical Physics Section, Department of Physics, University of Ioannina.
+structureUrl: https://www.physics.uoi.gr/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Ioannina U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: University of Ioannina
+topics: CMS, tracker, trigger, top quark, Higgs
+url: https://www.physics.uoi.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Costas Foudas; Ioannis Evangelou; Panagiotis Kokkas; Nikolaos Manthos; Ioannis Papadopoulos; John Strologas; Panagiotis Katsoulis; Polidamas Georgios Kosmoglou Kioseoglou; Georgios Karathanasis; Ioannis Bestintzanos; Christos Kamtsikis
+
+#unit Theoretical physics
+parent: University of Ioannina
+topics: String phenomenology, F-theory GUTs, neutrino physics
+url: https://www.physics.uoi.gr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Ioannina%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | George K. Leontaris; Vasileios Basiouris
+

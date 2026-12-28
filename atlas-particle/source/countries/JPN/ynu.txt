@@ -1,0 +1,25 @@
+@city yokohama | Yokohama | 139.59, 35.47 | state=Kanagawa
+@inst Yokohama National University — Department of Physics
+city: yokohama
+type: university
+url: https://www.ynu.ac.jp/english/
+research: Neutrino physics (Super-K/Hyper-K, T2K, NINJA) và COMET, Theoretical particle physics.
+coverage: limited
+structure: Yokohama National University — Department of Physics.
+structureUrl: https://www.ynu.ac.jp/english/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yokohama National University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Neutrino physics (Super-K/Hyper-K, T2K, NINJA) và COMET
+parent: Yokohama National University
+topics: Neutrino physics (Super-K/Hyper-K, T2K, NINJA) và COMET
+url: https://www.ynu.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Yokohama%20National%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Akihiro Minamino; C. Bronner; Joe Sato; D. Horiguchi; Y. Sasaki; S. Amanai; Ryo Shibayama; R. Shimamura; Shun Ito; Y. Kudo; S. Moriyama; Mihiro Suzuki; D. Hirata; G. Pintaudi; Nagisa Hiroshima
+
+#unit Theoretical particle physics
+parent: Yokohama National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ynu.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Yokohama%20National%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Atsushi Naruko; Tobias Asano; Seishi Enomoto; Sho Sugama; Masaki J.S. Yang
+

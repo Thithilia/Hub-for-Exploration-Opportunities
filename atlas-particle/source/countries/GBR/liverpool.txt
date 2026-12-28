@@ -1,0 +1,48 @@
+@city liverpool | Liverpool | -2.98, 53.41
+
+@inst University of Liverpool — Particle Physics Group và Theoretical Physics group
+city: liverpool
+type: university
+url: https://www.liverpool.ac.uk/physics/research/particle-physics/
+research: ATLAS và FASER, LHCb, precision muon physics (muon g-2, Mu2e, Mu3e, MUonE, MuEDM), electric dipole moment proton, neutrino (DUNE, SBND, T2K/ND280, Hyper-K, JUNO, SNO+, LEGEND), dark matter (LZ, XLZD, DarkSide-20k), atom interferometry MAGIS/AION, future colliders (FCC, LHeC), Detector R&D silicon và liquid argon (LSDC).
+coverage: full
+structure: Nhóm Experimental particle physics của Khoa Vật lý, trưởng nhóm Joost Vossebeld; trung tâm detector R&D silicon Liverpool (LSDC).
+structureUrl: https://www.liverpool.ac.uk/physics/research/particle-physics/staff-students/
+scope: Danh sách đầy đủ theo trang Staff and Students (12/2026); nghiên cứu sinh ghi các khoá 2021–2024 (khoá 2020 có thể đã tốt nghiệp nên không đưa vào); bỏ nhân viên hành chính. Nhóm Theoretical Physics (thuộc Department of Mathematical Sciences) liệt kê đầy đủ theo trang của nhóm (12/2026); chức danh cán bộ giảng dạy theo trang cá nhân.
+
+#unit Particle Physics Group (thực nghiệm)
+parent: Department of Physics
+topics: ATLAS, FASER, LHCb, muon g-2, Mu2e, Mu3e, MUonE, neutrino, dark matter, MAGIS/AION, Detector R&D.
+url: https://www.liverpool.ac.uk/physics/research/particle-physics/
+src: https://www.liverpool.ac.uk/physics/research/particle-physics/staff-students/
+p: Joost Vossebeld | Giáo sư; trưởng nhóm (Mu3e, MuEDM, DarkSide-20k, R&D silicon)
+pp: GS | Costas Andreopoulos; Andrew Boston; Themis Bowcock; Sergey Burdin; Gianluigi Casse; Jonathon Coleman; Monica D'Onofrio; Tim Greenshaw; Carl Gwilliam; Laura Harkness-Brennan; Uta Klein; Neil McCauley; Andrew Mehta; Tara Shears; Thomas Teubner; Christos Touramanis; Graziano Venanzoni
+pp: Giảng viên/nhà khoa học biên chế (Dr) | David Hutchcroft; Fedor Ignatov; Jan Kretzschmar; Kostas Mavrokoridis; Joe Price; Nikos Rompotis; Joachim Rose; Jonathan Tinsley
+p: Eva Vilella-Figueras | UKRI Future Leaders Fellow (nghiên cứu viên độc lập)
+p: Saskia Charity | STFC Ernest Rutherford Fellow (nghiên cứu viên độc lập)
+pp: Nghiên cứu viên (research physicist; nguồn không phân loại postdoc/biên chế) | John Anders; Paolo Beltrame; Elia Bottalico; Joseph Carmignani; Andrew Carroll; Lorenzo Cotrozzi; Jordy Degens; Paul Dervan; Enoch Ejopu; Gedminas Elertas; Ewan Fraser; James Gooding; Jan Hammerich; Helen Hayward; Karol Hennessy; Sean Hughes; Sam Jenkins; Tim Jones; Juan Leite; Krishanu Majumdar; Carl Metelko; Paras Naik; David Payne; Riccardo Pilato; Komninos John Plows; Kurt Rinnert; Adam Roberts; Eduardo Rodrigues; Marco Roda; Ellen Sandford; Adam Tarrant; Jon Taylor; Dominika Vasilkova; David Vasquez Furelos; Ming Liang Wong; Sven Wonsak; Estifa'a Zaid; Ce Zhang; Chenfan Zhang
+pp: Kỹ sư | Balint Bogdan; Kieran Bridges; Matthew Brown; John Carroll; James Coleman-Mills; Ashley Greenall; Ayushi Khatri; Samuel Powell; Tony Smith; George Stavrakis
+pp: Kỹ thuật viên | Liam Boynton; Andy Bukowski; Henriques Frandini Gatti; Warren Jones; Akhil Anil Kumar; Tom Lee; Kevin McCormick; Maria Queiroga Bazetto; David Sim; Alexander Tongue; Michael Lockwood; Robert Fay
+pp: NCS | Razan Alshamrani; Naomi Foster; Liam Jones; Jak Woodford; Stephen Randles; Archie Hanlon; Pawan; Giorgia Cacciola; Yaoqi Cao; Mehul Depala; Clement Devanne; Sinead Eley; Sam Godwood; Teagan Hall; Ziou He; Alka Kumari; Ho Sang Lee; Unik Limbu; Marina Maneyro Questa; Niels Vestergaard; Patrick Bates; Megan Carter; Bhupesh Dixit; Katie Ferraby; Ned Howarth; Kamran Hussain; Charlie Kinsman; Abbie McCarrick; Robert McNulty; Josh Newell; Sudikshan Ravinthiran; Fajer Alqahtani; James Brown; Ben Wade; Henry Throssell; Beth Slater; Rebecca Irwin; Alexsei Smirnov; Alex Morgan; Alan Taylor
+
+#unit Theoretical Physics group (Department of Mathematical Sciences)
+parent: School of Physical Sciences, University of Liverpool
+topics: String theory và string phenomenology, cosmology, astroparticle physics, quantum field theory, particle phenomenology (muon g-2, flavour physics, precision QED/QCD), lattice field theory, machine learning và quantum computing.
+url: https://www.liverpool.ac.uk/mathematical-sciences/research/theoretical-physics/
+src: https://www.liverpool.ac.uk/mathematical-sciences/research/theoretical-physics/
+p: Martin Gorbahn | Giáo sư; trưởng mảng Theoretical Physics | https://www.liverpool.ac.uk/people/martin-gorbahn
+p: Alon Faraggi | GS | https://www.liverpool.ac.uk/people/alon-faraggi
+p: John Gracey | GS | https://www.liverpool.ac.uk/people/john-gracey
+p: Simon Hands | GS | https://www.liverpool.ac.uk/people/simon-hands
+p: Thomas Mohaupt | GS | https://www.liverpool.ac.uk/people/thomas-mohaupt
+p: Thomas Teubner | GS | https://www.liverpool.ac.uk/people/thomas-teubner
+p: Susha Parameswaran | Reader | https://www.liverpool.ac.uk/people/susha-parameswaran
+p: David Schaich | Reader | https://www.liverpool.ac.uk/people/david-schaich
+p: Radu Tatar | Reader | https://www.liverpool.ac.uk/people/radu-tatar
+p: Pavel Buividovich | GV | https://www.liverpool.ac.uk/people/pavel-buividovich
+p: Juri Smirnov | GV | https://www.liverpool.ac.uk/people/juri-smirnov
+p: Tobi Tsang | GV | https://www.liverpool.ac.uk/people/justus-tobias-tsang
+p: Yannick Ulrich | Cán bộ giảng dạy (academic staff) | https://www.liverpool.ac.uk/people/yannick-ulrich
+pp: PD | William Bobadilla; Josh Davies; Lois Flower; Emanuele Mendicelli; Jeremy Paltrinieri; Tetiana Kozynets; Jack Shergold; Kajal Singh
+pp: NCS | Conner Brown; Cameron Cook; Tom Dave; Basaad Eman; Joseph Hadley; Ben Hind; Farid Ibrahimov; John Kerfoot; Matas Mackevicius; Henry McKenna; Ana Costa Pereira; Pau Petit; Aidan Wright; Joaquim M. Gomes; Martín Carrascal; Erin Charnley; Scott Dickinson; Jake Wilson; Aurelia Zuchanke; Luke Detraux
+pp: Giáo sư danh dự và emeritus | Ignatios Antoniadis; Ian Jack; Tim Jones; Paul Rakow; Andreas Vogt

@@ -1,0 +1,39 @@
+@city tallahassee_fl | Tallahassee, FL | -84.28, 30.44 | state=FL
+@inst Florida State University — Department of Physics
+city: tallahassee_fl
+type: university
+url: https://www.physics.fsu.edu/
+research: CMS, Hadron và nuclear physics (GlueX, CLAS, PHENIX, COHERENT), Neutrino physics (DUNE, NOvA), theoretical particle physics.
+coverage: limited
+structure: Florida State University — Department of Physics.
+structureUrl: https://www.physics.fsu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Florida State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Florida State
+topics: CMS
+url: https://www.physics.fsu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Harrison Prosper; Andrew Warren Askew; Todd Adams; Vasken Hagopian; Rachel Yohay; Ali Al Kadhim; Danish Alam; Steffi Bower; Robert Michael Goff; Rafey Hashmi; Abbas Hassani; Ted Ritchie Kolberg; German Martinez; Maria Mazza; Purbita Rahman Prova; Ryan Sangwoo Kim; Sungwon Kim; Meutia Wulansatiti; Jingyu Zhang; Oleksandr Viazlo
+
+#unit Hadron và nuclear physics (GlueX, CLAS, PHENIX, COHERENT)
+parent: Florida State
+topics: Hadron và nuclear physics (GlueX, CLAS, PHENIX, COHERENT)
+url: https://www.physics.fsu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Volker Crede; P. Eugenio; A. Ostrovidov; S. Dobbs; A.D. Frawley; J. Barlow; E. Barriga; R. Brunner; S. Cao; D. Ebersole; J. Hernandez; M.M. Ito; S. Rakshit; A. Remington; G. Rodriguez; N. Septian; J. Klatsky; D. McGlinchey; K.L. Smith; D. Amaya Matamoros; E. Granados Vazquez
+
+#unit Neutrino physics (DUNE, NOvA)
+parent: Florida State
+topics: Neutrino physics (DUNE, NOvA)
+url: https://www.physics.fsu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mayly Sanchez; Daniel Pershey; Andrew Sutton; Adil Aman; Georgette Kufatty; L.M. Lepin; G. Nissan
+
+#unit Theoretical particle physics
+parent: Florida State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.fsu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Florida%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Laura Reina; Takemichi Okui; Kohsaku Tobioka; Luigi Bellafronte; Angelica Goncalves; Mitrajyoti Ghosh
+

@@ -1,0 +1,18 @@
+@city baton_rouge_la | Baton Rouge, LA | -91.15, 30.45 | state=LA
+@inst Louisiana State University — Department of Physics and Astronomy
+city: baton_rouge_la
+type: university
+url: https://www.lsu.edu/physics/
+research: DUNE.
+coverage: limited
+structure: Louisiana State University — Department of Physics and Astronomy.
+structureUrl: https://www.lsu.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation LSU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit DUNE
+parent: LSU
+topics: DUNE
+url: https://www.lsu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22LSU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Kutter; Martin Tzanov; James Matthews; William Metcalf; Bipin Aryal; Ewerton Belchior; Saikat Bhattacharjee; Jacob Goudeau; Caleb Pate; Hanyu Wei; Tristan Schefke; Siva Kasetti; N. Babu
+

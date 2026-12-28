@@ -1,0 +1,25 @@
+@city nicosia | Nicosia | 33.38, 35.15
+@inst University of Cyprus — Department of Physics
+city: nicosia
+type: university
+url: https://www.ucy.ac.cy/phy/
+research: CMS (Higgs, charged Higgs, tracker), lattice QCD (hadron structure), perturbative QCD, SMEFT, string theory.
+coverage: limited
+structure: High Energy Physics Laboratory và Theoretical Physics group, Department of Physics, University of Cyprus.
+structureUrl: https://www.ucy.ac.cy/phy/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Cyprus U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Department of Physics, University of Cyprus
+topics: CMS
+url: https://www.ucy.ac.cy/phy/
+src: https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Panos A. Razis; Fotios Ptochos; Alexandros Attikis; Halil Saka; Sotiroulla Konstantinou; Christos A. Leonidou; Leonidas Paizanos; Anton Stepennov; Irene Andreou; Konstantinos Christoforou; Andreas Ioannis Hadjiagapiou; Jehad Mousa; Charalambos Nicolaou; Hans Rykaczewski
+
+#unit Theoretical particle physics
+parent: Department of Physics, University of Cyprus
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.ucy.ac.cy/phy/
+src: https://inspirehep.net/literature?q=aff%20%22Cyprus%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Constantia Alexandrou; Haralambos Panagopoulos; Nicolaos Toumbas; Eleni Vryonidou; Jonathan R. Gaunt; Simone Bacchio; Antonio Evangelista; Gregoris Spanoudes; Srijit Paul; Christos Iona; Rebeca Beltrán; Christian Schneider; Eugenia Celada; Christian Kummer; Dibyashree Sengupta; Priyajit Jana; Stavros Christodoulou; Panagiotis Stylianou
+

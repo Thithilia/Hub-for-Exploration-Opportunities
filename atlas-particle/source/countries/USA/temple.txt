@@ -1,0 +1,31 @@
+@inst Temple University — Department of Physics
+city: philadelphia_pa
+type: university
+url: https://phys.cst.temple.edu/
+research: STAR và CLAS, theoretical particle physics, DarkSide.
+coverage: limited
+structure: Temple University — Department of Physics.
+structureUrl: https://phys.cst.temple.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Temple (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit STAR và CLAS
+parent: Temple
+topics: STAR và CLAS
+url: https://phys.cst.temple.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Temple%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bernd Surrow; Matthew Posik; N. Sparveris; M. Paolone; Anuja Khanal; J.D. Nam; Mayank Pal; S. Shrestha; H. Atac
+
+#unit Theoretical particle physics
+parent: Temple
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://phys.cst.temple.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Temple%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andreas Metz; Martha Constantinou; Farid Salazar; Joshua Miller; Joseph Torsiello; Joseph Delmar; M. Gabriel Santiago
+
+#unit DarkSide
+parent: Temple
+topics: DarkSide
+url: https://phys.cst.temple.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Temple%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.J. Martoff; Davide Sablone
+

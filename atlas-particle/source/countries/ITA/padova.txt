@@ -1,0 +1,36 @@
+@city padova | Padova | 11.88, 45.41
+
+@inst Università di Padova (DFA "Galileo Galilei") và INFN Sezione di Padova — Vật lý lý thuyết (Gruppo IV)
+city: padova
+type: university
+url: https://www.pd.infn.it/it/gruppo-4/gruppo-iv-membri/
+research: Theoretical particle physics ở energy frontier (Higgs, new physics tại LHC) và biên cường độ (vị, neutrino, g−2 của muon), tính toán scattering amplitudes nhiều vòng, astroparticle physics và early-universe cosmology, supergravity và string theory. Thực nghiệm ở INFN Padova: CMS, LHCb, Belle II, DUNE, Hyper-K, MUonE, NA64, FCC.
+coverage: partial
+structure: Nhóm Theoretical physics chung của Khoa Vật lý và Thiên văn "Galileo Galilei" (DFA), Đại học Padova và INFN Padova (Gruppo IV); điều phối Davide Cassani.
+structureUrl: https://www.dfa.unipd.it/en/research/research-areas-and-groups/1-experimental-physics-of-fundamental-interactions/particle-and-high-energy-physics
+scope: Theo trang thành viên Gruppo IV của INFN Padova (12/2026). Chỉ giữ người làm particle physics, string theory, gravity, astroparticle physics và cosmology; bỏ statistical physics, chất ngưng tụ và hạt nhân. Danh sách nghiên cứu sinh trên trang ghi các khoá cũ (XXXIV–XXXVII) nên có thể chưa cập nhật. Các nhóm thực nghiệm (CMS, LHCb…) chưa có danh sách công khai.
+
+#unit Nhóm High-energy theoretical physics (Gruppo IV)
+parent: DFA, Đại học Padova và INFN Padova
+topics: Higgs và physics beyond the Standard Model, flavour và neutrino, g−2 của muon, scattering amplitudes, axion và dark matter, lạm phát và gravitational waves nguyên thuỷ, supergravity, string theory và holography.
+url: https://www.pd.infn.it/it/gruppo-4/
+src: https://www.pd.infn.it/it/gruppo-4/gruppo-iv-membri/
+p: Davide Cassani | Nghiên cứu viên INFN; điều phối nhóm
+pp: Giảng viên đại học (faculty) | Fabio Apruzzi; Nicola Bartolo; Daniele Bertacca; Gianguido Dall'Agata; Francesco D'Eramo; Ferruccio Feruglio; Ramona Gröber; Kurt Lechner; Michele Liguori; Luca Martucci; Antonio Masiero; Stefano Massai; Pierpaolo Mastrolia; Sabino Matarrese; Marco Matone; Paride Paradisi; Marco Peloso; Stefano Rigolin; Ennio Salvioni; Alessandro Sfondrini; Roberto Volpato; Andrea Wulzer; Fabio Zwirner
+pp: Nghiên cứu viên INFN | Andrea Brignole; Luca Di Luzio; Alessandra Gnecchi; Gianluca Inverso; Massimo Passera; Dmitri Sorokin; Luca Vecchi
+pp: PD | Francesca Barbaro; Vsevolod Chestnov; Maxim Emelin; Fotios Farakos; Stefano Giaccari; Hector Gisbert; Fazlollah Hajkarim; Sebastian Hoof; Giuliano Iorio; Francesco Mambretti; Manoj K. Mandal; Ángel Jesús Murcia Gil; Sankaran Nampoothiri; Davide Polvara; Gagandeep Singh; Philip Sørensen; Seokhoon Yun; Marco Vitti
+pp: Nghiên cứu sinh (trang có thể chưa cập nhật) | Elisa Balzani; Pritha Bari; Giovanni Cataldi; Samuele Cavinato; Claudia Cornella; Giulio Eugenio Crisanti; Marco Dall'Amico; Stefano Di Noi; Federico Gasparotto; Alessandro Greco; Alfredo Walter Mario Guerrera; Gabriele Levati; Matteo Morittu; Henrik Munch; Dario Partipilo; Andrea Pavan; Gabriele Perna; Marco Rigobello; Nicolò Risso; Marco Rossignolo; Cecilia Sgalletta; Andrea Tononi; Stefano Torniameni; Eleonora Vanzan
+pp: EM | Antonio Bassetto; Giovanni Costa
+
+#unit Nhóm Experimental particle and high-energy physics (DFA)
+parent: DFA, Đại học Padova và INFN Padova
+topics: CMS và ATLAS tại LHC, Belle II, LHCb; neutrino (JUNO, T2K, Hyper-Kamiokande, Super-Kamiokande, DUNE, ICARUS, ENUBET); double beta decay (LEGEND).
+url: https://www.dfa.unipd.it/en/research/research-areas-and-groups/1-experimental-physics-of-fundamental-interactions/particle-and-high-energy-physics
+src: https://www.dfa.unipd.it/en/research/research-areas-and-groups/1-experimental-physics-of-fundamental-interactions/particle-and-high-energy-physics
+pp: Giáo sư chính (professore ordinario) | Roberto Carlin; Donatella Lucchesi; Franco Simonetto; Marco Zanetti
+pp: Phó giáo sư (professore associato) | Riccardo Brugnera; Alberto Garfagnini; Alessandro Gaz; Marco Grassi; Martino Margoni; Jacopo Pazzini; Paolo Ronchese; Roberto Rossin; Gabriele Simi; Roberto Stroili; Andrea Triossi
+pp: Trợ lý giáo sư (ricercatore) | Marco Laveder; Federica Primavera; Mia Tosi; Andrea Serafini
+pp: Liên hệ nhóm thí nghiệm (T2K, DUNE/ICARUS, ENUBET) | Gianmaria Collazuol; Daniele Gibin; Andrea Longhin
+p: Davide Zuliani | PD
+pp: NCS | Cecilia Antonioli; Lorenzo Borella; Federica Borgato; Gabriele Bortolato; Laura Buonincontri; Vanessa Cerrone; Sofia Calgaro; Jacopo De Piccoli; Arsenii Gavrikov; Luca Giambastiani; Sabrina Giorgetti; Nicolò Lai; Arianna Pajola; Giovanna Saleh; Shu-Ping Lin
+xx: Cộng tác viên ngoài khoa (phần lớn là nghiên cứu viên INFN Padova) | Paolo Andreetto; Patrizia Azzi; Nicola Bacchetta; Marco Bellato; Alessandro Bertolin; Alessandro Bettini; Pierluigi Bortignon; Massimo Benettoni; Tommaso Dorigo; Federica Fanzago; Alessio Gianelle; Pietro Grutta; Jakub Kandra; Stefano Lacaprara; Ivano Lippi; Enrico Lusiani; Luigi Pertoldi; Mariia Redchuk; Ezio Torassa; Sandro Ventura; Alberto Zucchetta

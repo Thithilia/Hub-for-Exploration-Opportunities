@@ -1,0 +1,2441 @@
+{
+ "cities": [
+  {
+   "id": "antwerp",
+   "city": "Antwerp (Antwerpen)",
+   "coordinates": [
+    4.4,
+    51.22
+   ],
+   "institutions": [
+    {
+     "name": "University of Antwerp — Particle Physics Group (EDF)",
+     "type": "university",
+     "research": "CMS (QCD, jets, forward physics, TMD parton distributions và Parton Branching method, charm-Higgs coupling), SoLid (sterile neutrinos tại SCK CEN, Mol), gravitational waves (Einstein Telescope, ETpathfinder, LIGO/Virgo stochastic background), phenomenology (3D hadron structure, Monte Carlo generators cho EIC).",
+     "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/",
+     "coverage": "full",
+     "structure": "Research group của Department of Physics, Faculty of Science, campus Groenenborger.",
+     "structureUrl": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members",
+     "scopeNote": "Theo trang PPG Members (12/2026); trang không ghi chức danh cho phần lớn thành viên (chỉ phân spokesperson, member, voluntary member, emeritus). Chức danh giáo sư lấy từ trang \"Courses given by members\".",
+     "units": [
+      {
+       "name": "Particle Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, UAntwerpen",
+       "topics": "CMS, SoLid, Einstein Telescope, ETpathfinder, TMD parton distributions, QCD phenomenology.",
+       "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pierre Van Mechelen",
+          "role": "Giáo sư, spokesperson",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Nick Van Remortel",
+          "role": "Giáo sư",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Hans Van Haevermaet",
+          "role": "Giáo sư",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Alexander Sevrin",
+          "role": "Giáo sư (thành viên, chính tại VUB)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Wim Beaumont",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Stef Bordo",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Ginevra De Lauretis",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Federico De Lillo",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Hugo Einsle",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Tahys Janssen",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Saikat Karmakar",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Anoop Nagesh Koushik",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Kumar Akhil Kukkadapu",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Aleksandra Lelek",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Pengbo Li",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Fabrizio Norcia",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Daniel Ocampo Henao",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Fatima Zahra Raissouni",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Romain Rougny",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Pieter Taels",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Josja Van Bever",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Thomas Van Laer",
+          "role": "Thành viên (danh sách nhóm không ghi chức danh)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Igor Cherednikov",
+          "role": "Thành viên tự nguyện (voluntary member)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Hannes Jung",
+          "role": "Thành viên tự nguyện (voluntary member)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Albert De Roeck",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         },
+         {
+          "name": "Eddi De Wolf",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members",
+         "https://www.uantwerpen.be/en/research-groups/particle-physics-group/study-physics/courses-given-by-mem/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lln",
+   "city": "Louvain-la-Neuve",
+   "coordinates": [
+    4.61,
+    50.67
+   ],
+   "institutions": [
+    {
+     "name": "Centre for Cosmology, Particle Physics and Phenomenology (CP3) — UCLouvain",
+     "type": "university",
+     "research": "Thực nghiệm: CMS (Higgs, top quark, BSM searches, tracker upgrade, Belgian Tier-2), NA62 (kaon decays), gravitational waves (Virgo, Einstein Telescope), muography. Lý thuyết và phenomenology: collider phenomenology, effective field theories (SMEFT), NLO computations, MadGraph5_aMC@NLO, Delphes, machine learning cho event generation (MadNIS), neutrino physics và leptogenesis, dark matter, cosmology.",
+     "url": "https://uclouvain.be/en/research-institutes/irmp/cp3",
+     "coverage": "full",
+     "structure": "CP3 là một centre của Institut de recherche en mathématique et physique (IRMP), UCLouvain; gồm các nhóm thực nghiệm và lý thuyết làm việc chung.",
+     "structureUrl": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres",
+     "scopeNote": "Theo trang CP3 Members (12/2026): đủ academic staff, research scientists, emeriti, postdocs, PhD students, visitors; bỏ học viên thạc sĩ, intern, nhân viên kỹ thuật và hành chính. Trang không ghi trưởng centre.",
+     "units": [
+      {
+       "name": "CP3 (thực nghiệm và lý thuyết)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRMP, UCLouvain",
+       "topics": "CMS, NA62, Virgo, Einstein Telescope, muography, collider phenomenology, SMEFT, MadGraph, neutrino physics, dark matter, cosmology.",
+       "url": "https://uclouvain.be/en/research-institutes/irmp/cp3",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Benecke",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Agni Bethani",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Giacomo Bruno",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Eduardo Cortina Gil",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Céline Degrande",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Christophe Delaere",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Marco Drewes",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Gauthier Durieux",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Justin Janquart",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Vincent Lemaitre",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Fabio Maltoni",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Gwenhaël Wilberts Dewasseige",
+          "role": "Cán bộ học thuật (academic staff)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jérôme de Favereau",
+          "role": "Nhà khoa học nghiên cứu (research scientist)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Andrea Giammanco",
+          "role": "Nhà khoa học nghiên cứu (research scientist)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Aaron Goodwin-Jones",
+          "role": "Nhà khoa học nghiên cứu (research scientist)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Olivier Mattelaer",
+          "role": "Nhà khoa học nghiên cứu (research scientist)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Chiara Arina",
+          "role": "Điều phối dự án nghiên cứu (research project coordinator)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Pavel Demin",
+          "role": "Physicist, engineer, computer scientist",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Andres Tanasijczuk",
+          "role": "Physicist, engineer, computer scientist",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jean-Marc Gérard",
+          "role": "Danh dự (emeritus)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jan Govaerts",
+          "role": "Danh dự (emeritus)",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Samuel Alibocus",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Edoardo Alviani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Hamid Basiri",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Alice Biolchini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Luigi Bresciani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Ricardo Cabrita",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Rogan Clark",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Luigi Favaro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Christopher Flett",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Theo Heimel",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Matti Jansson",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Priyanka Lamba",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zak Lawrence",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Yuanzhen Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jindrich Lidrych",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Yang Ma",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Spyros Merianos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Gábor Nyitrai",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Aitor Orio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Henriette Petersen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Christoph Raab",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zhe Ren",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Lena Saurenhaus",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Roy Soumen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Joel Swallow",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Semra Turkcapar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Luca Wiggering",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jue Zhang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Omar Ajroud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Murad Ali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Waël Aoun",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Tommaso Armadillo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Luca Beccatini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Charlotte Bragard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Francisco Casalinho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Noemie Deplechin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Swapnil Dhage",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Valentin Durupt",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Khalil El Achi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Vincent Ernst",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Muhammad Fahmi Fauzi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Martin Gerini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Axel Guerlus",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Disha Hegde",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jef Heynen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Majid Hussain",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Sumaira Ikram",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Karlijn Kruiswijk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Jonathan Mauro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Emile Moyaux",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Sylvain Raaijmakers",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Leonardo Ricca",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Leonardo Satrioni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Marco Scarnera",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Per Arne Sevle Myhr",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Guillaume Suchet-Bernard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Virgile Teillet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Simone Tentori",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Stavros Venikoudis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Valentin Weber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zonghuan Ye",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zahraa Zaher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Morgane Zeoli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zifan Zheng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Brigitte Bloch-Devaux",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Julie Bouhy",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Michele Dradi",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Zeynep Kahraman",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Narayan Rana",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Artur Shaikhiev",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Ayman Youssef",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         },
+         {
+          "name": "Haochen Zhu",
+          "role": "Khách mời",
+          "url": "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uclouvain.be/fr/instituts-recherche/irmp/cp3/membres"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ghent",
+   "city": "Ghent (Gent)",
+   "coordinates": [
+    3.72,
+    51.05
+   ],
+   "institutions": [
+    {
+     "name": "Ghent University — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "Experimental Particle Physics and Gravity: CMS (top quark, electroweak supersymmetry, heavy Higgs bosons, sterile neutrinos, Phase-2 muon upgrade), IceCube và RNO-G (astrophysical neutrinos, neutrino flavour), Project 8 (neutrino mass), SoLid, Virgo, ETpathfinder và Einstein Telescope. Theoretical High Energy Physics: holography, quantum gravity và JT gravity, black hole horizons, complexity trong QFT, hydrodynamic attractors, nonthermal fixed points, scattering amplitudes và Feynman integrals.",
+     "url": "https://www.ugent.be/we/physics-astronomy/en/research",
+     "coverage": "partial",
+     "structure": "Hai research group trong Department of Physics and Astronomy, Faculty of Sciences: Experimental Particle Physics and Gravity (campus Proeftuin) và Theoretical High Energy Physics (campus Sterre).",
+     "structureUrl": "https://www.ugent.be/we/physics-astronomy/en/research",
+     "scopeNote": "Nhóm lý thuyết: theo trang People của hepth.ugent.be (12/2026), đủ faculty, postdoc, PhD. Nhóm thực nghiệm: trang khoa chỉ ghi giáo sư; các thành viên khác dựng lại từ INSPIRE-HEP (người có ≥2 bài ghi affiliation \"Gent U.\" từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có). Michael Tytgat và Yanwen Hong cũng ghi Gent nhưng đã nằm trong mục IIHE nên không ghi lại.",
+     "units": [
+      {
+       "name": "Experimental Particle Physics and Gravity",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, UGent",
+       "topics": "CMS, IceCube, RNO-G, Project 8, SoLid, Virgo, Einstein Telescope, ETpathfinder.",
+       "url": "https://www.ugent.be/we/physics-astronomy/en/research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Didar Dobur",
+          "role": "Giáo sư",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Archisman Ghosh",
+          "role": "Giáo sư",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Juliana Stachurska",
+          "role": "Giáo sư",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Filip Moortgat",
+          "role": "Giáo sư thỉnh giảng (visiting professor)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Dirk Ryckbosch",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Kirill Skovpen",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Matthias Vereecken",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Maarten De Coen",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Amber Kristin Cauwels",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Cristina Giordano",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Gul Gokbulut",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Karam Kaspar",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "David Kavtaradze",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "David Marcus E. Marckx",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Ankita Mehta",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Adina Maria Tomaru",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Jan van der Linden",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Jules Vandenbroeck",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Beatriz Ribeiro Lopes",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Matei Climescu",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Joscha Ahauser",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Niels Van Den Bossche",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Liam Wezenbeek",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Kevin Mota Amarilo",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Amrutha Samalan",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Luka Lambrecht",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "C. Eldridge",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Freija Beirnaert",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "J. De Bolle",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         },
+         {
+          "name": "Robin Chan",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.ugent.be/we/physics-astronomy/en/research"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ugent.be/we/physics-astronomy/en/research",
+         "https://inspirehep.net/literature?q=aff%20%22Gent%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical High Energy Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, UGent",
+       "topics": "Holography, quantum gravity, JT gravity, black holes, quantum complexity, relativistic hydrodynamics, scattering amplitudes.",
+       "url": "https://hepth.ugent.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michal P. Heller",
+          "role": "Giáo sư",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Thomas Mertens",
+          "role": "Giáo sư",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Ben Page",
+          "role": "Giáo sư",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Henri Verschelde",
+          "role": "Danh dự (emeritus)",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Xin An",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Panos Betzios",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Federico Coro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Bruno de Souza Leão Torres",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Simone Devoto",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Victor Franken",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Pavel Novichkov",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Jacopo Papalini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Alexandre Serantes",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Sirui Shuai",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Qian Song",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Clemens Werthmann",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Andreas Belaey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Robbe Brants",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Zhi Cong Chan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Matisse De Lescluze",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Francesca Mariani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Fabio Ori",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Daniel Schieber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Tim Schumann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Thomas Tappeiner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Meng-Ting Wang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         },
+         {
+          "name": "Qi-Feng Wu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hepth.ugent.be/#people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hepth.ugent.be/#people"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "brussels",
+   "city": "Brussels (Bruxelles/Brussel)",
+   "coordinates": [
+    4.35,
+    50.85
+   ],
+   "institutions": [
+    {
+     "name": "Inter-university Institute for High Energies (IIHE) — ULB và VUB",
+     "type": "institute",
+     "research": "CMS (Higgs, top quark, searches for new physics, GEM muon detectors, DAQ), milliQan, future colliders, muography; neutrino astronomy với IceCube, radio detection của neutrinos (RNO-G, ARA, RET), Pierre Auger, LOFAR (radio detection của cosmic rays); reactor neutrinos (JUNO); phenomenology beyond the Standard Model.",
+     "url": "https://iihe.ac.be/",
+     "coverage": "full",
+     "structure": "Viện liên trường của Université libre de Bruxelles (ULB) và Vrije Universiteit Brussel (VUB) tại campus Plaine/La Plaine; đồng giám đốc Barbara Clerbaux (ULB) và Michael Tytgat (VUB).",
+     "structureUrl": "https://iihe.ac.be/people/",
+     "scopeNote": "Theo trang \"IIHE Members\" (12/2026), chia nhóm theo cột \"Researchers group(s)\" của từng người; bỏ thư ký, học viên thạc sĩ, kỹ sư và nhóm computing.",
+     "units": [
+      {
+       "name": "CMS, milliQan, future colliders và muography",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IIHE (ULB–VUB)",
+       "topics": "CMS: Higgs, top quark, searches for new physics, GEM muon detectors, DAQ R&D; milliQan; future colliders; muography.",
+       "url": "https://iihe.ac.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Barbara Clerbaux",
+          "role": "Đồng giám đốc IIHE (ULB); CMS, JUNO",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Michael Tytgat",
+          "role": "Đồng giám đốc IIHE (VUB); CMS, future colliders, muography",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Gilles De Lentdecker",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Laurent Favart",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Steven Lowette",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Laurent Thomas",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Charlotte Van Hulse",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Pascal Vanlaer",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Yifan Yang",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Jorgen D'Hondt",
+          "role": "Cán bộ cộng tác (academic staff collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Johny Jaramillo Gallego",
+          "role": "Cộng tác viên khoa học (scientific collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Archana Sharma",
+          "role": "Cộng tác viên khoa học (scientific collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Stefaan Tavernier",
+          "role": "Danh dự (emeritus)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Catherine Vander Velde",
+          "role": "Danh dự (emeritus)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Cristina-Andreea Alexe",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Bugra Bilin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Aloke Kumar Das",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Isabelle De Bruyn",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Alexandre De Moor",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Martin Delcourt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Djunes Janssens",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Ilia Kalaitzidou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Shivani Lomte",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Inna Makarenko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Andrea Malara",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Jeremi Niedziela",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Andris Potrebko",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Muhammad Aamir Shahzad",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Gerrit Van Onsem",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Senne Van Putte",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Mingzhe Xie",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Chaochen Yuan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Fengwangdong Zhang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Donya Ahmadi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Muhammad Ali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Aya Beshr",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Mathias Beghuin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Jas Bierkens",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Itana Bubanja",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Lidia Carcedo Salgado",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Franco Caviglia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Emma Croisez Ventura",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Eliott Ducarme",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Stef Duponcheel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Hugues Evard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Dora Geeraerts",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Chirayu Gupta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Yanwen Hong",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Javier Jimenez Lopez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Kai Kang",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Pavlo Kashko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "David Kavtaradze",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Saranya Nandakumar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Adithyan Rajan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Juhee Song",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Longsheng Tan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Max Vanden Bemden",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Tiepolo Wybouw",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Zahraa Zaher",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iihe.ac.be/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Neutrino astronomy và cosmic rays (IceCube, RNO-G, ARA, RET, Auger, LOFAR)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IIHE (ULB–VUB)",
+       "topics": "Neutrino astronomy với IceCube, radio detection của ultra-high-energy neutrinos (RNO-G, ARA, Radar Echo Telescope), cosmic rays tại Pierre Auger và LOFAR.",
+       "url": "https://iihe.ac.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Antonio Aguilar Sánchez",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Stijn Buitink",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Krijn De Vries",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Ioana Maris",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Simona Toscano",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Nick Van Eijndhoven",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Tim Huege",
+          "role": "Cán bộ cộng tác (academic staff collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Vincent Pelgrims",
+          "role": "Cộng tác viên khoa học (scientific collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Olaf Scholten",
+          "role": "Danh dự (emeritus)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Thien Nhan Chau",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Simon Chiche",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Mateo Fernandez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Dylan Frikken",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Alexander Kyriacou",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Andrea Parenti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Deheng Song",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Ruben Camphyn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Vital De Henau",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Thomas Delmeulle",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Eliot Genton",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Louise Lallement Arnaud",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Jannes Loonen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Isha Loudon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Else Magnus",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Katarina Simkova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Gursharan Singh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Marine Vilarino Fostier",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iihe.ac.be/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "JUNO (reactor neutrinos)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IIHE (ULB–VUB)",
+       "topics": "Neutrino mass ordering và reactor neutrinos với JUNO.",
+       "url": "https://iihe.ac.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jaydeep Datta",
+          "role": "Cộng tác viên khoa học (scientific collaborator)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Marta Colomer Molla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Amina Khatun",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Alfonso Lazo Pedrajas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iihe.ac.be/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Phenomenology (PHENO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IIHE (ULB–VUB)",
+       "topics": "Phenomenology beyond the Standard Model, dark matter, collider phenomenology.",
+       "url": "https://iihe.ac.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Mariotti",
+          "role": "Cán bộ giảng dạy (academic staff)",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Catalina Miritescu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Jacopo Nava",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Maxime Grandjean",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         },
+         {
+          "name": "Elise Van den Bossche",
+          "role": "Nghiên cứu sinh",
+          "url": "https://iihe.ac.be/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iihe.ac.be/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Université libre de Bruxelles — Service de Physique Théorique và Physique Théorique et Mathématique",
+     "type": "university",
+     "research": "Service de Physique Théorique (PhysTh): astroparticle physics và cosmology, dark matter, neutrino physics, baryogenesis và leptogenesis, primordial black holes, cosmic rays. Physique Théorique et Mathématique (PTM): gravity và holography, asymptotic symmetries, black holes, higher-spin gauge fields, string theory, supergravity, quantum field theory.",
+     "url": "https://physth.ulb.be/",
+     "coverage": "full",
+     "structure": "Hai nhóm lý thuyết thuộc Physics Department, Faculty of Sciences, campus La Plaine: PhysTh (giám đốc Thomas Hambye) và PTM (trưởng nhóm Geoffrey Compère); liên kết với International Solvay Institutes.",
+     "structureUrl": "https://physth.ulb.be/people.html",
+     "scopeNote": "PhysTh theo trang People của nhóm (12/2026); bỏ thư ký, sinh viên đại học và cựu thành viên. PTM: website ptm.ulb.be báo lỗi 500 khi mở (12/2026), nên danh sách lấy từ bản lưu của trang Information (không rõ ngày lưu, không ghi chức danh); bỏ học viên thạc sĩ và thư ký.",
+     "units": [
+      {
+       "name": "Service de Physique Théorique (PhysTh)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physics Department, ULB",
+       "topics": "Dark matter, neutrino physics, leptogenesis, astroparticle physics, cosmology, primordial black holes, ultra-high-energy cosmic rays.",
+       "url": "https://physth.ulb.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Hambye",
+          "role": "Giám đốc nhóm (group director)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Sébastien Clesse",
+          "role": "Cán bộ (staff)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Laura Lopez Honorez",
+          "role": "Cán bộ (staff)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Peter Tinyakov",
+          "role": "Cán bộ (staff)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Michel Tytgat",
+          "role": "Cán bộ (staff)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Jean-Marie Frère",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Marianne Rooman",
+          "role": "Giáo sư danh dự (emeritus)",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Philippe Spindel",
+          "role": "Khách mời",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Aliaksei Kachanovich",
+          "role": "Khách mời",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Jean Kimus",
+          "role": "Khách mời",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Marco Hufnagel",
+          "role": "Khách mời",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Giacomo Ferrante",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Fabien Lacasa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Afif Omar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Arpan Kar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Federico De Lillo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Sonali Verma",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Chengchao Yuan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Eleni Bagui",
+          "role": "Nghiên cứu sinh",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Simon Biot",
+          "role": "Nghiên cứu sinh",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Dylan Deraed",
+          "role": "Nghiên cứu sinh",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Guillaume Poth",
+          "role": "Nghiên cứu sinh",
+          "url": "https://physth.ulb.be/people.html"
+         },
+         {
+          "name": "Justus Schwagereit",
+          "role": "Nghiên cứu sinh",
+          "url": "https://physth.ulb.be/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physth.ulb.be/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Physique Théorique et Mathématique (PTM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physics Department, ULB",
+       "topics": "Gravity và holography, asymptotic symmetries, black holes, higher-spin theories, string theory, supergravity.",
+       "url": "https://ptm.ulb.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Geoffrey Compère",
+          "role": "Trưởng nhóm (head of group)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Riccardo Argurio",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Glenn Barnich",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Andrès Collinucci",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Stéphane Detournay",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Frank Ferrari",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Marc Henneaux",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Chiara Toldo",
+          "role": "Cán bộ giảng dạy (faculty member)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Soumyadeep Chaudhuri",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Mario De Marco",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Sudipta Dutta",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Jackson Fliss",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Giovanni Galati",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Sk Jahanur Hoque",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Michele Lenzi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Robinson Mancilla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Kévin Nguyen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Jakob Salzer",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Colin Sterckx",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Stathis Vitouladitis",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Andrea Zanetti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Adrien Arbalestrier",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Gonzalo Barriga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Augustin Basilavecchia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Giovanni Boldi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Emilie Despontin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Dima Fontaine",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Loïc Honet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Wenbin Liu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Louan Mol",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Georges Niget",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Elise Paznokas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Sébastien Robert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Thomas Smoes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Wendi Tan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Jay Armas",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Nicolas Boulanger",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Andrea Campoleoni",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Nathalie Deruelle",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Adrien Druart",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Guillaume Faye",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Gaston Giribet",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Gabriel Andres Piovano",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Adam Pound",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         },
+         {
+          "name": "Alexander Sevrin",
+          "role": "Nhà khoa học liên kết (affiliated scientist)",
+          "url": "https://ptm.ulb.be/information"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ptm.ulb.be/information"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Vrije Universiteit Brussel — Theoretical Physics và Gravitational Waves (HEP@VUB)",
+     "type": "university",
+     "research": "String theory và holography (entanglement và spacetime, holographic thermalization, black holes, complexity và quantum chaos), geometry của string dualities; gravitational waves (cosmological stochastic background, LIGO-Virgo-KAGRA, Einstein Telescope); phenomenology beyond the Standard Model (cosmological phase transitions, cosmic defects).",
+     "url": "https://hep.research.vub.be/theoretical-physics",
+     "coverage": "full",
+     "structure": "Các nhóm lý thuyết trong chương trình nghiên cứu chiến lược HEP@VUB của Department of Physics; nhóm thực nghiệm của VUB (CMS, IceCube, radio) thuộc IIHE.",
+     "structureUrl": "https://hep.research.vub.be/groups",
+     "scopeNote": "Theo trang Theoretical Physics và trang People của HEP@VUB (12/2026). Nhóm phenomenology và gravitational waves của Alberto Mariotti đã ghi trong mục IIHE nên không ghi lại.",
+     "units": [
+      {
+       "name": "Theoretical Physics (string theory và holography)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, VUB",
+       "topics": "String theory, holography, black holes, quantum chaos và complexity, gravitational waves.",
+       "url": "https://hep.research.vub.be/theoretical-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ben Craps",
+          "role": "Giáo sư",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Alexander Sevrin",
+          "role": "Giáo sư",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Christoph Uhlemann",
+          "role": "Giáo sư",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Vijay Balasubramanian",
+          "role": "Giáo sư (10%)",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Oleg Evnin",
+          "role": "Giáo sư khách mời (guest professor)",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Daniel Thompson",
+          "role": "Giáo sư khách mời (guest professor)",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Pratik Nandy",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Andrew Rolph",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Paolo Vallarino",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Enrico Di Salvo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Seppe Geukens",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Niranjan Kamath",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Gabriele Pascuzzi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Giacomo Petruzzelli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         },
+         {
+          "name": "Mairi Sakellariadou",
+          "role": "Danh dự (emeritus)",
+          "url": "https://hep.research.vub.be/theoretical-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hep.research.vub.be/theoretical-physics",
+         "https://hep.research.vub.be/people-0"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leuven",
+   "city": "Leuven",
+   "coordinates": [
+    4.7,
+    50.88
+   ],
+   "institutions": [
+    {
+     "name": "KU Leuven — Institute for Theoretical Physics (ITF)",
+     "type": "university",
+     "research": "High Energy Physics và Relativistic Field Theory: string theory, holography, supergravity, black holes, de Sitter space và quantum cosmology, swampland, string phenomenology; gravitational waves (ETpathfinder, Einstein Telescope, LIGO-Virgo-KAGRA data analysis).",
+     "url": "https://itf.fys.kuleuven.be/",
+     "coverage": "limited",
+     "structure": "Institute for Theoretical Physics thuộc Department of Physics and Astronomy, Faculty of Science (Celestijnenlaan 200D); nhóm High Energy Physics and Relativistic Field Theory là một phần của ITF.",
+     "structureUrl": "https://itf.fys.kuleuven.be/",
+     "scopeNote": "Website ITF (itf.fys.kuleuven.be) không mở được cả bằng trình duyệt lẫn công cụ fetch (12/2026). Danh sách dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Leuven U.\" hoặc \"KU Leuven, Dept. Phys. Astron.\" từ 06/2025, chỉ giữ người có bài hep-th/gr-qc hoặc thuộc nhóm gravitational waves; bỏ nuclear physics (IKS) và người không xác định được lĩnh vực. Chức danh theo hồ sơ INSPIRE nếu có.",
+     "units": [
+      {
+       "name": "High Energy Physics and Relativistic Field Theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Theoretical Physics, KU Leuven",
+       "topics": "String theory, holography, supergravity, black holes, quantum cosmology, de Sitter, swampland.",
+       "url": "https://itf.fys.kuleuven.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nikolay Bobev",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Thomas Hertog",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Thomas Van Riet",
+          "role": "Cán bộ cấp cao (senior, theo INSPIRE)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dionysios Anninos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Dudal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gongrui Cheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Philipe De Fabritiis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Igal Arav",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ali Seraj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hynek Paul",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lihan Guo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Maxim D. Jockwer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marina David",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ludovico Machet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Llibert Aresté Saló",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Seppe J. Staelens",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Filippo Revello",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Niccolò Cribiori",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Siyul Lee",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tom van der Steen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Gravitational waves (ETpathfinder, Einstein Telescope)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, KU Leuven",
+       "topics": "Gravitational waves, LIGO-Virgo-KAGRA, ETpathfinder, Einstein Telescope.",
+       "url": "https://www.kuleuven.be/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tjonnie G.F. Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Isaac C.F. Wong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "W.-F. Hsu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Simon Maenaut",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "S. Mellaerts",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Leuven%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mons",
+   "city": "Mons",
+   "coordinates": [
+    3.95,
+    50.45
+   ],
+   "institutions": [
+    {
+     "name": "Université de Mons — Service de Physique de l'Univers, Champs et Gravitation",
+     "type": "university",
+     "research": "Higher-spin gauge theories và higher-spin gravity (chiral, Carrollian holography, twistors), asymptotic symmetries, gravitational waves và extreme mass ratio inspirals, BV-AKSZ quantization, duality trong gravity, quantum field theory.",
+     "url": "https://web.umons.ac.be/pucg/",
+     "coverage": "full",
+     "structure": "Service thuộc Department of Physics, Faculty of Sciences; nằm trong centre AGIF (Algèbre, Géométrie et Interactions Fondamentales) và institute COMPLEXYS.",
+     "structureUrl": "https://web.umons.ac.be/pucg/equipe/",
+     "scopeNote": "Theo trang Équipe của service (12/2026); bỏ alumni.",
+     "units": [
+      {
+       "name": "Physique de l'Univers, Champs et Gravitation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, UMONS",
+       "topics": "Higher-spin theories, asymptotic symmetries, gravitational waves, holography, BV formalism.",
+       "url": "https://web.umons.ac.be/pucg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolas Boulanger",
+          "role": "Professeur Ordinaire, Chef de Service",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Andrea Campoleoni",
+          "role": "Maître de Recherches du F.R.S.-FNRS",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Laura Donnay",
+          "role": "Chercheuse Qualifiée du F.R.S.-FNRS",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Evgeny Skvortsov",
+          "role": "Chercheur Qualifié du F.R.S.-FNRS",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Maxim Grigoriev",
+          "role": "Giáo sư thỉnh giảng (MIS Ulysse F.R.S.-FNRS)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Yves Brihaye",
+          "role": "Danh dự (emeritus)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Philippe Spindel",
+          "role": "Danh dự (emeritus)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Felipe Figueroa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Maria Foteini Kallimani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Simon Pekar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Gabriel Andres Piovano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Richard Van Dongen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Matthieu Vilatte",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Thomas Basile",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Arnaud Delfante",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Jordan François",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Josh O'Connor",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Mattia Serrani",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Per Sundell",
+          "role": "Cộng tác viên khoa học (collaborateur scientifique)",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "William Delplanque",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Ivan Dneprov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Guillaume Lhost",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Nicolas Maindiaux",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Mikhail Markov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Lea Mele",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         },
+         {
+          "name": "Sylvain Thomée",
+          "role": "Nghiên cứu sinh",
+          "url": "https://web.umons.ac.be/pucg/equipe/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://web.umons.ac.be/pucg/equipe/",
+         "https://web.umons.ac.be/pucg/en/team/phd-students/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BEL",
+ "checked": "2026-12-19",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://iihe.ac.be/people/"
+}

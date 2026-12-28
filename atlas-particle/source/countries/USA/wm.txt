@@ -1,0 +1,32 @@
+@city williamsburg_va | Williamsburg, VA | -76.71, 37.27 | state=VA
+@inst William & Mary — Department of Physics
+city: williamsburg_va
+type: university
+url: https://www.wm.edu/as/physics/
+research: Neutrino physics (DUNE, NOvA, MINERvA), Hadron và nuclear physics (GlueX, CLAS, Hall C, BESIII), theoretical particle physics.
+coverage: limited
+structure: William & Mary — Department of Physics.
+structureUrl: https://www.wm.edu/as/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation William & Mary (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino physics (DUNE, NOvA, MINERvA)
+parent: William & Mary
+topics: Neutrino physics (DUNE, NOvA, MINERvA)
+url: https://www.wm.edu/as/physics/
+src: https://inspirehep.net/literature?q=aff%20%22William%20&%20Mary%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Patricia Vahle; Mike Kordosky; Jeff Nelson; Erika Catano-Mur; Z. Ahmad Dar; Robin James; Oscar Moreno-Palacios; Carlos Pernas; Paul Bishop; Jozef Trokan-Tenorio; L. Zazueta
+
+#unit Hadron và nuclear physics (GlueX, CLAS, Hall C, BESIII)
+parent: William & Mary
+topics: Hadron và nuclear physics (GlueX, CLAS, Hall C, BESIII)
+url: https://www.wm.edu/as/physics/
+src: https://inspirehep.net/literature?q=aff%20%22William%20&%20Mary%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Justin Stevens; E.S. Smith; Cristiano Fanelli; Eric Fuchey; D. Holmberg; H. Egiyan; J. Chen; W.B. Li; A. Bandari; P. Bosted; Nathaniel Dene Hoffman; Meike Kuessner; Hao Li; Karthik Suresh; P. Moran; S. Arrigo; L. Lorenti; K. Scheuer; Ezekiel Wertz; Katherine Evans; Cole Granger; James Giroux
+
+#unit Theoretical particle physics
+parent: William & Mary
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.wm.edu/as/physics/
+src: https://inspirehep.net/literature?q=aff%20%22William%20&%20Mary%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Wei Qiu; Kostas Orginos; Christopher D. Carone; Jozef J. Dudek; Andrew W. Jackura; Yamil Cahuana Medrano; Selin Aşmanoğlu; Alexandru-Mihail Sturzu; Christina Cocuzza; Kevin Braga; Kiminad A. Mamo; Wyatt A. Smith
+

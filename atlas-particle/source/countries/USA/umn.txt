@@ -1,0 +1,39 @@
+@city minneapolis_mn | Minneapolis, MN | -93.27, 44.98 | state=MN
+@inst University of Minnesota — School of Physics and Astronomy
+city: minneapolis_mn
+type: university
+url: https://cse.umn.edu/physics
+research: CMS, Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K), SuperCDMS, TH (FTPI).
+coverage: limited
+structure: University of Minnesota — School of Physics and Astronomy.
+structureUrl: https://cse.umn.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Minnesota (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Minnesota
+topics: CMS
+url: https://cse.umn.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Roger Rusack; Jeremiah Mans; Nadja Strobbe; Alpana Alpana; Bryan James Crossman; William James Jackson; Charles Maxwell Kapsiak; Devin Mahon; Badder Marzocchi; Onuray Sancar; Rohith Saradhy; Michael David Krohn; Michael Revering; Shilpi Jain; Bhargav Madhusudan Joshi
+
+#unit Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K)
+parent: Minnesota
+topics: Neutrino physics (DUNE, NOvA, MicroBooNE, Super-K)
+url: https://cse.umn.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marvin Marshak; Kenneth J. Heller; Greg Pawloski; Andrew Furmanski; Michael Wilking; Hajime Muramatsu; Yuri Bae; Joshua L. Barrow; Janelly Bautista; Mattia Fani'; Daniel Faragher; Miguel Angel Hernandez Morquecho; Katherine Hildebrandt; Ankip Kumar; Savannah Lehrman; Steven Metallo; William Miller; Cooper Nesmith; Jeongsoo Park; Gracee Patel; Eran Rea; Allison Schroeder; Shaowei Wu; N. Pallat; C. Hilgenberg; B. Irwin; Colin Weber; J. Bian; K. Kaess; M. Nixon; M. Strait; B. Utt; Zhenxiong Xie
+
+#unit SuperCDMS
+parent: Minnesota
+topics: SuperCDMS
+url: https://cse.umn.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | P. Cushman; S. Fallows; Y. Liu; H. Neog; S. Pandey; E. Tanner; Z. Williams
+
+#unit TH (FTPI)
+parent: Minnesota
+topics: TH (FTPI)
+url: https://cse.umn.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Minnesota%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Keith A. Olive; Maxim Pospelov; Tony Gherghetta; Joseph I. Kapusta; Zhen Liu; Ishmam Mahbub; Erwin H. Tanin; Peiran Li; Wenqi Ke; Maria Kay Neuzil; Stephen E. Henrich
+

@@ -1,0 +1,18 @@
+@city maynooth | Maynooth | -6.59, 53.38 | -18, -10
+@inst Maynooth University — Department of Theoretical Physics
+city: maynooth
+type: university
+url: https://www.maynoothuniversity.ie/theoretical-physics
+research: Lattice QCD at finite temperature và density (FASTSUM), hadron spectral functions.
+coverage: limited
+structure: Department of Theoretical Physics, Maynooth University.
+structureUrl: https://www.maynoothuniversity.ie/theoretical-physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "NUIM, Maynooth" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Lattice QCD
+parent: Department of Theoretical Physics, Maynooth University
+topics: Lattice QCD, finite temperature, spectral functions, FASTSUM
+url: https://www.maynoothuniversity.ie/theoretical-physics
+src: https://inspirehep.net/literature?q=aff%20%22NUIM%2C%20Maynooth%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jon-Ivar Skullerud; Rachel Horohan D'Arcy
+

@@ -1,0 +1,60 @@
+@city suwon | Suwon | 126.98, 37.29 | state=Gyeonggi
+@inst Sungkyunkwan University (SKKU) — Department of Physics
+city: suwon
+type: university
+url: https://physics.skku.edu/
+research: ALICE, CMS, Neutrino physics (Super-K/Hyper-K, IceCube), SND, Theoretical particle physics, PHENIX, Belle II.
+coverage: limited
+structure: Sungkyunkwan University (SKKU) — Department of Physics.
+structureUrl: https://physics.skku.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sungkyunkwan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: SKKU
+topics: ALICE
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hyun-Yong Lee; Joonsuk Bae; Yunseul Bae; Wooseok Ham; Beomkyu Kim; Sangwoo Park; Yongwook Baek; Dongguk Kim
+
+#unit CMS
+parent: SKKU
+topics: CMS
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Intae Yu; Younghoon Lee; Minuk Choi
+
+#unit Neutrino physics (Super-K/Hyper-K, IceCube)
+parent: SKKU
+topics: Neutrino physics (Super-K/Hyper-K, IceCube)
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Kwon; S. Hong; MyeongJae Lee; J.W. Seo; T. Kim; S. Minji; C.D. Rho; M. Shin
+
+#unit SND
+parent: SKKU
+topics: SND
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ki-Young Choi; S.M. Yoo
+
+#unit Theoretical particle physics
+parent: SKKU
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoonbai Kim; Erdenebulgan Lkhagvadorj
+
+#unit PHENIX
+parent: SKKU
+topics: PHENIX
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | June-Young M. Lee
+
+#unit Belle II
+parent: SKKU
+topics: Belle II
+url: https://physics.skku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kyungho Kim
+

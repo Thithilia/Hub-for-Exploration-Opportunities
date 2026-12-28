@@ -1,0 +1,24 @@
+@city pisa | Pisa | 10.40, 43.72
+
+@inst Scuola Normale Superiore — Nhóm Vật lý lý thuyết năng lượng cao
+city: pisa
+type: university
+url: https://www.heptheory.sns.it/
+research: Phenomenology particle physics và vị, electroweak symmetry breaking và dark matter, early-universe cosmology và field theory trong không thời gian cong, string theory và higher-spin theory.
+coverage: full
+structure: Nhóm Theoretical physics của Lớp Khoa học, Scuola Normale Superiore (Pisa), làm việc chung với Đại học Pisa và INFN Pisa trong khu Pontecorvo.
+structureUrl: https://www.heptheory.sns.it/people
+scope: Danh sách đầy đủ theo trang People của nhóm (12/2026). Nhóm lý thuyết của Đại học Pisa đăng danh sách trong khung nhúng không đọc được nên chưa đưa vào.
+
+#unit SNS Theoretical Physics Group
+parent: Scuola Normale Superiore
+topics: Phenomenology vị, electroweak symmetry breaking, dark matter, early-universe cosmology, string theory.
+url: https://www.heptheory.sns.it/
+src: https://www.heptheory.sns.it/people
+p: Augusto Sagnotti | GS
+pp: PGS | Enrico Trincherini; Guilherme Pimentel
+p: Riccardo Barbieri | EM
+p: Dario Buttazzo | Nghiên cứu viên INFN (liên kết)
+p: Alessandro Vichi | Phó giáo sư Đại học Pisa (liên kết)
+pp: PD | Nicole Righi; Laura Engelbrecht; Carlos Duaso Pueyo; Giacomo Brunello; Majid Ekhterachian; Chrysoula Markou; Sumer Jaitly; Emine Şeyma Kutluk; Facundo Rost; Salvatore Raucci
+pp: NCS | Chen Yang; Tom Westerdijk; Craig Clark; Andrea Di Lecce; Leonardo Juliano; Rajat Sharma; Ipak Fadakar; Behrang Tafreshi; Alessandro Musmeci

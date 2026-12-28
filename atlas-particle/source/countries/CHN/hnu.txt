@@ -1,0 +1,32 @@
+@city changsha | Changsha | 112.94, 28.23 | state=Hunan
+@inst Hunan University — School of Physics and Electronics
+city: changsha
+type: university
+url: https://www-en.hnu.edu.cn/
+research: Theoretical particle physics, BESIII, LHCb.
+coverage: limited
+structure: Hunan University — School of Physics and Electronics.
+structureUrl: https://www-en.hnu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hunan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Hunan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www-en.hnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hunan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhen Fang; Shan Cheng; Jian-Ming Shen; De-Liang Yao; Wen-Yuan Peng; Ze-Rui Liang; Qin-He Yang
+
+#unit BESIII
+parent: Hunan University
+topics: BESIII
+url: https://www-en.hnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hunan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shanshan Li; Zirong Song; Xin Wang; Zhuojun Chen; Yun Zeng; Qiutian Tao; Heng Ma; Jie-Sheng Yu; Shu-Lei Zhang
+
+#unit LHCb
+parent: Hunan University
+topics: LHCb
+url: https://www-en.hnu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Hunan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ling-Yun Dai; Tiange Li
+

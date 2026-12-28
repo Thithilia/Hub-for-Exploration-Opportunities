@@ -1,0 +1,24 @@
+@inst Institute of Theoretical Physics, Chinese Academy of Sciences (ITP-CAS)
+city: beijing
+type: institute
+url: https://english.itp.cas.cn/
+research: Theoretical particle physics, BESIII.
+coverage: limited
+structure: Institute of Theoretical Physics (ITP), Chinese Academy of Sciences.
+structureUrl: https://english.itp.cas.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beijing, Inst. Theor. Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: ITP-CAS
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.itp.cas.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Theor.%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yugen Lin; Yongjun Xu; Ji-Hao Wang; Li Li; De-liang Zhong; Yu-Cheng Wang; Zhe Feng; Jie-qiang Wu; Song He; Xuhang Jiang; Ningqiang Song; Feng-Kun Guo; Yuyu Mo; Sheng-Lin Liu; Pirzada; Haotian Huangfu; Zi-Qiang Chen; Jiahao Liu; Limin Zeng; Matti Järvinen; Xiao-Nan Zhang; Zhiming Cai; Gang Yang; Jiang Yan; Jian-Ping Ma; Yong-Xiang Su; Jiang-Hao Yu; Zheng Gong; Cheng-Jun Fang; Yong-Kang Li; Fan Zhu; Chandramouli Chowdhury; Xiong-Hui Cao; Xiaomei Li; Cheng Peng; Jin Min Yang; Ali Muhammad; Chao Wu; Oleksandr Tomalak; Chushun Tian; Bing-Song Zou
+
+#unit BESIII
+parent: ITP-CAS
+topics: BESIII
+url: https://english.itp.cas.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Theor.%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Guang Yang; X.C. Ai; S. Du; B.C. Ke; D.M. Li; Hai-Jun Li; S.X. Li; Yi Liu; Y.H. Lyu; M.H. Shi; W.C. Yan; Yi-Han Yu; Han Zhang; Yu-Xiang Zhang; S.J. Zhao; X.L. Du
+

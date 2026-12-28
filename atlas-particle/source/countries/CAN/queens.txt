@@ -1,0 +1,25 @@
+@city kingston_on | Kingston, ON | -76.49, 44.23 | state=ON
+@inst Queen's University — Department of Physics, Engineering Physics and Astronomy (McDonald Institute)
+city: kingston_on
+type: university
+url: https://www.queensu.ca/physics/
+research: Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube), TH (Arthur B. McDonald Institute).
+coverage: limited
+structure: Queen's University — Department of Physics, Engineering Physics and Astronomy (McDonald Institute).
+structureUrl: https://www.queensu.ca/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Queen's (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube)
+parent: Queen's
+topics: Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube)
+url: https://www.queensu.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Queen%27s%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Arthur B. McDonald; Mark Chen; Ken Clark; Philippe Di Stefano; Alex Wright; Wolfgang Rau; Peter Skensved; Nahee Park; R.D. Martin; Guillaume Giroux; Chloe Lefebvre; Jasmine Corning; A. Allega; M.R. Anderson; R. Bayes; S. Cheng; R. Dehghani; M.M. Depatie; J. Grove; B. Hreljac; S. Kaluzienski; B. Krar; S. Manecki; D. Morris; J. Page; S. Riccetto; S. Yu; S. Pal; M. Ward; M.A. Bigentini; C.E. Bina; J. Brachman; B. Cai; R. Crampton; M. Dunford; E. Ellingwood; G. Killaire; S. Langrock; A. Maru; J. Mason; S. Mohanty; A. Murray; M. Needs; G. Oliviéro; T.R. Pollmann; F. Rad; S. Seth; T. Sonley; J. Sosiak; P. Taylor; C. Tierney; R. Turcotte-Tardif; S. Viel; R. Wormington; A. Garai; P. Giampa; D. Goeldi; P. Gorel; S. Haskins; J. Hucker; B. Broerman; J. Corbett; H. Hawley-Herrera; Michela Lai; Théo Hugues; Anantha Padmanabhan; Fred Schuckman; Eleanor Fascione; Richard Germond; Ryan Underwood; J. Cooley; R. Soni; K. Dering; Zoe Brisson-Tsavoussis; Patrick Hatch; B. Owens; J. Thwaites; Muad Ghaith; Alexander Hayes; Jennika McIntosh; Austin de St Croix; S.J. Sekula; Tianai Ye
+
+#unit TH (Arthur B. McDonald Institute)
+parent: Queen's
+topics: TH (Arthur B. McDonald Institute)
+url: https://www.queensu.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Queen%27s%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joseph Bramante; Aaron C. Vincent; Rohan Kulkarni; Anupam Ray; Melissa D. Diamond; Qinrui Liu; Yilda Boukhtouchen; Andrew Buchanan; Zachary S.C. Picker; Jungjoon Leo Kim
+

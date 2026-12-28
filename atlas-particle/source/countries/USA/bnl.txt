@@ -1,0 +1,74 @@
+@city upton_ny | Upton, NY | -72.88, 40.87 | state=NY
+@inst Brookhaven National Laboratory — Physics Department
+city: upton_ny
+type: institute
+url: https://www.bnl.gov/physics/
+research: MicroBooNE, DUNE, ATLAS, STAR, accelerator physics, theoretical particle physics, detector R&D, sPHENIX và ePIC, PROSPECT.
+coverage: limited
+structure: Brookhaven National Laboratory — Physics Department.
+structureUrl: https://www.bnl.gov/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation BNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit MicroBooNE
+parent: BNL
+topics: MicroBooNE
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mary Bishai; Wenqiang Gu; Yichen Li; Sergey Martynenko; Xin Qian; Haiwang Yu; Chao Zhang; Jay Hyun Jo; Michael Kirby; Nitish Nayak; Veljko Radeka; Brett Viren; Yousen Zhang; Dmitri Torbunov
+
+#unit DUNE
+parent: BNL
+topics: DUNE
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mateus Carneiro; Milind Diwan; Niccolo Gallice; Shanshan Gao; Diana Méndez; James Stewart; Matteo Vicenzi; Elizabeth Worcester; Matthew Worcester; B. Yu; Amit Bashyal; Douglas Benjamin; Jacob Calcutt; Gabriella Carini; Peter B. Denton; Grzegorz Deptuch; Lingyun Ke; Steve Kettell; Steven Linden; Xuyang Ning; Giovanni Pinaroli; Sergio Rescia; Wei Shi; Shaochun Tang; Karla Tellez Giron Flores; Vladimir Tishchenko; Guang Yang; Jack Fried; M. Potekhin; Manhong Zhao
+
+#unit ATLAS
+parent: BNL
+topics: ATLAS
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hucheng Chen; Haider Abidi; Ketevi Adikle Assamagan; Michael Begel; Liza Brost; Sofia Cella; Gabriele D'Amen; Johannes Elmsheuser; Georgios Iakovidis; Raees Ahmad Khan; Alexei Klimentov; Mounia Laassiri; Ang Li; David Lynn; Hong Ma; Tadashi Maeno; Jamie Nagle; Paul Nilsson; Denis Oliveira Damazio; Dennis Perepelitsa; Marc-Andre Pleier; Srinivasan Rajagopalan; Andrea Sciandra; Punit Sharma; Marcos Vinicius Silva Oliveira; Sahibjeet Singh; Scott Snyder; Peter Alan Steinberg; Stefania Antonia Stucci; R.E. Thornberry; Abraham Tishelman-Charny; Alessandro Tricoli; Alexander Undrus; Iza Veliscek; Christian Weber; Torre Wenaus; Shuwei Ye; Diallo Boye; Viviana Cavaliere; Yeonju Go; Eric Lancon; Hongbin Liu; Sruthy Jyothi Das; Ejiro Naomi Umaka
+
+#unit STAR
+parent: BNL
+topics: STAR
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elke-Caroline Aschenauer; W. Christie; Xiaoxuan Chu; Dener De Souza Lemos; James Dunlop; Oleg Eyser; Yuri Fisyak; G. Reis Garcia; Jiangyong Jia; Ankush Reddy Kanuganti; Kolja Kauder; Jihee Kim; Alexander Kiselev; Jeffery Landgraf; Alexei Lebedev; Jeong-Hun Lee; Rongrong Ma; Akio Ogawa; Brian Page; Lijuan Ruan; Prashanth Shanmuganathan; Evgeny Shulga; Aihong Tang; O.D. Tsai; Chun Yuen Tsang; Zhoudunming Tu; Thomas Ullrich; Gene Van Buren; Flemming Videbæk; Jason Webb; Cheuk-Ping Wong; Zhengqiao Zhang; Alexander Jentsch; Jerome Lauret; Prithwish Tribedy; Jan Vanek
+
+#unit Accelerator physics
+parent: BNL
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Georg H. Hoffstaetter; Alexei Blednykh; Derong Xu; William Bergan
+
+#unit Theoretical particle physics
+parent: BNL
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Swagato Mukherjee; Fei Yao; João Barata; Xiang Gao; Peter Petreczky; Hooman Davoudiasl; Zhite Yu; Farid Salazar; Shaswat Tiwari; Clara Del Pio; Robert Szafron; Abhay Deshpande; Robert D. Pisarski; Sally Dawson; Peter A. Boyle; Taku Izubuchi; Dmitri E. Kharzeev
+
+#unit Detector R&D và instrumentation
+parent: BNL
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aleksey Bolotnikov; Gabriele Giacomini; V. Teotia; Praveen Kumar
+
+#unit sPHENIX và ePIC
+parent: BNL
+topics: sPHENIX và ePIC
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Nouicer; R.P. Pisani; Christopher Pinkenburg; Jin Huang; Joseph D. Osborn; Andrii Natochii; C.L. Woody; B. Azmoun; A. Bazilevsky; J.S. Haggerty; D.P. Morrison; E. O'Brien; M.L. Purschke; Frank Rathmann; T. Sakaguchi; S.P. Stoll; M. Chiu; E. Mannel
+
+#unit PROSPECT
+parent: BNL
+topics: PROSPECT
+url: https://www.bnl.gov/physics/
+src: https://inspirehep.net/literature?q=aff%20%22BNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Minfang Yeh; R. Rosero
+

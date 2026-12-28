@@ -1,0 +1,60 @@
+@city seoul | Seoul | 126.95, 37.46 | state=Seoul
+@inst Seoul National University — Department of Physics and Astronomy
+city: seoul
+type: university
+url: https://physics.snu.ac.kr/en
+research: CMS, ALICE, Neutrino physics (Super-K/Hyper-K), Theoretical particle physics, COSINE, Detector R&D và instrumentation, PHENIX.
+coverage: limited
+structure: Seoul National University — Department of Physics and Astronomy.
+structureUrl: https://physics.snu.ac.kr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Seoul National University
+topics: CMS
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Un Ki Yang; Inkyu Park; Ian James Watson; Jaehyeok Choi; Won Jun; Hyunyong Kim; Jae Sung Kim; Taehyun Kim; Young Wan Kim; Sang Hyun Ko; Jason Sang Hun Lee; Byung Hun Oh; Jongwon Shin; Inseok Yoon; Seung-Sup B. Lee; John Leslie Almond; Ji Hwan Bhyun; Sung Bin Oh; Hyon San Seo; Sungjung Kim; Dong Hyun Kim; Woohyeon Heo; Wonseok Jang; Youn Jung Roh; Hyukjoon Kwon; Minseok Oh; Da Young Kang; Byeonghak Ko; Younghoon Lee
+
+#unit ALICE
+parent: Seoul National University
+topics: ALICE
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | In Kwon Yoo; Eun Joo Kim; Junghoon Justin Park; Minwoo James Kim; Changhwan Choi; Meike Charlotte Danisch; Su-Jeong Ji; Hyeongbin Kang; Hyunji Lim; Seong-Yeop Lim; Seoyoung Noh; Jongho Oh; Jaehyeok Ryu; Krista Lizbeth Smith; Hyeong Won Yu
+
+#unit Neutrino physics (Super-K/Hyper-K)
+parent: Seoul National University
+topics: Neutrino physics (Super-K/Hyper-K)
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jonghee Yoo; Sunghoon Jung; M. Jo; J.Y. Yang
+
+#unit Theoretical particle physics
+parent: Seoul National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sin Kyu Kang; Soo-Jong Rey; Kabgyun Jeong; Hyunwoo Oh; Huijoon Sohn; Dongmin Gang; Byoungyoon Park; Seokhyeon Song; Seungjoo Baek; Jae Hyeok Chang; Augniva Ray
+
+#unit COSINE
+parent: Seoul National University
+topics: COSINE
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seunghwan Choi; H.W. Joo
+
+#unit Detector R&D và instrumentation
+parent: Seoul National University
+topics: Detector development, instrumentation
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Myeonghun Park
+
+#unit PHENIX
+parent: Seoul National University
+topics: PHENIX
+url: https://physics.snu.ac.kr/en
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seong Hyeon Park
+

@@ -1,0 +1,24 @@
+@inst Korea Institute for Advanced Study (KIAS)
+city: seoul
+type: institute
+url: https://www.kias.re.kr/
+research: Theoretical particle physics, IceCube.
+coverage: limited
+structure: Korea Institute for Advanced Study (KIAS).
+structureUrl: https://www.kias.re.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea Inst. Advanced Study, Seoul (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: KIAS
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.kias.re.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pyungwon Ko; Eung Jin Chun; Piljin Yi; Kwang Sik Jeong; Hyun-Chul Kim; Kyung-Sun Lee; Jaehyeok Choi; Minsung Kim; Jiakang Bao; Kiyoharu Kawana; Bin Xu; Yu-Hui Zheng; Yuan Yin; Joern Kersten; Ahmed Hammad; Adil Jueid; Shaun D. Hampton; Pantelis Panopoulos; Gideon Vos; Sanjoy Mandal; Sungjoon Kim; Raymundo Ramos; Seodong Shin; Taewook Youn; Seong Chan Park; Merlin Reichard; Chang Sub Shin; Ban Lin; Jaehoon Jeong; Tabasum Rahnuma
+
+#unit IceCube
+parent: KIAS
+topics: IceCube
+url: https://www.kias.re.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jinheung Kim
+

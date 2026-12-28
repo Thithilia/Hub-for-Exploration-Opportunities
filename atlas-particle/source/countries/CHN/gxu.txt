@@ -1,0 +1,25 @@
+@city nanning | Nanning | 108.32, 22.82 | state=Guangxi
+@inst Guangxi University — School of Physical Science and Technology
+city: nanning
+type: university
+url: https://en.gxu.edu.cn/
+research: BESIII, Detector R&D và instrumentation.
+coverage: limited
+structure: Guangxi University — School of Physical Science and Technology.
+structureUrl: https://en.gxu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Guangxi U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Guangxi University
+topics: BESIII
+url: https://en.gxu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Guangxi%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hongbang Liu; Zhong-Peng Li; Yunting Gu
+
+#unit Detector R&D và instrumentation
+parent: Guangxi University
+topics: Detector development, instrumentation
+url: https://en.gxu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Guangxi%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Xiang Huang; Junyou Chen; Jinghuan Xu
+

@@ -1,0 +1,39 @@
+@city new_haven_ct | New Haven, CT | -72.93, 41.31 | state=CT
+@inst Yale University — Department of Physics và Wright Laboratory
+city: new_haven_ct
+type: university
+url: https://physics.yale.edu/
+research: ATLAS, Heavy-ion (ALICE, STAR, sPHENIX), Neutrino và precision (Wright Lab, theoretical particle physics.
+coverage: limited
+structure: Yale University — Department of Physics và Wright Laboratory.
+structureUrl: https://physics.yale.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yale (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Yale
+topics: ATLAS
+url: https://physics.yale.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Yale%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sarah Marie Demers; Paul Louis Tipton; Keith Baker; Jesse Nicole Farr; Arianna Gemma Garcia Caffaro; Theodota Lagouri; Elise Maria Le Boulicaut Ennis; Richard D. Li; Gregory Douglas Penn; Gianantonio Pezzullo; Nathan Suri; Mira Varma; Chase Owen Shimmin; Jingjing Pan
+
+#unit Heavy-ion (ALICE, STAR, sPHENIX)
+parent: Yale
+topics: Heavy-ion (ALICE, STAR, sPHENIX)
+url: https://physics.yale.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Yale%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John William Harris; Helen Louise Caines; Nikolai Smirnov; Mesut Arslandok; Sierra Lisa Cantway; Laura Brittany Havener; Morgan Bailey Knuesel; Bradyn Scott Quintard; Josephine Grace Rose; Zoltan Varga; Ryan James Hamilton; Emily Grace Pottebaum; Ananya Rai; E. Finch; Andrew Christopher Tamis; Isaac Mooney; Iris Ponce Pinto; Youqi Song
+
+#unit Neutrino và precision (Wright Lab
+parent: Yale
+topics: Neutrino và precision (Wright Lab
+url: https://physics.yale.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Yale%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | DUNE, PROSPECT, IceCube, CUORE): Karsten Heeger; R. Maruyama; David C. Moore; Rohit Raut; Tyler Stokes; James Wilhelmi; M.P. Watts; G. Richardson; L. Darroch
+
+#unit Theoretical particle physics
+parent: Yale
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.yale.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Yale%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | David Poland; Ian Moult; Kyle Lee; Li-Yuan Chiang
+

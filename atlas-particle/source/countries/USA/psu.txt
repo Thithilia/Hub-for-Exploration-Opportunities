@@ -1,0 +1,32 @@
+@city university_park_pa | University Park, PA | -77.86, 40.80 | state=PA
+@inst Pennsylvania State University — Department of Physics
+city: university_park_pa
+type: university
+url: https://science.psu.edu/physics
+research: theoretical particle physics, IceCube, LZ và Project 8.
+coverage: limited
+structure: Pennsylvania State University — Department of Physics.
+structureUrl: https://science.psu.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Penn State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: Penn State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://science.psu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Penn%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Radu Roiban; Anna M. Staśto; Zoltan Fodor; TaeHun Kim; Carlos Blanco; Irina Mocioiu
+
+#unit IceCube
+parent: Penn State
+topics: IceCube
+url: https://science.psu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Penn%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | D.F. Cowen; Derek B. Fox; J.J. DeLaunay; Kayla Leonard DeHolton; Y.T. Liu; Koustav Chandra; Divya Singh; Leo Tsukada
+
+#unit LZ và Project 8
+parent: Penn State
+topics: LZ và Project 8
+url: https://science.psu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Penn%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.C. Carmona-Benitez; L. de Viveiros; M. Carter; Y.T. Chin; J. Genovesi; K. Wild; W. Zha; S. Bhagvati; M.J. Brandsema; R. Mueller; A. Ziegler; A. Baldoni
+

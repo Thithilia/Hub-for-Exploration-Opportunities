@@ -1,0 +1,38 @@
+@inst Beihang University — School of Physics
+city: beijing
+type: university
+url: https://ev.buaa.edu.cn/
+research: CMS, Theoretical particle physics, PandaX, BESIII.
+coverage: limited
+structure: Beihang University — School of Physics.
+structureUrl: https://ev.buaa.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beihang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Beihang University
+topics: CMS
+url: https://ev.buaa.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beihang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hong Gao; Tongguang Cheng; Longsheng Tan; Liu-Lin Wang; Li Yuan; Tahir Javaid
+
+#unit Theoretical particle physics
+parent: Beihang University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://ev.buaa.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beihang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Li-Sheng Geng; Jun-Xu Lu; Xiao-Ping Wang; Ji-Heng Guo; Ming Li; Yan Liu; Yizhe Zhou
+
+#unit PandaX
+parent: Beihang University
+topics: PandaX
+url: https://ev.buaa.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beihang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Caohan Cheng; Yuxin Cui; Xunan Guo; Chencheng Han; Yueqiang Tian; Xiaopeng Zhou
+
+#unit BESIII
+parent: Beihang University
+topics: BESIII
+url: https://ev.buaa.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beihang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zhenghuan Wang; Haoyue Xu
+

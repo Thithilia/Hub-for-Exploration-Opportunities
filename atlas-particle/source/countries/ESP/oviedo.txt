@@ -1,0 +1,24 @@
+@city oviedo | Oviedo | -5.85, 43.36
+@inst Universidad de Oviedo — Experimental High Energy Physics (CMS) và Theoretical Physics
+city: oviedo
+type: university
+url: https://www.uniovi.es/
+research: CMS (top quark, Higgs, electroweak physics, BSM searches, muon detector upgrade, machine learning và statistics), theoretical high energy physics (string theory, supergravity, holography, AdS/CFT, heavy-ion phenomenology).
+coverage: limited
+structure: Nhóm thực nghiệm (CMS) và nhóm lý thuyết thuộc Departamento de Física, Universidad de Oviedo; liên kết với Instituto Universitario de Ciencias y Tecnologías Espaciales de Asturias (ICTEA).
+structureUrl: https://www.uniovi.es/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "Oviedo U." từ 06/2025, chỉ giữ CMS và hep-th/hep-ph. Không có chức danh.
+
+#unit CMS
+parent: Departamento de Física, Universidad de Oviedo
+topics: CMS, top quark, Higgs, electroweak, BSM, muon system, machine learning.
+url: https://www.uniovi.es/
+src: https://inspirehep.net/literature?q=aff%20%22Oviedo%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Javier Cuevas; Isidro González Caballero; Javier Fernández Menéndez; Santiago Folgueras; José Enrique Palencia Cortezón; Pietro Vischia; Bárbara Álvarez González; Elena Aller Gutiérrez; Jorge Ayllón Torresano; Andrea Cardini; Javier del Riego Badas; Daniel Estrada Acevedo; Laura García Díaz; Pelayo Leguina; Miguel Obeso Menéndez; Javier Prado Pico; Sergio Sánchez Cruz; Alejandro Soto Rodríguez; Víctor Rodríguez Bouza; Andrea Trapote Fernández; Carlos Vico Villalba; Clara Ramón Álvarez
+
+#unit Theoretical high energy physics
+parent: Departamento de Física, Universidad de Oviedo
+topics: String theory, supergravity, holography, AdS/CFT, heavy-ion phenomenology.
+url: https://www.uniovi.es/
+src: https://inspirehep.net/literature?q=aff%20%22Oviedo%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yolanda Lozano; Carlos Hoyos; Diego Rodríguez-Gómez; Patrick Meessen; Adolfo Guarino; Niall T. Macpherson; Daniel Pablos; Antón F. Faedo; Daniele Musso; Álvaro Arboleya; Clara Roldán-Domínguez; Giuseppe Sudano; Andrea Conti; José M. Begines; Ignacio Carreño Bolla; Evangelos Afxonidis; Ricardo Stuardo; Francesco Mignosa; Erik Carrió

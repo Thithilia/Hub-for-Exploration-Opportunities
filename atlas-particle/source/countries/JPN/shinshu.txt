@@ -1,0 +1,18 @@
+@city matsumoto | Matsumoto | 137.98, 36.25 | state=Nagano
+@inst Shinshu University — Department of Physics
+city: matsumoto
+type: university
+url: https://www.shinshu-u.ac.jp/english/
+research: ATLAS và TH.
+coverage: limited
+structure: Shinshu University — Department of Physics.
+structureUrl: https://www.shinshu-u.ac.jp/english/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Shinshu University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS và TH
+parent: Shinshu University
+topics: ATLAS và TH
+url: https://www.shinshu-u.ac.jp/english/
+src: https://inspirehep.net/literature?q=aff%20%22Shinshu%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoji Hasegawa; Kentaro Kawade; Kazumi Okuyama
+

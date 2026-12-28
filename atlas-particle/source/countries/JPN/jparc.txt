@@ -1,0 +1,46 @@
+@city tokai | Tokai | 140.61, 36.45 | state=Ibaraki
+@inst J-PARC Center (KEK/JAEA) và JAEA Advanced Science Research Center
+city: tokai
+type: institute
+url: https://j-parc.jp/c/en/
+research: KOTO, Hadron và nuclear physics (J-PARC E-experiments, ASRC JAEA), Theoretical particle physics, Accelerator physics, Neutrino (KamLAND, JSNS2).
+coverage: limited
+structure: J-PARC Center (KEK/JAEA) và JAEA Advanced Science Research Center.
+structureUrl: https://j-parc.jp/c/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation J-PARC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit KOTO
+parent: J-PARC
+topics: KOTO
+url: https://j-parc.jp/c/en/
+src: https://inspirehep.net/literature?q=aff%20%22J-PARC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | T.K. Komatsubara; G.Y. Lim; T. Nomura; K. Shiomi; Hiroaki Watanabe
+
+#unit Hadron và nuclear physics (J-PARC E-experiments, ASRC JAEA)
+parent: J-PARC
+topics: Hadron và nuclear physics (J-PARC E-experiments, ASRC JAEA)
+url: https://j-parc.jp/c/en/
+src: https://inspirehep.net/literature?q=aff%20%22J-PARC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kiyoshi Tanida; Shoichi Hasegawa; Hiroyuki Sako; Ken'ichi Imai; Susumu Sato; Fumiya Oura; Satomi Nakasuga; Masaya Ichikawa; Kengo Ebata; Takeshi Harada
+
+#unit Theoretical particle physics
+parent: J-PARC
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://j-parc.jp/c/en/
+src: https://inspirehep.net/literature?q=aff%20%22J-PARC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Makoto Oka; Atsushi Hosaka; Masakiyo Kitazawa; Philipp Gubler; Guang-Juan Wang; Daisuke Fujii; Ahmad Jafar Arifi; Kei Suzuki
+
+#unit Accelerator physics
+parent: J-PARC
+topics: Accelerator science
+url: https://j-parc.jp/c/en/
+src: https://inspirehep.net/literature?q=aff%20%22J-PARC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tomohiro Takayanagi; Yasuhiro Kondo
+
+#unit Neutrino (KamLAND, JSNS2)
+parent: J-PARC
+topics: Neutrino (KamLAND, JSNS2)
+url: https://j-parc.jp/c/en/
+src: https://inspirehep.net/literature?q=aff%20%22J-PARC%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kaoru Inoue; Kiwamu Saito; Yuichi Oyama
+

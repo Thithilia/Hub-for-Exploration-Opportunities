@@ -1,0 +1,46 @@
+@city bloomington_in | Bloomington, IN | -86.53, 39.17 | state=IN
+@inst Indiana University Bloomington — Department of Physics
+city: bloomington_in
+type: university
+url: https://physics.indiana.edu/
+research: ATLAS, Neutrino physics (DUNE, MicroBooNE, NOvA), Hadron physics (BESIII, JPAC, STAR), TH (Lorentz violation, pheno), LHCb.
+coverage: limited
+structure: Indiana University Bloomington — Department of Physics.
+structureUrl: https://physics.indiana.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Indiana (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Indiana
+topics: ATLAS
+url: https://physics.indiana.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hal Evans; Sabine Wedam Lammers; Fred Luehring; Adriana Sandra Cruz; Casey Dominik Bellgraph; Jammel Brooks; Jae Jin Hong; Hsuan-Chu Lien; Jared Little; Christopher Meyer; Rabia Omar; Daniil Ponomarenko; Simone Sottocornola; Oleksii Toldaiev; Konstantin Zhukov; Gabriel Palacino
+
+#unit Neutrino physics (DUNE, MicroBooNE, NOvA)
+parent: Indiana
+topics: Neutrino physics (DUNE, MicroBooNE, NOvA)
+url: https://physics.indiana.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mark Messier; Jon Urheim; Rex Tayloe; Tanaz Mohayai; Ahmad Alqaisi; Casey Borden; Chuan-Yu Chang; Erin Ewart; Hannah Lemoine; Christopher Thomas Macias; Maria Manrique Plata; Francisco Martínez López; Brenna McConnell; Natalie Mujica-Schwahn; Alejandro Oranday; Tristan Schefke; Shuaixiang Zhang; A. Back; M. Rabelhofer; Amelia Binau; Albrun Marina Johnson; Anthony Kelly; H. Chen; T. Lackey
+
+#unit Hadron physics (BESIII, JPAC, STAR)
+parent: Indiana
+topics: Hadron physics (BESIII, JPAC, STAR)
+url: https://physics.indiana.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ryan Mitchell; Adam P. Szczepaniak; William Jacobs; Scott Wissink; Vanamali Shastry; Jonathan Gutierrez; Joshua Jackson; Vladimir Khachatryan; Benjamin Moses; Hong-Fei Shen; Zilong Chang
+
+#unit TH (Lorentz violation, pheno)
+parent: Indiana
+topics: TH (Lorentz violation, pheno)
+url: https://physics.indiana.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | V. Alan Kostelecky; Emilie Passemar; Raymond T. Co; Jorge S. Diaz; Ralf Lehnert; Matthew Mewes; Taegyu Lee; Xiangyu Jiang; W. Michael Snow
+
+#unit LHCb
+parent: Indiana
+topics: LHCb
+url: https://physics.indiana.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Indiana%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thomas Boettcher; Jiazhao Lin
+

@@ -1,0 +1,28 @@
+@city muenster | Münster | 7.63, 51.96
+
+@inst Universität Münster (Institut für Theoretische Physik, Institut für Kernphysik)
+city: muenster
+type: university
+url: https://www.uni-muenster.de/Physik/
+research: Lý thuyết: physics beyond the Standard Model và QCD, parton distribution functions (Klasen), lattice QCD (Heitger); thực nghiệm: neutrino astronomy IceCube (Kappes), neutrino mass KATRIN và tìm dark matter XENON (Weinheimer), meson physics và exotic particles (Khoukaz).
+coverage: leaders
+structure: Khoa Vật lý gồm Institute for Theoretical Physics và Institute of Nuclear Physics; trường đào tạo sau đại học GRK 2149 về neutrino và dark matter.
+structureUrl: https://www.uni-muenster.de/Physik.KP/en/forschen.shtml
+scope: Mới ghi trưởng nhóm theo trang nghiên cứu của Institute of Nuclear Physics và trang giới thiệu nhóm của Institute for Theoretical Physics. Nhóm heavy-ion collisions ALICE (nuclear physics) không đưa vào.
+
+#unit Elementary particle theory
+parent: Institut für Theoretische Physik
+topics: Physics beyond the Standard Model, QCD và parton distribution functions (Klasen); lattice QCD (Heitger).
+url: https://www.uni-muenster.de/Physik.TP/
+src: https://www.uni-muenster.de/Physik.FSPHYS/studieren/bama-tage/tp
+p: Michael Klasen | GS
+p: Jochen Heitger | GS
+
+#unit Neutrino, dark matter và exotic particles (thực nghiệm)
+parent: Institut für Kernphysik
+topics: IceCube và IceCube-Gen2 (Kappes), KATRIN và XENON/DARWIN (Weinheimer), meson physics, exotic particles và bia khí hiệu năng cao (Khoukaz).
+url: https://www.uni-muenster.de/Physik.KP/
+src: https://www.uni-muenster.de/Physik.KP/en/forschen.shtml
+p: Alexander Kappes | GS (IceCube)
+p: Christian Weinheimer | GS (KATRIN, XENON)
+p: Alfons Khoukaz | Giáo sư ngoài biên chế (apl. Prof.)

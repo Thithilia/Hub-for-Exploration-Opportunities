@@ -1,0 +1,25 @@
+@city olomouc | Olomouc | 17.25, 49.59
+@inst Palacký University Olomouc và Joint Laboratory of Optics
+city: olomouc
+type: university
+url: https://www.upol.cz/en/
+research: ATLAS (AFP và ToF detectors, top quark), Pierre Auger Observatory (fluorescence detectors), CTAO (SST-1M), MAGIC.
+coverage: limited
+structure: Faculty of Science (Department of Optics, Department of Experimental Physics), Palacký University, và Joint Laboratory of Optics (với FZU).
+structureUrl: https://www.upol.cz/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Palacky U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Palacký University
+topics: ATLAS, AFP time-of-flight, top quark
+url: https://www.upol.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jiri Kvita; Libor Nozka; Miroslav Hrabovsky; Karel Cerny; Radek Privara; Jan Straka; Petr Baroň
+
+#unit Astroparticle physics (Pierre Auger, CTAO)
+parent: Palacký University
+topics: Pierre Auger Observatory, CTAO SST-1M, MAGIC, optics for fluorescence detectors
+url: https://www.upol.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dusan Mandat; Miroslav Pech; Petr Schovanek; Ladislav Chytka; Petr Boril; Pavel Horvath; Lukáš Vaclavek; Martin Vacula; Vlastimil Jilek; Jakub Kmec; Zuzana Svozilikova
+

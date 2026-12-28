@@ -1,0 +1,53 @@
+@city livermore_ca | Livermore, CA | -121.77, 37.68 | state=CA
+@inst Lawrence Livermore National Laboratory — Nuclear and Particle Physics
+city: livermore_ca
+type: institute
+url: https://www.llnl.gov/
+research: LZ, ADMX, Reactor neutrinos (PROSPECT, ANNIE), detector R&D, theoretical particle physics, PHENIX.
+coverage: limited
+structure: Lawrence Livermore National Laboratory — Nuclear and Particle Physics.
+structureUrl: https://www.llnl.gov/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation LLNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit LZ
+parent: LLNL
+topics: LZ
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Adam Bernstein; R.L. Mannino; T. Pershing; A.B.M.R. Sazzad; Jingke Xu
+
+#unit ADMX
+parent: LLNL
+topics: ADMX
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gianpaolo Carosi; Nick Du; Sean Durham
+
+#unit Reactor neutrinos (PROSPECT, ANNIE)
+parent: LLNL
+topics: Reactor neutrinos (PROSPECT, ANNIE)
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nathaniel S. Bowden; Ethan P. Bernard; M.P. Mendenhall; X. Zhang; Marc Bergevin; Steven A. Dazeley
+
+#unit Detector R&D và instrumentation
+parent: LLNL
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | M. Heffner; S. Sangiorgio; Isaac H. Kim; Stephan Friedrich; Jason Brodsky; Felicia Sutanto; Vincent J. Riot; Viacheslav A. Li; S.C. Hedges; A. P. Tonchev; K. Kazkaz
+
+#unit Theoretical particle physics
+parent: LLNL
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pavlos Vranas; Sungwoo Park; Aaron S. Meyer
+
+#unit PHENIX
+parent: LLNL
+topics: PHENIX
+url: https://www.llnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LLNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R.A. Soltz; A. Glenn; I. Garishvili
+

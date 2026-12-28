@@ -1,0 +1,36 @@
+@city freiburg | Freiburg im Breisgau | 7.85, 47.99
+
+@inst Albert-Ludwigs-Universität Freiburg (Physikalisches Institut)
+city: freiburg
+type: university
+url: https://uni-freiburg.de/phys-en/research/particles/
+research: ATLAS (Higgs, tau lepton, top quark, silicon detectors, computing centre Tier-2), LHCb (flavour physics và charm, tracker), dark matter (XENONnT, DARWIN/XLZD), elementary particle theory và quantum field theory.
+coverage: partial
+structure: Physikalisches Institut, mảng "Hạt, Trường, Vũ trụ" gồm các nhóm Gersabeck, Jakobs (cùng Hon.-Prof. Peter Jenni), Moser, Rzehak, Schumacher, Schumann và apl. Prof. Horst Fischer.
+structureUrl: https://uni-freiburg.de/phys-en/research/particles/
+scope: Nhóm Gersabeck (LHCb) liệt kê đầy đủ theo trang thành viên (12/2026), bỏ thư ký và sinh viên. Các nhóm khác mới ghi trưởng nhóm theo trang nghiên cứu của viện.
+
+#unit Flavour physics thực nghiệm – LHCb (Gersabeck)
+parent: Physikalisches Institut
+topics: LHCb: CP violation trong charm, rare decays, nâng cấp tracker; machine learning.
+url: https://uni-freiburg.de/flavour-physics/
+src: https://uni-freiburg.de/flavour-physics/members/
+p: Marco Gersabeck | GS
+p: Eva Gersabeck | Privatdozentin; Akademische Rätin (nhà khoa học biên chế)
+p: Michael Lupberger | Nhà khoa học cao cấp (senior researcher)
+pp: PD | Ksenia Solovieva; Flo Reiß; Manjunath Omana Kuttan; Thomas Pöschl; Aleksandrina Docheva
+pp: NCS | Beatrice Locatelli; Benedict Maisano; Todor Todorov
+p: Jürgen Tobias | Kỹ thuật viên
+
+#unit Các nhóm particle and astroparticle physics khác
+parent: Physikalisches Institut
+topics: ATLAS: Higgs, tau, silicon detectors ITk (Jakobs, Schumacher, Moser); dark matter với liquid xenon (Schumann); particle theory và phenomenology Higgs (Rzehak); hadron spin physics (Fischer).
+url: https://uni-freiburg.de/phys-en/research/particles/
+src: https://uni-freiburg.de/phys-en/research/particles/
+p: Karl Jakobs | GS (ATLAS; nguyên phát ngôn viên ATLAS)
+p: Markus Schumacher | GS (ATLAS)
+p: Brian Moser | Giáo sư trẻ (ATLAS)
+p: Marc Schumann | GS (astroparticle physics, dark matter)
+p: Heidi Rzehak | GS (elementary particle theory và quantum field theory)
+p: Peter Jenni | Giáo sư danh dự (Hon.-Prof.)
+p: Horst Fischer | Giáo sư ngoài biên chế (apl. Prof.)

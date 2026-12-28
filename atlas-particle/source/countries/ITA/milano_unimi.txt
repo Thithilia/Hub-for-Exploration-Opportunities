@@ -1,0 +1,53 @@
+@inst Università degli Studi di Milano (Statale) — Nhóm Vật lý lý thuyết (và INFN Milano)
+city: milano
+type: university
+url: https://phd.fisica.unimi.it/?p=30
+research: Parton distribution functions (NNPDF) và precision QCD, electroweak corrections, event generation tự động (MadGraph5_aMC@NLO), new physics; machine learning và quantum computing cho high energy physics; field theory, gravity và string theory.
+coverage: partial
+structure: Khoa Vật lý "Aldo Pontremoli", Đại học Milano (Statale), cùng INFN Milano; nhóm lý thuyết chia theo mảng.
+structureUrl: https://phd.fisica.unimi.it/?p=30
+scope: Chỉ có giảng viên hướng dẫn tiến sĩ theo trang chương trình tiến sĩ (12/2026). Bỏ mảng cơ học thống kê. Các nhóm thực nghiệm (ATLAS, LHCb, neutrino) không có danh sách công khai; thành viên các nhóm này và postdoc, nghiên cứu sinh lý thuyết dựng lại từ INSPIRE-HEP (12/2026): người ghi Đại học Milano hoặc INFN Milano làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có. Đã bỏ những người thuộc Milano-Bicocca hoặc Politecnico nhưng cùng ghi INFN Milano.
+
+#unit Elementary particle physics và field theory
+parent: Khoa Vật lý, Đại học Milano
+topics: Parton distribution functions và QCD, electroweak corrections, event generation; quantum machine learning; quantum field theory, gravity và string theory.
+url: https://phd.fisica.unimi.it/?p=30
+src: https://phd.fisica.unimi.it/?p=30
+pp: Giảng viên hướng dẫn tiến sĩ (elementary particle physics) | Claudia Frugiuele; Giancarlo Ferrera; Stefano Forte; Raoul Röntsch; Alessandro Vicini; Marco Zaro
+p: Stefano Carrazza | Giảng viên hướng dẫn tiến sĩ (tính toán và quantum machine learning)
+pp: Giảng viên hướng dẫn tiến sĩ (field theory, gravity và dây) | Antonio Amariti; Silke Klemm; Luca Molinari; Alberto Santambrogio
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Simone Zoia; Nicolò Petri; Andrea Quadri
+p: Ramon Winterhalder | Cán bộ trẻ (junior, theo INSPIRE)
+pp: PD | Hesham El Faham; Amlan Chakraborty; Amineh Mohseni
+pp: NCS | Chiara Mascherpa; Morgan Del Gratta; Eva Groenendijk; Andrea Barontini; Federico Scali
+pp: Chưa rõ chức danh (theo INSPIRE, nguồn không phân loại) | Michele Dradi; Pietro Glorioso; Jiahao Miao; Niccolò Laurenti; Oliver Fabio Piattella; Ugo Moschella; A. Viganò
+
+#unit Nhóm ATLAS (Đại học Milano và INFN Milano)
+parent: Khoa Vật lý, Đại học Milano
+topics: ATLAS: pixel detector và ITk, liquid argon calorimeter, Higgs, top, searches for new physics.
+url: https://www.mi.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Milan%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Massimo Lazzaroni; Giuseppe Francesco Tartarelli; Ruggero Turra; Laura Perini; Francesco Ragusa
+p: Clara Troncon | Nhà khoa học (staff, theo INSPIRE)
+p: Laura Nasella | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gianluca Alimonti; Attilio Andreazza; Antonio Carbone; Leonardo Carminati; Beatrice Cervato; Mauro Citterio; Simone Coelli; Saverio D'Auria; Lidia Dell'Asta; Marcello Fanti; Danilo Giugni; Tommaso Lari; Giulia Maineri; Caterina Marcon; Chiara Meroni; Anna Raquel Petri; Silvia Resconi; Riccardo Zanzottera; Sonia Carra; Donatella Maria Cavalli; Stefano Manzoni; Alessia Murrone; Maria Giulia Ratti; Lorenzo Rossini; Alberto Stabile; Miguel Villaplana; Alessandro Sala
+
+#unit Nhóm LHCb
+parent: Khoa Vật lý, Đại học Milano
+topics: LHCb: flavour physics, tracker và detector upgrade.
+url: https://www.mi.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Milan%22%20and%20de%20%3E%202025-06
+p: Nicola Neri | Cán bộ cấp cao (senior, theo INSPIRE)
+p: Federico Redi | Cán bộ trẻ (junior, theo INSPIRE)
+pp: PD | Han Miao; Theraa Tork
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giorgia Tonani; Zhenzi Wang; Paolo Gandini; Jascha Peter Grabowski; Daniele Marangotto; Luca Palini; Tianyu Xing; Sara Cesare; Andrea Merli; Chiara Mancuso; Mengzhen Wang; M. Petruzzo
+
+#unit Nhóm neutrino (JUNO, Borexino, DUNE) và antimatter (AEgIS)
+parent: Khoa Vật lý, Đại học Milano
+topics: Reactor neutrinos và Mặt Trời (JUNO, Borexino), DUNE; antimatter gravity (AEgIS).
+url: https://www.mi.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22INFN%2C%20Milan%22%20and%20de%20%3E%202025-06
+p: Marco Giammarchi | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Andrea Zani; Marco Beretta; Marco Danilo Claudio Torri
+p: Valeria Trabattoni | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gioacchino Ranucci; Barbara Caccianiga; Paolo Lombardi; Alessandra Re; Vito Antonelli; Davide Basilico; Augusto Brigatti; Aurelio Caslini; Giovanni Ferrante; Fatima Houria; Cecilia Landini; Lorenzo Loi; Luca Pelicci; Elisa Percalli; Andrea Barresi; Matteo Borghesi; Claudio Coletta; Stefano Riboldi; Marco Bassani; Paolo Cova; Nicola Delmonte; Danilo Santoro; L. Lippolis; Fabrizio Castelli; F. Prelz

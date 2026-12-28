@@ -1,0 +1,25 @@
+@city waltham_ma | Waltham, MA | -71.24, 42.38 | state=MA
+@inst Brandeis University — Department of Physics
+city: waltham_ma
+type: university
+url: https://www.brandeis.edu/physics/
+research: ATLAS, theoretical particle physics.
+coverage: limited
+structure: Brandeis University — Department of Physics.
+structureUrl: https://www.brandeis.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Brandeis (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Brandeis
+topics: ATLAS
+url: https://www.brandeis.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Brandeis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gabriella Sciolla; Aram Apyan; Pietro Cappelli; Michael Patrick Cardiff; Line Delagrange; Emily Rose Duden; Luis Falda Coelho; Shubham Gupta; Maya Nicole Mancini; Laura Nasella; Kendall Reeves; Abdullah Muhammad Sayed; Siddharth Narayan Singh; Daniel Camarero Munoz; Francesca Capocasa; Shalu Solomon; Guglielmo Frattari; Dominique Trischuk; Todd Zenger
+
+#unit Theoretical particle physics
+parent: Brandeis
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.brandeis.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Brandeis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Matthew Headrick; Brian Swingle; Howard J. Schnitzer; Guglielmo Grimaldi
+

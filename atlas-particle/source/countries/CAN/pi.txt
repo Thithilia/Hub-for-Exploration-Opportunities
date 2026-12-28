@@ -1,0 +1,18 @@
+@city waterloo_on | Waterloo, ON | -80.54, 43.46 | state=ON
+@inst Perimeter Institute for Theoretical Physics
+city: waterloo_on
+type: institute
+url: https://perimeterinstitute.ca/
+research: Theoretical particle physics.
+coverage: limited
+structure: Perimeter Institute for Theoretical Physics.
+structureUrl: https://perimeterinstitute.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Perimeter (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Perimeter
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://perimeterinstitute.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Perimeter%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Davide Gaiotto; Freddy Cachazo; Robert C. Myers; Pedro Vieira; Sergey M. Sibiryakov; Latham Boyle; Bianca Dittrich; Junwu Huang; Sabrina Pasterski; Shokoufe Faraji; Marcela Carena; Carlos E.M. Wagner; Rodrigo Andrade e Silva; Benoît Assi; Jiayue Yang; Mauricio Bustamante; Anupam Ray; Michael Imseis; Connor Behan; Christopher Pollack; Sergio Sanjurjo; Jacqueline Caminiti; Suriyah Rajalingam Kannagi; Federico Ambrosino; Michael Borinsky; Ryan A. Lanzetta
+

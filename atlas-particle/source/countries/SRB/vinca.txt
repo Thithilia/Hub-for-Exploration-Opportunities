@@ -1,0 +1,24 @@
+@inst Vinča Institute of Nuclear Sciences — Laboratory of Physics
+city: belgrade
+type: institute
+url: https://www.vin.bg.ac.rs/
+research: CMS (ECAL, Higgs, heavy ions), future e+e- colliders (CEPC, CLIC, FCC-ee) physics studies.
+coverage: limited
+structure: Laboratory of Physics (010), Vinča Institute of Nuclear Sciences, University of Belgrade.
+structureUrl: https://www.vin.bg.ac.rs/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "VINCA Inst. Nucl. Sci., Belgrade" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Vinča Institute
+topics: CMS
+url: https://www.vin.bg.ac.rs/
+src: https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vladimir Rekovic; Milos Dordevic; Jovan Milosevic; Milan Stojanovic; Damir Devetak; Laslo Nadderd
+
+#unit Future colliders (CEPC, CLIC, FCC-ee)
+parent: Vinča Institute
+topics: Future colliders (CEPC, CLIC, FCC-ee)
+url: https://www.vin.bg.ac.rs/
+src: https://inspirehep.net/literature?q=aff%20%22VINCA%20Inst.%20Nucl.%20Sci.%2C%20Belgrade%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ivanka Bozovic; Ivan Smiljanić; Natasa Vukasinovic; Ivana Vidakovic; Goran Kačarević
+

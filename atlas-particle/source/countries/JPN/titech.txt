@@ -1,0 +1,31 @@
+@inst Institute of Science Tokyo — Department of Physics
+city: tokyo
+type: university
+url: https://www.phys.sci.isct.ac.jp/en/
+research: ATLAS, Theoretical particle physics, Spin physics (PHENIX) và neutrino.
+coverage: limited
+structure: Institute of Science Tokyo (formerly Tokyo Institute of Technology) — Department of Physics.
+structureUrl: https://www.phys.sci.isct.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Science Tokyo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Science Tokyo
+topics: ATLAS
+url: https://www.phys.sci.isct.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Science%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Osamu Jinnouchi; Masahiro Kuze; Ryo Ishikawa; Yu Onoda; Isai Roberto Sotarriva Alvarez; Kazuki Todome; Risa Ushioda
+
+#unit Theoretical particle physics
+parent: Science Tokyo
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.sci.isct.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Science%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Katsushi Ito; Yosuke Imamura; Yoshiyuki Watabiki; Jiakang Bao; Akihiro Sei; Shunsaku Horiuchi; Naozumi Tanabe; Daichi Ide
+
+#unit Spin physics (PHENIX) và neutrino
+parent: Science Tokyo
+topics: Spin physics (PHENIX) và neutrino
+url: https://www.phys.sci.isct.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Science%20Tokyo%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshi-Aki Shibata; Shou Miyasaka; K. Nakano; Hiroyuki Fujioka; Ryutaroh Matsumoto; S. Izumiyama
+

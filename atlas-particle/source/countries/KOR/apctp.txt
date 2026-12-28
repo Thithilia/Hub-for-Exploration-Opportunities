@@ -1,0 +1,17 @@
+@inst Asia Pacific Center for Theoretical Physics (APCTP)
+city: pohang
+type: institute
+url: https://www.apctp.org/
+research: Theoretical particle physics.
+coverage: limited
+structure: Asia Pacific Center for Theoretical Physics (APCTP).
+structureUrl: https://www.apctp.org/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation APCTP, Pohang (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: APCTP
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.apctp.org/
+src: https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hee-Cheol Kim; Sang Pyo Kim; Shohei Okawa; Daniele Bielli; Hyun-Sik Jeong; Aritra Banerjee; Heribertus Bayu Hartanto; Ki-Seok Kim; Yue-Hui Yao; Souvik Bera; Samson Clymton; Chengcheng Han; Jinn-Ouk Gong; Aditya Jain; Atsushi Naruko; Tingyuan Jiang; Matti Järvinen; Donny Dwiputra
+

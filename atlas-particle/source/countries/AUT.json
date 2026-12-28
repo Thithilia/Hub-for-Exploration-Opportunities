@@ -1,0 +1,1203 @@
+{
+ "cities": [
+  {
+   "id": "graz",
+   "city": "Graz",
+   "coordinates": [
+    15.44,
+    47.07
+   ],
+   "institutions": [
+    {
+     "name": "University of Graz — Theoretical Elementary Particle Physics (Institute of Physics)",
+     "type": "university",
+     "research": "Non-perturbative QFT, lattice QCD (complex Langevin, finite density), functional methods (Dyson-Schwinger, Bethe-Salpeter), hadron structure và exotic hadrons, gauge-invariant Higgs physics, dark matter và neutrinos, quantum gravity (asymptotic safety), collider phenomenology và parton showers.",
+     "url": "https://particle.uni-graz.at/",
+     "coverage": "full",
+     "structure": "Research group Theoretical Elementary Particle Physics trong Fachbereich Theoretische Physik, Institute of Physics (NAWI Graz); Doctoral Academy Consortium Theoretical Particle Physics.",
+     "structureUrl": "https://particle.uni-graz.at/en/team/",
+     "scopeNote": "Theo trang Team của nhóm (12/2026); bỏ nhân viên IT và văn phòng. Suchita Kulkarni và Simon Plätzer có bài ghi Graz trên INSPIRE-HEP nhưng không có trên trang Team; ghi riêng.",
+     "units": [
+      {
+       "name": "Theoretical Elementary Particle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics, University of Graz",
+       "topics": "Lattice QCD, functional methods, hadron physics, Higgs physics, dark matter, quantum gravity, parton showers.",
+       "url": "https://particle.uni-graz.at/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Axel Maas",
+          "role": "Univ.-Prof., Fachbereichsleiter",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Reinhard Alkofer",
+          "role": "Giáo sư",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Alessia Platania",
+          "role": "Giáo sư",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Christof Gattringer",
+          "role": "Giáo sư",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Leonid Glozman",
+          "role": "Assoz. Prof.",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Dénes Sexty",
+          "role": "Ass. Prof.",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Gernot Eichmann",
+          "role": "Ass. Prof.",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Suchita Kulkarni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Simon Plätzer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Michael Mandl",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Gabriel Assant",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Enno Carstensen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Elizabeth Dobson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Eduardo Ferreira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Joshua Lockyer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Tomas Leistrum",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         },
+         {
+          "name": "Luigi de Gennaro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.uni-graz.at/en/team/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://particle.uni-graz.at/en/team/",
+         "https://particle-phd.uni-graz.at/en/principal-investigators/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "innsbruck",
+   "city": "Innsbruck",
+   "coordinates": [
+    11.39,
+    47.27
+   ],
+   "institutions": [
+    {
+     "name": "University of Innsbruck — Institute for Astro- and Particle Physics",
+     "type": "university",
+     "research": "ATLAS (B physics, CP violation trong B_s decays, semi-rare B decays, detector software, Austrian Tier-2), gamma-ray astroparticle physics (H.E.S.S., CTAO), theoretical và computational astroparticle physics (cosmic-ray transport, AGN, neutrino sources).",
+     "url": "https://www.uibk.ac.at/en/astro/",
+     "coverage": "full",
+     "structure": "Các research group Experimental Particle Physics, Astroparticle Physics, Theoretical Astroparticle Physics và Computational Astroparticle Physics thuộc Institut für Astro- und Teilchenphysik, Faculty of Mathematics, Computer Science and Physics.",
+     "structureUrl": "https://www.uibk.ac.at/en/astro/staff/",
+     "scopeNote": "Theo trang Staff của viện (12/2026), chỉ giữ các nhóm particle và astroparticle; bỏ astrophysics và nhân viên hành chính. Nhóm ATLAS bổ sung thêm các thành viên ATLAS ghi Innsbruck trên INSPIRE-HEP (từ 06/2025) nhưng không có trên trang Staff.",
+     "units": [
+      {
+       "name": "Experimental Particle Physics (ATLAS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut für Astro- und Teilchenphysik",
+       "topics": "ATLAS, B physics, CP violation, Tier-2 computing.",
+       "url": "https://www.uibk.ac.at/en/astro/research/experimental-particle-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dietmar Kuhn",
+          "role": "Giáo sư",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Emmerich Kneringer",
+          "role": "Phó giáo sư",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Anatoli Romaniouk",
+          "role": "Senior scientist",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Peter Girtler",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Gerald Rudolph",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Emanuel Oswald",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Alexander Thaler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Alexander J. Pfleger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Michael Bauer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Carlo Varni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uibk.ac.at/en/astro/staff/",
+         "https://inspirehep.net/literature?q=aff%20%22Innsbruck%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Astroparticle Physics (H.E.S.S., CTAO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut für Astro- und Teilchenphysik",
+       "topics": "H.E.S.S., CTAO, gamma-ray astronomy.",
+       "url": "https://www.uibk.ac.at/en/astro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olaf Reimer",
+          "role": "Giáo sư",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Markus Holler",
+          "role": "Senior scientist",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Qixin Yu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Josefine Hessl",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Tobias Preis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Sebastian Panny",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Julia Thaler",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uibk.ac.at/en/astro/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical và Computational Astroparticle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut für Astro- und Teilchenphysik",
+       "topics": "Cosmic-ray transport, AGN, high-energy neutrinos, numerical astroparticle physics.",
+       "url": "https://www.uibk.ac.at/en/astro/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anita Reimer",
+          "role": "Giáo sư",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Ralf Kissmann",
+          "role": "Phó giáo sư",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Frans van der Merwe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Manuel Rocamora",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Stefan Kis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         },
+         {
+          "name": "Andrés Ramirez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.uibk.ac.at/en/astro/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uibk.ac.at/en/astro/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "vienna",
+   "city": "Vienna (Wien)",
+   "coordinates": [
+    16.37,
+    48.21
+   ],
+   "institutions": [
+    {
+     "name": "Marietta Blau Institute for Particle Physics (MBI) — Austrian Academy of Sciences",
+     "type": "institute",
+     "research": "CMS (BSM searches, top quark, EFT, Outer Tracker upgrade), Belle II (flavour physics, SVD), ALICE (strangeness, ITS), rare event searches (CRESST, COSINUS, NUCLEUS), precision experiments với antimatter và exotic atoms (ASACUSA, antihydrogen, kaonic atoms), detector development (silicon sensors, timing detectors), gravitational waves, machine learning cho HEP, theory of new physics (dark matter, BSM).",
+     "url": "https://www.oeaw.ac.at/mbi/",
+     "coverage": "full",
+     "structure": "Viện của Austrian Academy of Sciences (ÖAW), hình thành từ việc hợp nhất Institute of High Energy Physics (HEPHY) và Stefan Meyer Institute for Subatomic Physics (SMI); các research group: CMS, Belle, ALICE, Detector Development, Exotic Atoms/Precision Experiments, Gravitational Waves, Machine Learning, Rare Event Searches, Theoretical Physics.",
+     "structureUrl": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen",
+     "scopeNote": "Danh bạ MitarbeiterInnen của MBI (12/2026) có tên và chức danh nhưng không ghi nhóm; nhóm được xác định theo chức danh \"Gruppenleiter\" và theo INSPIRE-HEP (collaboration/arXiv). Người không xác định được nhóm để ở mục riêng. Bỏ kỹ thuật viên, hành chính, thực tập sinh và sinh viên Diplom.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Institute leadership.",
+       "url": "https://www.oeaw.ac.at/mbi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jochen Schieck",
+          "role": "Direktor",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Eberhard Widmann",
+          "role": "Direktor",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Christoph Schwanda",
+          "role": "Stellvertretender Direktor",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Olha Drozd",
+          "role": "Scientific Coordinator",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "CMS, BSM searches, top quark, EFT, Outer Tracker, reinterpretation (SModelS).",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/cms-experiment-am-lhc",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Schöfbeck",
+          "role": "Gruppenleiter CMS",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Wolfgang Adam",
+          "role": "Senior research associate",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Wolfgang Waltenberger",
+          "role": "Senior research associate",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Lisa Benato",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Marko Dragicevic",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Dietrich Liko",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Manfred Krammer",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Natascha Krammer",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Ang Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Stefan Gundacker",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Niels Jonas Van den Bossche",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen",
+         "https://inspirehep.net/literature?q=aff%20%22Marietta%20Blau%20Inst.%2C%20Vienna%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Belle II, flavour physics, silicon vertex detector (SVD).",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/belle-experiment-am-kek",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Schwanda",
+          "role": "Gruppenleiter Belle",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Michel Bertemes",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Rajesh Kumar Maiti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "ALICE, strangeness production, ITS.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/alice-experiment-at-lhc",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Dobrigkeit Chinellato",
+          "role": "Juniorgruppenleiter ALICE",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Romain Schotter",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Oussama Benchikhi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Jesper Jan Walter Karlsson Gumprecht",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Rare Event Searches (CRESST, COSINUS, NUCLEUS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Dark matter direct detection, CRESST, COSINUS, NUCLEUS, cryogenic detectors, coherent neutrino scattering.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/rare-event-searches-experimente",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jochen Schieck",
+          "role": "Gruppenleiter Rare Event Searches",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Florian Reindl",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Vasile Mihai Ghete",
+          "role": "Wissenschaftler (scientist)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Holger Kluck",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Samir Banik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Mariano Cababie",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Dominik Fuchs",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Janina Dorin Hakenmüller",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Vanessa Zema",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Moritz Kellermann",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Alexander Böhmer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Philipp Schreiner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Felix Wagner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Lorenzo Valla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Precision Experiments (antimatter, exotic atoms)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "ASACUSA, antihydrogen hyperfine structure, kaonic atoms, exotic atoms.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/precision-experiments",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eberhard Widmann",
+          "role": "Gruppenleiter Precision Experiments",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Martin Simon",
+          "role": "Senior Academy Scientist",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Katharina Schreiner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Detector Development",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Silicon sensors, timing detectors, HL-LHC upgrades.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/detektorentwicklung",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Bergauer",
+          "role": "Gruppenleiter Detektorentwicklung",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Simon-Emanuel Waid",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Sebastian Alexander Onder",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Daniel Radmanovac",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Gravitational Waves",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Gravitational waves, LIGO-Virgo-KAGRA, Einstein Telescope.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/gravitational-waves",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gianluca Inguglia",
+          "role": "Gruppenleiter Gravitational Waves",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Huw John Macdougall Haigh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Ulyana Dupletsa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Machine Learning",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Machine learning cho HEP, generative models, fast simulation.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/machine-learning",
+       "researchers": {
+        "people": [
+         {
+          "name": "Claudius Krause",
+          "role": "Gruppenleiter Machine Learning",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Theoretical Physics (Theorie Neue Physik)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Dark matter, BSM physics, astroparticle phenomenology.",
+       "url": "https://www.oeaw.ac.at/mbi/forschung/theoretische-physik",
+       "researchers": {
+        "people": [
+         {
+          "name": "Josef Pradler",
+          "role": "Gruppenleiter Theorie Neue Physik",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Shaoping Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Mukul Sholapurkar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Daohan Wang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Ricardo Filipe Coelho Barrue",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Florian Hechenberger",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Maximilian Fahrecker",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Stefan Daniel Nellen Mondragon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Garance Lankester-Broche",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Thành viên chưa xác định nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MBI",
+       "topics": "Danh bạ MBI không ghi nhóm; INSPIRE không đủ dữ liệu để xếp nhóm.",
+       "url": "https://www.oeaw.ac.at/mbi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roberto Russo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Ross Sheldon",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Wolfgang Treberer-Treberspurg",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Luigi Dello Stritto",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Victoria Kletzl-Teuffenbach",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Sarah Braun",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Cristhian Xavier Brito Ricaurte",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Marcus Bumbar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Matti Cerwenka",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Peter Fischer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Juraj Habala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Zofia Juda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Viktoria Kraxberger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Arastu Pandey",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Felix Ulrich-Pur",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Danaé Valdenaire",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Alina Weiser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Niels Wernicke",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Fabian Zierler",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Alexander Boeschoten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         },
+         {
+          "name": "Andreea Pavel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "TU Wien — Institute for Theoretical Physics, Fundamental Interactions Group",
+     "type": "university",
+     "research": "Gravity, asymptotic symmetries và black holes (flat-space và Carrollian holography), QCD, quark-gluon plasma và heavy-ion collisions (glasma, kinetic theory, lattice machine learning), string theory, supergravity và holography, string phenomenology, compactifications, cosmology và gravitational waves.",
+     "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group",
+     "coverage": "full",
+     "structure": "Fundamental Interactions Group thuộc Institute for Theoretical Physics (E136), Faculty of Physics, TU Wien.",
+     "structureUrl": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group",
+     "scopeNote": "Theo trang Fundamental Interactions Group của ITP (12/2026; trang wiki ghi bản sửa cũ nên danh sách có thể chưa cập nhật). Trang không tách giáo sư và các staff khác, không tách nghiên cứu sinh với học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Fundamental Interactions Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Theoretical Physics, TU Wien",
+       "topics": "Gravity, black holes, asymptotic symmetries, QCD, quark-gluon plasma, string theory, holography, string phenomenology.",
+       "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Herbert Balasin",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Kirill Boguslavski",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Daniel Grumiller",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Andreas Ipp",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Benjamin Koch",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Radoslav Rashkov",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Anton Rebhan",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Harald Skarke",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Timm Wrase",
+          "role": "Senior, junior và associated staff",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Adrien Fiorucci",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Iva Lovrekovic",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Daniel Junghans",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "David Müller",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Rohan Poojary",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Romain Ruzziconi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Florian Ecker",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Matteo Favoni",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Ludwig Horer",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Paul Hotzy",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Josef Leutgeb",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Markus Leuthner",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Florian Lindenbauer",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Jonas Mager",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Christoph Roupec",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         },
+         {
+          "name": "Daniel Schuh",
+          "role": "Nghiên cứu sinh hoặc học viên thạc sĩ (nguồn không tách)",
+          "url": "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.itp.tuwien.ac.at/index.php/Fundamental_Interactions_Group"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Vienna — Particle Physics Group (Faculty of Physics)",
+     "type": "university",
+     "research": "Theoretical particle physics: precision predictions cho collider (top quark mass, effective field theories, SCET, parton showers), QCD và hadronic contributions (muon g-2), new physics và dark matter phenomenology, neutrino và flavour physics.",
+     "url": "https://particle.univie.ac.at/",
+     "coverage": "full",
+     "structure": "Particle Physics Group thuộc Faculty of Physics, Universität Wien; hợp tác chặt với MBI (ÖAW) và TU Wien qua Vienna Doctoral School/joint theory seminar.",
+     "structureUrl": "https://particle.univie.ac.at/members/",
+     "scopeNote": "Theo trang Members của nhóm (bản lưu 10/2026): staff, associated researchers, PhD students, emeriti; bỏ master students, nhân viên hành chính và kỹ thuật. Trang staff của khoa (12/2026) còn ghi Rudi Rahn, Florian Reindl và Wolfgang Waltenberger (hai người sau thuộc MBI).",
+     "units": [
+      {
+       "name": "Particle Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Physics, University of Vienna",
+       "topics": "Top quark, EFT, SCET, parton showers, QCD, muon g-2, dark matter, BSM.",
+       "url": "https://particle.univie.ac.at/",
+       "researchers": {
+        "people": [
+         {
+          "name": "André H. Hoang",
+          "role": "Univ.-Prof. (trưởng nhóm)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Josef Pradler",
+          "role": "Assoz. Prof.",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Massimiliano Procura",
+          "role": "Assoz. Prof.",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Alessandro Broggio",
+          "role": "Staff scientist",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Tyler Corbett",
+          "role": "Staff scientist",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Rudi Rahn",
+          "role": "Staff scientist",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Gerald Kelnhofer",
+          "role": "Nhà nghiên cứu liên kết (associated researcher)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Dmitri Melikhov",
+          "role": "Nhà nghiên cứu liên kết (associated researcher)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Simon Plätzer",
+          "role": "Nhà nghiên cứu liên kết (associated researcher)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Garance Lankester-Broche",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Sergio Leal Gomez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Emilis Kaziukenas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Alfred Bartl",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Reinhold Bertlmann",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Gerhard Ecker",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Walter Grimus",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Helmuth Hüffel",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Helmut Neufeld",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         },
+         {
+          "name": "Herbert Pietschmann",
+          "role": "Danh dự (emeritus)",
+          "url": "https://particle.univie.ac.at/members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://particle.univie.ac.at/members/",
+         "https://physik.univie.ac.at/en/about-us/staff/particle-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUT",
+ "checked": "2026-12-19",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.oeaw.ac.at/mbi/das-institut/mitarbeiterinnen"
+}

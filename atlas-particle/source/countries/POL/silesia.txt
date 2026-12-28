@@ -1,0 +1,25 @@
+@city katowice | Katowice | 19.02, 50.26
+@inst University of Silesia in Katowice — Institute of Physics
+city: katowice
+type: university
+url: https://us.edu.pl/
+research: Neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande), NA61/SHINE, ALICE, theoretical particle physics (precision electroweak calculations, Feynman integrals, BSM, neutrino phenomenology).
+coverage: limited
+structure: August Chełkowski Institute of Physics, Faculty of Science and Technology, University of Silesia (Katowice/Chorzów).
+structureUrl: https://us.edu.pl/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Silesia U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Experimental particle physics (T2K, Hyper-Kamiokande, NA61/SHINE)
+parent: University of Silesia in Katowice
+topics: T2K, Super-Kamiokande, Hyper-Kamiokande, NA61/SHINE, ALICE
+url: https://us.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Kisiel; J. Holeczek; A. Bubak; S. M. Lakshmi; Seweryn Kowalski; Szymon Mateusz Pulawski; K. Schmidt; Marta Urbaniak; K. Wójcik
+
+#unit Theoretical particle physics
+parent: University of Silesia in Katowice
+topics: Precision electroweak, Feynman integrals, BSM, neutrino phenomenology
+url: https://us.edu.pl/
+src: https://inspirehep.net/literature?q=aff%20%22Silesia%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Janusz Gluza; Ievgen Dubovyk; Biswajit Karmakar; Stéphane Delorme
+

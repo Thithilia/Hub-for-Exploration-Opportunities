@@ -1,0 +1,18 @@
+@city sarajevo | Sarajevo | 18.41, 43.86
+@inst University of Sarajevo — Faculty of Science
+city: sarajevo
+type: university
+url: https://www.pmf.unsa.ba/
+research: Theoretical physics.
+coverage: limited
+structure: Department of Physics, Faculty of Science, University of Sarajevo.
+structureUrl: https://www.pmf.unsa.ba/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Sarajevo U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Thành viên CMS ghi "Sarajevo U." là người của Split (Croatia) → không ghi.
+
+#unit Theoretical particle physics
+parent: University of Sarajevo
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.pmf.unsa.ba/
+src: https://inspirehep.net/literature?q=aff%20%22Sarajevo%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Amel Durakovic; Mirsad Tunja
+

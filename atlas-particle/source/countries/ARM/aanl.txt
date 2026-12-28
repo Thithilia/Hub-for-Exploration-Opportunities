@@ -1,0 +1,53 @@
+@city yerevan | Yerevan | 44.51, 40.18
+@inst A. Alikhanyan National Science Laboratory (Yerevan Physics Institute)
+city: yerevan
+type: institute
+url: https://www.aanl.am/
+research: CMS, ATLAS, ALICE, DUNE, hadron physics (JLab, ePIC), theoretical physics.
+coverage: limited
+structure: Experimental Physics Division và Theoretical Physics Division, AANL.
+structureUrl: https://www.aanl.am/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Yerevan Phys. Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chỉ ghi người Armenia trong danh sách CMS; nhiều tác giả CMS khác chỉ ghi AANL là affiliation phụ.
+
+#unit Hadron physics (ePIC, JLab)
+parent: AANL
+topics: Hadron physics (ePIC, JLab)
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hrachya Marukyan; Artur Hoghmrtsyan; A. Mkrtchyan; H. Mkrtchyan; V. Tadevosyan
+
+#unit CMS
+parent: AANL
+topics: CMS
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Armen Tumasyan; Aram Hayrapetyan; Arzunik Gevorgyan
+
+#unit ATLAS
+parent: AANL
+topics: ATLAS
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Siranush Asatryan
+
+#unit ALICE
+parent: AANL
+topics: ALICE
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Smbat Grigoryan
+
+#unit DUNE
+parent: AANL
+topics: DUNE
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ara Ioannisian
+
+#unit Theoretical particle physics
+parent: AANL
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.aanl.am/
+src: https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ruben Mkrtchyan; Armen Poghosyan; Hasmik Poghosyan; Martín Molina
+

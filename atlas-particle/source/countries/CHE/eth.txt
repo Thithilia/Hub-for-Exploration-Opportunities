@@ -1,0 +1,88 @@
+@inst ETH Zürich — Institute for Particle Physics and Astrophysics (IPA) và Institute for Theoretical Physics (ITP)
+city: zurich
+type: university
+url: https://ipa.phys.ethz.ch/
+research: Thực nghiệm CMS tại LHC (kể cả real-time machine learning trên FPGA), neutrino và detector dark matter (liquid argon, T2K/Hyper-K, DUNE), low-energy precision particle physics tại PSI (neutron, muon, muonium, positronium), gamma-ray astronomy (CTA). Lý thuyết: precision QCD và Higgs, scattering amplitudes, quantum field theory và string theory, lattice, cosmology.
+coverage: partial
+structure: Khoa Vật lý ETH Zürich; experimental particle physics ở Institute for Particle Physics and Astrophysics (IPA, 18 nhóm nghiên cứu, gồm cả thiên văn), lý thuyết ở Institute for Theoretical Physics (ITP). Günther Dissertori là hiệu trưởng (rector) ETH và được bổ nhiệm làm chủ tịch ETH từ 01/2027.
+structureUrl: https://ipa.phys.ethz.ch/research-groups.html
+scope: IPA: thành viên theo trang People của từng nhóm particle physics (12/2026; trang tải bằng JavaScript, đọc bằng trình duyệt). Trang nhóm chỉ ghi học vị, nên người có "Dr." được ghi là nhà khoa học (không tách biên chế/postdoc), người không có học vị để "nguồn không phân loại" (phần lớn là nghiên cứu sinh, có thể lẫn nhân viên kỹ thuật); bỏ Anna Yaneva (có tên ở nhiều nhóm, nhiều khả năng là nhân viên hành chính). Nhóm gamma-ray astronomy chỉ ghi trưởng nhóm. ITP: danh sách cả viện không ghi nhóm, nên ngoài giáo sư particle physics chỉ giữ những người có bài hep-ph/hep-th/hep-lat ghi ETH trên INSPIRE-HEP từ 06/2025, có thể thiếu.
+
+#unit IPA — CMS (nhóm Dissertori)
+parent: Khoa Vật lý, ETH Zürich
+topics: CMS: Higgs, calorimeter, Detector R&D và ứng dụng biomedical imaging.
+url: https://dissertori-group.ethz.ch/
+src: https://dissertori-group.ethz.ch/the-group/people.html
+p: Günther Dissertori | Giáo sư (CMS); hiệu trưởng ETH | https://www.sbfi.admin.ch/en/newnsb/lXTTfRWKsOlKKhsnilrbB
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Marina Béguin; Matthew Lewis Franks; Berkan Kaynak; Werner Lustermann; Riccardo Andrea Manzoni; Luigi Marchese; Alessandro Tarabini
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nico Härringer; Raúl Jiménez Estupiñán; Patrick Odagiu; Patricia Wagner; Jennifer Zollinger
+
+#unit IPA — CMS (nhóm Wallny)
+parent: Khoa Vật lý, ETH Zürich
+topics: CMS: tracker pixel, precision measurements và searches for new physics.
+url: https://wallny-group.phys.ethz.ch/
+src: https://wallny-group.phys.ethz.ch/the-group/people.html
+p: Rainer Wallny | Giáo sư (CMS)
+p: Mauro Donegà | Giáo sư (CMS)
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Malte Backhaus; Alberto Belvedere; Tiziano Bevilacqua; Mark Grimes; Christian Regenfus; Amrutha Samalan; Roberto Seidita; Marius Snella Köppel; Davide Valsecchi
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giorgia Bonomelli; Esther Christen; Artur Geist; Lai Gui; Thierry Guillaume Harte; Theresa Heinz; Joanna Jelenik; Franca Maat; Matteo Malucchi; Antonio Petre; Sophie Rohletter; Paul Martin Sander; Chin Zhe Tee; Yifeng Wang; Chen Xie; Zhiheng Zhang
+
+#unit IPA — LEAP Lab (real-time machine learning cho CMS)
+parent: Khoa Vật lý, ETH Zürich
+topics: Mạng nơ-ron trên FPGA cho trigger và data acquisition CMS.
+url: https://leap-lab.ethz.ch/
+src: https://leap-lab.ethz.ch/about-us/people.html
+p: Thea Aarrestad | Giáo sư
+p: Marie Louise Hein | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lorenzo Asfour; Philip Ploner
+
+#unit IPA — neutrino và dark matter (nhóm Rubbia, nhóm Sgalaberna)
+parent: Khoa Vật lý, ETH Zürich
+topics: Detector liquid argon, DUNE, T2K/Hyper-K, next-generation near detector.
+url: https://rubbia-group.ethz.ch/
+src: https://rubbia-group.ethz.ch/the-group/people.html ; https://sgalaberna-group.ethz.ch/the-group/people.html
+p: André Rubbia | Giáo sư (neutrino, detector dark matter)
+p: Davide Sgalaberna | Giáo sư (neutrino)
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Saul Alonso Monsalve; Charlotte Cavanagh; Umut Kose; Anna Mascellani; Emanuele Villa; Katharina Lachner; Botao Li
+pp: NCS | Tim Weber
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fabio Cufino; Bettina Lareida; Simon Thor; Till Dieminger
+
+#unit IPA — exotic matter (nhóm Crivelli)
+parent: Khoa Vật lý, ETH Zürich
+topics: Positronium và muonium, light particle searches và dark matter (NA64), matter–antimatter asymmetry.
+url: https://ppp.phys.ethz.ch/
+src: https://ppp.phys.ethz.ch/the-group/people.html
+p: Paolo Crivelli | Giáo sư
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Benjamin Banto Oberhauser; Edward Thorpe-Woods; Carlos Vigo Hernandez
+pp: Chưa rõ chức danh (nguồn không phân loại) | Evans Javary; Marcus Mähring; Martina Mongillo; Valentin Schmidt; Keerthana Umesh
+
+#unit IPA — low-energy precision physics (nhóm Kirch–Antognini, nhóm Soter)
+parent: Khoa Vật lý, ETH Zürich
+topics: Electric dipole moment của neutron, muonic atoms và laser spectroscopy, muonium (LEMING), pion decay (PIONEER), antimatter (BASE).
+url: https://edm.ethz.ch/
+src: https://edm.ethz.ch/the-group/people.html ; https://lepp.ethz.ch/people.html
+pp: GS | Klaus Kirch; Aldo Sady Antognini; Anna Soter
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Vira Bondar; Madalina Enciu; Martin Engler; Elmer Gründeman; Katharina von Schoeler; Damian Göldi; Francesco Lancellotti; Patrick Schwendimann
+pp: Chưa rõ chức danh (nguồn không phân loại) | Muharrem Kilinc; Antonios Kontopoulos; Giuseppe Lospalluto; Francesca Meuli; Siddharth Rajamohanan; Luz Sanchez-Real Zielniewicz; Michélle Schärer; Lea Segner; Ivan Solovyev; Vincent van de Vijfeijken; Elizaveta Dourassova; Kolja Frahm; Timon Frank; Rebecca Gartner; Stefan Hochrein; Paul Wegmann; Siegfried Werlen
+
+#unit IPA — gamma-ray astronomy
+parent: Khoa Vật lý, ETH Zürich
+topics: Very-high-energy gamma-ray astronomy (MAGIC, FACT, CTA).
+url: https://biland-group.ethz.ch/
+src: https://ipa.phys.ethz.ch/research-groups.html
+p: Adrian Biland | Trưởng nhóm (gamma-ray astronomy)
+
+#unit ITP — theoretical particle physics, quantum fields và string theory
+parent: Khoa Vật lý, ETH Zürich
+topics: Precision calculations QCD cho Higgs và collider, scattering amplitudes, integrability trong gauge theory, conformal field theory và string theory, lattice, cosmology.
+url: https://itp.phys.ethz.ch/people/professors.html
+src: https://itp.phys.ethz.ch/people/professors.html ; https://itp.phys.ethz.ch/people/alph.html ; https://inspirehep.net/literature?q=aff%20%22Zurich%2C%20ETH%22%20and%20de%20%3E%202025-06
+p: Charalampos Anastasiou | Giáo sư (particle physics) | https://itp.phys.ethz.ch/people/professors/anastasiou.html
+p: Aude Gehrmann-De Ridder | Giáo sư (particle physics) | https://itp.phys.ethz.ch/people/professors/gehrmannderidder.html
+p: Niklas Beisert | Giáo sư (QFT và string theory) | https://itp.phys.ethz.ch/people/professors/beisert.html
+p: Matthias Gaberdiel | Giáo sư (QFT và string theory) | https://itp.phys.ethz.ch/people/professors/gaberdiel.html
+p: Leonardo Senatore | Giáo sư (cosmology)
+p: Marina Krstic Marinkovic | Giáo sư (lattice)
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Achillefs Lazopoulos; Christian Biello; Gabriele Fiore; Giulio Gambuti; Ji Hoon Lee; Yao Ma; Edward Mazenc; Tong Ou; Joao Carlos Pinto Barros; Giovanni Tambalo; Dario Kermanschah; Borna Salehian
+pp: NCS | Anian Altherr; Francesco Merlotti; Vera Paroutiadou; Paola Tavella
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marco Marinucci

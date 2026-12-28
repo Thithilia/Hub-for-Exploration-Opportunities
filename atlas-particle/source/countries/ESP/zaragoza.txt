@@ -1,0 +1,24 @@
+@city zaragoza | Zaragoza | -0.88, 41.65
+@inst Universidad de Zaragoza — Centro de Astropartículas y Física de Altas Energías (CAPA)
+city: zaragoza
+type: university
+url: https://capa.unizar.es/
+research: Experimental: axion searches (IAXO, BabyIAXO, MADMAX), dark matter direct detection (ANAIS-112, TREX-DM, COSINE-100), LiquidO, low-background techniques (Canfranc Underground Laboratory). Theory: axion và ALP phenomenology, dark matter, BSM, quantum gravity phenomenology và Lorentz violation, lattice QCD, quantum field theory.
+coverage: limited
+structure: CAPA là research centre của Universidad de Zaragoza, gồm nhóm thực nghiệm (Grupo de Física Nuclear y Astropartículas) và nhóm lý thuyết (Física Teórica).
+structureUrl: https://capa.unizar.es/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi "Zaragoza U." từ 06/2025, chỉ giữ lĩnh vực hep-ex, hep-ph, hep-th, hep-lat, gr-qc. Không có chức danh. Chưa đối chiếu với trang thành viên CAPA.
+
+#unit Experimental astroparticle physics (axions, dark matter)
+parent: CAPA, Universidad de Zaragoza
+topics: IAXO, BabyIAXO, ANAIS-112, TREX-DM, COSINE-100, LiquidO, Canfranc.
+url: https://capa.unizar.es/
+src: https://inspirehep.net/literature?q=aff%20%22Zaragoza%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Julio Amaré; Jaime Apilluelo; David Cintas; Eduardo García; Sophia Hollick; Ysrael Ortigoza; Tamara Pardo; Jorge Puimedón; Laura Segui; Yikun Gu; Jaime Armendariz Ruz; J. K. Vogel
+
+#unit Theoretical physics
+parent: CAPA, Universidad de Zaragoza
+topics: Axions, dark matter, BSM, quantum gravity phenomenology, lattice QCD, QFT.
+url: https://capa.unizar.es/
+src: https://inspirehep.net/literature?q=aff%20%22Zaragoza%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Maurizio Giannotti; Javier Redondo; José Manuel Carmona; José Luis Cortés; Manuel Asorey; Siannah Peñaranda; Justo López-Sarrión; Alejandro Vaquero; Inés Cavero-Peláez; Víctor Fonoll; Ardit Gkioni; Filip Rescic; Maykoll A. Reyes; Francisco R. Candón; Jorge Alda; Miguel Pardina; Mathieu Kaltschmidt

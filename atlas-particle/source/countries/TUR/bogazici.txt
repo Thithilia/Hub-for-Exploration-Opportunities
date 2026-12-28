@@ -1,0 +1,35 @@
+@city istanbul | Istanbul | 28.98, 41.01
+@inst Boğaziçi University — Department of Physics
+city: istanbul
+type: university
+url: https://phys.boun.edu.tr/en
+research: CMS, ATLAS (trigger, computing), theoretical physics (supergravity, integrable models, cosmology).
+coverage: partial
+structure: High Energy Physics group (KAF), Department of Physics, Boğaziçi University.
+structureUrl: https://phys.boun.edu.tr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Bogazici U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chức danh giảng viên theo trang Full Time Faculty của Department of Physics (12/2026); người khác giữ nguồn INSPIRE.
+
+#unit CMS
+parent: Department of Physics, Boğaziçi University
+topics: CMS
+url: https://phys.boun.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06 ; https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829
+pp: GS | Erhan Gülmez
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mithat Kaya; Ozlem Sevinc Kaya; Bora Akgün; Ismail Okan Atakisi; Mehmet Alp Sarkisla; Sevgi Tekten; Elif Asli Yetkin
+
+#unit ATLAS
+parent: Department of Physics, Boğaziçi University
+topics: ATLAS
+url: https://phys.boun.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06 ; https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829
+pp: Chưa rõ chức danh (nguồn không phân loại) | Veysi Erkcan Özcan; Serhat Istin; Haluk Denizli; Berare Gokturk
+
+#unit Theoretical particle physics
+parent: Department of Physics, Boğaziçi University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://phys.boun.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Bogazici%20U.%22%20and%20de%20%3E%202025-06 ; https://phys.bogazici.edu.tr/en/pages/full-time-faculty/10829
+pp: GV | Ilmar Gahramanov; Gizem Şengör; Can Kozçaz
+pp: GS | Tonguç Rador
+pp: PGS | Levent Akant
+pp: Chưa rõ chức danh (nguồn không phân loại) | Nihat Sadik Deger; Firdevs Karakus; Şahin Çetin; Doğa Sağlam; Mustafa Mullahasanoglu; Manizheh Botshekananfard

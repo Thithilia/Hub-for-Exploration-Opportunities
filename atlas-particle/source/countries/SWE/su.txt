@@ -1,0 +1,39 @@
+@city stockholm | Stockholm | 18.07, 59.33
+@inst Stockholm University — Department of Physics (Fysikum) và Oskar Klein Centre
+city: stockholm
+type: university
+url: https://www.su.se/department-of-physics/
+research: ATLAS (Tile Calorimeter, trigger, Higgs, BSM), IceCube, dark matter và axion experiments (XENON, ALPHA haloscope), theoretical particle physics và astroparticle (dark matter, axions, neutrinos), string theory, holography, bimetric gravity.
+coverage: limited
+structure: Fysikum (AlbaNova University Centre): divisions Elementary Particle Physics và Cosmology, Particle Astrophysics and String Theory; Oskar Klein Centre for Cosmoparticle Physics (OKC).
+structureUrl: https://www.su.se/department-of-physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Stockholm U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmology/astrophysics thuần (DES, Euclid, ZTF, supernovae). Không có chức danh.
+
+#unit ATLAS
+parent: Fysikum, Stockholm University
+topics: ATLAS, Tile Calorimeter, trigger, Higgs, BSM, LLPs
+url: https://www.su.se/department-of-physics/
+src: https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christophe Clement; David Anthony Milstead; Samuel Silverstein; Jörgen Sjölin; Sara Strandberg; Kerstin Jon-And; Sten Hellman; Christian Bohm; Torbjorn Moa; Katharina Voss; David Brunner; Alessandro Montella; Ellen Maria Riefel; Antonia Hanna Strubig; Eduardo Valdes Santurio; Andrea Visibile; Tom Ingebretsen Carlson; Gabriele Bertoli; Olga Bessidskaia Bylund; Rebecca Carney; Karl Gellerstedt; Simon Elof Molander; Patrawan Pasuwan; Nabila Wahab Ahlgren; Michael Ughetto; Veronica Wallangen; Katherine Elaine Dunne; Dongwon Kim; Xuanhong Lou; Stefan Richter
+
+#unit IceCube
+parent: Fysikum, Stockholm University
+topics: IceCube, neutrino astronomy
+url: https://www.su.se/department-of-physics/
+src: https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Klas Hultqvist; Christian Walck; Chad Finley; Attila Hidvegi; M. Hrywniak; A. Kastanas; Ludwig Neste; A. Obertacke
+
+#unit Dark matter và axion experiments (XENON, ALPHA)
+parent: Fysikum, Stockholm University
+topics: XENON, XLZD, ALPHA haloscope, axion searches
+url: https://www.su.se/department-of-physics/
+src: https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Conrad; Jörn Mahlstedt; Torben Flehmke; Junu Jeong; Jacob Lindahl; Gagandeep Kaur; Gaganpreet Singh; Andrea Gallo Rosso; Jon E. Gudmundsson
+
+#unit Theoretical particle physics và astroparticle theory
+parent: Fysikum, Stockholm University
+topics: Dark matter, axions, string theory, holography, bimetric gravity, neutrinos
+url: https://www.su.se/department-of-physics/
+src: https://inspirehep.net/literature?q=aff%20%22Stockholm%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | S. F. Hassan; Bo Sundborg; M. C. David Marsh; Tim Linden; Katherine Freese; Joshua Eby; Pierluca Carenza; Carlos Blanco; Giuseppe Di Giulio; Joakim Flinckman; Felix Herber; Charalampos Nikolis; Eike Ravensburg; Aleksandr Chatrchyan; Xiangwen Guan; Ronnie Rodgers; Yi-Xiao Tao; Tran Quang Loc; Thong T. Q. Nguyen
+

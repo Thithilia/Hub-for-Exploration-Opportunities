@@ -1,0 +1,17 @@
+@inst Istanbul Technical University — Department of Physics Engineering
+city: istanbul
+type: university
+url: https://www.itu.edu.tr/en
+research: CMS (HCAL, Higgs, machine learning).
+coverage: limited
+structure: Department of Physics Engineering, ITU.
+structureUrl: https://www.itu.edu.tr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Istanbul Tech. U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Istanbul Technical University
+topics: CMS
+url: https://www.itu.edu.tr/en
+src: https://inspirehep.net/literature?q=aff%20%22Istanbul%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kerem Cankocak; Altan Cakir; Dorukhan Boncukcu; Mihriye Gumustekin; Acelya Deniz Gungordu; Sercan Sen; Gizem Gul Dincer
+

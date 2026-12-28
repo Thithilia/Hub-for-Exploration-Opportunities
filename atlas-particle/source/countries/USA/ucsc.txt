@@ -1,0 +1,25 @@
+@city santa_cruz_ca | Santa Cruz, CA | -122.03, 36.97 | state=CA
+@inst University of California, Santa Cruz — SCIPP
+city: santa_cruz_ca
+type: university
+url: https://scipp.ucsc.edu/
+research: ATLAS, theoretical particle physics.
+coverage: limited
+structure: University of California, Santa Cruz — SCIPP.
+structureUrl: https://scipp.ucsc.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Santa Cruz (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UC Santa Cruz
+topics: ATLAS
+url: https://scipp.ucsc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Cruz%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Abraham Seiden; Bruce Andrew Schumm; Jason Nielsen; Michael Hance; Vitaliy Fadeyev; Tony Affolder; Simone Michele Mazza; H.F.-W. Sadrozinski; Marco Battaglia; Earl Russel Tang Almazan; Yoshinobu Caleb Fujikake; Jacob Johnson; Dongyi Liu; Justine Anastasia Partridge; S.S. Roberts; Graziella Russo; Alex Zeng Wang; Marcus Clark Wong; Giordon Holtsberg Stark; Matthew Gignac; Alex Grillo; Nathan Jihoon Kang; Hava Rhian Schwartz
+
+#unit Theoretical particle physics
+parent: UC Santa Cruz
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://scipp.ucsc.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Santa%20Cruz%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stefano Profumo; Wolfgang Altmannshofer; Stefania Gori; Edgar Shaghoulian; Sunil Kumar Sake; Pouya Asadi; Reuven Balkin; Pierce Giffin; M. Grant Roberts; Pankaj Munbodh
+

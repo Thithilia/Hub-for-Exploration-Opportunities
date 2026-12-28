@@ -1,0 +1,5030 @@
+{
+ "cities": [
+  {
+   "id": "ottawa_on",
+   "city": "Ottawa, ON",
+   "coordinates": [
+    -75.7,
+    45.39
+   ],
+   "institutions": [
+    {
+     "name": "Carleton University — Department of Physics",
+     "type": "university",
+     "research": "ATLAS, Dark matter và nEXO (DEAP, DarkSide, nEXO), Theoretical particle physics.",
+     "url": "https://physics.carleton.ca/",
+     "coverage": "limited",
+     "structure": "Carleton University — Department of Physics.",
+     "structureUrl": "https://physics.carleton.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Carleton (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Carleton",
+       "topics": "ATLAS",
+       "url": "https://physics.carleton.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuella Vincter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Thomas Koffas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Alain Bellerive",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Dag Gillberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "John Stakely Keller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Philippe Calfayan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Jeffrey Dandoy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Kevin Robert Graham",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Jesse Heilman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Callan Egyed Jessiman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Christoph Thomas Klein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Jeremie Lepage-Bourbonnais",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Bryce John Norman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Dylan Pizzi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Ian Alejandro Ramirez-Berend",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "William Rettie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Patrick Scholer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Matthew Bruce Smith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Ezekiel Jared Staats",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Ishan Kiritbhai Vyas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Yuzhan Zhao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Owen Darragh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Alexander Bachiu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Sandeep Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Magda Diamantopoulou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Damir Duvnjak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Laura Stephanie Miller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Dark matter và nEXO (DEAP, DarkSide, nEXO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Carleton",
+       "topics": "Dark matter và nEXO (DEAP, DarkSide, nEXO)",
+       "url": "https://physics.carleton.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mark G. Boulay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Simon Viel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "R. Gornea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Pushparaj Adhikari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Bansari Vyas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M.A. Bigentini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "B. Cai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "R. Crampton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "S. Daugherty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M. Dunford",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "A. Erlandson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "G. Kaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "G. Killaire",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "A. Maru",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "J. Mason",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "A. Moharana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M. Needs",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "G. Oliviéro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M. Perry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "F. Rad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "C. Rethmeier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Susnata Seth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "K. Sobotkiewich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "T. Sonley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "J. Sosiak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "R. Stainforth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "C. Tierney",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "R. Turcotte-Tardif",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "S. Garg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "D. Goeldi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M. Hamstra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "S. Haskins",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "D. Gallacher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "R. Collister",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "A. Gaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "I. Badhrees",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "B. Veenstra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "J. Watkins",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "T. Vallivilayil John",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "M. Elbeltagi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "K. Gracequist",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Carleton",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.carleton.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yue Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Drona Vatsyayan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Saeid Foroughi-Abari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         },
+         {
+          "name": "Camilla Mupo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Carleton%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Ottawa — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://www.uottawa.ca/faculty-science/physics",
+     "coverage": "limited",
+     "structure": "University of Ottawa — Department of Physics.",
+     "structureUrl": "https://www.uottawa.ca/faculty-science/physics",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ottawa (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ottawa",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.uottawa.ca/faculty-science/physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abdellah Sebbar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ottawa%22"
+         },
+         {
+          "name": "Rajae Sammani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ottawa%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ottawa%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "sudbury_on",
+   "city": "Sudbury, ON",
+   "coordinates": [
+    -80.99,
+    46.49
+   ],
+   "institutions": [
+    {
+     "name": "Laurentian University — School of Natural Sciences (Physics)",
+     "type": "university",
+     "research": "Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide).",
+     "url": "https://laurentian.ca/",
+     "coverage": "limited",
+     "structure": "Laurentian University — School of Natural Sciences (Physics).",
+     "structureUrl": "https://laurentian.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Laurentian (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Laurentian",
+       "topics": "Neutrino và dark matter (SNO+, DEAP, SuperCDMS, DarkSide)",
+       "url": "https://laurentian.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C.J. Virtue",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "D. Hallman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "U. Wichoski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "M. Batygov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "E. Caden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "B.T. Cleveland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "R.J. Ford",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "A. Bialek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "J. Deloye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "C. Lake",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "L.J. Nolan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "K. Paleshi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "P. Ravi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "S. Daugherty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "S. Langrock",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "T.R. Pollmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "P. Gorel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "B. Jigmeddorj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "A. Der Mesrobian-Kabakian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "A. Perna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "A.L. Robinson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "T. Vallivilayil John",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "M. Walent",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "R. Bunker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "J. Hall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "B. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "S. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "Chris Jillings",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         },
+         {
+          "name": "Szymon Manecki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Laurentian%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "montreal_qc",
+   "city": "Montréal, QC",
+   "coordinates": [
+    -73.58,
+    45.5
+   ],
+   "institutions": [
+    {
+     "name": "McGill University — Department of Physics",
+     "type": "university",
+     "research": "ATLAS, nEXO và DET, Theoretical particle physics.",
+     "url": "https://www.physics.mcgill.ca/",
+     "coverage": "limited",
+     "structure": "McGill University — Department of Physics.",
+     "structureUrl": "https://www.physics.mcgill.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McGill (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "McGill",
+       "topics": "ATLAS",
+       "url": "https://www.physics.mcgill.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brigitte Vachon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Francois Corriveau",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Andreas Warburton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Eli Jacob Cohen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Hassnae El Jarrari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Raphael Alain Hulsken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Maheyer Jamshed Shroff",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Christina Nelson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Alessandro Ambler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Xingguo Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "nEXO và DET",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "McGill",
+       "topics": "nEXO và DET",
+       "url": "https://www.physics.mcgill.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "T. Brunner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "E. Caden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "D. Gallacher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "F. Girard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "S.C. Lavoie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "S. Majidi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "I. Nitu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "R. Rai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "H. Rasiwala",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "D. Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "R. Ross",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "T.I. Totev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Trevor Shillington",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "McGill",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.physics.mcgill.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James M. Cline",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Keshav Dasgupta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Katelin Schutz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Yitian Sun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Melissa D. Diamond",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Joydeep Chakravarty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Yue Katherine Lei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Reishi Maeta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Vahid Kamali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Tatsuya Daniel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Yong Xu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         },
+         {
+          "name": "Miguel Correia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22McGill%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Université de Montréal — Département de physique",
+     "type": "university",
+     "research": "ATLAS, SuperCDMS, PICO và MoEDAL, Theoretical particle physics.",
+     "url": "https://phys.umontreal.ca/",
+     "coverage": "limited",
+     "structure": "Université de Montréal — Département de physique.",
+     "structureUrl": "https://phys.umontreal.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Montréal (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Montréal",
+       "topics": "ATLAS",
+       "url": "https://phys.umontreal.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean-Francois Arguin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Georges Azuelos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Shalini Epari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Dominique Godin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Hoang Dai Nghia Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Muhammad Usman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "SuperCDMS, PICO và MoEDAL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Montréal",
+       "topics": "SuperCDMS, PICO và MoEDAL",
+       "url": "https://phys.umontreal.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A.E. Robinson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "M. Laurin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "Claude Leroy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "D.S. Pedreros",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         },
+         {
+          "name": "É. Michaud",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Montréal",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://phys.umontreal.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David London",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Montréal%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "QC"
+  },
+  {
+   "id": "hamilton_on",
+   "city": "Hamilton, ON",
+   "coordinates": [
+    -79.92,
+    43.26
+   ],
+   "institutions": [
+    {
+     "name": "McMaster University — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://physics.mcmaster.ca/",
+     "coverage": "limited",
+     "structure": "McMaster University — Department of Physics and Astronomy.",
+     "structureUrl": "https://physics.mcmaster.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McMaster (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "McMaster",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.mcmaster.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C.P. Burgess",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McMaster%22"
+         },
+         {
+          "name": "Sergey M. Sibiryakov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McMaster%22"
+         },
+         {
+          "name": "Jury Radkovski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McMaster%22"
+         },
+         {
+          "name": "Annika Lennarz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22McMaster%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22McMaster%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "waterloo_on",
+   "city": "Waterloo, ON",
+   "coordinates": [
+    -80.54,
+    43.46
+   ],
+   "institutions": [
+    {
+     "name": "Perimeter Institute for Theoretical Physics",
+     "type": "institute",
+     "research": "Theoretical particle physics.",
+     "url": "https://perimeterinstitute.ca/",
+     "coverage": "limited",
+     "structure": "Perimeter Institute for Theoretical Physics.",
+     "structureUrl": "https://perimeterinstitute.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Perimeter (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Perimeter",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://perimeterinstitute.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Davide Gaiotto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Freddy Cachazo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Robert C. Myers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Pedro Vieira",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Sergey M. Sibiryakov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Latham Boyle",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Bianca Dittrich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Junwu Huang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Sabrina Pasterski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Shokoufe Faraji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Marcela Carena",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Carlos E.M. Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Rodrigo Andrade e Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Benoît Assi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Jiayue Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Mauricio Bustamante",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Anupam Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Michael Imseis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Connor Behan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Christopher Pollack",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Sergio Sanjurjo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Jacqueline Caminiti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Suriyah Rajalingam Kannagi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Federico Ambrosino",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Michael Borinsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         },
+         {
+          "name": "Ryan A. Lanzetta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Perimeter%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Waterloo — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://uwaterloo.ca/physics-astronomy/",
+     "coverage": "limited",
+     "structure": "University of Waterloo — Department of Physics and Astronomy.",
+     "structureUrl": "https://uwaterloo.ca/physics-astronomy/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Waterloo (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Waterloo",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://uwaterloo.ca/physics-astronomy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florian Girelli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Jiayue Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Di Wu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Christopher Pollack",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Sergio Sanjurjo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Suriyah Rajalingam Kannagi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Cendikiawan Suryaatmadja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         },
+         {
+          "name": "Harish Murali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Waterloo%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "kingston_on",
+   "city": "Kingston, ON",
+   "coordinates": [
+    -76.49,
+    44.23
+   ],
+   "institutions": [
+    {
+     "name": "Queen's University — Department of Physics, Engineering Physics and Astronomy (McDonald Institute)",
+     "type": "university",
+     "research": "Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube), TH (Arthur B. McDonald Institute).",
+     "url": "https://www.queensu.ca/physics/",
+     "coverage": "limited",
+     "structure": "Queen's University — Department of Physics, Engineering Physics and Astronomy (McDonald Institute).",
+     "structureUrl": "https://www.queensu.ca/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Queen's (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Queen's",
+       "topics": "Neutrino và dark matter (SNO+, DEAP, DarkSide, PICO, SuperCDMS, IceCube)",
+       "url": "https://www.queensu.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arthur B. McDonald",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Mark Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Ken Clark",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Philippe Di Stefano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Alex Wright",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Wolfgang Rau",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Peter Skensved",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Nahee Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R.D. Martin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Guillaume Giroux",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Chloe Lefebvre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Jasmine Corning",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "A. Allega",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M.R. Anderson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Bayes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Cheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Dehghani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M.M. Depatie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Grove",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "B. Hreljac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Kaluzienski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "B. Krar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Manecki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "D. Morris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Page",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Riccetto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M. Ward",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M.A. Bigentini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "C.E. Bina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Brachman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "B. Cai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Crampton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M. Dunford",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "E. Ellingwood",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "G. Killaire",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Langrock",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "A. Maru",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Mason",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Mohanty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "A. Murray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "M. Needs",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "G. Oliviéro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "T.R. Pollmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "F. Rad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Seth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "T. Sonley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Sosiak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "P. Taylor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "C. Tierney",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Turcotte-Tardif",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Viel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Wormington",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "A. Garai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "P. Giampa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "D. Goeldi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "P. Gorel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S. Haskins",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Hucker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "B. Broerman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Corbett",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "H. Hawley-Herrera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Michela Lai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Théo Hugues",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Anantha Padmanabhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Fred Schuckman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Eleanor Fascione",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Richard Germond",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Ryan Underwood",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Cooley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "R. Soni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "K. Dering",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Zoe Brisson-Tsavoussis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Patrick Hatch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "B. Owens",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "J. Thwaites",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Muad Ghaith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Alexander Hayes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Jennika McIntosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Austin de St Croix",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "S.J. Sekula",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Tianai Ye",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "TH (Arthur B. McDonald Institute)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Queen's",
+       "topics": "TH (Arthur B. McDonald Institute)",
+       "url": "https://www.queensu.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Joseph Bramante",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Aaron C. Vincent",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Rohan Kulkarni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Anupam Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Melissa D. Diamond",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Qinrui Liu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Yilda Boukhtouchen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Andrew Buchanan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Zachary S.C. Picker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         },
+         {
+          "name": "Jungjoon Leo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Queen%27s%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "burnaby_bc",
+   "city": "Burnaby, BC",
+   "coordinates": [
+    -122.92,
+    49.28
+   ],
+   "institutions": [
+    {
+     "name": "Simon Fraser University — Department of Physics",
+     "type": "university",
+     "research": "ATLAS, Neutrino physics (IceCube, P-ONE, LEGEND), TUCAN và TH.",
+     "url": "https://www.sfu.ca/physics.html",
+     "coverage": "limited",
+     "structure": "Simon Fraser University — Department of Physics.",
+     "structureUrl": "https://www.sfu.ca/physics.html",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SFU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SFU",
+       "topics": "ATLAS",
+       "url": "https://www.sfu.ca/physics.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bernd Stelzer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Michel Joseph Vetterli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Matthias Danninger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Jiayi Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Harshit Choudhary",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Hamza Hanif",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Metea Castilleja Marr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Damian Joseph Sheppard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Anne-Luise Poley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Andrew Curtis Fournier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Stephanie O'Toole",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Charles Jackson Osieja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Jackson Carl Burzynski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Neutrino physics (IceCube, P-ONE, LEGEND)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SFU",
+       "topics": "Neutrino physics (IceCube, P-ONE, LEGEND)",
+       "url": "https://www.sfu.ca/physics.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Darren Grant",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Qinrui Liu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Felix Henningsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Hamish Johnson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "A. Gärtner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Dilraj Ghuman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "A. Grimes",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "C. Miller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "B. Nichol",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Jakub Stacho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "B.W. Pointon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "P. Krause",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "TUCAN và TH",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SFU",
+       "topics": "TUCAN và TH",
+       "url": "https://www.sfu.ca/physics.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. Picker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "R. Chiba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "D. Salazar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         },
+         {
+          "name": "Gopolang Mohlabeng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22SFU%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "BC"
+  },
+  {
+   "id": "sherbrooke_qc",
+   "city": "Sherbrooke, QC",
+   "coordinates": [
+    -71.93,
+    45.38
+   ],
+   "institutions": [
+    {
+     "name": "Université de Sherbrooke — Interdisciplinary Institute for Technological Innovation (3IT)",
+     "type": "university",
+     "research": "DET (photodetectors cho nEXO, DarkSide).",
+     "url": "https://www.usherbrooke.ca/3it/",
+     "coverage": "limited",
+     "structure": "Université de Sherbrooke — Interdisciplinary Institute for Technological Innovation (3IT).",
+     "structureUrl": "https://www.usherbrooke.ca/3it/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sherbrooke (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "DET (photodetectors cho nEXO, DarkSide)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sherbrooke",
+       "topics": "DET (photodetectors cho nEXO, DarkSide)",
+       "url": "https://www.usherbrooke.ca/3it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc-André Tétrault",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+         },
+         {
+          "name": "S.A. Charlebois",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+         },
+         {
+          "name": "Audrey Corbeil Therrien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+         },
+         {
+          "name": "G. Lessard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+         },
+         {
+          "name": "S. Prentice",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "QC"
+  },
+  {
+   "id": "lively_on",
+   "city": "Lively, ON",
+   "coordinates": [
+    -81.2,
+    46.47
+   ],
+   "institutions": [
+    {
+     "name": "SNOLAB",
+     "type": "institute",
+     "research": "SNOLAB underground experiments (SNO+, DEAP, SuperCDMS, DarkSide, DAMIC, PICO, SENSEI).",
+     "url": "https://www.snolab.ca/",
+     "coverage": "limited",
+     "structure": "SNOLAB.",
+     "structureUrl": "https://www.snolab.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SNOLAB (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "SNOLAB underground experiments (SNO+, DEAP, SuperCDMS, DarkSide, DAMIC, PICO, SENSEI)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SNOLAB",
+       "topics": "SNOLAB underground experiments (SNO+, DEAP, SuperCDMS, DarkSide, DAMIC, PICO, SENSEI)",
+       "url": "https://www.snolab.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Asner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Ian Lawson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Chris Jillings",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "J. Cooley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "F.A. Duncan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "S.J. Sekula",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "E. Caden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "B.T. Cleveland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "N. Fatemighomi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "R.J. Ford",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "A. Bialek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "S. Hall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "C. Kraus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "S. Maguire",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "S. Daugherty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "T. Sonley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "P. Gorel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "R. Bunker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "J. Hall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Andrew Kubik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Matthew Stukel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "B. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "S. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Szymon Manecki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "V. Iyer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         },
+         {
+          "name": "Steffon Luoma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22SNOLAB%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "vancouver_bc",
+   "city": "Vancouver, BC",
+   "coordinates": [
+    -123.23,
+    49.25
+   ],
+   "institutions": [
+    {
+     "name": "TRIUMF — Canada's particle accelerator centre",
+     "type": "institute",
+     "research": "ATLAS, Rare decays (NA62, PIONEER), Neutrino physics (Hyper-K/Super-K, T2K, SNO+), Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO), Fundamental symmetries (TUCAN, ALPHA), Theoretical particle physics, Accelerator physics.",
+     "url": "https://www.triumf.ca/",
+     "coverage": "limited",
+     "structure": "TRIUMF — Canada's particle accelerator centre.",
+     "structureUrl": "https://www.triumf.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation TRIUMF (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "ATLAS",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Isabel Trigger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Reda Tafirout",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Oliver Stelzer-Chilton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Matthew Joseph Basso",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Leesa Brown",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Gregorio Falsetti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Emily Kathleen Filmer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Nigel Hessey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Leonid Kurchaninov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Katherine Pachal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Dilia Maria Portillo Quintero",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Maximilian J. Swiatlowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Stergios Tsigaridas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Laura Miller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Sergey Chekulaev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Anne-Luise Poley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Estel Perez Codina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Rare decays (NA62, PIONEER)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Rare decays (NA62, PIONEER)",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Douglas Bryman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Toshio Numao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Yevgeniy Petrov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Bob Velghe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Vincent Wai Sum Wong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Victor Shang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Neutrino physics (Hyper-K/Super-K, T2K, SNO+)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Neutrino physics (Hyper-K/Super-K, T2K, SNO+)",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Akira Konaka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "M. Hartz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Felix Cormier",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Xiang Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "B.W. Pointon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R. Gaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "B.R. Smithers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "A. Ali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "V. Gousy-Leblanc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "J. Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R.L. Helmer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Dark matter và nEXO (DarkSide, DEAP, SuperCDMS, nEXO)",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabrice Retiere",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Pierre-André Amaudruz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Konstantin Olchanski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Ben Smith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "J.B. McLaughlin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Wolfgang Rau",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Eleanor Fascione",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Ryan Underwood",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "M.F. Albakry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R. Soni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "A.J. Mayer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "T. Brunner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R. Gornea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "H. Lewis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "M. Marquis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "D. Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Chloé Malbrunot",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Fundamental symmetries (TUCAN, ALPHA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Fundamental symmetries (TUCAN, ALPHA)",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "R. Picker",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "T. Momose",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "W.T.H. van Oers",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "T. Lindner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "P. Giampa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "A. Brossard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R. Matsumiya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "W. Schreyer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "S. Vanbergen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "D. Anthony",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "J. Chak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "C. Davis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "K. Drury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "D. Fujimoto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "N. Lo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "J. Malcolm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "C. Marshall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "S. Sidhu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "N. Yazdandoost",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Andrea Capra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Ina Carli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David McKeen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Douglas Tuckler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "R.T. Kleiv",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Javier F. Acevedo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Carlos Henrique de Lima",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Afif Omar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Gopolang Mohlabeng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Accelerator physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TRIUMF",
+       "topics": "Accelerator science (arXiv physics.acc-ph)",
+       "url": "https://www.triumf.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Laxdal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         },
+         {
+          "name": "Philipp Kolb",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22TRIUMF%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of British Columbia — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "ATLAS, Belle II, SuperCDMS và T2K, Theoretical particle physics.",
+     "url": "https://phas.ubc.ca/",
+     "coverage": "limited",
+     "structure": "University of British Columbia — Department of Physics and Astronomy.",
+     "structureUrl": "https://phas.ubc.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UBC (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UBC",
+       "topics": "ATLAS",
+       "url": "https://phas.ubc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Colin Warren Gay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Alison Lister",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Russell Bate",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Alexander Taras Bunka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Jenna Lori Chisholm",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Cole Michael Helling",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Hao Jia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Callum Christopher McCracken",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Ryan Patrick Quinn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Abhishek Sharma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Surya Sundar Raman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Zhengcheng Tao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Belle II, SuperCDMS và T2K",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UBC",
+       "topics": "Belle II, SuperCDMS và T2K",
+       "url": "https://phas.ubc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Janis Anne McKenna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "S.M. Oser",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Robin Leboucher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Miho Wakai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "M.F. Albakry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "S. Dharani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "S. Salehi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "J. Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Douglas Bryman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UBC",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://phas.ubc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Moshe Rozali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Ariel Zhitnitsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Gordon W. Semenoff",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "R.T. Kleiv",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Jeremy van der Heijden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Jonah Berean-Dutcher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Alejandro Vilar López",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Abhisek Sahu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         },
+         {
+          "name": "Rana Zibakhsh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UBC%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "BC"
+  },
+  {
+   "id": "edmonton_ab",
+   "city": "Edmonton, AB",
+   "coordinates": [
+    -113.52,
+    53.52
+   ],
+   "institutions": [
+    {
+     "name": "University of Alberta — Department of Physics",
+     "type": "university",
+     "research": "ATLAS và MoEDAL, Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE), Theoretical particle physics.",
+     "url": "https://www.ualberta.ca/physics/",
+     "coverage": "limited",
+     "structure": "University of Alberta — Department of Physics.",
+     "structureUrl": "https://www.ualberta.ca/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Alberta (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS và MoEDAL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Alberta",
+       "topics": "ATLAS và MoEDAL",
+       "url": "https://www.ualberta.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James L. Pinfold",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Douglas M. Gingrich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Furong Yan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Jack Lindon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Nishu Nishu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Marc de Montigny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Abhinab Mukhopadhyay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Ameir Shaa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Richard Soluk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Jack Adam Tuszynski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Alberta",
+       "topics": "Neutrino và dark matter (IceCube, SNO+, DEAP, DarkSide, PICO, P-ONE)",
+       "url": "https://www.ualberta.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aksel Hallin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "C.E. Bina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "C.B. Krauss",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M.-C. Piro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Roger Moore",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Juan Pablo Yañez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "D. Durnford",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "A. Katil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M. Liubarska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "David J. Auty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Danial Papi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Byungju Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Jie Hu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "B. Beltran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "J.F. Bueno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "S.S. Farahani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M. Khoshraftar Yazdi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "T. McElroy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Courtney T. Mielnichuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "C. Ng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "S. Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "J. Soukup",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "J. Tang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M. Rangen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "T. Martin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "A. Maunder",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "N. Molberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "B. Veenstra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M.S. Esmaeilian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "A. Gaur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "M. Mubasher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "J.D. Wilson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "S. Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Marvin Hirschel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Steven H. Robertson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Alberta",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.ualberta.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrzej Czarnecki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Alexander A. Penin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Nassim Bozorgnia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Wan-Li Ju",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Artem O. Davydov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Ting Gao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "A. Rehman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Federica Fragomeno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Jorden Roberts",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Shafakat Arifeen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Michael Staelens",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         },
+         {
+          "name": "Rongchao Ma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Alberta%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "AB"
+  },
+  {
+   "id": "calgary_ab",
+   "city": "Calgary, AB",
+   "coordinates": [
+    -114.13,
+    51.08
+   ],
+   "institutions": [
+    {
+     "name": "University of Calgary — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "ALPHA (antihydrogen), Theoretical particle physics.",
+     "url": "https://science.ucalgary.ca/physics-astronomy",
+     "coverage": "limited",
+     "structure": "University of Calgary — Department of Physics and Astronomy.",
+     "structureUrl": "https://science.ucalgary.ca/physics-astronomy",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Calgary (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALPHA (antihydrogen)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Calgary",
+       "topics": "ALPHA (antihydrogen)",
+       "url": "https://science.ucalgary.ca/physics-astronomy",
+       "researchers": {
+        "people": [
+         {
+          "name": "R.I. Thompson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "T. Friesen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "A. Powell",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "J. Suh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "A.G. Swadling",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "A.J. Uribe Jimenez",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "P. Woosaree",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Calgary",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://science.ucalgary.ca/physics-astronomy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aninda Sinha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         },
+         {
+          "name": "John Anthony Dixon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Calgary%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "AB"
+  },
+  {
+   "id": "winnipeg_mb",
+   "city": "Winnipeg, MB",
+   "coordinates": [
+    -97.13,
+    49.81
+   ],
+   "institutions": [
+    {
+     "name": "University of Manitoba — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "TUCAN và MOLLER, Theoretical particle physics.",
+     "url": "https://umanitoba.ca/science/physics-astronomy",
+     "coverage": "limited",
+     "structure": "University of Manitoba — Department of Physics and Astronomy.",
+     "structureUrl": "https://umanitoba.ca/science/physics-astronomy",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Manitoba (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "TUCAN và MOLLER",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Manitoba",
+       "topics": "TUCAN và MOLLER",
+       "url": "https://umanitoba.ca/science/physics-astronomy",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Mammei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Russell Mammei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "W. Deconinck",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Savino Longo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "B. Algohi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "S. Stargardter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Tushar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "A. Zahra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "T. Bui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "A. Jaison",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Maedeh Lavvaf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "T. Mohammadi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "W. Rathnakela",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "August Mendelsohn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Nicholas Macsai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "David Harrison",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Paolo Leo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Manitoba",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://umanitoba.ca/science/physics-astronomy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrew R. Frey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Naman Agarwal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Dario L. Lorenzoni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         },
+         {
+          "name": "Tammi Chowdhury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Manitoba%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Winnipeg — Department of Physics",
+     "type": "university",
+     "research": "TUCAN và MOLLER, Theoretical particle physics.",
+     "url": "https://www.uwinnipeg.ca/physics/",
+     "coverage": "limited",
+     "structure": "University of Winnipeg — Department of Physics.",
+     "structureUrl": "https://www.uwinnipeg.ca/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Winnipeg (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "TUCAN và MOLLER",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Winnipeg",
+       "topics": "TUCAN và MOLLER",
+       "url": "https://www.uwinnipeg.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jeffery W. Martin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Russell Mammei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Blair Jamieson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Shomi Ahmed",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Amala Jaison",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Mark McCrea",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Modeste Katotoka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "R. de Vries",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "T. Hepworth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "T. Lindner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "S. Pankratz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "T. Reimer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "P. Switzer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "A. Ali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Winnipeg",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.uwinnipeg.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Evan McDonough",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Andrew R. Frey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Dario L. Lorenzoni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         },
+         {
+          "name": "Gabor Kunstatter",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Winnipeg%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "MB"
+  },
+  {
+   "id": "regina_sk",
+   "city": "Regina, SK",
+   "coordinates": [
+    -104.59,
+    50.42
+   ],
+   "institutions": [
+    {
+     "name": "University of Regina — Department of Physics",
+     "type": "university",
+     "research": "GlueX, Theoretical particle physics.",
+     "url": "https://www.uregina.ca/science/physics/",
+     "coverage": "limited",
+     "structure": "University of Regina — Department of Physics.",
+     "structureUrl": "https://www.uregina.ca/science/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Regina (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "GlueX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Regina",
+       "topics": "GlueX",
+       "url": "https://www.uregina.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zisis Papandreou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "A. Teymurazyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "Stjepan Oresic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "H. Singh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "M. Thomson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "J. Zarling",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Regina",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.uregina.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gojko Vujanovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "Lukas Opitz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "Amit Kumar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "Hemanth Regi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         },
+         {
+          "name": "Pierre-Philippe A. Ouimet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Regina%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "SK"
+  },
+  {
+   "id": "saskatoon_sk",
+   "city": "Saskatoon, SK",
+   "coordinates": [
+    -106.63,
+    52.13
+   ],
+   "institutions": [
+    {
+     "name": "University of Saskatchewan — Department of Physics and Engineering Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://physics.usask.ca/",
+     "coverage": "limited",
+     "structure": "University of Saskatchewan — Department of Physics and Engineering Physics.",
+     "structureUrl": "https://physics.usask.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Saskatchewan (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saskatchewan",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.usask.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "T. G. Steele",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "Rainer Dick",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "R.T. Kleiv",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "Alexander J. Magnus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "M.J. Boland",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "P.-P. Ouimet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         },
+         {
+          "name": "M.P. Bradley",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Saskatchewan%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "SK"
+  },
+  {
+   "id": "toronto_on",
+   "city": "Toronto, ON",
+   "coordinates": [
+    -79.4,
+    43.66
+   ],
+   "institutions": [
+    {
+     "name": "University of Toronto — Department of Physics",
+     "type": "university",
+     "research": "ATLAS, SuperCDMS, DUNE và T2K, Theoretical particle physics.",
+     "url": "https://www.physics.utoronto.ca/",
+     "coverage": "limited",
+     "structure": "University of Toronto — Department of Physics.",
+     "structureUrl": "https://www.physics.utoronto.ca/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Toronto (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Toronto",
+       "topics": "ATLAS",
+       "url": "https://www.physics.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pekka Sinervo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Robert Orr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Peter Krieger",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Richard Teuscher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Pierre Savard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "W.J. Murray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Kyle Amirie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Cameron Clarry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Luca Sesto Colangeli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Carolina De Almeida Rossi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Alessandro Gabrielli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Ewan Hill",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Nikolina Ilic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Timothy Michael Knight",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Tom Kresse",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Eesha Lodhi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Margaret Lutz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Laurelle Maria Veloce",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Kaijie Wang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Chonghao Wu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Jerry Wu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Christopher Andrew Garner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Davide Mungo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Jia Jian Teoh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Benjamin Matthew Crick",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Uri Epstein",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Michael John Vansteenkiste",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Patrick Mccafferty Wishart",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Joel Hengwei Foo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Ovidiu Miu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Sebastien Roy-Garand",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "SuperCDMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Toronto",
+       "topics": "SuperCDMS",
+       "url": "https://www.physics.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miriam Deborah Joy Diamond",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Ziqing Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Madeleine J. Zurowski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "I. Alkhatib",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "M. Buchanan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "R. Cyna",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "G. Godden",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "C.A.S. Harms",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "V. Iyer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "P.C. McNamara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "W. Peng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "W.L. Perry",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "A. Rehberg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "T. Reynolds",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "A. Sattari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "B. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "S. Zatschler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "E. Zhang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "A. Zuniga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Elspeth Cudmore",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "A. Kubik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "DUNE và T2K",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Toronto",
+       "topics": "DUNE và T2K",
+       "url": "https://www.physics.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert-Mihai Amarinei",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Wen Chao Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "William Dallaway",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Matthew Man",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Ushak Rahaman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Xin Yue Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Toronto",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.physics.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erich Poppitz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Bob Holdom",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "David Curtin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Yonatan Kahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Benoît Assi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Steven Ferrante",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Michael Imseis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Micah Mellors",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Ibrahim Elsharkawy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         },
+         {
+          "name": "Yannick Kluth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Toronto%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "York University — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "ATLAS, Neutrino physics (DUNE, T2K, MINERvA), Theoretical particle physics.",
+     "url": "https://www.yorku.ca/science/physics-and-astronomy/",
+     "coverage": "limited",
+     "structure": "York University — Department of Physics and Astronomy.",
+     "structureUrl": "https://www.yorku.ca/science/physics-and-astronomy/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation York (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "York",
+       "topics": "ATLAS",
+       "url": "https://www.yorku.ca/science/physics-and-astronomy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wendy Jane Taylor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Ethan Michael Brooks",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Justin Kerr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Priyanka Kumari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Ting Fung Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Wen Yi Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22York%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Neutrino physics (DUNE, T2K, MINERvA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "York",
+       "topics": "Neutrino physics (DUNE, T2K, MINERvA)",
+       "url": "https://www.yorku.ca/science/physics-and-astronomy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deborah Harris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Bruce Howard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Gianfranco Ingratta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Mahnoor Mansoor",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Maria Mehmood",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Noë Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Quinton Weyrich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Rowan Zaki",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "B. Radics",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Tejin Cai",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22York%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "York",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.yorku.ca/science/physics-and-astronomy/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Randy Lewis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Nikita Blinov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         },
+         {
+          "name": "Arnab Pradhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22York%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22York%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  },
+  {
+   "id": "victoria_bc",
+   "city": "Victoria, BC",
+   "coordinates": [
+    -123.31,
+    48.46
+   ],
+   "institutions": [
+    {
+     "name": "University of Victoria — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "ATLAS, Belle II và LHCb, P-ONE (Ocean Networks Canada), Theoretical particle physics.",
+     "url": "https://www.uvic.ca/science/physics/",
+     "coverage": "limited",
+     "structure": "University of Victoria — Department of Physics and Astronomy.",
+     "structureUrl": "https://www.uvic.ca/science/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UVic (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UVic",
+       "topics": "ATLAS",
+       "url": "https://www.uvic.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Randall Sobie",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Michel Lefebvre",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "R.A. McPherson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Richard Keeler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Justin Albert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Heather Russell",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Kees Benkendorfer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Leesa Brown",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Maxwell Cui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Mitch Kelly",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Ho Chun Lau",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Juliette Martin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "John Patrick Mc Gowan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Robert Paul McGovern",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Jose Pretel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Juan Cristobal Rivera Vergara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Dominique Trischuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Evan Michael Carlson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Joseph Earl Lambert",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Kenji Hamano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Clement Camincher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Charlie Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Maheyer Jamshed Shroff",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Margaret Lutz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Boping Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Belle II và LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UVic",
+       "topics": "Belle II và LHCb",
+       "url": "https://www.uvic.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Kowalewski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "John Michael Roney",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Caleb Miller",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Philipp Horak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Alexandre Beaubien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Thomas Blake",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "P-ONE (Ocean Networks Canada)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UVic",
+       "topics": "P-ONE (Ocean Networks Canada)",
+       "url": "https://www.uvic.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "N. Baily",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "A.J. Baron",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "P. Bunton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "D. Hembroff",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "M. Herle",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "S. Kerschtien",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "A. Lam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "T. Lavallee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "C. Magee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "B. Pirenne",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "E. Price",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "B. Winnicky-Lewis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UVic",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.uvic.ca/science/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Ritz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Pavel K. Kovtun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Kristan Jensen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Prateksh Dhivakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Javier F. Acevedo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Afif Omar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Raphael E. Hoult",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         },
+         {
+          "name": "Peter Reimitz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UVic%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "BC"
+  },
+  {
+   "id": "london_on",
+   "city": "London, ON",
+   "coordinates": [
+    -81.27,
+    43.01
+   ],
+   "institutions": [
+    {
+     "name": "Western University — Department of Applied Mathematics và Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://www.uwo.ca/physics/",
+     "coverage": "limited",
+     "structure": "Western University — Department of Applied Mathematics và Physics.",
+     "structureUrl": "https://www.uwo.ca/physics/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Western (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Western",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.uwo.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alex Buchel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Western%22"
+         },
+         {
+          "name": "D.G.C. McKeon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Western%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Western%22"
+        ],
+        "note": "",
+        "checked": "2026-12-23"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "ON"
+  }
+ ],
+ "networks": {},
+ "country": "CAN",
+ "checked": "2026-12-23",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ).",
+ "listSource": "https://inspirehep.net/"
+}

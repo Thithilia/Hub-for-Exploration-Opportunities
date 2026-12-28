@@ -1,0 +1,31 @@
+@inst Ankara University — Department of Physics
+city: ankara
+type: university
+url: https://physics.ankara.edu.tr/en/
+research: ATLAS, BESIII, future colliders (FCC/accelerator design), anomalous couplings.
+coverage: limited
+structure: Department of Physics, Faculty of Science, Ankara University (cùng TOBB ETU).
+structureUrl: https://physics.ankara.edu.tr/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Ankara U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Saleh Sultansoy (TOBB ETU) được ghi kèm vì trùng nhóm ATLAS Ankara.
+
+#unit ATLAS
+parent: Department of Physics, Ankara University
+topics: ATLAS
+url: https://physics.ankara.edu.tr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Orhan Cakir; Ilkay Turk Cakir; H. Duran Yildiz; Sinan Kuday; Ali Can Canbay; Saleh Sultansoy
+
+#unit BESIII
+parent: Department of Physics, Ankara University
+topics: BESIII
+url: https://physics.ankara.edu.tr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Serkant Ali Cetin; Onur Bugra Kolcu
+
+#unit Theoretical particle physics
+parent: Department of Physics, Ankara University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.ankara.edu.tr/en/
+src: https://inspirehep.net/literature?q=aff%20%22Ankara%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ümit Ertem; I. Sahin; Rafid H. Dejrah
+

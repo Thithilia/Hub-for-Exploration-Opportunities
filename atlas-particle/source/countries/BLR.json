@@ -1,0 +1,176 @@
+{
+ "cities": [
+  {
+   "id": "minsk",
+   "city": "Minsk",
+   "coordinates": [
+    27.56,
+    53.9
+   ],
+   "institutions": [
+    {
+     "name": "Belarusian State University — Research Institute for Nuclear Problems (INP BSU)",
+     "type": "university",
+     "research": "Channeling radiation và crystal-based beam physics (CERN crystal experiments, CEPC studies).",
+     "url": "https://inp.bsu.by/",
+     "coverage": "limited",
+     "structure": "Research Institute for Nuclear Problems, Belarusian State University.",
+     "structureUrl": "https://inp.bsu.by/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Belarus State U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Nhóm CMS/ATLAS Belarus (NC PHEP) không có bài trên INSPIRE từ 06/2025 dưới ICN \"Minsk, High Energy Phys. Ctr.\" (hợp tác CERN bị đình chỉ từ 2024).",
+     "units": [
+      {
+       "name": "Channeling và crystal physics (CEPC, CERN crystal experiments)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INP BSU",
+       "topics": "Channeling và crystal physics (CEPC, CERN crystal experiments)",
+       "url": "https://inp.bsu.by/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Victor Tikhomirov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Lobko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Irina Dubovskaya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladimir Makarenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andrey Timoshchenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Belarus%20State%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "B.I. Stepanov Institute of Physics, National Academy of Sciences of Belarus",
+     "type": "institute",
+     "research": "Theoretical particle physics, calorimetry.",
+     "url": "https://ifanbel.bas-net.by/en/",
+     "coverage": "limited",
+     "structure": "Center of Theoretical Physics, Institute of Physics NASB.",
+     "structureUrl": "https://ifanbel.bas-net.by/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Minsk, Inst. Phys.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics NASB",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://ifanbel.bas-net.by/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yuri Kulchitsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Minsk%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D.M. Tolkachev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Minsk%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Minsk%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "gomel",
+   "city": "Gomel",
+   "coordinates": [
+    30.98,
+    52.44
+   ],
+   "institutions": [
+    {
+     "name": "Gomel State University và Gomel State Technical University — Theoretical Physics",
+     "type": "university",
+     "research": "Perturbative QCD, analytic perturbation theory, radiative corrections.",
+     "url": "https://gsu.by/",
+     "coverage": "limited",
+     "structure": "International Laboratory of High Energy Physics / Department of Theoretical Physics, Gomel.",
+     "structureUrl": "https://gsu.by/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Gomel State Tech. U.\" / \"Gomel State U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Gomel universities",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://gsu.by/",
+       "researchers": {
+        "people": [
+         {
+          "name": "O.P. Solovtsova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V.I. Lashkevich",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aliaksandr Sadouski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladimir Zykunov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20Tech.%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Gomel%20State%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BLR",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

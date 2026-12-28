@@ -1,0 +1,17 @@
+@inst B.I. Stepanov Institute of Physics, National Academy of Sciences of Belarus
+city: minsk
+type: institute
+url: https://ifanbel.bas-net.by/en/
+research: Theoretical particle physics, calorimetry.
+coverage: limited
+structure: Center of Theoretical Physics, Institute of Physics NASB.
+structureUrl: https://ifanbel.bas-net.by/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Minsk, Inst. Phys." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Institute of Physics NASB
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://ifanbel.bas-net.by/en/
+src: https://inspirehep.net/literature?q=aff%20%22Minsk%2C%20Inst.%20Phys.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuri Kulchitsky; D.M. Tolkachev
+

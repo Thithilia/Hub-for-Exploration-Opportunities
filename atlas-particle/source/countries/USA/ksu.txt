@@ -1,0 +1,25 @@
+@city manhattan_ks | Manhattan, KS | -96.57, 39.18 | state=KS
+@inst Kansas State University — Department of Physics
+city: manhattan_ks
+type: university
+url: https://www.k-state.edu/physics/
+research: CMS, DUNE.
+coverage: limited
+structure: Kansas State University — Department of Physics.
+structureUrl: https://www.k-state.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kansas State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Kansas State
+topics: CMS
+url: https://www.k-state.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yurii Maravin; Andrew Ivanov; Ketino Kaadze; Athar Ahmad; Braden Allmond; Naila Islam; Gujju Gurunadha Reddy; Dennis Mario Roy; James Vincent Natoli; Giulia Sorrentino; Doyeong Kim; R. Taylor
+
+#unit DUNE
+parent: Kansas State
+topics: DUNE
+url: https://www.k-state.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Timothy Bolton; Glenn Horton-Smith; Nabila Majeed; Munera Alrashed; Lauren Carroll; Adil Hussain
+

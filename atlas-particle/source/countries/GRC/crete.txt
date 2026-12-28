@@ -1,0 +1,18 @@
+@city heraklion | Heraklion | 25.13, 35.34
+@inst University of Crete — Department of Physics (Crete Center for Theoretical Physics)
+city: heraklion
+type: university
+url: https://www.physics.uoc.gr/en
+research: String theory, holography, AdS/CFT, black holes, cosmology-particle interface.
+coverage: limited
+structure: Crete Center for Theoretical Physics (CCTP), Department of Physics, University of Crete (cùng ITCP/FORTH).
+structureUrl: https://www.physics.uoc.gr/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Crete U." / "FORTH, Heraklion" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical high energy physics (CCTP)
+parent: University of Crete
+topics: String theory, holography, AdS/CFT, black holes
+url: https://www.physics.uoc.gr/en
+src: https://inspirehep.net/literature?q=aff%20%22Crete%20U.%22%20and%20de%20%3E%202025-06 ; https://inspirehep.net/literature?q=aff%20%22FORTH%2C%20Heraklion%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elias Kiritsis; Vasilis Niarchos; José Manuel Penín; Christopher Rosen; Achilleas P. Porfyriadis; Avik Banerjee; A. Stratoudakis; T. Kontos
+

@@ -1,0 +1,70 @@
+@city copenhagen | Copenhagen (København) | 12.57, 55.68
+@inst Niels Bohr Institute, University of Copenhagen
+city: copenhagen
+type: institute
+url: https://nbi.ku.dk/english/
+research: ATLAS (TRT, Higgs, tracking và machine learning), ALICE (flow, correlations, FoCal), IceCube và neutrino astrophysics (TAMBO, supernova neutrinos), SND@LHC, theoretical high energy physics (scattering amplitudes và gravitational waves, string theory, holography, integrability, quantum gravity, BSM).
+coverage: partial
+structure: Experimental Subatomic Physics (ATLAS, ALICE), Neutrino và astroparticle physics (IceCube, NBIA), Niels Bohr International Academy và Theoretical Particle Physics and Cosmology, Niels Bohr Institute (Blegdamsvej).
+structureUrl: https://nbi.ku.dk/english/
+scope: Danh sách thành viên dựng từ INSPIRE-HEP (người có ≥2 bài ghi affiliation "Bohr Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv); chức danh đối chiếu với danh bạ Employees của Niels Bohr Institute (12/2026, danh bạ không ghi section). Người không có trong danh bạ để "chưa rõ chức danh". Bỏ astrophysics, cosmology và gravitational-wave astrophysics.
+
+#unit ATLAS
+parent: Niels Bohr Institute
+topics: ATLAS, TRT, Higgs, tracking, machine learning
+url: https://nbi.ku.dk/english/
+src: https://www.ku.dk/nbi/en/employees ; https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06
+pp: PGS | Troels Christian Petersen
+pp: GS | Mogens Dam
+pp: Assistant professor | Alessandra Camplani
+pp: PD | Daniel Thomas Murnane
+pp: EM | Peter Hansen
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jorgen Beck Hansen; Stefania Xella; Craig Wiglesworth; Arnau Morancho Tarda; Marcus Selchou Raaholt; Stine Kofoed Skov
+
+#unit ALICE
+parent: Niels Bohr Institute
+topics: ALICE, collective flow, correlations, FoCal
+url: https://nbi.ku.dk/english/
+src: https://www.ku.dk/nbi/en/employees ; https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06
+pp: GS | Ian Gardner Bearden
+pp: EM | Jens Joergen Gaardhoeje
+pp: Teaching assistant | Børge Svane Nielsen
+pp: NCS | Nina Francesca Nathanson; Preet Bhanjan Pati
+pp: KM | You Zhou; Maxim Mikael Olavi Virta
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christian Holm Christensen; Kristjan Herlache Gulbrandsen; Shihai Jia; Vojtech Machacek; Emil Gorm Dahlbaek Nielsen; Debojit Sarkar; Mikkel Tornhoj Petersen
+
+#unit Neutrino và astroparticle physics (IceCube)
+parent: Niels Bohr Institute
+topics: IceCube, neutrino astrophysics, TAMBO, supernova neutrinos
+url: https://nbi.ku.dk/english/
+src: https://www.ku.dk/nbi/en/employees ; https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06
+pp: GS | Irene Tamborra
+pp: PGS | Markus Ahlers; David Jason Koskinen; Mauricio Bustamante
+pp: PD | K. M. Groth; Jose Alonso Carpio
+pp: NCS | M. Jacquart
+pp: KM | Thomas Stuttard
+pp: Chưa rõ chức danh (nguồn không phân loại) | T. Kozynets; J. V. Mead; A. Søgaard; Pablo Martínez-Miravé; Shashank Shalgar
+
+#unit SND@LHC và hidden sector
+parent: Niels Bohr Institute
+topics: SND@LHC, heavy neutral leptons, dark sector
+url: https://nbi.ku.dk/english/
+src: https://www.ku.dk/nbi/en/employees ; https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06
+pp: PGS | Oleg Ruchayskiy
+pp: KM | Inar Timiryasov
+
+#unit Theoretical high energy physics
+parent: Niels Bohr Institute
+topics: Scattering amplitudes, gravitational waves từ amplitudes, string theory, holography, integrability, quantum gravity, BSM
+url: https://nbi.ku.dk/english/
+src: https://www.ku.dk/nbi/en/employees ; https://inspirehep.net/literature?q=aff%20%22Bohr%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Professor, Head of Section | N. Emil J. Bjerrum-Bohr
+pp: GS | Poul H. Damgaard; Niels A. Obers; Charlotte Kristjansen; Konstantin Zarembo
+pp: PGS | Troels Harmark; Alessia Platania; Ziqi Yan; Gang Chen
+pp: Affiliate professor | Jay Armas
+pp: PD | Andrew Svesko; Nabha Shah; Dennis le Plat; Jury Radkovski
+pp: NCS | Francesco Ferrarin; Xin Qian; Johann Ioannou-Nikolaides
+pp: EM | Jan Ambjørn; Paolo Di Vecchia; Holger Bech Nielsen
+pp: KM | Kevin A. Urquía-Calderón
+pp: Chưa rõ chức danh (nguồn không phân loại) | Colin D. Froggatt; Emil Have; Edis Devin Tireli; James L. Webb; James M. Cline
+

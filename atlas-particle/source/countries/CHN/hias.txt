@@ -1,0 +1,17 @@
+@inst Hangzhou Institute for Advanced Study, UCAS (HIAS)
+city: hangzhou
+type: institute
+url: https://www.ucas.ac.cn/
+research: Theoretical particle physics.
+coverage: limited
+structure: Hangzhou Institute for Advanced Study (HIAS), UCAS.
+structureUrl: https://www.ucas.ac.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation HIAS, UCAS, Hangzhou (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: HIAS-UCAS
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ucas.ac.cn/
+src: https://inspirehep.net/literature?q=aff%20%22HIAS%2C%20UCAS%2C%20Hangzhou%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chao-Qiang Geng; Yi-Bo Yang; Ye-Ling Zhou; Yongjun Xu; Giorgio Di Russo; Qu Cao; Liang Zhang; Li Li; Jiabin Wang; Chen Sun; Chia-Wei Liu; Sheng-Lin Liu; Chong-Chung Lih; Limin Zeng; Shao-Qin Wu; Gang Yang; Gabriel Arenas-Henriquez; Teng Ma; Dongyu Yang; Kohei Kamada; Kenji Kadota; Jiang-Hao Yu; Song He; Lan-Bin Li; Anna Tokareva; Zi-Qiang Chen; Xinyue Li; Tuo Tan
+

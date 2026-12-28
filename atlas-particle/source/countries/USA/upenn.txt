@@ -1,0 +1,32 @@
+@city philadelphia_pa | Philadelphia, PA | -75.17, 39.95 | state=PA
+@inst University of Pennsylvania — Department of Physics and Astronomy
+city: philadelphia_pa
+type: university
+url: https://www.physics.upenn.edu/
+research: ATLAS, Neutrino physics (DUNE, SNO+, ICARUS, MINERvA), theoretical particle physics.
+coverage: limited
+structure: University of Pennsylvania — Department of Physics and Astronomy.
+structureUrl: https://www.physics.upenn.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Penn (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Penn
+topics: ATLAS
+url: https://www.physics.upenn.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Penn%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Elliot Lipeles; Evelyn Jean Thomson; Ira Joseph Kroll; Nandor Dressnandt; Prachi Atmasiddha; Hayden Bronson; Michael Andrew Cairo; Max Michael Cohen; Thomas Christopher Gosart; Luis Felipe Gutierrez Zagazeta; Michael Donald Hank; Rebecca Jane Hicks; Abraham Kahn; Sicong Lu; Benji Lunday; Nadezhda Proklova; Dylan Sheldon Rankin; Kaito Sugizaki; Ho Fung Tsoi; Andie Nicole Wall; Gwen Gardner; Jeff Shahinian; Riley Xu; Hugh Williams; Jiri Kroll; Robert Paul McGovern; James Geddy Heinlein; Lauren Melissa Osojnak
+
+#unit Neutrino physics (DUNE, SNO+, ICARUS, MINERvA)
+parent: Penn
+topics: Neutrino physics (DUNE, SNO+, ICARUS, MINERvA)
+url: https://www.physics.upenn.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Penn%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joshua Klein; Christopher Mauger; Mitchel Newcomer; Rick Van Berg; Paul Keener; Benjamin Harris; Tereza Kroupova; David Drobner; Benjamin Land; Adrian Nikolica; Manuel Alejandro Ramirez Delgado; Jieran Shen; Jon Sensenig; J. Kaspar; M. Dubnowski; D. Last; Carrie Davis; A.C. Germer
+
+#unit Theoretical particle physics
+parent: Penn
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.physics.upenn.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Penn%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vijay Balasubramanian; Mirjam Cvetič; Jonathan J. Heckman; Ron Donagi; John Staunton; Francisco Vazão; Farid Salazar; Shani Nadir Meynet; Charlie Cummings; Shounak De; Hayden Lee; Alice Garoffolo
+

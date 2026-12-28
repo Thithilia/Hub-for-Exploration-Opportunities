@@ -1,0 +1,25 @@
+@city cleveland_oh | Cleveland, OH | -81.69, 41.50 | state=OH
+@inst Case Western Reserve University — Department of Physics
+city: cleveland_oh
+type: university
+url: https://physics.case.edu/
+research: theoretical particle physics, Project 8 và DET.
+coverage: limited
+structure: Case Western Reserve University — Department of Physics.
+structureUrl: https://physics.case.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Case Western (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: Case Western
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.case.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Case%20Western%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andrew J. Tolley; Kurt Hinterbichler
+
+#unit Project 8 và DET
+parent: Case Western
+topics: Project 8 và DET
+url: https://physics.case.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Case%20Western%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Benjamin Monreal; Razu Mohiuddin; V.S. Ranatunga; Aneesha Avasthi
+

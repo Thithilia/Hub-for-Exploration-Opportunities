@@ -1,0 +1,24 @@
+@inst P.N. Lebedev Physical Institute of the Russian Academy of Sciences (LPI RAS)
+city: moscow
+type: institute
+url: https://lebedev.ru/en/
+research: Higher-spin gauge theory, QFT, string theory, collider phenomenology, CMS/CEPC calorimetry, Belle II.
+coverage: limited
+structure: I.E. Tamm Department of Theoretical Physics và Department of Elementary Particle Physics, LPI RAS.
+structureUrl: https://lebedev.ru/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Lebedev Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS và future colliders (CEPC)
+parent: LPI RAS
+topics: CMS và future colliders (CEPC)
+url: https://lebedev.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Lebedev%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexey Drutskoy; Marina Chadeeva; Sergey Korpachev; Elena Solovieva; Anna Staritsyna; Egor Vasenin
+
+#unit Theoretical particle physics
+parent: LPI RAS
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://lebedev.ru/en/
+src: https://inspirehep.net/literature?q=aff%20%22Lebedev%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.A. Vasiliev; R.R. Metsaev; Maxim Grigoriev; Konstantin Alkalaev; D.M. Gitman; Evgeny Skvortsov; Dmitry Ponomarev; S.P. Baranov; Andrew G. Semenov; Roman Nevzorov; Nikita Kolganov; Semyon Mandrygin; Liudmila Bishler; Dmitry S. Ageev; Anastasia N. Zueva; Yu.A. Tatarenko; O.A. Gelfond; Mikhail Alfimov; M.G. Belyakova; S.I. Godunov; Alexey G. Mikhaylenko; Nikita Misuna; Vladimir Khiteev; Di Gao; A. Korybut; Damir Sadekov; Władysław Wachowski; V.E. Didenko; Alexey E. Kalugin; Dmitry Nesterov
+

@@ -1,0 +1,18 @@
+@city hamilton_on | Hamilton, ON | -79.92, 43.26 | state=ON
+@inst McMaster University — Department of Physics and Astronomy
+city: hamilton_on
+type: university
+url: https://physics.mcmaster.ca/
+research: Theoretical particle physics.
+coverage: limited
+structure: McMaster University — Department of Physics and Astronomy.
+structureUrl: https://physics.mcmaster.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation McMaster (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: McMaster
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.mcmaster.ca/
+src: https://inspirehep.net/literature?q=aff%20%22McMaster%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | C.P. Burgess; Sergey M. Sibiryakov; Jury Radkovski; Annika Lennarz
+

@@ -1,0 +1,31 @@
+@inst Institute of Modern Physics, Chinese Academy of Sciences (IMP)
+city: lanzhou
+type: institute
+url: https://english.imp.cas.cn/
+research: BESIII, Theoretical particle physics, STAR.
+coverage: limited
+structure: Institute of Modern Physics (IMP), Chinese Academy of Sciences.
+structureUrl: https://english.imp.cas.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Lanzhou, Inst. Modern Phys. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: IMP-CAS
+topics: BESIII
+url: https://english.imp.cas.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%2C%20Inst.%20Modern%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xurong Chen; Yutie Liang; Aiqiang Guo; Linqin Huang; Chuanjie Li; Ran Li; Chuangxin Lin; D. Lin; Xiaorong Lv; Souvik Maity; Ye Tian; Boqun Wang; Yuan Wang; Huan-Ran Wen; YuanCai Wu; Zimin Zhang; Yuxiang Zhao; Yuming Ma; Boxing Gou
+
+#unit Theoretical particle physics
+parent: IMP-CAS
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.imp.cas.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%2C%20Inst.%20Modern%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ju-Jun Xie; Hongxi Xing; Xingbo Zhao; Jarah Evslin; Jia-Jun Wu; Chandan Mondal; Zhan-Wei Liu; Jiaqi Wang; Y.Y. Zhou; Xiaohui Liu; Wei Kou; Dongyan Fu; Xianglun Wei; Xiaomin Shen; Wen-Ying Liu; Cheng Chen; Bilguun Bayarsaikhan; Yong Du; Siqi Xu; Jiangshan Lan; Si-Wei Liu; Chayan Majumdar
+
+#unit STAR
+parent: IMP-CAS
+topics: STAR
+url: https://english.imp.cas.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Lanzhou%2C%20Inst.%20Modern%20Phys.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Chengdong Han; Xionghong He; Qiang Hu; Yige Huang; Chengyang Liu; Tan Lu; Hao Qiu; Aswini Kumar Sahoo; D.Y. Shen; Subhash Singha; X. Sun; M.F. Taseer; Xuecheng Zhang; Yue Xu; Yong-jie Zhang
+

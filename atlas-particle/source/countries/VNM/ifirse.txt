@@ -1,0 +1,18 @@
+@city quy_nhon | Quy Nhơn | 109.22, 13.77
+@inst International Center for Interdisciplinary Science and Education (ICISE) / IFIRSE
+city: quy_nhon
+type: institute
+url: https://icise.vn/
+research: Neutrino physics (T2K, Super-K/Hyper-K).
+coverage: limited
+structure: International Center for Interdisciplinary Science and Education (ICISE) / IFIRSE.
+structureUrl: https://icise.vn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IFIRSE, Quy Nhon (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Neutrino physics (T2K, Super-K/Hyper-K)
+parent: IFIRSE
+topics: Neutrino physics (T2K, Super-K/Hyper-K)
+url: https://icise.vn/
+src: https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Son V. Cao; T.V. Ngoc; Ngoc Tran; P.T. Quyen
+

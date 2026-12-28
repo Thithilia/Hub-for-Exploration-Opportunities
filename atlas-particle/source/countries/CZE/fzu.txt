@@ -1,0 +1,69 @@
+@city prague | Prague (Praha) | 14.42, 50.08
+@inst Institute of Physics of the Czech Academy of Sciences (FZU) — Division of Elementary Particle Physics
+city: prague
+type: institute
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1
+research: ATLAS (forward physics AFP, jets, Higgs), TOTEM, NOvA và DUNE, Pierre Auger Observatory và CTAO (FRAM telescopes), detector development (ATLAS ITk strips, CALICE calorimetry, timing detectors), Czech LHC Tier-2 computing, string field theory và string theory, cosmology và gravitational physics (CEICO).
+coverage: full
+structure: Division of Elementary Particle Physics (Division 1) của FZU, Na Slovance (Prague 8); gồm Department of Experimental Particle Physics, Astroparticle Physics, Theory of Elementary Particles, Detector Development and Data Processing, Cosmology and Gravitational Physics.
+structureUrl: https://www.fzu.cz/en/research/divisions-and-departments
+scope: Theo trang People của từng department (12/2026). Trang chỉ ghi học vị và chức năng quản lý (Head, Deputy Head…), không ghi postdoc hay nghiên cứu sinh; người có học vị tiến sĩ được ghi là nhà khoa học, người không ghi học vị tiến sĩ để "chưa rõ chức danh" (có thể là nghiên cứu sinh hoặc kỹ sư). Bỏ thư ký và hỗ trợ kỹ thuật/AV/HPC.
+
+#unit Department of Experimental Particle Physics
+parent: FZU, Division of Elementary Particle Physics
+topics: ATLAS, TOTEM/AFP, NOvA, DUNE, forward physics
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Jiří Hejbal; Tomáš Jakoubek; Roman Lysák; Buddhadeb Mondal; Filip Nechanský; Viktor Pěč; Ondřej Penc; Jiří Popule; Jiří Rameš; Petr Reimer; Mária Smižanská; Pavel Staroba; Yewon Yang
+pp: Deputy Head | Oldřich Kepka
+pp: Head of Division | Alexander Kupčo
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jan Mládek; Petr Šícho; Jan Šťastný; Jan Straka; Michal Tomášek; Nina Tůmová; Petr Vokáč
+pp: Head of Department | Marek Taševský
+
+#unit Department of Astroparticle Physics
+parent: FZU, Division of Elementary Particle Physics
+topics: Pierre Auger Observatory, CTAO, FRAM telescopes, cosmic rays, gamma-ray astronomy
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid
+pp: Head of Working Group | Anabella Teresa Araudo; Jan Ebr; Jakub Juryšek; Jakub Vícha
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Alena Bakalová; Jiří Blažek; Patrik Čechvala; Ivana Ebrová; Jiří Eliášek; Jiří Grygar; David Hlaváček; Petr Janeček; Sergey Karpov; Eva Maria Martins dos Santos; Ana Laura Müller; Andrey Nomerotski; Vladimír Novotný; Adriana Raquel Rodríguez Kamenetzky; Tobias Schulz; Thomas Tavernier; Olena Tkachenko; Petr Tobiška; Michelle Tsirou; Jordi Tuneu Serra; Arman Tursunov; Jhansi Bhavani Vuta
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kunal Bhardwaj; Ronan Cunniffe; Nikolas Denner; Jakub Gazdoš; Tomáš Havel; Matěj Havelka; Lucie Karczubová; Alina Klingel; Margita Kubátová; Martin Mašek; Kamila Matušů; Srija Reddy Muthyala; Shefali Negi; Leo Bror Vilhelm Östman; Simona Velichová
+pp: Head of Laboratory | Martina Boháčová; Asen Christov
+pp: Postdoctoral Researcher | Miguel Alexandre Jesus da Silva Martins
+pp: GS | Jan Řídký
+pp: Head of Department | Petr Trávníček
+pp: Deputy Head of Group | Alexey Yushkov
+
+#unit Department of Theory of Elementary Particles
+parent: FZU, Division of Elementary Particle Physics
+topics: String field theory, string theory, holography, QCD phenomenology, cosmology
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vinícius Bernardes da Silva; Andrea De Marco; Emanuele Guardati; Anna Morozova; Ruggero Noris; Riccardo Poletti; Jaroslav Scheinpflug; Emilia Anna Szymańska
+pp: GS | Chandrasekhar Bhamidipati; Jiří Chýla
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Shailesh Dhasmana; Theodore George Erler; Humberto Gomez Zuniga; Sitender Kashyap; Pavel Kolář; Matěj Kudrna; Vojtěch Kundrát; Jacob Michael Leedom; Renann Lipinski Jusinskas; Christian Northe; Tomáš Procházka; Ippokratis Saltas; Petr Vaško; Jakub Vošmera; Petr Závada
+pp: Deputy Head | Joris Raeymaekers
+pp: Head of Department | Martin Schnabl
+
+#unit Department of Detector Development and Data Processing
+parent: FZU, Division of Elementary Particle Physics
+topics: Silicon detectors (ATLAS ITk), calorimetry (CALICE), Czech Tier-2 computing, timing detectors
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid
+pp: Head of Department | Jiří Chudoba
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Jaroslav Cvach; Pavla Federičová; Peter Filip; Jiří Kroll; Jiří Kvasnička; Stanislav Němeček; Jan Smolík; Michal Svatoš; Peter Švihra
+pp: Chưa rõ chức danh (nguồn không phân loại) | Michal Kovalčuk; Petr Landa; Michal Lukeš; Samuel Mičo; Karel Píška; Ivo Polák; Stanislav Stanček; Jana Uhlířová; Ondřej Vácha
+pp: Head of Laboratory | Marcela Mikeštíková
+pp: Head of Group | Jaroslav Zálešák
+
+#unit Department of Cosmology and Gravitational Physics
+parent: FZU, Division of Elementary Particle Physics
+topics: Cosmology, modified gravity, dark matter và dark energy theory, quantum gravity (Hořava gravity), CEICO
+url: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39
+src: https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid
+pp: Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc) | Georgios Antoniou; Rodrigo Calderón Bruni; Oyvind Christiansen; Valentina Danieli; Matthew Elley; Justin Christopher Feng; Alberto Gálvez Urena; Ankit Kumar; Nicolas Agenor Loayza Romero; Jessica Nayely Lopez Sanchez; Paola Carolina Moreira Delgado; Erick Munive Villa; Sankarshana Srinivasan; Federico Urban; Alexander Vikman; Hongyi Zhang
+pp: Chưa rõ chức danh (nguồn không phân loại) | Atabak Fathe Jalali; Panagiotis Giannadakis; Shota Khetsuriani; Shayoni Panja; Orestis Sarras; David Vokrouhlický
+pp: GS | Petr Hořava
+pp: Head of Department | Constantinos Skordis
+pp: Deputy Head | Ignacy Wolak-Sawicki
+

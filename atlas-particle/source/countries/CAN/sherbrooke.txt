@@ -1,0 +1,18 @@
+@city sherbrooke_qc | Sherbrooke, QC | -71.93, 45.38 | state=QC
+@inst Université de Sherbrooke — Interdisciplinary Institute for Technological Innovation (3IT)
+city: sherbrooke_qc
+type: university
+url: https://www.usherbrooke.ca/3it/
+research: DET (photodetectors cho nEXO, DarkSide).
+coverage: limited
+structure: Université de Sherbrooke — Interdisciplinary Institute for Technological Innovation (3IT).
+structureUrl: https://www.usherbrooke.ca/3it/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sherbrooke (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit DET (photodetectors cho nEXO, DarkSide)
+parent: Sherbrooke
+topics: DET (photodetectors cho nEXO, DarkSide)
+url: https://www.usherbrooke.ca/3it/
+src: https://inspirehep.net/literature?q=aff%20%22Sherbrooke%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marc-André Tétrault; S.A. Charlebois; Audrey Corbeil Therrien; G. Lessard; S. Prentice
+

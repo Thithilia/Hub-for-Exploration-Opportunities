@@ -1,0 +1,560 @@
+{
+ "cities": [
+  {
+   "id": "can_tho",
+   "city": "Cần Thơ",
+   "coordinates": [
+    105.77,
+    10.03
+   ],
+   "institutions": [
+    {
+     "name": "Can Tho University — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://www.ctu.edu.vn/",
+     "coverage": "limited",
+     "structure": "Can Tho University — Department of Physics.",
+     "structureUrl": "https://www.ctu.edu.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Can Tho U. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Can Tho University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.ctu.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "N.T.K. Ngan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Can%20Tho%20U.%22"
+         },
+         {
+          "name": "T. Phong Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Can%20Tho%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Can%20Tho%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "da_nang",
+   "city": "Đà Nẵng",
+   "coordinates": [
+    108.22,
+    16.06
+   ],
+   "institutions": [
+    {
+     "name": "Duy Tan University — Institute of Fundamental and Applied Sciences",
+     "type": "university",
+     "research": "Theoretical particle physics, Detector R&D và instrumentation.",
+     "url": "https://duytan.edu.vn/",
+     "coverage": "limited",
+     "structure": "Duy Tan University — Institute of Fundamental and Applied Sciences.",
+     "structureUrl": "https://duytan.edu.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Duy Tan U. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Duy Tan University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://duytan.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Khiem Hong Phan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         },
+         {
+          "name": "David Vercauteren",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         },
+         {
+          "name": "Shingo Takeuchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         },
+         {
+          "name": "Cao H. Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         },
+         {
+          "name": "Dzung Tri Tran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         },
+         {
+          "name": "Tran N. Hung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Duy Tan University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://duytan.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thanh Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tp_ho_chi_minh",
+   "city": "TP. Hồ Chí Minh",
+   "coordinates": [
+    106.68,
+    10.76
+   ],
+   "institutions": [
+    {
+     "name": "VNU-HCM University of Science — Faculty of Physics and Engineering Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://hcmus.edu.vn/",
+     "coverage": "limited",
+     "structure": "VNU-HCM University of Science — Faculty of Physics and Engineering Physics.",
+     "structureUrl": "https://hcmus.edu.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ho Chi Minh City U. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VNU-HCM US",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://hcmus.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vo Quoc Phong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ho%20Chi%20Minh%20City%20U.%22"
+         },
+         {
+          "name": "Van Dung Le",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ho%20Chi%20Minh%20City%20U.%22"
+         },
+         {
+          "name": "Thanh Huy Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ho%20Chi%20Minh%20City%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ho%20Chi%20Minh%20City%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "quy_nhon",
+   "city": "Quy Nhơn",
+   "coordinates": [
+    109.22,
+    13.77
+   ],
+   "institutions": [
+    {
+     "name": "International Center for Interdisciplinary Science and Education (ICISE) / IFIRSE",
+     "type": "institute",
+     "research": "Neutrino physics (T2K, Super-K/Hyper-K).",
+     "url": "https://icise.vn/",
+     "coverage": "limited",
+     "structure": "International Center for Interdisciplinary Science and Education (ICISE) / IFIRSE.",
+     "structureUrl": "https://icise.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IFIRSE, Quy Nhon (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Neutrino physics (T2K, Super-K/Hyper-K)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFIRSE",
+       "topics": "Neutrino physics (T2K, Super-K/Hyper-K)",
+       "url": "https://icise.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Son V. Cao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22"
+         },
+         {
+          "name": "T.V. Ngoc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22"
+         },
+         {
+          "name": "Ngoc Tran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22"
+         },
+         {
+          "name": "P.T. Quyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IFIRSE%2C%20Quy%20Nhon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ha_noi",
+   "city": "Hà Nội",
+   "coordinates": [
+    105.8,
+    21.04
+   ],
+   "institutions": [
+    {
+     "name": "VNU University of Science, Hanoi (HUS) — Faculty of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics, Detector R&D và instrumentation, T2K.",
+     "url": "https://hus.vnu.edu.vn/",
+     "coverage": "limited",
+     "structure": "VNU University of Science, Hanoi (HUS) — Faculty of Physics.",
+     "structureUrl": "https://hus.vnu.edu.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hanoi U. of Sci. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VNU-HUS",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://hus.vnu.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hoang Van Quyet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "N.T. Huong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "H.T. Hung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "T.T. Hieu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "Sang Quang Dinh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VNU-HUS",
+       "topics": "Detector development, instrumentation",
+       "url": "https://hus.vnu.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "T.H. Bui",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "G. Ha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "Huong Thu Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         },
+         {
+          "name": "M. Ta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "T2K",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VNU-HUS",
+       "topics": "T2K",
+       "url": "https://hus.vnu.edu.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dang Bao Nhi Nguyen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanoi%20U.%20of%20Sci.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Physics, Vietnam Academy of Science and Technology (IOP-VAST)",
+     "type": "institute",
+     "research": "Theoretical particle physics, T2K.",
+     "url": "https://iop.vast.vn/",
+     "coverage": "limited",
+     "structure": "Institute of Physics, Vietnam Academy of Science and Technology (IOP-VAST).",
+     "structureUrl": "https://iop.vast.vn/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hanoi, Inst. Phys. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IOP-VAST",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://iop.vast.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vu Hoa Binh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         },
+         {
+          "name": "Do Thi Huong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         },
+         {
+          "name": "Dinh Nguyen Dinh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         },
+         {
+          "name": "Nguyen Hoang Vu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         },
+         {
+          "name": "Nguyen Tuan Duy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "T2K",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IOP-VAST",
+       "topics": "T2K",
+       "url": "https://iop.vast.vn/",
+       "researchers": {
+        "people": [
+         {
+          "name": "N.T. Hong Van",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanoi%2C%20Inst.%20Phys.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Phenikaa University — Phenikaa Institute for Advanced Study",
+     "type": "university",
+     "research": "Theoretical particle physics, PandaX.",
+     "url": "https://phenikaa-uni.edu.vn/en",
+     "coverage": "limited",
+     "structure": "Phenikaa University — Phenikaa Institute for Advanced Study.",
+     "structureUrl": "https://phenikaa-uni.edu.vn/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Phenikaa U., Hanoi (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Phenikaa University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://phenikaa-uni.edu.vn/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Phung Van Dong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Duc Ninh Le",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Duong Van Loi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Thi Nhung Dao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Tran N. Hung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Van Cuong Le",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Cao H. Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         },
+         {
+          "name": "Doan Minh Luong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PandaX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Phenikaa University",
+       "topics": "PandaX",
+       "url": "https://phenikaa-uni.edu.vn/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Viet-Hung Tran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Phenikaa%20U.%2C%20Hanoi%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "VNM",
+ "checked": "2026-12-27",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ).",
+ "listSource": "https://inspirehep.net/"
+}

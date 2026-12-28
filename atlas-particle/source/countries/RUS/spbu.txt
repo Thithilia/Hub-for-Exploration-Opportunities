@@ -1,0 +1,18 @@
+@city spb | Saint Petersburg | 30.31, 59.94
+@inst Saint Petersburg State University — Faculty of Physics
+city: spb
+type: university
+url: https://english.spbu.ru/
+research: QCD và strong interactions theory, QED in strong fields, NA61/SHINE, BM@N.
+coverage: limited
+structure: Department of High Energy and Elementary Particle Physics và Department of Quantum Mechanics, Faculty of Physics, SPbU.
+structureUrl: https://english.spbu.ru/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "St. Petersburg State U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Saint Petersburg State University
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://english.spbu.ru/
+src: https://inspirehep.net/literature?q=aff%20%22St.%20Petersburg%20State%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.A. Braun; S.E. Derkachov; V. M. Shabaev; Evgeny Andronov; I. A. Aleksandrov; A.V. Ivanov; A.V. Tulub; A.I. Baksheev; V.A. Bokhan; Mikhail Reiter; M.I. Vyazovsky; I. A. Maltsev; V.P. Kondratiev
+

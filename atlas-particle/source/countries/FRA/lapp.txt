@@ -1,0 +1,52 @@
+@inst LAPP — Laboratoire d'Annecy de Physique des Particules (CNRS/IN2P3, Université Savoie Mont Blanc)
+city: annecy
+type: institute
+url: https://www.lapp.in2p3.fr/
+research: ATLAS và FCC (calorimeter ALLEGRO), LHCb, neutrino (DUNE), gamma-ray astronomy (H.E.S.S., CTAO), gravitational waves (Virgo, Einstein Telescope), cosmology (LSST), machine learning cho vật lý.
+coverage: partial
+structure: Phòng thí nghiệm của CNRS/IN2P3 và Đại học Savoie Mont Blanc ở Annecy, cách CERN khoảng 50 km; giám đốc Vincent Poireau, phó giám đốc Loïc Rolland. Ba trục: Standard Model và new physics; Neutrino physics; Astroparticle physics và cosmology.
+structureUrl: https://www.lapp.in2p3.fr/wp-content/uploads/2026/07/Organigramme_LAPP_2026_VP.pdf
+scope: Mục "Membres de l'équipe" trên trang từng dự án và danh bạ IN2P3 chỉ mở cho nhân viên nội bộ. Ban giám đốc và người phụ trách dự án theo sơ đồ tổ chức 07/2026. Thành viên các nhóm ATLAS/FCC, LHCb và neutrino dựng lại từ INSPIRE-HEP (12/2026): người ghi LAPP làm nơi công tác trên ít nhất 2 bài báo từ 06/2025; chức danh lấy từ hồ sơ INSPIRE nếu có. Không đưa các nhóm gravitational waves, gamma-ray astronomy và cosmology vào danh sách thành viên.
+
+#unit Ban giám đốc và phụ trách dự án
+parent: LAPP
+topics: ATLAS, FCC/ALLEGRO, LHCb, DUNE, CTAO, Virgo, Einstein Telescope, LSST; các dự án ANR/ERC về effective field theory tại LHC (EFTatLHC) và W boson mass/top (DITTO).
+url: https://www.lapp.in2p3.fr/recherche
+src: https://www.lapp.in2p3.fr/wp-content/uploads/2026/07/Organigramme_LAPP_2026_VP.pdf
+p: Vincent Poireau | Giám đốc phòng thí nghiệm
+p: Loïc Rolland | Phó giám đốc; phụ trách ANR MILDOG
+p: Marco Delmastro | Phụ trách dự án ATLAS và FCC (vật lý, ALLEGRO)
+p: Jean-François Marchand | Phụ trách dự án LHCb
+p: Pablo Del Amo Sanchez | Phụ trách dự án DUNE
+p: David Sanchez | Phụ trách dự án CTA
+p: Frédérique Marion | Phụ trách dự án Virgo
+p: Edwige Tournefier | Phụ trách dự án Einstein Telescope
+p: Nicolas Lorenzo Martinez | Phụ trách dự án LSST
+p: Nicolas Berger | Phụ trách ANR EFTatLHC
+p: Tetiana Berger-Hryn'ova | Phụ trách ERC DITTO
+p: Thomas Vuillaume | Phụ trách dự án IDEFICS (machine learning)
+
+#unit Nhóm ATLAS và FCC
+parent: LAPP
+topics: ATLAS (liquid argon calorimeter, thẻ LATOME, Higgs, boson W và top quark), calorimeter ALLEGRO cho FCC.
+url: https://www.lapp.in2p3.fr/recherche/atlas
+src: https://inspirehep.net/literature?q=aff%20%22Annecy%2C%20LAPP%22%20and%20de%20%3E%202025-06
+p: Jessica Leveque | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Rahul Balasubramanian; Nihal Brahimi; Florencia Luciana Castillo; Gianna Loeschcke Centeno
+pp: Chưa rõ chức danh (nguồn không phân loại) | Claire Adam Bourdarios; Olivier Arnaez; Alberto Carnelli; Tom Cavaliere; Jeremy Couthures; Lucia Di Ciaccio; Mathis Dubau; Timoty Duong; Iro Koletsou; Oleksii Kurdysh; Daniel Lewis; Giovanni Padovano; Emmanuel Sauvan; Luxin Zhang; Panagiotis Ziakas; Hind Taibi; Francesco Costanza; Narei Lorenzo Martinez; Angela Maria Burger; Olympia Dartsi; Peter Johannes Falke; Stephane Jezequel; Oleh Kivernyk; Remi Lafaye; Sergii Raspopov; Leo Boudet; Zhibo Wu
+
+#unit Nhóm LHCb
+parent: LAPP
+topics: LHCb: flavour physics, calorimeter và detector upgrade.
+url: https://www.lapp.in2p3.fr/recherche/lhcb
+src: https://inspirehep.net/literature?q=aff%20%22Annecy%2C%20LAPP%22%20and%20de%20%3E%202025-06
+p: Axel Iohner | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Maximilien Chefdeville; Daniel Decamp; Aniol Lobo Salvia; Boleslaw Pietrzyk; Stephane T'Jampens; Fionn Caitlin Ros Bishop; Guillaume Vouters; Irene Bachiller Perea
+
+#unit Nhóm neutrino (DUNE, SuperNEMO, STEREO)
+parent: LAPP
+topics: DUNE và ProtoDUNE, double beta decay SuperNEMO, reactor neutrinos STEREO.
+url: https://www.lapp.in2p3.fr/recherche/dune
+src: https://inspirehep.net/literature?q=aff%20%22Annecy%2C%20LAPP%22%20and%20de%20%3E%202025-06
+p: Andres Lopez Moreno | PD
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dominique Duchesneau; Yannis Karyotakis; Luis Manzanillas-Velez; Mael Martin; Nicolas Geffroy; Joshua Pinchault; Laura Zambelli

@@ -1,0 +1,54 @@
+@city brussels | Brussels (Bruxelles/Brussel) | 4.35, 50.85
+
+@inst Inter-university Institute for High Energies (IIHE) — ULB và VUB
+city: brussels
+type: institute
+url: https://iihe.ac.be/
+research: CMS (Higgs, top quark, searches for new physics, GEM muon detectors, DAQ), milliQan, future colliders, muography; neutrino astronomy với IceCube, radio detection của neutrinos (RNO-G, ARA, RET), Pierre Auger, LOFAR (radio detection của cosmic rays); reactor neutrinos (JUNO); phenomenology beyond the Standard Model.
+coverage: full
+structure: Viện liên trường của Université libre de Bruxelles (ULB) và Vrije Universiteit Brussel (VUB) tại campus Plaine/La Plaine; đồng giám đốc Barbara Clerbaux (ULB) và Michael Tytgat (VUB).
+structureUrl: https://iihe.ac.be/people/
+scope: Theo trang "IIHE Members" (12/2026), chia nhóm theo cột "Researchers group(s)" của từng người; bỏ thư ký, học viên thạc sĩ, kỹ sư và nhóm computing.
+
+#unit CMS, milliQan, future colliders và muography
+parent: IIHE (ULB–VUB)
+topics: CMS: Higgs, top quark, searches for new physics, GEM muon detectors, DAQ R&D; milliQan; future colliders; muography.
+url: https://iihe.ac.be/
+src: https://iihe.ac.be/people/
+p: Barbara Clerbaux | Đồng giám đốc IIHE (ULB); CMS, JUNO
+p: Michael Tytgat | Đồng giám đốc IIHE (VUB); CMS, future colliders, muography
+pp: Cán bộ giảng dạy (academic staff) | Gilles De Lentdecker; Laurent Favart; Steven Lowette; Laurent Thomas; Charlotte Van Hulse; Pascal Vanlaer; Yifan Yang
+p: Jorgen D'Hondt | Cán bộ cộng tác (academic staff collaborator)
+pp: Cộng tác viên khoa học (scientific collaborator) | Johny Jaramillo Gallego; Archana Sharma
+pp: EM | Stefaan Tavernier; Catherine Vander Velde
+pp: PD | Cristina-Andreea Alexe; Bugra Bilin; Aloke Kumar Das; Isabelle De Bruyn; Alexandre De Moor; Martin Delcourt; Djunes Janssens; Ilia Kalaitzidou; Shivani Lomte; Inna Makarenko; Andrea Malara; Jeremi Niedziela; Andris Potrebko; Muhammad Aamir Shahzad; Gerrit Van Onsem; Senne Van Putte; Mingzhe Xie; Chaochen Yuan; Fengwangdong Zhang
+pp: NCS | Donya Ahmadi; Muhammad Ali; Aya Beshr; Mathias Beghuin; Jas Bierkens; Itana Bubanja; Lidia Carcedo Salgado; Franco Caviglia; Emma Croisez Ventura; Eliott Ducarme; Stef Duponcheel; Hugues Evard; Dora Geeraerts; Chirayu Gupta; Yanwen Hong; Javier Jimenez Lopez; Kai Kang; Pavlo Kashko; David Kavtaradze; Saranya Nandakumar; Adithyan Rajan; Juhee Song; Longsheng Tan; Max Vanden Bemden; Tiepolo Wybouw; Zahraa Zaher
+
+#unit Neutrino astronomy và cosmic rays (IceCube, RNO-G, ARA, RET, Auger, LOFAR)
+parent: IIHE (ULB–VUB)
+topics: Neutrino astronomy với IceCube, radio detection của ultra-high-energy neutrinos (RNO-G, ARA, Radar Echo Telescope), cosmic rays tại Pierre Auger và LOFAR.
+url: https://iihe.ac.be/
+src: https://iihe.ac.be/people/
+pp: Cán bộ giảng dạy (academic staff) | Juan Antonio Aguilar Sánchez; Stijn Buitink; Krijn De Vries; Ioana Maris; Simona Toscano; Nick Van Eijndhoven
+p: Tim Huege | Cán bộ cộng tác (academic staff collaborator)
+p: Vincent Pelgrims | Cộng tác viên khoa học (scientific collaborator)
+p: Olaf Scholten | EM
+pp: PD | Thien Nhan Chau; Simon Chiche; Mateo Fernandez; Dylan Frikken; Alexander Kyriacou; Andrea Parenti; Deheng Song
+pp: NCS | Ruben Camphyn; Vital De Henau; Thomas Delmeulle; Eliot Genton; Louise Lallement Arnaud; Jannes Loonen; Isha Loudon; Else Magnus; Katarina Simkova; Gursharan Singh; Marine Vilarino Fostier
+
+#unit JUNO (reactor neutrinos)
+parent: IIHE (ULB–VUB)
+topics: Neutrino mass ordering và reactor neutrinos với JUNO.
+url: https://iihe.ac.be/
+src: https://iihe.ac.be/people/
+p: Jaydeep Datta | Cộng tác viên khoa học (scientific collaborator)
+pp: PD | Marta Colomer Molla; Amina Khatun; Alfonso Lazo Pedrajas
+
+#unit Phenomenology (PHENO)
+parent: IIHE (ULB–VUB)
+topics: Phenomenology beyond the Standard Model, dark matter, collider phenomenology.
+url: https://iihe.ac.be/
+src: https://iihe.ac.be/people/
+p: Alberto Mariotti | Cán bộ giảng dạy (academic staff)
+pp: PD | Catalina Miritescu; Jacopo Nava
+pp: NCS | Maxime Grandjean; Elise Van den Bossche

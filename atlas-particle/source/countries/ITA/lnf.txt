@@ -1,0 +1,71 @@
+@city frascati | Frascati | 12.68, 41.81
+
+@inst INFN — Laboratori Nazionali di Frascati (LNF)
+city: frascati
+type: institute
+url: https://www.lnf.infn.it/
+research: Phòng thí nghiệm quốc gia đầu tiên của INFN (1954), nơi xây collider electron–positron đầu tiên (AdA) và hiện vận hành DAΦNE; tham gia ATLAS, LHCb, Belle II, KLOE, PADME, plasma acceleration (EuPRAXIA). Nhóm lý thuyết: phenomenology new physics, astroparticle physics, scattering amplitudes.
+coverage: partial
+structure: Phòng thí nghiệm quốc gia của INFN gần Roma; Ban Nghiên cứu (Divisione Ricerca) gồm các nhóm thực nghiệm và nhóm lý thuyết (điều phối Gennaro Corcella).
+structureUrl: https://dr.lnf.infn.it/theoretical-physics/
+scope: Nhóm lý thuyết đủ danh sách theo trang Theory Group Personnel (12/2026). Các nhóm thực nghiệm dựng lại từ INSPIRE-HEP (12/2026): người ghi LNF (Frascati) làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, chức danh theo hồ sơ INSPIRE nếu có; bỏ các nhóm nuclear physics (ALICE, CLAS, FOOT) và accelerator. Bỏ thư ký.
+
+#unit Nhóm Theoretical physics (Theory Group)
+parent: Ban Nghiên cứu, LNF
+topics: Khám phá new physics (ENP), astroparticle physics lý thuyết (TAsP), scattering amplitudes (AMPLITUDES); QCD và top physics, vị, dark matter.
+url: https://dr.lnf.infn.it/theoretical-physics/
+src: https://dr.lnf.infn.it/theory_group_personnel/
+p: Gennaro Corcella | Nghiên cứu viên biên chế; điều phối nhóm, trưởng nhóm ENP
+p: Federico Mescia | Nghiên cứu viên biên chế; trưởng nhóm TAsP
+p: Vittorio Del Duca | Nghiên cứu viên biên chế; trưởng nhóm AMPLITUDES
+p: Emanuele Angelo Bagnaschi | Nghiên cứu viên biên chế
+pp: PD | Francesco Alessio; Fernando Arias Aragon; Giacomo Landini; Alexander Lind; Kristjan Müürsepp
+pp: NCS | Ji-Heng Guo; Vincenzo Fiorentino; Emanuele Rosi
+pp: Nghiên cứu viên cao cấp liên kết (senior associate) | Stefano Bellucci; Enrico Nardi
+xx: Thành viên liên kết | Calogero Natoli; Massimo Pallotta; Fabrizio Palumbo; Giulia Pancheri; Antonio Tenore
+
+#unit Nhóm ATLAS (kể cả nhóm liên kết Cosenza)
+parent: Khối Nghiên cứu, LNF
+topics: ATLAS: muon spectrometer (MicroMegas của New Small Wheel), tính toán, Higgs và searches for new physics.
+url: https://www.lnf.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22Frascati%22%20and%20de%20%3E%202025-06
+p: Mario Antonelli | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: Chưa rõ chức danh (nguồn không phân loại) | Pietro Albicocco; Chiara Arcangeletti; Matteo Mario Beretta; Gianmario Cesarini; Zaza Chubinidze; Giada Mancini; Dennis Pudzha; Andrea Sansoni; Marianna Testa; Elisabetta Vilucchi; Christos Paraskevopoulos; Vitaliano Chiarella; Maria Curatolo; Giovanni Maccarrone; Leonardo Vannoli; Matteo Arcuri; Marcella Capua; Giovandomenico Carducci; Gregorio Falsetti; Anna Mastroberardino; Evelin Meoni; Marco Schioppa; Enrico Tassi
+
+#unit Nhóm LHCb
+parent: Khối Nghiên cứu, LNF
+topics: LHCb: muon detectors, GEM detectors và μ-RWELL, flavour physics.
+url: https://www.lnf.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22Frascati%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Marcello Rotondo; Barbara Sciascia
+pp: NCS | Matteo Giovannetti; Stefano Calì
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giovanni Bencivenni; Pierluigi Campana; Vladimir Chulikov; Paolo Ciambrone; Erika De Lucia; Patrizia De Simone; Pasquale Di Nezza; Gaia Lanfranchi; Roman Litvinov; Elisa Minucci; Gianfranco Morello; Matteo Palutan; Monica Pepe Altarelli; Marco Poli Lener; Marco Santimaria; Francesco Sborzacchi; Barbara Lopes Pereira; Gianluca Zunica
+
+#unit Nhóm CMS (GEM detectors)
+parent: Khối Nghiên cứu, LNF
+topics: Muon detectors GEM của CMS.
+url: https://www.lnf.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22Frascati%22%20and%20de%20%3E%202025-06
+p: Luigi Benussi | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stefano Bianco; Sabino Meola; Davide Piccolo; Stefano Colafranceschi; R. Campagnola; Giulia Chiaraluce; E. Paoletti; R. Tesauro; A. Russo; M. Caponero; D. Pierluigi; G. Saviano
+
+#unit Kaon, exotic atoms và precision physics (SIDDHARTA-2, NA62, PADME, KLOE, BESIII, Belle II)
+parent: Khối Nghiên cứu, LNF
+topics: Kaonic atoms tại collider DAΦNE (SIDDHARTA-2), rare kaon decays (NA62), tìm dark boson (PADME), data analysis KLOE, BESIII và Belle II.
+url: https://www.lnf.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22Frascati%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Dariush Hampai; Giuseppe Finocchiaro
+pp: Nhà khoa học (staff, theo INSPIRE) | Alessandro Calcaterra; Matthew Moulson; Riccardo de Sangro
+p: Paolo Girotti | PD
+p: Marco Mancini | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Catalina Curceanu; Kristian Piscicchia; Monica Bertani; Giulietto Felici; Antonella Antonelli; Gemma Tinti; Silvia Martellotti; Venelin Kozhuharov; Leonardo Plini; Mattia Soldani; Tommaso Spadaro; Joel Swallow; Mihail Antoniu Iliescu; Francesco Sgaramella; Diana Laura Sirghi; Florin Catalin Sirghi; Francesco Artibani; Massimiliano Bazzi; Giacomo Borghi; Antonino Buttacavoli; Alberto Clozza; Francesco Clozza; Raffaele Del Grande; Luca De Paolis; Kamil Dulski; Carlo Guaraldo; Aleksander Khreptak; Simone Manti; Fabio Principato; Alessandro Scordo; Magdalena Skurzok; Antonio Spallone; Kairo Toho; Sultan Dabagov; Piero Patteri; Leonardo Abbene; E. Di Meco; Rinaldo Baldini Ferroli; Marcello Piccolo
+
+#unit Neutrino và muon (DUNE, JUNO, CUORE, Mu2e)
+parent: Khối Nghiên cứu, LNF
+topics: DUNE, JUNO, CUORE; calorimeter của thí nghiệm Mu2e và muon g-2.
+url: https://www.lnf.infn.it/
+src: https://inspirehep.net/literature?q=aff%20%22Frascati%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | Danilo Domenici; Simona Giovannella; Fabio Happacher; Stefano Miscetti
+pp: Nhà khoa học (staff, theo INSPIRE) | Alessandro Vannozzi; Agnese Martini
+pp: PD | Eleonora Diociaiuti; Alessandro Paoloni
+pp: Chưa rõ chức danh (nguồn không phân loại) | M.A. Franceschi; T. Napolitano; Francesca Curciarello; Giovanni Delle Monache; Ivano Sarra; Lucia Votano

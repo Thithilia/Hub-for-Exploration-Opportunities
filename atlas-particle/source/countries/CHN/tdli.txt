@@ -1,0 +1,31 @@
+@inst Tsung-Dao Lee Institute (TDLI)
+city: shanghai
+type: institute
+url: https://tdli.sjtu.edu.cn/EN/
+research: Theoretical particle physics, ATLAS, DET và PandaX.
+coverage: limited
+structure: Tsung-Dao Lee Institute (TDLI).
+structureUrl: https://tdli.sjtu.edu.cn/EN/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tsung-Dao Lee Inst., Shanghai (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: TDLI
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://tdli.sjtu.edu.cn/EN/
+src: https://inspirehep.net/literature?q=aff%20%22Tsung-Dao%20Lee%20Inst.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiangdong Ji; Tsutomu T. Yanagida; Michael J. Ramsey-Musolf; Wei Wang; Jia-Lu Zhang; Mu-Hua Zhang; Shaoyang Qin; Bingzhi Li; Peng Yuan; Jusak Tandean; Linghao Song; Jingtao You; Ziwen Yin; Xuan Hong; Yu-Qi Xiao; Xiaochen Li; Yifan Chen; Guotao Xia; Ming-Wei Li; Hao-Fei Gao; Qi-An Zhang
+
+#unit ATLAS
+parent: TDLI
+topics: ATLAS
+url: https://tdli.sjtu.edu.cn/EN/
+src: https://inspirehep.net/literature?q=aff%20%22Tsung-Dao%20Lee%20Inst.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lin Yang; Xuliang Zhu; Danning Liu; Ngoc Khanh Vu; Zirui Wang
+
+#unit DET và PandaX
+parent: TDLI
+topics: DET và PandaX
+url: https://tdli.sjtu.edu.cn/EN/
+src: https://inspirehep.net/literature?q=aff%20%22Tsung-Dao%20Lee%20Inst.%2C%20Shanghai%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yiwei Zhu; Jiaqi Hui
+

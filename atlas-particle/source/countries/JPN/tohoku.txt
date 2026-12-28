@@ -1,0 +1,32 @@
+@city sendai | Sendai | 140.84, 38.26 | state=Miyagi
+@inst Tohoku University — Department of Physics và Research Center for Neutrino Science
+city: sendai
+type: university
+url: https://www.phys.tohoku.ac.jp/en/
+research: Hadron và hypernuclear physics (J-PARC E-experiments), Neutrino physics (RCNS — KamLAND, Super-K, T2K), Theoretical particle physics.
+coverage: limited
+structure: Tohoku University — Department of Physics và Research Center for Neutrino Science.
+structureUrl: https://www.phys.tohoku.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Tohoku University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Hadron và hypernuclear physics (J-PARC E-experiments)
+parent: Tohoku University
+topics: Hadron và hypernuclear physics (J-PARC E-experiments)
+url: https://www.phys.tohoku.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hirokazu Tamura; Koji Miwa; Mifuyu Ukai; Yudai Ichikawa; Kento Kamada; Shuhei Hayakawa; Ryuta J. Saito; Kohki Amemiya; Kaito Shimazaki; Y. Nakayama; R. Sasaki; Fumiya Oura; Yuji Ishikawa; Shunsuke Kajikawa; Tomomasa Kitaoka; Taito Morino; Tamao Sakao; Masayoshi Saito; Shunsuke Wada; Shoichi Sasaki; M. Tsuruta
+
+#unit Neutrino physics (RCNS — KamLAND, Super-K, T2K)
+parent: Tohoku University
+topics: Neutrino physics (RCNS — KamLAND, Super-K, T2K)
+url: https://www.phys.tohoku.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Atsuko K. Ichikawa; Kazuto Nakamura; Yosuke Ashida; S.R. Kobayashi; L. Berns; I. Heitkamp; T.H. Ishida; A. Nakano; S. Tairafune; D. Wakabayashi; Kairo Toho; Misaki Hosoya; William F. McDonough; Hiroko Watanabe; Zhihao Xu
+
+#unit Theoretical particle physics
+parent: Tohoku University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.tohoku.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Tohoku%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fuminobu Takahashi; Yukinari Sumino; Kazunori Nakayama; Kazuya Yonekura; Masaki Yamada; Kai Murai; Kensuke Akita; Hiroki Wada; Yuto Sugimoto; Naoya Kitajima; Kamil Mudrunka; Junseok Lee; Nodoka Yamanaka; Juntaro Wada; Tsubasa Sugeno; Masato Nagatsuka; Kodai Sakurai
+

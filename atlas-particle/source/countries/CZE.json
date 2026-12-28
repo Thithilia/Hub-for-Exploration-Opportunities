@@ -1,0 +1,2234 @@
+{
+ "cities": [
+  {
+   "id": "prague",
+   "city": "Prague (Praha)",
+   "coordinates": [
+    14.42,
+    50.08
+   ],
+   "institutions": [
+    {
+     "name": "Charles University — Institute of Particle and Nuclear Physics (IPNP), Faculty of Mathematics and Physics",
+     "type": "university",
+     "research": "ATLAS (Tile Calorimeter, jets, heavy ions, top quark), Belle II (PXD/DEPFET), neutrino physics (Daya Bay, JUNO, DUNE, SuperNEMO), Pierre Auger, hadron và nuclear physics, theoretical particle physics (chiral perturbation theory, BSM, neutrino mass models, scattering amplitudes), nuclear structure theory.",
+     "url": "https://ipnp.cz/",
+     "coverage": "full",
+     "structure": "Department 114 của Faculty of Mathematics and Physics (MFF UK), campus Troja (Prague 8).",
+     "structureUrl": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114",
+     "scopeNote": "Theo trang department 114 của MFF UK (12/2026): professors, emeriti, associate/assistant professors, academic research scientists, research scientists, external members và Ph.D. students; bỏ thư ký và other staff. Department gồm cả nuclear physics (nuclear structure theory, nuclear experiment), không tách nhóm.",
+     "units": [
+      {
+       "name": "Institute of Particle and Nuclear Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Mathematics and Physics, Charles University",
+       "topics": "ATLAS, Belle II, neutrino physics, Pierre Auger, chiral perturbation theory, BSM, scattering amplitudes, nuclear structure.",
+       "url": "https://ipnp.cz/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomáš Davídek",
+          "role": "Trưởng viện (head of department)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pavel Cejnar",
+          "role": "Phó trưởng viện (vice-head)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Zdeněk Doležal",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jiří Hořejší",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Alfredo Iorio",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Karol Kampf",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Milan Krtička",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jan Kvasil",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Rupert Leitner",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Michal Malinský",
+          "role": "Giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jiří Formánek",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Ivan Wilhelm",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Josef Žáček",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jiří Dolejší",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "František Knapp",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Peter Kodyš",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Dalibor Nosek",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pavel Řezníček",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Martin Spousta",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pavel Stránský",
+          "role": "Phó giáo sư",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Vít Vorobel",
+          "role": "Assistant professor",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jana Faltová",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Michal Kovaľ",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jiří Novotný",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Vojtěch Pleskot",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Bedřich Roskovec",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Martin Rybář",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Daniel Scheirich",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Radek Žlebčík",
+          "role": "Academic research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Anshika Bansal",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Petr Baroň",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Peter Berta",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Hanna Didenko",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tadeáš Dohnal",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Fabian Esser",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pavol Federič",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Lukáš Gráf",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tomáš Husek",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Marián Kolesár",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Peter Kvasnička",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Elizabeth Sarah Long",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Shubhangi Krishan Maurya",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Zuzana Mediankin Gruberová",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tomáš Nosek",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Vladimír Novotný",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Franciszek Jerzy Monique Pauwels",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Karel Soustružník",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jonah Stalknecht",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Martin Sýkora",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tomáš Sýkora",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Petr Tas",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Denys Timoshyn",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Stanislav Valenta",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pavel Váňa",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Petr Vaško",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "David Benjamin Villasenor Perez",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Roberta Volpe",
+          "role": "Research scientist",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Ľuboš Bičian",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Paolo Castorina",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Samuel Jankových",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jiří Kroll",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Alexander Kupčo",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Agnieszka Ewa Ogrodnik",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Pablo Sebastián Pais Hirigoyen",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Alan Cosimo Ruggeri",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Oliver Scholer",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jaroslav Trnka",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Alice Valkárová",
+          "role": "Thành viên bên ngoài (external member)",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Christoph Bartsch",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jakub Bucko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Anastasia Cassisa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Karolína Denner Syrokvaš",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Ravinder Dhayal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Martin Divíšek",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Gokul Duraikandan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Radek Folprecht",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Hedvika Gedeonová",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Matej Haviernik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Nihad Hidić",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Lukáš Honsa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Kamila Horčičková",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Radek Jirásek",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tom Josef Kermer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Daniil Koliadko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Věra Latoňová",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Emil Lelák",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Michal Lelák",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Dang Bao Nhi Nguyen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jakub Novotný",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Leo Bror Vilhelm Östman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Mariia Petropavlova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tadeáš Petrů",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "David Podivín",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Riccardo Poletti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jaroslav Říha",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Dimitra Samara",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Dominik Starý",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jan Střeleček",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Jakub Tatárik",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Tomáš Tměj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Valeriia Tynianskaia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Radek Vavřička",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Ludvík Vízdal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         },
+         {
+          "name": "Milan Vrána",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Czech Technical University in Prague — FNSPE và IEAP",
+     "type": "university",
+     "research": "ATLAS (IEAP: Timepix/ATLAS-TPX, luminosity; FNSPE: jets, top quark), heavy-ion physics (ALICE, STAR, PHENIX, ePIC), neutrino physics (DUNE, KM3NeT, Baikal-GVD, SuperNEMO), COMPASS, theoretical physics (QCD và saturation, heavy-ion theory, mathematical physics, integrable models).",
+     "url": "https://www.fjfi.cvut.cz/en/",
+     "coverage": "limited",
+     "structure": "Faculty of Nuclear Sciences and Physical Engineering (FNSPE/FJFI: Department of Physics) và Institute of Experimental and Applied Physics (IEAP/ÚTEF), Czech Technical University in Prague.",
+     "structureUrl": "https://www.fjfi.cvut.cz/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Prague, Tech. U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure theory. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CTU Prague",
+       "topics": "ATLAS, Timepix, luminosity, top quark, jets",
+       "url": "https://www.fjfi.cvut.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stanislav Pospisil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andre Sopczak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zdenek Hubacek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vic Vacek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Jacka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Benedikt Ludwig Bergmann",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karel Smolek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Smolyanskiy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Kamil Augsten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Fiedler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ondrej Matousek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslav Myska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Radek Novotny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vlasios Petousis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukas Vicenik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ota Zaplatilek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Azad Afandizada",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Babar Ali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Viktoriia Lysenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Henry Day-Hall",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Heavy-ion physics (ALICE, STAR, PHENIX)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CTU Prague",
+       "topics": "ALICE, STAR, PHENIX, ePIC, ultraperipheral collisions, quark-gluon plasma",
+       "url": "https://www.fjfi.cvut.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesus Guillermo Contreras Nuno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jaroslav Bielcik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Broz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Chaloupka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jana Bielcikova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karel Safarik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vaclav Vrba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Barbara Trzeciak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jaroslav Adam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarina Krizkova Gajdosova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roman Lavicka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Daniel Battistini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Raffaele Del Grande",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Roberta Ferioli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sara Haidlova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vendulka Humlova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Diana Maria Janik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Juracka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexian Marc Lejeune",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mariia Paroviak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Solangel Rojas Torres",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Grund",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomas Herman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. Berezovska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Ceska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Gabriel Dale-Gau",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Kapukchyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ondrej Lomicky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Oliver Matonoha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Subhadip Pal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexandr Prozorov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukas Holub",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Veronika Prozorova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tomas Truhlar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ayanabha Das",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Gallus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Virius",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "O. Javakhishvili",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino physics (DUNE, KM3NeT, Baikal-GVD)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CTU Prague",
+       "topics": "DUNE, KM3NeT, Baikal-GVD, SuperNEMO",
+       "url": "https://www.fjfi.cvut.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "I. Štekl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yu. A. Shitov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "F. Mamedov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Z. Beňušová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "E. Eckerová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "R. Dvornický",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Mánek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vaclav Kus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jiri Franc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Anna Gartman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michaela Zabloudil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "COMPASS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CTU Prague",
+       "topics": "COMPASS, AMBER, data acquisition",
+       "url": "https://www.fjfi.cvut.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "V. Jary",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "K. Lavickova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Nový",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Zemko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CTU Prague",
+       "topics": "QCD saturation, heavy-ion theory, quantum field theory, mathematical physics, gravitation",
+       "url": "https://www.fjfi.cvut.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Boris Tomášik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Iurii Karpenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Nemchik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "J. Cepila",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ladislav Hlavatý",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Jizba",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivo Petr",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Novotný",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Peter Lichard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Adam Smetana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Filip Blaschke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Matas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jaroslava Obertova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Ridzikova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Bithika Karmakar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "H. B. Câmara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tereza Lehečková",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Physics of the Czech Academy of Sciences (FZU) — Division of Elementary Particle Physics",
+     "type": "institute",
+     "research": "ATLAS (forward physics AFP, jets, Higgs), TOTEM, NOvA và DUNE, Pierre Auger Observatory và CTAO (FRAM telescopes), detector development (ATLAS ITk strips, CALICE calorimetry, timing detectors), Czech LHC Tier-2 computing, string field theory và string theory, cosmology và gravitational physics (CEICO).",
+     "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1",
+     "coverage": "full",
+     "structure": "Division of Elementary Particle Physics (Division 1) của FZU, Na Slovance (Prague 8); gồm Department of Experimental Particle Physics, Astroparticle Physics, Theory of Elementary Particles, Detector Development and Data Processing, Cosmology and Gravitational Physics.",
+     "structureUrl": "https://www.fzu.cz/en/research/divisions-and-departments",
+     "scopeNote": "Theo trang People của từng department (12/2026). Trang chỉ ghi học vị và chức năng quản lý (Head, Deputy Head…), không ghi postdoc hay nghiên cứu sinh; người có học vị tiến sĩ được ghi là nhà khoa học, người không ghi học vị tiến sĩ để \"chưa rõ chức danh\" (có thể là nghiên cứu sinh hoặc kỹ sư). Bỏ thư ký và hỗ trợ kỹ thuật/AV/HPC.",
+     "units": [
+      {
+       "name": "Department of Experimental Particle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FZU, Division of Elementary Particle Physics",
+       "topics": "ATLAS, TOTEM/AFP, NOvA, DUNE, forward physics",
+       "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jiří Hejbal",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Tomáš Jakoubek",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Roman Lysák",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Buddhadeb Mondal",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Filip Nechanský",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Viktor Pěč",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Ondřej Penc",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Jiří Popule",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Jiří Rameš",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Petr Reimer",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Mária Smižanská",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Pavel Staroba",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Yewon Yang",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Oldřich Kepka",
+          "role": "Deputy Head",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Alexander Kupčo",
+          "role": "Head of Division",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Jan Mládek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Petr Šícho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Jan Šťastný",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Jan Straka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Michal Tomášek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Nina Tůmová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Petr Vokáč",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         },
+         {
+          "name": "Marek Taševský",
+          "role": "Head of Department",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-22/people/grid"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Department of Astroparticle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FZU, Division of Elementary Particle Physics",
+       "topics": "Pierre Auger Observatory, CTAO, FRAM telescopes, cosmic rays, gamma-ray astronomy",
+       "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anabella Teresa Araudo",
+          "role": "Head of Working Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jan Ebr",
+          "role": "Head of Working Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jakub Juryšek",
+          "role": "Head of Working Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jakub Vícha",
+          "role": "Head of Working Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Alena Bakalová",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jiří Blažek",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Patrik Čechvala",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Ivana Ebrová",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jiří Eliášek",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jiří Grygar",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "David Hlaváček",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Petr Janeček",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Sergey Karpov",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Eva Maria Martins dos Santos",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Ana Laura Müller",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Andrey Nomerotski",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Vladimír Novotný",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Adriana Raquel Rodríguez Kamenetzky",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Tobias Schulz",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Thomas Tavernier",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Olena Tkachenko",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Petr Tobiška",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Michelle Tsirou",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jordi Tuneu Serra",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Arman Tursunov",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jhansi Bhavani Vuta",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Kunal Bhardwaj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Ronan Cunniffe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Nikolas Denner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jakub Gazdoš",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Tomáš Havel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Matěj Havelka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Lucie Karczubová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Alina Klingel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Margita Kubátová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Martin Mašek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Kamila Matušů",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Srija Reddy Muthyala",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Shefali Negi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Leo Bror Vilhelm Östman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Simona Velichová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Martina Boháčová",
+          "role": "Head of Laboratory",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Asen Christov",
+          "role": "Head of Laboratory",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Miguel Alexandre Jesus da Silva Martins",
+          "role": "Postdoctoral Researcher",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Jan Řídký",
+          "role": "Giáo sư",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Petr Trávníček",
+          "role": "Head of Department",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         },
+         {
+          "name": "Alexey Yushkov",
+          "role": "Deputy Head of Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-16/people/grid"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Department of Theory of Elementary Particles",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FZU, Division of Elementary Particle Physics",
+       "topics": "String field theory, string theory, holography, QCD phenomenology, cosmology",
+       "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vinícius Bernardes da Silva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Andrea De Marco",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Emanuele Guardati",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Anna Morozova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Ruggero Noris",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Riccardo Poletti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Jaroslav Scheinpflug",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Emilia Anna Szymańska",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Chandrasekhar Bhamidipati",
+          "role": "Giáo sư",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Jiří Chýla",
+          "role": "Giáo sư",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Shailesh Dhasmana",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Theodore George Erler",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Humberto Gomez Zuniga",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Sitender Kashyap",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Pavel Kolář",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Matěj Kudrna",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Vojtěch Kundrát",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Jacob Michael Leedom",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Renann Lipinski Jusinskas",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Christian Northe",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Tomáš Procházka",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Ippokratis Saltas",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Petr Vaško",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Jakub Vošmera",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Petr Závada",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Joris Raeymaekers",
+          "role": "Deputy Head",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         },
+         {
+          "name": "Martin Schnabl",
+          "role": "Head of Department",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-29/people/grid"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Department of Detector Development and Data Processing",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FZU, Division of Elementary Particle Physics",
+       "topics": "Silicon detectors (ATLAS ITk), calorimetry (CALICE), Czech Tier-2 computing, timing detectors",
+       "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jiří Chudoba",
+          "role": "Head of Department",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jaroslav Cvach",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Pavla Federičová",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Peter Filip",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jiří Kroll",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jiří Kvasnička",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Stanislav Němeček",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jan Smolík",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Michal Svatoš",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Peter Švihra",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Michal Kovalčuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Petr Landa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Michal Lukeš",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Samuel Mičo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Karel Píška",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Ivo Polák",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Stanislav Stanček",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jana Uhlířová",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Ondřej Vácha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Marcela Mikeštíková",
+          "role": "Head of Laboratory",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         },
+         {
+          "name": "Jaroslav Zálešák",
+          "role": "Head of Group",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-33/people/grid"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Department of Cosmology and Gravitational Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FZU, Division of Elementary Particle Physics",
+       "topics": "Cosmology, modified gravity, dark matter và dark energy theory, quantum gravity (Hořava gravity), CEICO",
+       "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgios Antoniou",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Rodrigo Calderón Bruni",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Oyvind Christiansen",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Valentina Danieli",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Matthew Elley",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Justin Christopher Feng",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Alberto Gálvez Urena",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Ankit Kumar",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Nicolas Agenor Loayza Romero",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Jessica Nayely Lopez Sanchez",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Paola Carolina Moreira Delgado",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Erick Munive Villa",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Sankarshana Srinivasan",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Federico Urban",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Alexander Vikman",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Hongyi Zhang",
+          "role": "Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Atabak Fathe Jalali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Panagiotis Giannadakis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Shota Khetsuriani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Shayoni Panja",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Orestis Sarras",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "David Vokrouhlický",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Petr Hořava",
+          "role": "Giáo sư",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Constantinos Skordis",
+          "role": "Head of Department",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         },
+         {
+          "name": "Ignacy Wolak-Sawicki",
+          "role": "Deputy Head",
+          "url": "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fzu.cz/en/research/divisions-and-departments/division-1/department-39/people/grid"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rez",
+   "city": "Řež (Husinec)",
+   "coordinates": [
+    14.36,
+    50.18
+   ],
+   "institutions": [
+    {
+     "name": "Nuclear Physics Institute of the Czech Academy of Sciences (NPI), Řež",
+     "type": "institute",
+     "research": "Ultrarelativistic heavy-ion physics (ALICE, STAR), HADES, KATRIN (neutrino mass), lattice QCD và hadron theory.",
+     "url": "https://www.ujf.cas.cz/en/",
+     "coverage": "limited",
+     "structure": "Department of Nuclear Spectroscopy và Department of Theoretical Physics, NPI CAS (Řež near Prague).",
+     "structureUrl": "https://www.ujf.cas.cz/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Rez, Nucl. Phys. Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure và nuclear astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Heavy-ion và hadron experiments (ALICE, STAR, HADES)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NPI CAS",
+       "topics": "ALICE, STAR, HADES, quark-gluon plasma",
+       "url": "https://www.ujf.cas.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michal Sumbera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Filip Krizek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Svetlana Kushpil",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ekaterina Grecka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artem Kotliarov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jitka Mrazkova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monika Robotkova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Michal Svoboda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Robert Licenik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Kugler",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "P. Tlusty",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Wagner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "O. Svoboda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "L. Chlad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Neutrino mass (KATRIN) và theory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NPI CAS",
+       "topics": "KATRIN, lattice QCD, hadron theory",
+       "url": "https://www.ujf.cas.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ondřej Lebeda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Horváth",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladimir Sauli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "N. V. Shevchenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dražen Glavan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Rez%2C%20Nucl.%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    18.0,
+    -14.0
+   ]
+  },
+  {
+   "id": "olomouc",
+   "city": "Olomouc",
+   "coordinates": [
+    17.25,
+    49.59
+   ],
+   "institutions": [
+    {
+     "name": "Palacký University Olomouc và Joint Laboratory of Optics",
+     "type": "university",
+     "research": "ATLAS (AFP và ToF detectors, top quark), Pierre Auger Observatory (fluorescence detectors), CTAO (SST-1M), MAGIC.",
+     "url": "https://www.upol.cz/en/",
+     "coverage": "limited",
+     "structure": "Faculty of Science (Department of Optics, Department of Experimental Physics), Palacký University, và Joint Laboratory of Optics (với FZU).",
+     "structureUrl": "https://www.upol.cz/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Palacky U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Palacký University",
+       "topics": "ATLAS, AFP time-of-flight, top quark",
+       "url": "https://www.upol.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jiri Kvita",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Libor Nozka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslav Hrabovsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Karel Cerny",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Radek Privara",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jan Straka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Baroň",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Astroparticle physics (Pierre Auger, CTAO)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Palacký University",
+       "topics": "Pierre Auger Observatory, CTAO SST-1M, MAGIC, optics for fluorescence detectors",
+       "url": "https://www.upol.cz/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dusan Mandat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miroslav Pech",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Schovanek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ladislav Chytka",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petr Boril",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pavel Horvath",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lukáš Vaclavek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martin Vacula",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vlastimil Jilek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jakub Kmec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zuzana Svozilikova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Palacky%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CZE",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà; NPI đặt ở Řež (phía bắc Praha).",
+ "listSource": "https://www.mff.cuni.cz/en/faculty/organizational-structure/department?code=114"
+}

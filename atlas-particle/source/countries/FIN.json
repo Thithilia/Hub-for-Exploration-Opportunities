@@ -1,0 +1,991 @@
+{
+ "cities": [
+  {
+   "id": "helsinki",
+   "city": "Helsinki",
+   "coordinates": [
+    24.94,
+    60.17
+   ],
+   "institutions": [
+    {
+     "name": "Helsinki Institute of Physics (HIP) — Helsinki (University of Helsinki, Kumpula)",
+     "type": "institute",
+     "research": "CMS (jets, Higgs, tracker upgrade, PPS/forward physics, Tier-2, Open Data), theoretical particle physics (BSM, Higgs sector, dark matter), QCD matter (neutron stars, holography, perturbative QCD, lattice), theoretical cosmology (phase transitions, gravitational waves), detector R&D.",
+     "url": "https://www.hip.fi/",
+     "coverage": "full",
+     "structure": "Viện quốc gia do University of Helsinki, Aalto, LUT, Tampere University và University of Jyväskylä cùng điều hành; programmes: Theory, CMS, Nuclear Matter Physics, Technology; trụ sở Kumpula (Helsinki), có văn phòng tại CERN.",
+     "structureUrl": "https://www.hip.fi/people/",
+     "scopeNote": "Theo HIP People Directory (12/2026), chỉ ghi thành viên có địa điểm Helsinki/CERN/khác (thành viên ở Jyväskylä ghi ở mục University of Jyväskylä). Bỏ nuclear (ISOLDE, FAIR), technology projects, CLOUD, Euclid, hành chính, kỹ sư và sinh viên. Một người có thể thuộc nhiều dự án; mỗi unit chỉ ghi một lần.",
+     "units": [
+      {
+       "name": "Theory Programme (leadership)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "Theoretical particle physics, QCD, cosmology",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aleksi Vuorinen",
+          "role": "Programme Director",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kari Rummukainen",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mikko Sainio",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Fundamental particle interactions beyond the Standard Model",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "BSM phenomenology, Higgs sector, noncommutative field theory, dark matter, COSINUS",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anca Tureanu",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Aula Al-Adulrazzaq",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Duarte Feiteira",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tushar Gupta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tomi Kupiainen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hanna Lempiäinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Thomas Nerdi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nicola Pranzini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Topi Sirkiä",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Alex Stendahl",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nico Stirling",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Otto Veltheim",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Niklas Zimmermann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Masud Chaichian",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Katri Huitu",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Matti Heikinheimo",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Esko Keski-Vakkuri",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Oleg Lebedev",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Markku Oksanen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kimmo Tuominen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mikko Voutilainen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Timo Kärkkäinen",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jenny Wagner",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Phases of Strongly Interacting Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "QCD at high temperature và density, neutron-star matter, holography, small-x physics, nuclear PDFs, heavy-ion phenomenology, lattice",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ossama Algayal",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Antti Hippeläinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Iiro Kärkkäinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hanna Lempiäinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jinchao Li",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mika Nurmela",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Aleksi Piispa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Aatu Rajala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Helime Ruotsalainen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Verneri Sarjomaa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Oscar Henriksson",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Greg Jackson",
+          "role": "Scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Javier Sublis",
+          "role": "Scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Juuso Österman",
+          "role": "Scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Niko Jokela",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Keijo Kajantie",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Risto Paatelainen",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Aleksi Vuorinen",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical Cosmology and Astroparticle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "Cosmological phase transitions, gravitational waves, dark matter, inflation, cosmic strings",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Matti Heikinheimo",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Aula Al-Adulrazzaq",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sarah Farzand",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tushar Gupta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Ali Hassan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Selda Koivula",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Fanhao Kong",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Anna Kormu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hanna Lempiäinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tiina Minkkinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mika Mäki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Riikka Seppä",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Topi Sirkiä",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Alex Stendahl",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Satumaaria Sukuvaara",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Niklas Zimmermann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jani Dahl",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jun’ya Kume",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sebastian Sassi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mark Hindmarsh",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Syksy Räsänen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kimmo Tuominen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "David Weir",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Deanna Hooper",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sami Raatikainen",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS Programme (Experiment, Upgrade, Forward Physics, Tier-2)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "CMS, jets và Higgs, tracker upgrade (silicon sensors), PPS/TOTEM forward physics, Tier-2 computing, CMS Open Data",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kenneth Österberg",
+          "role": "Programme Director",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mikko Voutilainen",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Erik Brücken",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tomas Lindén",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jaana Heikkilä",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kimmo Kallonen",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Laura Martikainen",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Akiko Gädda",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Alexander Winkler",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Patin Inkaew",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Bettina Lehtelä",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nestor Mancila",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Anna Milieva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mikael Myllymäki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Dan Näsman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nico Toikka",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Emilia Veikkola",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nikita Kramarenko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mila Myllymäki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Santeri Saariokari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Mika Väänänen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Fedir Musonov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Milla-Maarit Rantanen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Peitsa Veteli",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Henning Kirschenmann",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Santeri Laurila",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Jorma Tuominiemi",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Eija Tuominen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Ravindra Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Nurfikri Norjoharuddeen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hussam Badran",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tapio Lampén",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kati Lassila-Perini",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sami Lehti",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Timo Hildén",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Panja-Riina Luukka",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Heimo Saarikko",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Fredrik Oljemark",
+          "role": "Scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Detector Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Helsinki Institute of Physics (HIP)",
+       "topics": "Silicon detectors, detector R&D, radiation hardness",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Matti Kalliokoski",
+          "role": "Laboratory Director",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Michael Campbell",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "jyvaskyla",
+   "city": "Jyväskylä",
+   "coordinates": [
+    25.75,
+    62.24
+   ],
+   "institutions": [
+    {
+     "name": "University of Jyväskylä — Department of Physics (HIP projects)",
+     "type": "university",
+     "research": "ALICE (flow, correlations, FIT detector), small-x QCD và saturation, nuclear PDFs (EPPS), heavy-ion phenomenology, cosmology và dark matter theory.",
+     "url": "https://www.jyu.fi/en/faculties/faculty-of-mathematics-and-science/department-of-physics",
+     "coverage": "partial",
+     "structure": "Department of Physics, University of Jyväskylä; các nhóm particle physics tham gia HIP (ALICE, Phases of Strongly Interacting Matter, Theoretical Cosmology).",
+     "structureUrl": "https://www.hip.fi/people/",
+     "scopeNote": "Theo HIP People Directory (12/2026), chỉ ghi thành viên có địa điểm Jyväskylä trong các dự án particle physics của HIP; chưa đối chiếu với danh bạ khoa Vật lý Jyväskylä (bỏ nuclear physics: IGISOL, ISOLDE, FAIR).",
+     "units": [
+      {
+       "name": "Fundamental particle interactions beyond the Standard Model",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Jyväskylä (HIP)",
+       "topics": "BSM phenomenology, Higgs sector, noncommutative field theory, dark matter, COSINUS",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wladyslaw Trzaska",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Phases of Strongly Interacting Matter",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Jyväskylä (HIP)",
+       "topics": "QCD at high temperature và density, neutron-star matter, holography, small-x physics, nuclear PDFs, heavy-ion phenomenology, lattice",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heikki Mäntysaari",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Ville Alanko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Magnus Bertilsson",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Carlisle Casuga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Madhav Chithirasreemadam",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Patricia Estivill",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kosmo Kukkonen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tero Lappeteläinen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Joni Laulainen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Anna-Mari Levälampi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Xinyu Qin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hemanth Regi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Pyry Runko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Constantina Sporleder",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sami Yrjänheikki",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Caio de Brito",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Oleh Fedkevych",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Felix Hekhorn",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Abhiram Kaushik",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Renata Krupczak",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Gabriele Parisi",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Pooja Pooja",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hendrik Roch",
+          "role": "Adjunct scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kari J. Eskola",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Vadim Guzey",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Ilkka Helenius",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Tuomas Lappi",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Harri Niemi",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hannu Paukkunen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Swaleha Mulani",
+          "role": "Scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical Cosmology and Astroparticle Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Jyväskylä (HIP)",
+       "topics": "Cosmological phase transitions, gravitational waves, dark matter, inflation, cosmic strings",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Benaco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Olli Väisänen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Kimmo Kainulainen",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Sami Nurmi",
+          "role": "Adjunct senior scientist",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Jyväskylä (HIP)",
+       "topics": "ALICE, flow và correlations, FIT detector",
+       "url": "https://www.hip.fi/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sami Räsänen",
+          "role": "Project Leader",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Uzair Aslam",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Andreas Molander",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Hira Sharif",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Finn Smits",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "DongJo Kim",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Wladyslaw Trzaska",
+          "role": "Senior scientist",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Neelkamal Mallick",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         },
+         {
+          "name": "Yury Melikyan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.hip.fi/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hip.fi/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "FIN",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.hip.fi/people/"
+}

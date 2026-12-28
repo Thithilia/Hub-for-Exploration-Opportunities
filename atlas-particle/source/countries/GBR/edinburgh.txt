@@ -1,0 +1,170 @@
+@city edinburgh | Edinburgh | -3.19, 55.95
+
+@inst University of Edinburgh — School of Physics and Astronomy (PPE, PPT, Higgs Centre)
+city: edinburgh
+type: university
+url: https://www.ph.ed.ac.uk/particle-physics-experiment
+research: Thực nghiệm: ATLAS, LHCb, neutrino (SBND, DUNE, SuperNEMO, BUTTON), dark matter (LZ, XLZD, DarkSide), detector R&D silicon, GridPP; lý thuyết: lattice QCD và high-performance computing, parton distribution functions (NNPDF), scattering amplitudes và gravitational waves, perturbative QCD, cosmology; Higgs Centre for Theoretical Physics.
+coverage: full
+structure: Institute for Particle and Nuclear Physics gồm nhóm Experimental particle physics (PPE) và nhóm Theoretical particle physics (PPT); Higgs Centre for Theoretical Physics kết nối các nhóm lý thuyết của trường.
+structureUrl: https://www.ph.ed.ac.uk/particle-physics-experiment/people
+scope: Danh sách đầy đủ theo trang People của PPE và PPT (12/2026); bỏ nhân viên hành chính. Nghiên cứu viên danh dự ghi là thành viên liên kết.
+
+#unit Particle Physics Experiment (PPE)
+parent: Institute for Particle and Nuclear Physics
+topics: ATLAS, LHCb, SBND/DUNE, SuperNEMO, BUTTON, LZ/XLZD, DarkSide, silicon detectors, GridPP.
+url: https://www.ph.ed.ac.uk/particle-physics-experiment
+src: https://www.ph.ed.ac.uk/particle-physics-experiment/people
+p: William Barter | Reader (tương đương phó giáo sư)
+p: Philip Clark | GS
+p: Peter Clarke | GS
+p: Sinead Farrington | GS
+p: Silvia Gambetta | GV
+p: Yanyan Gao | Reader (tương đương phó giáo sư)
+p: Christos Leonidopoulos | GS
+p: Victoria Martin | GS
+p: Liza Mijovic | Nghiên cứu viên độc lập (fellowship: Chancellors Fellow)
+p: Franz Muheim | GS
+p: Alex Murphy | GS
+p: Matthew Needham | GS
+p: Cheryl Patrick | Reader (tương đương phó giáo sư)
+x: Steve Playfer | KM
+p: Paul Scovell | LK
+p: Sally Shaw | Reader (tương đương phó giáo sư)
+p: Andrzej Szelc | GS
+p: Alan Walker | LK
+p: Mark Williams | Nghiên cứu viên độc lập (fellowship: Royal Society University Research Fellow)
+p: Benjamin Wynne | GV
+p: Fernando Abudinen Gallego | PD
+p: Xalbat Aguerre | PD
+p: Sara Alderweireldt | PD
+p: Vincent Basque | Nghiên cứu viên độc lập (fellowship: Marie Curie Research Fellow)
+p: Deb Sankar Bhattacharya | PD
+p: Emma Buchanan | PD
+p: Dominik Duda | Nghiên cứu viên độc lập (fellowship: Postdoctoral Research Fellow)
+p: Karl Ehatäht | PD
+p: Stephan Eisenhardt | Nghiên cứu viên độc lập (fellowship: Senior Research Fellow)
+p: Emma Ellingwood | PD
+p: Dan Foulds-Holt | PD
+p: Pratik Gheewalla | Kỹ sư/kỹ thuật viên (Electronics Research Engineer)
+p: Prasanthkrishnan Kodassery Padmalayammadam | PD
+p: Miquel Nebot-Guinot | PD
+p: Federica Oliva | PD
+p: Santiago Paredes Saenz | PD
+p: Tong Qiu | PD
+p: Alex Sopio | PD
+p: Alberto Usón | PD
+p: Harriet Watson | PD
+p: Sam Woodford | PD
+p: Wenlong Yuan | PD
+p: Linxuan Zhu | PD
+p: Bojan Masic | Kỹ sư/kỹ thuật viên (Senior Electronics Research Technician)
+p: Juan Pablo Moraga | Kỹ sư/kỹ thuật viên (Electronics Research Technician)
+p: Owen Shea | Kỹ sư/kỹ thuật viên (Mechanical Research Engineer)
+p: Hussain Hassan Al Saleh | NCS
+p: Miles Thomas Armour | NCS
+p: Ellie Bishop | NCS
+p: Abhishek Bohare | NCS
+p: Kenny Bruinsslot | NCS
+p: Grace Buzzard | NCS
+p: Georgios Christou | NCS
+p: Conor Ford | NCS
+p: Xiangning Guo | NCS
+p: Robbie Haynes | NCS
+p: Phil Henrich | NCS
+p: Aparna Jayaraj | NCS
+p: Marcos Jiménez | NCS
+p: Michael Kane | NCS
+p: Lucy Kotsiopoulou | NCS
+p: Afroditi Kyprianou | NCS
+p: Penghui Li | NCS
+p: Muhammad Firdaus Mohd Soberi | NCS
+p: Finn Onori | NCS
+p: Samuel Pratt | NCS
+p: George Ramsey | NCS
+p: Jack Rawlinson | NCS
+p: Kate Renforth | NCS
+p: Sana Tabaza | NCS
+p: Alexander Thomson-Strong | NCS
+p: Gillian Turnbull | NCS
+p: Ben Urbach | NCS
+p: Alexander Veltman | NCS
+p: William Wang | NCS
+p: Quratulain Zahoor | NCS
+p: Markos Zervas | NCS
+p: Huan Zhang | NCS
+
+#unit Particle Physics Theory (PPT)
+parent: Institute for Particle and Nuclear Physics
+topics: Lattice QCD và supercomputers (DiRAC), parton distribution functions (NNPDF), scattering amplitudes, gravitational waves từ field theory, perturbative QCD, cosmology.
+url: https://www.ph.ed.ac.uk/particle-physics-theory
+src: https://www.ph.ed.ac.uk/particle-physics-theory/people
+p: Richard Ball | GS
+p: Arjun Berera | GS
+p: Latham Boyle | Reader (tương đương phó giáo sư)
+p: Peter Boyle | GS
+p: Suddhasattwa Brahma | LK
+p: Emmet Byrne | PD
+p: Luigi Del Debbio | GS
+p: Einan Gardi | GS (trang nhóm ghi là giám đốc Trung tâm Higgs)
+p: Saso Grozdanov | Nghiên cứu viên độc lập (fellowship: Ernest Rutherford Fellow)
+p: Vera Guelpers | GV
+p: Maxwell Hansen | Nghiên cứu viên độc lập (fellowship: UKRI Future Leaders Fellow)
+p: Nils Hermansson Truedsson | Nghiên cứu viên độc lập (fellowship: STFC Ernest Rutherford Fellow)
+p: Franz Herzog | Nghiên cứu viên độc lập (fellowship: UKRI Future Leaders Fellow)
+p: Roger Horsley | Reader (tương đương phó giáo sư)
+p: Anton Ilderton | Reader (tương đương phó giáo sư)
+p: Richard Kenway | GS
+p: David McComb | EM
+p: Andrew McLeod | Nghiên cứu viên độc lập (fellowship: Royal Society University Research Fellow)
+p: Donal O'Connell | GS
+p: Brian Pendleton | LK
+p: Antonin Portelli | GS
+p: Jenni Smillie | GS
+p: Neil Turok | GS
+p: Mao Zeng | Nghiên cứu viên độc lập (fellowship: Royal Society University Research Fellow)
+p: Roman Zwicky | GS
+p: Bakul Agarwal | PD
+p: Matthew Black | PD
+p: Graham Brown | PD
+p: Giulio Crisanti | PD
+p: Ryan Hill | PD
+p: Sadra Jazayeri | PD
+p: Gurtej Kanwar | Nghiên cứu viên độc lập (fellowship: Chancellor's Fellow - AI and Data Science)
+p: Luke Lippstreu | PD
+p: Rajnandini Mukherjee | PD
+p: Andrey Pikelner | Nghiên cứu viên độc lập (fellowship: Research Fellow)
+p: Karthik Rajeev | PD
+p: Teseo San Jose Perez | PD
+p: Jaco ter Hoeve | PD
+p: Hussain Hassan Al Saleh | NCS
+p: Max Becker | NCS
+p: Kata Benedek | NCS
+p: Jonathan Boardman | NCS
+p: Oskar Bolinder | NCS
+p: Amedeo Chiefa | NCS
+p: Isaac Clemenger | NCS
+p: Raikhik Das | NCS
+x: Roberto Dionisio | KM
+p: Giorgio Frangi | NCS
+p: Benjamin Hertzch | NCS
+p: Tristan Jacquel | NCS
+p: Craig Larkin | NCS
+x: Chenhao Peng | KM
+p: Guangzhuo Peng | NCS
+p: Andrzej Pietraszkiewicz | NCS
+p: Maria Polackova | NCS
+p: Zizang Qiu | NCS
+p: Mae Rodriguez | NCS
+p: Ali Shakir | NCS
+p: Gianmarco Simonetti | NCS
+p: Rehmat Singh Chawla | NCS
+p: Aaryan Srivastava | NCS
+p: Alex Thorne | NCS
+p: Emese Ungar | NCS
+p: Vatsalya Vaibhav | NCS
+p: Alexis Harilaos Verney-Provatas | NCS
+p: Laura Walsh | NCS
+p: Satria Widyanto | NCS
+p: Shen Yan | NCS
+p: Enrico Zunino | NCS

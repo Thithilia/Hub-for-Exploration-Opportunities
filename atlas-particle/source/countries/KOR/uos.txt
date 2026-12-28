@@ -1,0 +1,24 @@
+@inst University of Seoul — Department of Physics
+city: seoul
+type: university
+url: https://physics.uos.ac.kr/
+research: CMS, Theoretical particle physics.
+coverage: limited
+structure: University of Seoul — Department of Physics.
+structureUrl: https://physics.uos.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: University of Seoul
+topics: CMS
+url: https://physics.uos.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Inkyu Park; Ian James Watson; Jason Sang Hun Lee; Woohyeon Heo; Woojin Jang; Dong Hyun Kim; Seulgi Kim; Youn Jung Roh; Da Young Kang; Byeonghak Ko; Yunjae Lee; Simone Calzaferri; Seungjin Yang; Yechan Kang; Jeremie Alexandre Merlin; Jeewon Heo
+
+#unit Theoretical particle physics
+parent: University of Seoul
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.uos.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dongsu Bak; Sang-Heon Yi; Andreas Gustavsson; Mungon Nam
+

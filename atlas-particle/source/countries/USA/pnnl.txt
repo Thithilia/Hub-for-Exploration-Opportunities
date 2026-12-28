@@ -1,0 +1,46 @@
+@city richland_wa | Richland, WA | -119.28, 46.29 | state=WA
+@inst Pacific Northwest National Laboratory — Physical and Computational Sciences
+city: richland_wa
+type: institute
+url: https://www.pnnl.gov/
+research: Project 8, ADMX, DarkSide, Low-background physics (SuperCDMS, DAMIC, LEGEND), Belle II và DUNE.
+coverage: limited
+structure: Pacific Northwest National Laboratory — Physical and Computational Sciences.
+structureUrl: https://www.pnnl.gov/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation PNNL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Project 8
+parent: PNNL
+topics: Project 8
+url: https://www.pnnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22PNNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Brent A. VanDevender; Noah S. Oblath; B.T. Foust; J.K. Gaison
+
+#unit ADMX
+parent: PNNL
+topics: ADMX
+url: https://www.pnnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22PNNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christian R. Boutan; Thomas Braine; Erik W. Lentz; Matthew S. Taubman; Jonathan R. Tedeschi
+
+#unit DarkSide
+parent: PNNL
+topics: DarkSide
+url: https://www.pnnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22PNNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henning Olling Back; Thomas Olling Alexander; Brianne Rae Hackett; Lance Lidey; Franco Spadoni; C.J. Martoff
+
+#unit Low-background physics (SuperCDMS, DAMIC, LEGEND)
+parent: PNNL
+topics: Low-background physics (SuperCDMS, DAMIC, LEGEND)
+url: https://www.pnnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22PNNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John L. Orrell; E.W. Hoppe; M.L. Di Vacri; M. Potts; R.A. Bunker; R. Saldanha; T. Hossbach; N.D. Rocco; I.J. Arnquist; G.S. Ortega; C.T. Overman; L. Pagani; B.M. Loer; K. Harouaka; K.P. Hobbs; T.D. Schlieder; A. Gorham; Francisco Ponce; Samuel L. Watkins
+
+#unit Belle II và DUNE
+parent: PNNL
+topics: Belle II và DUNE
+url: https://www.pnnl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22PNNL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bryan Gregory Fulsom; Jan Fridolf Strube; Eric Church; Christopher Jackson
+

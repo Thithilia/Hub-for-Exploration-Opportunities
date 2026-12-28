@@ -1,0 +1,31 @@
+@inst Ewha Womans University — Department of Physics
+city: seoul
+type: university
+url: https://physics.ewha.ac.kr/
+research: Theoretical particle physics, PHENIX, COSINE.
+coverage: limited
+structure: Ewha Womans University — Department of Physics.
+structureUrl: https://physics.ewha.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ewha Women's U., Seoul (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Ewha Womans University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.ewha.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Changrim Ahn; Jinn-Ouk Gong; Kang-Sin Choi; Perseas Christodoulidis
+
+#unit PHENIX
+parent: Ewha Womans University
+topics: PHENIX
+url: https://physics.ewha.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dae-Yun Kim; K.I. Hahn; J. Lee; I.H. Park; S.Y. Han
+
+#unit COSINE
+parent: Ewha Womans University
+topics: COSINE
+url: https://physics.ewha.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | I.S. Hahn
+

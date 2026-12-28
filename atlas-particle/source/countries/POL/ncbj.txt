@@ -1,0 +1,59 @@
+@inst National Centre for Nuclear Research (NCBJ) — Department of Fundamental Research
+city: warsaw
+type: institute
+url: https://www.ncbj.gov.pl/en
+research: LHCb, CMS, BESIII, neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande, DUNE), COMPASS, NA61/SHINE, GBAR (antihydrogen), gravitational waves, IceCube, theoretical physics (small-x QCD, GPDs, dark matter, BSM, quantum gravity).
+coverage: limited
+structure: Department of Fundamental Research (BP) của NCBJ: Division of High Energy Physics, Division of Theoretical Physics và các nhóm liên quan; địa điểm Warsaw (Pasteura/Hoża) và Świerk.
+structureUrl: https://www.ncbj.gov.pl/en
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "NCBJ, Warsaw" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure, medical physics và người chỉ ghi viện này làm đơn vị phụ (ví dụ thành viên GSI). Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit LHCb
+parent: National Centre for Nuclear Research (NCBJ)
+topics: LHCb, flavour physics, computing
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wojciech Wislicki; Henryk Karol Giemza; Konrad Klimaszewski; Wojciech Krzemien; Michal Mazurek; Adam Padee; Adam Szabelski; Dmytro Melnychuk; Mateusz Rafal Kmiec; Joseph George; Salil Joshi; Jianyu Zhang; Andres Mauricio Gomez Mongui; Andrzej Kupsc; Patrik Harri Adlarson
+
+#unit CMS
+parent: National Centre for Nuclear Research (NCBJ)
+topics: CMS, Higgs, tau, muon system
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Michal Szleper; Michal Bluj; Małgorzata Kazana; Piotr Zalewski; Helena Bialkowska; Maciej Gorski; Monika Ghimiray; Hagop Awedikian
+
+#unit BESIII
+parent: National Centre for Nuclear Research (NCBJ)
+topics: BESIII, hadron spectroscopy
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marcin Berlowski; Varvara Batozskaya; Nora Salone
+
+#unit Neutrino physics (T2K, Super-Kamiokande, Hyper-Kamiokande)
+parent: National Centre for Nuclear Research (NCBJ)
+topics: T2K, Super-Kamiokande, Hyper-Kamiokande
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Rondio; Justyna Lagoda; J. Zalipska; K. Kowalik; T. Nosek; K. Skwarczynski; M. Mandal
+
+#unit COMPASS, NA61/SHINE và GBAR
+parent: National Centre for Nuclear Research (NCBJ)
+topics: COMPASS, NA61/SHINE, GBAR antihydrogen
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Sandacz; K. Kurek; W. Augustyniak; M. Stolarski; A. Koval; C. Quintans; Joanna Maria Stepaniak; Marcin Bielewicz; Tobiasz Czopowicz; Damian Pszczel; Yuliia Balkova; P. Adrich; M. Matusiak; K. Szymczyk; S. Wronka
+
+#unit Theoretical physics
+parent: National Centre for Nuclear Research (NCBJ)
+topics: Small-x QCD, GPDs, quark-gluon plasma, dark matter, BSM, quantum gravity
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lech Szymanowski; Jakub Wagner; Paweł Sznajder; Stanisław Mrówczyński; Grzegorz Wilk; Michał Spaliński; Jerzy Kowalski-Glikman; Tolga Altinoluk; Guillaume Beuf; Giovanni Antonio Chirilli; Kamila Kowalska; Enrico Maria Sessolo; Sebastian Trojanowski; Andrzej Hryczuk; Wojciech Kotlarski; Michael Fucilla; Jaime Hoefken Zink; Alina Czajka; Shiuli Chatterjee; Esau Cervantes; Jules Favrel; Stefan Lederer; Ludovic Varrin; Jyotismita Adhikary; Swaleha Mulani; Andrea Bevilacqua; Daniele Rizzo; Zhuoyi Pang; Mehdi Assanioussi; Ilkka Mäkinen
+
+#unit Gravitational waves và IceCube
+parent: National Centre for Nuclear Research (NCBJ)
+topics: LIGO-Virgo-KAGRA, IceCube
+url: https://www.ncbj.gov.pl/en
+src: https://inspirehep.net/literature?q=aff%20%22NCBJ%2C%20Warsaw%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | A. Krolak; O. Dorosh; S. Harikumar; A. Zadrozny; P. Verma
+

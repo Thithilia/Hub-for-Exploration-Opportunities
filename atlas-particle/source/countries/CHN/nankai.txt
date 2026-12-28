@@ -1,0 +1,53 @@
+@city tianjin | Tianjin | 117.20, 39.12 | state=Tianjin
+@inst Nankai University — School of Physics
+city: tianjin
+type: university
+url: https://en.nankai.edu.cn/
+research: BESIII, Neutrino physics (MicroBooNE, JUNO), Theoretical particle physics, PandaX, ATLAS, Belle II.
+coverage: limited
+structure: Nankai University — School of Physics.
+structureUrl: https://en.nankai.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nankai U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Nankai University
+topics: BESIII
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yu-Bin Liu; Minggang Zhao; Tiantian Chang; Guorong Che; Lina Cheng; Zhi Gao; Chunkai Li; Haopeng Li; Minghao Li; Tianyou Li; Yuhong Li; Zhenxuan Li; Liangchen Liu; Yifeng Lyu; Zhi Wang; Dong Wei; Hongru Wei; Yanfang Yang; Junhao Yin; Chun-Xu Yu; Danhao Zhang; Hanlin Zhang; Zhen-Xiao Zhang; Jiang Zhu; Xinyu Zhuang; Tengjiao Wang; Weike Liu; Shining Ruan
+
+#unit Neutrino physics (MicroBooNE, JUNO)
+parent: Nankai University
+topics: Neutrino physics (MicroBooNE, JUNO)
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiangpan Ji; S. Liu; S. Zhai; J. Wang; Ximing Liu
+
+#unit Theoretical particle physics
+parent: Nankai University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mao-Zhi Yang; Yu-Ming Wang; Lei Chang; Ning Chen; Bin Zhu; Jiayin Kang; Zanbin Xing; Yong-Kang Huang; Cheng-Rui Jiang; Yuyao Xu; Saurabh K. Shukla; Haolong Wang; Wei-Qi Fan
+
+#unit PandaX
+parent: Nankai University
+topics: PandaX
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dong Shan; Xiyuan Shao
+
+#unit ATLAS
+parent: Nankai University
+topics: ATLAS
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bing-Xin Liu
+
+#unit Belle II
+parent: Nankai University
+topics: Belle II
+url: https://en.nankai.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Nankai%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xue-Chen Zhao
+

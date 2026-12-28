@@ -1,0 +1,46 @@
+@city cambridge_ma | Cambridge, MA | -71.11, 42.37 | state=MA
+@inst Massachusetts Institute of Technology — Laboratory for Nuclear Science và Center for Theoretical Physics
+city: cambridge_ma
+type: university
+url: https://lns.mit.edu/
+research: CMS, LHCb, Neutrino physics (DUNE, MicroBooNE, CUORE, CCM), Nuclear và hadron physics (CLAS, EIC), TH (CTP).
+coverage: limited
+structure: Massachusetts Institute of Technology — Laboratory for Nuclear Science và Center for Theoretical Physics.
+structureUrl: https://lns.mit.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation MIT (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: MIT
+topics: CMS
+url: https://lns.mit.edu/
+src: https://inspirehep.net/literature?q=aff%20%22MIT%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christoph Paus; Gunther Roland; Bolek Wyslouch; Philip Coleman Harris; Yen-Jie Lee; Christof Roland; George Stephans; Cristian Baldenegro Barrera; Hannah Bossi; Ivan Amos Cali; Yu-Chen Chen; Mariarosaria D'Alfonso; Kyle Devereaux; Jan Eysermans; Guillelmo Gomez-Ceballos; Maxim Goncharov; Gaia Grosso; Duc Minh Hoang; Abraham Thomas Holtermann; Gian Michele Innocenti; Kirill Ivanov; Gillian Baron Kopp; Dmytro Kovalskyi; Jordan Lang; Luca Lavezzo; Pietro Lugato; Christopher Mc Ginn; Eric Anton Moreno; Andrzej Novak; Molly Park; Christina Reissel; Simon Rothman; Tzu-An Sheng; David Walter; Jennifer Wang; Zhangqier Wang; Kyungseop Yoon; Pin-Chun Chou; Chad Wells Freer; Tianyu Justin Yang; Jeffrey Krupa; Kenneth David Long
+
+#unit LHCb
+parent: MIT
+topics: LHCb
+url: https://lns.mit.edu/
+src: https://inspirehep.net/literature?q=aff%20%22MIT%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Mike Williams; Michele Atzeni; Anja Beck; Leon David Carus; Matteo Fulghieri; Julián García Pardiñas; Ekaterina Govorkova; Nattapat Muangkod; Kate Abigail Richardson; Sebastian Schmitt; Eluned Smith; Adrian Casais Vidal; Blaise Delaney
+
+#unit Neutrino physics (DUNE, MicroBooNE, CUORE, CCM)
+parent: MIT
+topics: Neutrino physics (DUNE, MicroBooNE, CUORE, CCM)
+url: https://lns.mit.edu/
+src: https://inspirehep.net/literature?q=aff%20%22MIT%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Janet M. Conrad; Lindley A. Winslow; Thomas Barbera; Lars Bathe-Peters; Cecilia Ferrari; Jessie Micallef; Brooke Russell; D.A. Newmark; Nicholas Kamp
+
+#unit Nuclear và hadron physics (CLAS, EIC)
+parent: MIT
+topics: Nuclear và hadron physics (CLAS, EIC)
+url: https://lns.mit.edu/
+src: https://inspirehep.net/literature?q=aff%20%22MIT%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Richard G. Milner; O. Hen; E.W. Cline; S. Frantzen; T.B. Hayward; M. Kerr; P. Pandey; A. Schmidt; Yijie Wang; N. Wuerfel; S. Lee
+
+#unit TH (CTP)
+parent: MIT
+topics: TH (CTP)
+url: https://lns.mit.edu/
+src: https://inspirehep.net/literature?q=aff%20%22MIT%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jesse Thaler; Krishna Rajagopal; Gonzalo Herrera
+

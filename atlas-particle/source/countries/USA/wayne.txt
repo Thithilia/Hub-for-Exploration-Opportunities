@@ -1,0 +1,32 @@
+@city detroit_mi | Detroit, MI | -83.05, 42.33 | state=MI
+@inst Wayne State University — Department of Physics and Astronomy
+city: detroit_mi
+type: university
+url: https://physics.wayne.edu/
+research: ALICE, STAR và sPHENIX, CMS và Belle II, theoretical particle physics.
+coverage: limited
+structure: Wayne State University — Department of Physics and Astronomy.
+structureUrl: https://physics.wayne.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Wayne State (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ALICE, STAR và sPHENIX
+parent: Wayne State
+topics: ALICE, STAR và sPHENIX
+url: https://physics.wayne.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Wayne%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Sergey Voloshin; Claude Andre Pruneau; Joern Putschke; W.J. Llope; Dana Ali Hassan Abdallah; Akash Raj John Babu; Bamina Fernando; Victor Luis Gonzalez Sebastian; Oveis Sheibani; Brian Gerald Hanley; Achyut Khanal; Milan Stojanovic; M.U. Ashraf
+
+#unit CMS và Belle II
+parent: Wayne State
+topics: CMS và Belle II
+url: https://physics.wayne.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Wayne%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Paul Edmund Karchin; Giovanni Bonvicini; Saptaparna Bhattacharya
+
+#unit Theoretical particle physics
+parent: Wayne State
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.wayne.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Wayne%20State%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gil Paz; Abhijit Majumder; Ritoban Datta; Robert Dolan; Sam Carey
+

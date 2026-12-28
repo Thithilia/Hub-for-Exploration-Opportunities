@@ -1,0 +1,37 @@
+@inst Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT) — Department of Fundamental Research
+city: madrid
+type: institute
+url: https://www.ciemat.es/
+research: CMS (muon drift tubes, Higgs, top quark, BSM searches, Spanish Tier-1 PIC và Tier-2), neutrino physics (DUNE, SBND, MicroBooNE, LiquidO, IsoDAR), dark matter direct detection (DarkSide-20k, DEAP-3600), cosmic rays (AMS-02).
+coverage: limited
+structure: Các nhóm particle physics thuộc Departamento de Investigación Básica của CIEMAT (Madrid); CIEMAT còn có các nhóm cosmology (DES, DESI, Euclid), gamma-ray astronomy (MAGIC, CTAO), gravitational waves và nuclear data (n_TOF) không đưa vào đây.
+structureUrl: https://www.ciemat.es/
+scope: CIEMAT không công bố danh bạ theo nhóm. Danh sách dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Madrid, CIEMAT" từ 06/2025, xếp nhóm theo collaboration; chỉ giữ CMS, neutrino, dark matter và AMS. Không có chức danh.
+
+#unit CMS
+parent: CIEMAT, Department of Fundamental Research
+topics: CMS, muon drift tubes, Higgs, top quark, BSM, LHC computing (Tier-1/Tier-2).
+url: https://www.ciemat.es/
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%2C%20CIEMAT%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Juan Alcaraz Maestre; Martin Alcalde Martinez; Javier Andrés Brochero Cifuentes; Maria Cepeda; Marcos Cerrada; Nicanor Colino; Begoña de la Cruz; Alberto Escalante del Valle; Cristina Fernández Bedoya; Diego Fernández del Val; Juan Pablo Fernández Ramos; José Flix Molina; Mary-Cruz Fouz Iglesias; Carlos García Sánchez; Manuel González Hernández; Óscar González López; Silvia Goy López; José M. Hernández Calama; Isabel Josa Mutuberria; Javier Llorente Merino; Oliver Manzanilla Carretero; Cristina Martín Pérez; Elvira Martín Viscasillas; Dermot Anthony Moran; Cecilia María Morcillo Pérez; Álvaro Navarro Tobar; Jesús Puerta Pelayo; Antonio María Pérez-Calero Yzquierdo; Ignacio Redondo Fernández; David Daniel Redondo Ferrero; Eva Sánchez Berenguer; Julia Vázquez Escobar; Antonio Delgado Peris; Carlos Pérez Dengra; Javier Sastre Álvaro; Rolando Paz Herrera; Jesús Cuchillo Ortega; Sergio Sánchez Navas
+
+#unit Neutrino physics (DUNE, SBND, LiquidO, IsoDAR)
+parent: CIEMAT, Department of Fundamental Research
+topics: DUNE, SBND, MicroBooNE, LiquidO, IsoDAR, liquid argon TPC, photon detection.
+url: https://www.ciemat.es/
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%2C%20CIEMAT%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Inés Gil-Botella; Clara Cuesta; José I. Crespo-Anadón; Enrique Calvo; Carmen Palomares; Antonio Verdugo de Osa; Laura Pérez-Molina; Diana Navas-Nicolás; Sergio Manthey Corchado; Rodrigo Álvarez-Garrote; Sergio Domínguez-Vidales; J. Romeo-Araujo; Ignacio López de Rego; Concepción Oliver; Pedro Calvo
+
+#unit Dark matter (DarkSide-20k, DEAP-3600)
+parent: CIEMAT, Department of Fundamental Research
+topics: DarkSide-20k, DEAP-3600, liquid argon, dark matter direct detection.
+url: https://www.ciemat.es/
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%2C%20CIEMAT%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Roberto Santorelli; Vicente Pesudo; Luciano Romero; Miguel Cárdenas-Montes; Guillermo Vera Díaz; L. Luzzi; Ana Isabel Barrado Olmedo; Estefanía Conde Vilda; Daniel Díaz Mairena; Marta Fernández Díaz; Julián Guerrero Cánovas; A. Giménez-Alcázar
+
+#unit Cosmic rays (AMS-02)
+parent: CIEMAT, Department of Fundamental Research
+topics: AMS-02, cosmic-ray physics, antimatter.
+url: https://www.ciemat.es/
+src: https://inspirehep.net/literature?q=aff%20%22Madrid%2C%20CIEMAT%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jorge Casaus; Carlos Delgado; Francesca Giovacchini; Jesús Marín; Miguel Ángel Velasco; Iñaki Rodríguez-García

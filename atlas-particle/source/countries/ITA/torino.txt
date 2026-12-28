@@ -1,0 +1,189 @@
+@city torino | Torino | 7.69, 45.07
+
+@inst Università di Torino (Khoa Vật lý) và INFN Sezione di Torino
+city: torino
+type: university
+url: https://www.df.unito.it/do/gruppi.pl/Tree
+research: Thực nghiệm CMS (Higgs, electroweak boson scattering, timing layer), ALICE, Belle II và BESIII; astroparticle physics thực nghiệm (Auger, Fermi, CTA, JEM-EUSO); lý thuyết: collider phenomenology và QCD, flavour physics, lattice field theory, string theory và field theory, astroparticle physics lý thuyết (dark matter, neutrino, cosmic rays).
+coverage: full
+structure: Khoa Vật lý, Đại học Torino, chia thành các nhóm nghiên cứu; phần lớn nhóm particle physics làm việc chung với INFN Torino.
+structureUrl: https://www.df.unito.it/do/gruppi.pl/Tree
+scope: Danh sách theo mục "Componenti" trên trang từng nhóm của Khoa (12/2026). Nhiều thành viên không ghi chức danh nên để "nguồn không ghi chức danh". Nhóm Belle II và BESIII ghép chung vì trùng phần lớn thành viên. Bỏ nhân viên hành chính.
+
+#unit Nhóm CMS Torino
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Higgs, electroweak boson scattering, low-mass resonances; silicon detectors, calorimeter, drift tubes và timing layer MTD cho nâng cấp CMS Phase-2.
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=go8w
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=go8w
+p: Nicola Carlo Amapane | Thành viên nhóm (nguồn không ghi chức danh)
+p: Stefano Argirò | Thành viên nhóm (nguồn không ghi chức danh)
+p: Nazar Bartosik | PD
+p: Riccardo Bellan | Trưởng nhóm
+p: Andrea Bellora | PD
+p: Cristina Biino | Nghiên cứu viên biên chế INFN
+p: Cecilia Borca | NCS
+p: Marco Costa | Thành viên nhóm (nguồn không ghi chức danh)
+p: Roberto Covarelli | Thành viên nhóm (nguồn không ghi chức danh)
+p: Lino Demaria | Nghiên cứu viên biên chế INFN
+p: Marco Ferrero | Nghiên cứu viên biên chế INFN
+p: Linda Finco | Nghiên cứu viên biên chế INFN
+p: Simone Garrafa Botta | PD
+p: Michael Grippo | NCS
+p: Muhammad Bilal Manzoor Kiani | PD
+p: Federica Legger | Nghiên cứu viên biên chế INFN
+p: Fabio Luongo | NCS
+p: Chiara Mariotti | Nghiên cứu viên biên chế INFN
+p: Lazar Markovic | NCS
+p: Silvia Maselli | Nghiên cứu viên biên chế INFN
+p: Alberto Mecca | NCS
+p: Luca Menzio | PD
+p: Ernesto Migliore | Thành viên nhóm (nguồn không ghi chức danh)
+p: Marco Monteno | Nghiên cứu viên biên chế INFN
+p: Roberto Mulargia | PD
+p: Nicolo Cartiglia | Nghiên cứu viên biên chế INFN
+p: Giacomo Ortona | Nghiên cứu viên biên chế INFN
+p: Luca Pacher | PD
+p: Nadia Pastrone | Nghiên cứu viên biên chế INFN
+p: Mario Pelliccioni | Nghiên cứu viên biên chế INFN
+p: Paolo Giuseppe Rumerio | Thành viên nhóm (nguồn không ghi chức danh)
+p: Federico Siviero | PD
+p: Valentina Sola | Nghiên cứu viên (ricercatore)
+p: Ada Maria Solano | Thành viên nhóm (nguồn không ghi chức danh)
+p: Amedeo Staiano | Nghiên cứu viên biên chế INFN
+p: Cristiano Tarricone | NCS
+p: Daniele Trocino | Nghiên cứu viên biên chế INFN
+p: Giulio Umoret | NCS
+
+#unit Nhóm ALICE
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Heavy-ion physics và quark–gluon plasma tại LHC, tracker silicon ITS.
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=hnwr
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=hnwr
+p: Massimo Masera | Điều phối nhóm
+p: Martino Gagliardi | Điều phối nhóm
+p: Stefania Beolè | Thành viên nhóm (nguồn không ghi chức danh)
+p: Elena Botta | Thành viên nhóm (nguồn không ghi chức danh)
+p: Alessandro Ferretti | Thành viên nhóm (nguồn không ghi chức danh)
+p: Ermanno Vercellin | Thành viên nhóm (nguồn không ghi chức danh)
+p: Stefano Trogolo | Thành viên nhóm (nguồn không ghi chức danh)
+p: Livio Bianchi | Thành viên nhóm (nguồn không ghi chức danh)
+
+#unit Nhóm Belle II và BESIII
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Flavour physics tại SuperKEKB (Belle II) và charm–tau physics tại BEPCII (BESIII), readout electronics.
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=0eva
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=0eva
+p: Fabrizio Umberto Bianchi | Thành viên nhóm (nguồn không ghi chức danh)
+p: Marco Giovanni Maria Destefanis | Thành viên nhóm (nguồn không ghi chức danh)
+p: Francesca De Mori | Thành viên nhóm (nguồn không ghi chức danh)
+p: Michela Greco | Thành viên nhóm (nguồn không ghi chức danh)
+p: Marco Maggiora | Thành viên nhóm (nguồn không ghi chức danh)
+p: Simonetta Marcello | Thành viên nhóm (nguồn không ghi chức danh)
+p: Stefano Giovanni Spataro | Thành viên nhóm (nguồn không ghi chức danh)
+p: Manuel Dionisio Da Rocha Rolo | Thành viên nhóm (nguồn không ghi chức danh)
+p: Stefano Bagnasco | Thành viên nhóm (nguồn không ghi chức danh)
+p: Luciano Gaido | Thành viên nhóm (nguồn không ghi chức danh)
+p: Stefano Lusso | Thành viên nhóm (nguồn không ghi chức danh)
+p: Angelo Rivetti | Thành viên nhóm (nguồn không ghi chức danh)
+p: Luciano Fava | Thành viên nhóm (nguồn không ghi chức danh)
+p: Alessandro Boschetti | Thành viên nhóm (nguồn không ghi chức danh)
+p: Roberto Mussa | Nghiên cứu viên biên chế INFN
+p: Umberto Tamponi | Nghiên cứu viên (ricercatore)
+p: Federico Testa | NCS
+
+#unit Nhóm Astroparticle physics thực nghiệm
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Ultra-high-energy cosmic rays (Pierre Auger), gamma-ray astronomy (Fermi, CTA), quan sát cosmic rays từ không gian (JEM-EUSO).
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=xcor
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=xcor
+p: Marco Aglietta | Nhà khoa học cao cấp (INFN)
+p: Dario Barghini | PD
+p: Mario Edoardo Bertaina | PGS
+p: Marta Bianciotto | NCS
+p: Raffaella Bonino | PGS
+p: Samantha Casadei | NCS
+p: Antonella Castellina | Nhà khoa học cao cấp (INFN)
+p: Andrea Chiavassa | GS
+p: Nicolò Cibrario | NCS
+p: Miguel Coloma Puga | NCS
+p: Antonio Giulio Coretti | NCS
+p: Raniere Maciel De Menezes | PD
+p: Armando Di Matteo | Nhà khoa học cao cấp (INFN)
+p: Federico Di Pierro | Nhà khoa học cao cấp (INFN)
+p: Abigail Garcia Perez | NCS
+p: Alessio Gorgi | Nhà khoa học (INFN)
+p: Matej Kosiba | NCS
+p: Luca Latronico | Nhà khoa học cao cấp (INFN)
+p: Simone Maldera | Nhà khoa học cao cấp (INFN)
+p: Francesco Massaro | PGS
+p: Andrea Molinario | Nhà khoa học cao cấp (INFN)
+p: Pietro Antonio Palmieri | NCS
+p: Stefano Tugliani | NCS
+p: Alessandro Valetti | NCS
+p: Piero Vallania | Nhà khoa học cao cấp (INFN)
+p: Silvia Vernetto | Nhà khoa học cao cấp (INFN)
+p: Carlo Francesco Vigorito | Nghiên cứu viên (ricercatore)
+
+#unit Nhóm Collider phenomenology
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Higher-order calculations QCD và electroweak, scattering amplitudes, B flavour physics, event generation.
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=pgvf
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=pgvf
+p: Simon David Badger | PGS
+p: Raquel Gomez Ambrosio | Nghiên cứu viên (ricercatore)
+p: Paolo Gambino | GS
+p: Martin Jung | PGS
+p: Lorenzo Magnea | GS
+p: Ezio Maina | PGS
+p: Paolo Torrielli | PGS
+p: Sandro Uccirati | PGS
+p: Leonardo Vernazza | Nghiên cứu viên biên chế INFN
+
+#unit Nhóm Lattice field theory
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: lattice QCD, gauge theory ở finite temperature, chuỗi hiệu dụng (effective strings).
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=1wbd
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=1wbd
+p: Tommaso Canneti | Thành viên nhóm (nguồn không ghi chức danh)
+p: Michele Caselle | Thành viên nhóm (nguồn không ghi chức danh)
+p: Ferdinando Gliozzi | Thành viên nhóm (nguồn không ghi chức danh)
+p: Alessandro Mariani | Thành viên nhóm (nguồn không ghi chức danh)
+p: Alessandro Nada | Thành viên nhóm (nguồn không ghi chức danh)
+p: Marco Panero | Thành viên nhóm (nguồn không ghi chức danh)
+p: Dario Panfalone | Thành viên nhóm (nguồn không ghi chức danh)
+p: Lorenzo Verzichelli | Thành viên nhóm (nguồn không ghi chức danh)
+
+#unit Nhóm String theory và field theory
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: String theory và supergravity, conformal field theory, string field theory (string field theory).
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=nm0j
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=nm0j
+p: Carlo Angelantonj | GS
+p: Lorenzo Bianchi | PGS
+p: Marco Billo' | GS
+p: Anna Teresa Ceresole | Nghiên cứu viên biên chế INFN
+p: Domenico Orlando | Nghiên cứu viên biên chế INFN
+p: Marialuisa Frau | GS
+p: Carlo Giovanni Maccaferri | PGS
+p: Marco Meineri | Nghiên cứu viên (ricercatore)
+p: Igor Pesando | PGS
+
+#unit Nhóm Astroparticle physics lý thuyết
+parent: Khoa Vật lý, Đại học Torino và INFN Torino
+topics: Dark matter và tín hiệu gián tiếp, neutrino và neutrino vô trọng, cosmic rays và cosmic antimatter.
+url: https://www.df.unito.it/do/gruppi.pl/Show?_id=8ijw
+src: https://www.df.unito.it/do/gruppi.pl/Show?_id=8ijw
+p: Nicolao Fornengo | GS
+p: Fiorenza Donato | GS
+p: Alessandro Cuoco | PGS
+p: Marco Regis | PGS
+p: Carlo Giunti | Nghiên cứu viên INFN
+p: Marco Taoso | Nghiên cứu viên INFN
+p: Mattia Di Mauro | Nghiên cứu viên INFN
+p: Luca Orusa | NCS
+p: Andrea Rubiola | NCS
+p: Sarah Recchia | PD
+p: Jakub Scholtz | PD
+p: Javier Reynoso-Cordova | PD
+p: Elisa Todarello | PD
+p: Stefano Gariazzo | Nghiên cứu viên (INFN Fellini Fellow)

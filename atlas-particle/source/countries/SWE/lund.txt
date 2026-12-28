@@ -1,0 +1,27 @@
+@city lund | Lund | 13.19, 55.70
+@inst Lund University — Division of Particle and Nuclear Physics
+city: lund
+type: university
+url: https://www.particle-nuclear.lu.se/
+research: ATLAS, ALICE, LDMX, ESS (HIBEAM/NNBAR), NorduGrid computing; theoretical particle physics (PYTHIA và Monte Carlo event generators, QCD, chiral perturbation theory, BSM, heavy-ion theory, jet quenching); nuclear structure physics.
+coverage: full
+structure: Division of Particle and Nuclear Physics, Department of Physics, Lund University (gồm cả nhóm lý thuyết trước đây là Department of Theoretical Physics, và nuclear physics).
+structureUrl: https://www.lunduniversity.lu.se/lucat/group/v1000632
+scope: Theo danh bạ LUCAT của division (12/2026); bỏ research engineers và nhân viên hành chính. Division gồm cả nuclear structure (Rudolph, Cederkäll, Fahlander, Ryde…) và applied nuclear physics, không tách nhóm.
+
+#unit Particle and Nuclear Physics
+parent: Department of Physics, Lund University
+topics: ATLAS, ALICE, LDMX, ESS NNBAR, PYTHIA, QCD, chiral perturbation theory, BSM, nuclear structure.
+url: https://www.particle-nuclear.lu.se/
+src: https://www.lunduniversity.lu.se/lucat/group/v1000632
+pp: GS | Johan Bijnens; Joakim Cederkäll; Peter Christiansen; Gösta Gustafson; Else Lytken; Leif Lönnblad; Dirk Rudolph; David Silvermyr; Torsten Åkesson
+pp: Associate professor | Bernhard Meirose
+pp: Senior lecturer | Caterina Doglioni; Rikkert Frederix; Vincent Hedberg; Charlotta Nilsson; Alice Ohlson; Roman Pasechnik; Ruth Pöttgen; Johan Rathsman; Valentina Santoro; Luis Sarmiento Pico; Malin Sjödahl; Oxana Smirnova; Korinna Zapp
+pp: Associate senior lecturer | Hannah Herde
+pp: Researcher | Christian Bierlich; Lene Kristian Bryngemark; Balazs Konya; Volodymyr Kotlyar; Oliver Matonoha
+pp: PD | Clay Barton; João Pedro Gomes Pinheiro; Nils Hermansson-Truedsson; Albi Kerbizi; Iaroslav Panasenko; Nairit Sur; Sushanta Tripathy
+pp: NCS | Hans Alin; Mårten Bertenstam; Benjamin Bolling; Lara Calic; Tomás Dähn Costante; Einar Elén; Anton Gunnarsson; Joachim Hansen; Kaare Iversen; Rafael Antonio Lopez; Torbjörn Lundberg; Paraskevi Mastrokalou; Adrian Nassirpour; Roman Nepeivoda; Linus Persson; Ioannis Polychronakos; Anca Preda; Belikse Ramljak; Blahoslav Rataj; Timea Vitos; Isabella Vojskovic; Erik Jakob Wallin; Sten Åstrand
+pp: EM | Claes Fahlander; Göran Jarlskog; Leif Jönsson; Ulf Mjörnmark; Anders Oskarsson; Hans Ryde; Bent Schröder; Torbjörn Sjöstrand; Evert Stenlund; Bengt E. Y. Svensson
+pp: Giáo sư thỉnh giảng (visiting professor) | Katerina Lipka
+pp: KM | Phillip Bentley; Oleksandr Bobovnikov; Mamad Eshraqi; Lars Gislén; Natalia Milas; James Nagle
+pp: Thành viên liên kết (affiliated) | Pavel Golubev; Yuliia Hrabar; Chiara Le Roux; Marwan Mohamed; Robin Törnkvist

@@ -1,0 +1,270 @@
+@city oxford | Oxford | -1.26, 51.75
+
+@inst University of Oxford — Department of Physics (Particle Physics, Rudolf Peierls Centre)
+city: oxford
+type: university
+url: https://www.physics.ox.ac.uk/research/subdepartment/particle-physics
+research: Thực nghiệm: ATLAS, LHCb, neutrino (T2K, Hyper-Kamiokande, DUNE, SNO+), dark matter (LZ, DarkSide, DEAP), AION/MAGIS (atom interferometry tìm light dark matter), future colliders và Viện John Adams về accelerator science, detector R&D silicon; lý thuyết: precision calculations QCD cho LHC, physics beyond the Standard Model, string theory, particle cosmology.
+coverage: full
+structure: Phân khoa Particle physics (trưởng Daniela Bortoletto) và Nhóm Particle theory thuộc Rudolf Peierls Centre for Theoretical Physics (trưởng nhóm John Wheater).
+structureUrl: https://www.physics.ox.ac.uk/our-people?subdept=21
+scope: Danh sách đầy đủ theo danh bạ "Our people" của phân khoa Particle physics và trang People của nhóm Particle theory (12/2026); bỏ nhân viên hành chính, sinh viên đại học và sinh viên dự án. Khách mời được ghi là thành viên ngoài.
+
+#unit Particle Physics sub-department (thực nghiệm)
+parent: Department of Physics
+topics: ATLAS, LHCb, T2K/Hyper-K/DUNE, SNO+, dark matter, AION/MAGIS, future colliders, accelerator science (John Adams Institute), silicon detectors và microelectronics.
+url: https://www.physics.ox.ac.uk/research/subdepartment/particle-physics
+src: https://www.physics.ox.ac.uk/our-people?subdept=21
+p: Malek Alhajkhouder | NCS | https://www.physics.ox.ac.uk/our-people/alhajkhouder
+p: Wade Allison | EM | https://www.physics.ox.ac.uk/our-people/allison
+p: Joshua Appleby | NCS | https://www.physics.ox.ac.uk/our-people/appleby
+p: Ida Åsljung | NCS | https://www.physics.ox.ac.uk/our-people/asljung
+p: Farrukh Azfar | GV | https://www.physics.ox.ac.uk/our-people/azfar
+p: David Bacher | PD | https://www.physics.ox.ac.uk/our-people/bacher
+p: Maoze Bai | NCS | https://www.physics.ox.ac.uk/our-people/baim
+p: William Balunas | PD | https://www.physics.ox.ac.uk/our-people/balunas
+p: Penelope Barber | NCS | https://www.physics.ox.ac.uk/our-people/barber
+p: Abbey Barnard | NCS | https://www.physics.ox.ac.uk/our-people/barnard
+p: Alan Barr | GS | https://www.physics.ox.ac.uk/our-people/barra
+p: Giles Barr | GS | https://www.physics.ox.ac.uk/our-people/barr
+p: Daniel Barrow | PD | https://www.physics.ox.ac.uk/our-people/barrowd
+p: Lars Bathe-Peters | NCS | https://www.physics.ox.ac.uk/our-people/bathe-peters
+p: Nathan Baudis | NCS | https://www.physics.ox.ac.uk/our-people/baudis
+x: Michael Bedard | KM | https://www.physics.ox.ac.uk/our-people/bedard
+p: Eleonora Belli | PD | https://www.physics.ox.ac.uk/our-people/belli
+p: Douglas Bett | Kỹ sư/kỹ thuật viên (Data Acquisition Engineer) | https://www.physics.ox.ac.uk/our-people/bett
+p: Pritindra Bhowmick | NCS | https://www.physics.ox.ac.uk/our-people/bhowmick
+p: Shyam Bhuller | PD | https://www.physics.ox.ac.uk/our-people/bhuller
+p: Steve Biller | GS | https://www.physics.ox.ac.uk/our-people/biller
+x: Neven Blaskovic Kraljevic | KM | https://www.physics.ox.ac.uk/our-people/blaskovickraljevic
+p: Elizabeth Bloomfield | NCS | https://www.physics.ox.ac.uk/our-people/bloomfield
+p: Daniela Bortoletto | Giáo sư; trưởng bộ môn (Professor and Head of Particle Physics) | https://www.physics.ox.ac.uk/our-people/bortolettod
+p: Marcelo Bovill | NCS | https://www.physics.ox.ac.uk/our-people/bovill
+p: Michael Bowler | EM | https://www.physics.ox.ac.uk/our-people/bowler
+x: Peter Braam | KM | https://www.physics.ox.ac.uk/our-people/braam
+p: Titanilla Braun | NCS | https://www.physics.ox.ac.uk/our-people/braunt
+p: Annabelle Brooks | NCS | https://www.physics.ox.ac.uk/our-people/brooksa
+x: Alessandro Bruschi | KM | https://www.physics.ox.ac.uk/our-people/bruschi
+x: Oliver Buchmueller | KM | https://www.physics.ox.ac.uk/our-people/buchmueller
+p: Philip Burrows | GS | https://www.physics.ox.ac.uk/our-people/burrows
+p: Ana Sofia Carpinteiro Inacio | Nghiên cứu viên độc lập (fellowship: Marie Curie Fellowship PDRA) | https://www.physics.ox.ac.uk/our-people/carpinteiroinacio
+p: Roger Cashmore | EM | https://www.physics.ox.ac.uk/our-people/cashmore
+x: Maggie Chen | KM | https://www.physics.ox.ac.uk/our-people/maggiechen
+p: Giulia Cicogna | NCS | https://www.physics.ox.ac.uk/our-people/cicogna
+p: Vera Cilento | PD | https://www.physics.ox.ac.uk/our-people/cilento
+x: Eimear Conroy | KM | https://www.physics.ox.ac.uk/our-people/conroy
+p: Susan Cooper | EM | https://www.physics.ox.ac.uk/our-people/scooper
+p: Amanda Cooper-Sarkar | EM | https://www.physics.ox.ac.uk/our-people/cooper
+x: Amy Cottle | KM | https://www.physics.ox.ac.uk/our-people/cottle
+p: Trystan Coveney | NCS | https://www.physics.ox.ac.uk/our-people/coveneyt
+p: Richard D'Arcy | PGS | https://www.physics.ox.ac.uk/our-people/darcy
+p: Vipul Davda | Kỹ sư/kỹ thuật viên (Particle Physics Linux System Manager) | https://www.physics.ox.ac.uk/our-people/davda
+p: Scott Degraw | NCS | https://www.physics.ox.ac.uk/our-people/degraw
+x: Debra Dewhurst | KM | https://www.physics.ox.ac.uk/our-people/dewhurst
+x: Sparshita Dey | KM | https://www.physics.ox.ac.uk/our-people/deys
+x: Edward Dibley | KM | https://www.physics.ox.ac.uk/our-people/dibley
+p: Nina Dimova | NCS | https://www.physics.ox.ac.uk/our-people/dimova
+p: Qichen Dong | Nghiên cứu viên độc lập (fellowship: Schmidt AI Fellowship) | https://www.physics.ox.ac.uk/our-people/dongq
+x: Jens Dopke | KM | https://www.physics.ox.ac.uk/our-people/dopke
+p: Manjit Dosanjh | NCV | https://www.physics.ox.ac.uk/our-people/dosanjh
+x: Michael Doser | KM | https://www.physics.ox.ac.uk/our-people/doser
+p: George Doucas | EM | https://www.physics.ox.ac.uk/our-people/doucas
+p: Tristan Doyle | PD | https://www.physics.ox.ac.uk/our-people/doylet
+p: Kirsty Duffy | PGS | https://www.physics.ox.ac.uk/our-people/duffy
+p: Niamh Fearon | PD | https://www.physics.ox.ac.uk/our-people/fearon
+p: Caroline Fengler | PD | https://www.physics.ox.ac.uk/our-people/fengler
+p: Brian Foster | GS | https://www.physics.ox.ac.uk/our-people/fosterb
+p: Paolo Franchini | PD | https://www.physics.ox.ac.uk/our-people/franchinip
+x: James Frost | KM | https://www.physics.ox.ac.uk/our-people/frostj
+p: Elizabeth Gallas | Kỹ sư/kỹ thuật viên (Database Design Engineer) | https://www.physics.ox.ac.uk/our-people/gallas
+p: Hector Garcia-Morales | NCV | https://www.physics.ox.ac.uk/our-people/garcia-morales
+p: Alexander Gerbershagen | GS | https://www.physics.ox.ac.uk/our-people/gerbershagen
+x: Francesco Giuli | KM | https://www.physics.ox.ac.uk/our-people/giuli
+p: Benjamin Gladwyn | NCS | https://www.physics.ox.ac.uk/our-people/gladwyn
+p: Radoslaw Grabarczyk | NCS | https://www.physics.ox.ac.uk/our-people/grabarczyk
+p: Patrick Green | PD | https://www.physics.ox.ac.uk/our-people/greenp
+x: Mark Grimes | KM | https://www.physics.ox.ac.uk/our-people/grimesm
+p: Claire Gwenlan | GS | https://www.physics.ox.ac.uk/our-people/gwenlan
+p: Neville Harnew | GS | https://www.physics.ox.ac.uk/our-people/harnew
+x: Rebecca Harris | KM | https://www.physics.ox.ac.uk/our-people/rebeccaharris
+p: Chris Hays | GS | https://www.physics.ox.ac.uk/our-people/hays
+p: Samuel Henry | Kỹ sư/kỹ thuật viên (Detector Development Scientist) | https://www.physics.ox.ac.uk/our-people/henry
+p: Cal Hewitt | Nghiên cứu viên độc lập (fellowship: Schmidt AI Fellow) | https://www.physics.ox.ac.uk/our-people/hewittc
+p: Felix Heyen | Nghiên cứu viên độc lập (fellowship: Glasstone Research Fellow) | https://www.physics.ox.ac.uk/our-people/heyen
+p: John Hillier | Kỹ sư/kỹ thuật viên (ATLAS Assembly Technician) | https://www.physics.ox.ac.uk/our-people/hillierj
+x: Benjamin Hodkinson | KM | https://www.physics.ox.ac.uk/our-people/hodkinson
+p: Vid Homsak | NCS | https://www.physics.ox.ac.uk/our-people/homsak
+p: Ruben Honscheid | NCS | https://www.physics.ox.ac.uk/our-people/honscheid
+p: Emily Howling | PD | https://www.physics.ox.ac.uk/our-people/howling
+p: Po-Wei Huang | NCS | https://www.physics.ox.ac.uk/our-people/huangp
+x: Adam Huddart | KM | https://www.physics.ox.ac.uk/our-people/huddarta
+p: Todd Huffman | PGS | https://www.physics.ox.ac.uk/our-people/huffman
+p: Daniel Hynds | Kỹ sư/kỹ thuật viên (Silicon Detector Development Scientist) | https://www.physics.ox.ac.uk/our-people/hynds
+p: Kaito Imai | NCS | https://www.physics.ox.ac.uk/our-people/imaik
+p: Cigdem Issever | GS | https://www.physics.ox.ac.uk/our-people/issever
+x: David Jackson | KM | https://www.physics.ox.ac.uk/our-people/jackson
+x: Brij Jashal | KM | https://www.physics.ox.ac.uk/our-people/jashal
+p: Nick Jelley | EM | https://www.physics.ox.ac.uk/our-people/jelley
+p: Jaya John John | Kỹ sư/kỹ thuật viên (Lead Electronics Engineer) | https://www.physics.ox.ac.uk/our-people/johnj
+p: Malcolm John | GS | https://www.physics.ox.ac.uk/our-people/mjohn
+p: Carl Jolly | NCS | https://www.physics.ox.ac.uk/our-people/jolly
+p: Peter Jones | EM | https://www.physics.ox.ac.uk/our-people/jonesp
+p: Minoo Kabirnezhad | Nghiên cứu viên độc lập (fellowship: Royal Society University Research Fellow) | https://www.physics.ox.ac.uk/our-people/kabirnezhad
+p: Armanc Karakoyun | PD | https://www.physics.ox.ac.uk/our-people/karakoyun
+x: Ashlea Kemp | KM | https://www.physics.ox.ac.uk/our-people/kempa
+p: Lewis Kennedy | NCS | https://www.physics.ox.ac.uk/our-people/kennedyl
+p: Siddhi Keskar | NCS | https://www.physics.ox.ac.uk/our-people/keskar
+p: Alexander Knight | Kỹ sư/kỹ thuật viên (Silicon Detector Engineer) | https://www.physics.ox.ac.uk/our-people/alexanderknight
+x: Simon Koch | KM | https://www.physics.ox.ac.uk/our-people/kochs
+p: Gyorgy Korga | Kỹ sư/kỹ thuật viên (Laboratory Assistant) | https://www.physics.ox.ac.uk/our-people/korga
+x: Pierre Korysko | KM | https://www.physics.ox.ac.uk/our-people/korysko
+x: Peter Krack | KM | https://www.physics.ox.ac.uk/our-people/krack
+p: Hans Kraus | GS | https://www.physics.ox.ac.uk/our-people/kraus
+p: Morgan Larner-Smith | Kỹ sư/kỹ thuật viên (Silicon Detector Technician) | https://www.physics.ox.ac.uk/our-people/larner-smith
+p: Elizabeth Leason | Nghiên cứu viên độc lập (fellowship: Quantum Technology Fellow) | https://www.physics.ox.ac.uk/our-people/leason
+p: Michael Leech | Kỹ sư/kỹ thuật viên (Linux IT Officer) | https://www.physics.ox.ac.uk/our-people/leech
+p: Corey Lehmann | NCS | https://www.physics.ox.ac.uk/our-people/lehmann
+x: Kevin Lesko | KM | https://www.physics.ox.ac.uk/our-people/lesko
+p: Shaoze Lin | NCS | https://www.physics.ox.ac.uk/our-people/lins
+x: Jonah Loughlin | KM | https://www.physics.ox.ac.uk/our-people/laughlin
+p: Jorex Lumanog | Kỹ sư/kỹ thuật viên (Microelectronic Interconnect Operations Manager) | https://www.physics.ox.ac.uk/our-people/lumanog
+p: Louis Lyons | EM | https://www.physics.ox.ac.uk/our-people/lyons
+p: Sneha Malde | PGS | https://www.physics.ox.ac.uk/our-people/malde
+p: Heer Mann | NCS | https://www.physics.ox.ac.uk/our-people/mannh
+x: Ian Martin | KM | https://www.physics.ox.ac.uk/our-people/martini
+p: Ashley McDougall | PD | https://www.physics.ox.ac.uk/our-people/mcdougall
+p: Gulliver Milton | NCS | https://www.physics.ox.ac.uk/our-people/milton
+p: Molly Moffat | NCS | https://www.physics.ox.ac.uk/our-people/moffat
+p: Umberto Molinatti | PD | https://www.physics.ox.ac.uk/our-people/molinatti
+p: Jocelyn Monroe | GS | https://www.physics.ox.ac.uk/our-people/monroe
+p: Federica Murgia | NCS | https://www.physics.ox.ac.uk/our-people/murgiaf
+p: Gerald Myatt | EM | https://www.physics.ox.ac.uk/our-people/myatt
+p: Koichi Nagai | PD | https://www.physics.ox.ac.uk/our-people/nagai
+p: Ibrahim Najmudin | NCS | https://www.physics.ox.ac.uk/our-people/ibrahimnajmudin
+p: Anjelo Narendran | NCS | https://www.physics.ox.ac.uk/our-people/narendran
+x: David Newbold | KM | https://www.physics.ox.ac.uk/our-people/newbold
+p: Jason Ni | NCS | https://www.physics.ox.ac.uk/our-people/nij
+p: Mabel Odeyinde | NCS | https://www.physics.ox.ac.uk/our-people/odeyinde
+p: Adrian Oeftiger | PGS | https://www.physics.ox.ac.uk/our-people/oeftiger
+p: Holly Pacey | Nghiên cứu viên độc lập (fellowship: UKRI Future Leaders Fellow) | https://www.physics.ox.ac.uk/our-people/pacey
+p: Kimberly Palladino | GS | https://www.physics.ox.ac.uk/our-people/palladino
+p: Fern Pannell | PD | https://www.physics.ox.ac.uk/our-people/pannell
+p: William Parker | PD | https://www.physics.ox.ac.uk/our-people/parkerw
+p: Jay Patel | NCS | https://www.physics.ox.ac.uk/our-people/jaypatel
+p: Jairus Patoc | NCS | https://www.physics.ox.ac.uk/our-people/patoc
+p: Ken Peach | EM | https://www.physics.ox.ac.uk/our-people/peachk
+p: Richard Plackett | Kỹ sư/kỹ thuật viên (Silicon Detector Development Scientist) | https://www.physics.ox.ac.uk/our-people/plackett
+p: Karolos Potamianos | Nghiên cứu viên độc lập (fellowship: Ernest Rutherford Fellow) | https://www.physics.ox.ac.uk/our-people/potamianos
+p: Shaun Preston | NCS | https://www.physics.ox.ac.uk/our-people/prestons
+p: George Prior | NCS | https://www.physics.ox.ac.uk/our-people/priorg
+p: Dusan Radojicic | EM | https://www.physics.ox.ac.uk/our-people/radojicic
+p: Milica Rakic | PD | https://www.physics.ox.ac.uk/our-people/rakic
+p: Armin Reichold | GS | https://www.physics.ox.ac.uk/our-people/reichold
+p: Peter Renton | EM | https://www.physics.ox.ac.uk/our-people/renton
+p: Eleonora Rossi | PD | https://www.physics.ox.ac.uk/our-people/rossi
+p: Aliki Sofia Rotelli | NCS | https://www.physics.ox.ac.uk/our-people/rotelli
+p: Noah Rowe | NCS | https://www.physics.ox.ac.uk/our-people/rowen
+x: Elias Rozas | KM | https://www.physics.ox.ac.uk/our-people/rozas
+p: Alessandro Ruggiero | PD | https://www.physics.ox.ac.uk/our-people/ruggiero
+p: Samuel Sage | NCS | https://www.physics.ox.ac.uk/our-people/sage
+p: Nicolo Salimbeni | NCS | https://www.physics.ox.ac.uk/our-people/salimbeni
+p: Nkosinathi Sangweni | NCS | https://www.physics.ox.ac.uk/our-people/sangweni
+p: Daria Santone | PD | https://www.physics.ox.ac.uk/our-people/santone
+x: Isobel Sargeant | KM | https://www.physics.ox.ac.uk/our-people/sargeant
+p: Meg Savage | NCS | https://www.physics.ox.ac.uk/our-people/savage
+x: Craig Sawyer | KM | https://www.physics.ox.ac.uk/our-people/sawyer
+x: Suzie Sheehy | KM | https://www.physics.ox.ac.uk/our-people/sheehy
+p: Jasmine Simms | NCS | https://www.physics.ox.ac.uk/our-people/simms
+p: Robert Simpson | NCS | https://www.physics.ox.ac.uk/our-people/robertsimpson
+p: Markus Sörqvist | NCS | https://www.physics.ox.ac.uk/our-people/sorqvist
+x: Seophine Stanislaus | KM | https://www.physics.ox.ac.uk/our-people/stanislauss
+p: Francesco Straniero | NCS | https://www.physics.ox.ac.uk/our-people/straniero
+p: Wanyun Su | PD | https://www.physics.ox.ac.uk/our-people/suw
+p: D M S Sultan | PD | https://www.physics.ox.ac.uk/our-people/sultan
+p: Zebedee Summerfield | NCS | https://www.physics.ox.ac.uk/our-people/summerfield
+x: Mark Sutton | KM | https://www.physics.ox.ac.uk/our-people/suttonm
+p: Benjamin Tam | Nghiên cứu viên độc lập (fellowship: Royal Society Newton Fellow) | https://www.physics.ox.ac.uk/our-people/tam
+p: Kevin Thieme | PD | https://www.physics.ox.ac.uk/our-people/thieme
+p: Max Topp-Mugglestone | PD | https://www.physics.ox.ac.uk/our-people/topp-mugglestonem
+p: Jeff Tseng | GS | https://www.physics.ox.ac.uk/our-people/tseng
+x: Emmanuel Tsesmelis | KM | https://www.physics.ox.ac.uk/our-people/tsesmelise
+p: Suat Baris Tuncay | NCS | https://www.physics.ox.ac.uk/our-people/tuncay
+x: Natalie Turner | KM | https://www.physics.ox.ac.uk/our-people/turnern
+p: Maria Luisa Velazquez Fernandez | NCS | https://www.physics.ox.ac.uk/our-people/velazquezfernandez
+p: David Vico Benet | NCS | https://www.physics.ox.ac.uk/our-people/vicobenet
+p: Georg Viehhauser | GV | https://www.physics.ox.ac.uk/our-people/viehhauser
+x: Giulio Villani | KM | https://www.physics.ox.ac.uk/our-people/villani
+x: Tomislav Vladisavljevic | KM | https://www.physics.ox.ac.uk/our-people/vladisavljevic
+p: Hannah Wakeling | PD | https://www.physics.ox.ac.uk/our-people/wakeling
+p: Roman Walczak | EM | https://www.physics.ox.ac.uk/our-people/walczak
+p: Sabrina Wang | NCS | https://www.physics.ox.ac.uk/our-people/sabrinawang
+p: Weitao Wang | PD | https://www.physics.ox.ac.uk/our-people/weitaowang
+p: David Wark | GS | https://www.physics.ox.ac.uk/our-people/warkd
+p: Morgan Wascko | GS | https://www.physics.ox.ac.uk/our-people/wascko
+x: Daniel Weatherill | KM | https://www.physics.ox.ac.uk/our-people/weatherill
+x: Alfons Weber | KM | https://www.physics.ox.ac.uk/our-people/weber
+p: Tony Weidberg | EM | https://www.physics.ox.ac.uk/our-people/weidberg
+p: Charlie Wild | NCS | https://www.physics.ox.ac.uk/our-people/wildc
+p: Seb Wilkes | NCS | https://www.physics.ox.ac.uk/our-people/martinezwilkes
+p: Guy Wilkinson | GS | https://www.physics.ox.ac.uk/our-people/wilkinsong
+x: Robert Williamson | KM | https://www.physics.ox.ac.uk/our-people/williamsonr
+x: Stafford Withington | KM | https://www.physics.ox.ac.uk/our-people/withington
+p: Samuel Wood | NCS | https://www.physics.ox.ac.uk/our-people/samuelwood
+p: Yiwen Yang | NCS | https://www.physics.ox.ac.uk/our-people/yiwenyang
+p: Shunan Zhang | PD | https://www.physics.ox.ac.uk/our-people/shunanzhang
+x: Yangfan Zhang | KM | https://www.physics.ox.ac.uk/our-people/yangfanzhang
+
+#unit Particle Theory group (Rudolf Peierls Centre)
+parent: Rudolf Peierls Centre for Theoretical Physics
+topics: Precision calculations QCD và phenomenology LHC (Salam, Caola), physics beyond the Standard Model và particle cosmology (March-Russell, Hardy, Witte), string theory và hình học (Lukas, Conlon), field theory và holography (Starinets), lattice (Wheater).
+url: https://www.physics.ox.ac.uk/research/group/particle-theory
+src: https://www.physics.ox.ac.uk/research/group/particle-theory/people
+p: John Wheater | Giáo sư; trưởng bộ môn (Professor of Physics, Head of Particle Theory Group) | https://www.physics.ox.ac.uk/our-people/wheater
+p: Fabrizio Caola | GS | https://www.physics.ox.ac.uk/our-people/caola
+p: Joseph Conlon | GS | https://www.physics.ox.ac.uk/our-people/conlonj
+x: Andrei Constantin | KM | https://www.physics.ox.ac.uk/our-people/constantin
+p: Edward Hardy | PGS | https://www.physics.ox.ac.uk/our-people/hardy
+p: Andre Lukas | Giáo sư; trưởng bộ môn (Professor of Theoretical Physics, Head of Theoretical Physics) | https://www.physics.ox.ac.uk/our-people/lukas
+p: John March-Russell | GS | https://www.physics.ox.ac.uk/our-people/march-russell
+p: Gavin Salam | GS | https://www.physics.ox.ac.uk/our-people/salam
+p: Andrei Starinets | GS | https://www.physics.ox.ac.uk/our-people/starinets
+p: Sam Witte | Nghiên cứu viên độc lập (fellowship: Royal Society URF) | https://www.physics.ox.ac.uk/our-people/witte
+p: Frank Close | EM | https://www.physics.ox.ac.uk/our-people/closefe
+p: Subir Sarkar | EM | https://www.physics.ox.ac.uk/our-people/sarkar
+p: Michael Teper | EM | https://www.physics.ox.ac.uk/our-people/teper
+p: Nicolas Grimbaum Yamamoto | Nghiên cứu viên độc lập (fellowship: Wiener-Anspach Fellow) | https://www.physics.ox.ac.uk/our-people/grimbaumyamamoto
+p: Saquib Hassan | Nghiên cứu viên độc lập (fellowship: Junior Research Fellow - Christ Church) | https://www.physics.ox.ac.uk/our-people/hassans
+p: Petr Jakubcik | PD | https://www.physics.ox.ac.uk/our-people/jakubcik
+x: Dario Kermanschah | KM | https://www.physics.ox.ac.uk/our-people/kermanschah
+p: Cesare Carlo Mella | PD | https://www.physics.ox.ac.uk/our-people/mella
+p: Nicolas Schalch | PD | https://www.physics.ox.ac.uk/our-people/schalch
+p: Petar Tadic | PD | https://www.physics.ox.ac.uk/our-people/tadic
+p: Anton Sokolov | PD | https://www.physics.ox.ac.uk/our-people/sokolov
+p: Christopher Butcher | NCS | https://www.physics.ox.ac.uk/our-people/butcherc
+p: Maximilian Danner | NCS | https://www.physics.ox.ac.uk/our-people/danner
+p: Anne Freise | NCS | https://www.physics.ox.ac.uk/our-people/freise
+p: Lucas Gathercole | NCS | https://www.physics.ox.ac.uk/our-people/gathercole
+p: Gaurang Ramakant Kane | NCS | https://www.physics.ox.ac.uk/our-people/kane
+p: Yuval Kay | NCS | https://www.physics.ox.ac.uk/our-people/kayy
+p: Natalie van IJcken Koscelanska | NCS | https://www.physics.ox.ac.uk/our-people/koscelanska
+p: Sze Lau | NCS | https://www.physics.ox.ac.uk/our-people/szelau
+p: Martin Link | NCS | https://www.physics.ox.ac.uk/our-people/link
+p: Martin Mosny | NCS | https://www.physics.ox.ac.uk/our-people/mosny
+p: Noelia Sanchez Gonzalez | NCS | https://www.physics.ox.ac.uk/our-people/sanchezgonzalez
+p: Henry Stubbs | NCS | https://www.physics.ox.ac.uk/our-people/stubbs
+p: Lorenzo Tranchedone | NCS | https://www.physics.ox.ac.uk/our-people/tranchedone
+p: Kieran Twaites | NCS | https://www.physics.ox.ac.uk/our-people/twaites
+p: Sam Bates | NCS | https://www.physics.ox.ac.uk/our-people/batess
+p: Matvei Kuzmin | NCS | https://www.physics.ox.ac.uk/our-people/kuzmin
+p: Jamie Erak | NCS | https://www.physics.ox.ac.uk/our-people/erak
+p: Andrii Anataichuk | NCS | https://www.physics.ox.ac.uk/our-people/anataichuk
+p: Herbie Warner | NCS | https://www.physics.ox.ac.uk/our-people/warnerh
+p: Lachlan Almanza | NCS | https://www.physics.ox.ac.uk/our-people/almanza
+p: Charles Onslow | NCS | https://www.physics.ox.ac.uk/our-people/onslowc
+p: Richard Marquardt | NCS | https://www.physics.ox.ac.uk/our-people/marquardt
+p: Raphael De Sousa | NCS | https://www.physics.ox.ac.uk/our-people/desousa
+x: Lucas Leung | KM | https://www.physics.ox.ac.uk/our-people/leung
+x: Melissa Van Beekveld | KM | https://www.physics.ox.ac.uk/our-people/vanbeekveld
+x: Silvia Ferrario Ravasio | KM | https://www.physics.ox.ac.uk/our-people/ferrarioravasio
+x: Christopher Herzog | KM | https://www.physics.ox.ac.uk/our-people/herzog
+x: Ludovic Scyboz | KM | https://www.physics.ox.ac.uk/our-people/scyboz

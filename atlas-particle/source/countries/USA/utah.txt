@@ -1,0 +1,25 @@
+@city salt_lake_city_ut | Salt Lake City, UT | -111.89, 40.76 | state=UT
+@inst University of Utah — Department of Physics and Astronomy
+city: salt_lake_city_ut
+type: university
+url: https://www.physics.utah.edu/
+research: IceCube, TH (lattice QCD).
+coverage: limited
+structure: University of Utah — Department of Physics and Astronomy.
+structureUrl: https://www.physics.utah.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Utah (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit IceCube
+parent: Utah
+topics: IceCube
+url: https://www.physics.utah.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Utah%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carsten Rott; Dennis Soldin; Vedant Basu; Seowon Choi; Lincoln Draper; Manish Khanal; A. Kravka; S. Mondal; R. Neshat; Lilly Pyras; J.A. Torres; Shiqi Yu; Yosuke Ashida; Minjin Jeong; Rebecca Corley
+
+#unit TH (lattice QCD)
+parent: Utah
+topics: TH (lattice QCD)
+url: https://www.physics.utah.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Utah%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Carleton DeTar; Shaun Lahert; Melissa Joseph
+

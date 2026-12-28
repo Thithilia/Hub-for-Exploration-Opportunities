@@ -1,0 +1,53 @@
+@city los_alamos_nm | Los Alamos, NM | -106.30, 35.88 | state=NM
+@inst Los Alamos National Laboratory — Physics và Theoretical Divisions
+city: los_alamos_nm
+type: institute
+url: https://www.lanl.gov/
+research: theoretical particle physics, MicroBooNE, SBND và CCM, LHCb và sPHENIX, DUNE, Fundamental neutron physics và DET, Neutrinoless double-beta decay (LEGEND).
+coverage: limited
+structure: Los Alamos National Laboratory — Physics và Theoretical Divisions.
+structureUrl: https://www.lanl.gov/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation LANL (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Theoretical particle physics
+parent: LANL
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tanmoy Bhattacharya; Rajan Gupta; Emanuele Mereghetti; Christopher Lee; Duff Neill; Yukari Yamauchi; Bianka Meçaj; Stella T. Schindler; Scott Lawrence; June-Haak Ee; Stefan Sandner; Yu-Dai Tsai; Evan J. Rule
+
+#unit MicroBooNE, SBND và CCM
+parent: LANL
+topics: MicroBooNE, SBND và CCM
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | W.C. Louis; Richard G. Van de Water; Will Foreman; Sowjanya Gollapinni; Erin Yandel; Afroditi Papadopoulou; V. Bhelande; M. Harrison; M. Ross-Lonergan; L. Silva; Jackie Mirabal
+
+#unit LHCb và sPHENIX
+parent: LANL
+topics: LHCb và sPHENIX
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Cesar Luiz Da Silva; John Matthew Durham; Hubert Van Hecke; J.L.M. Berkey; Jakub Kvapil; Ezra Douglas Lesser; Hugo Pereira Da Costa; Jackson Reeves Pybus; Devon Alexander Loomis; Thomas Boettcher; Krista Lizbeth Smith; James Daniel Brandenburg; Nicholas Jindal; Maria Zofia Stefaniak; Patrick McGaughey; Christine Aidala; Bade Sayki; Xuan Li
+
+#unit DUNE
+parent: LANL
+topics: DUNE
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Diego Andrade Aldana; Jan Boissevain; Richard Diurba; Mattia Fani'; Eric Renner; David Rivera; Walter Sondheim
+
+#unit Fundamental neutron physics và DET
+parent: LANL
+topics: Fundamental neutron physics và DET
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Takeyasu M. Ito; Steven M. Clayton; Christopher M. O'Shaughnessy; Nguyen S. Phan; Mark Makela; C. Romo-Luque; Patrick Copp; Matthew Devlin; Jason Surbrook; Marie A. Blatnik; Grant Riley; Erick Smith
+
+#unit Neutrinoless double-beta decay (LEGEND)
+parent: LANL
+topics: Neutrinoless double-beta decay (LEGEND)
+url: https://www.lanl.gov/
+src: https://inspirehep.net/literature?q=aff%20%22LANL%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | S.R. Elliott; R. Massarczyk
+

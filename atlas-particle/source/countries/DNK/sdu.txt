@@ -1,0 +1,25 @@
+@city odense | Odense | 10.39, 55.40
+@inst University of Southern Denmark — Quantum Theory Center và CP3-Origins
+city: odense
+type: university
+url: https://www.sdu.dk/en/
+research: Theoretical particle physics (BSM, composite dynamics, lattice field theory, dark matter, scattering amplitudes, gravity), gamma-ray astroparticle physics (H.E.S.S., CTAO), axion searches (ALPS II).
+coverage: limited
+structure: Department of Physics, Chemistry and Pharmacy (FKF), SDU Odense: Quantum Theory Center (tiếp nối CP3-Origins), Danish Institute for Advanced Study.
+structureUrl: https://www.sdu.dk/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Southern Denmark U., CP3-Origins" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; ICN gồm cả "U. Southern Denmark, Odense, DIAS" và "Odense U."; bỏ Event Horizon Telescope. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: University of Southern Denmark
+topics: BSM, composite dynamics, lattice field theory, dark matter, amplitudes, quantum gravity
+url: https://www.sdu.dk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Francesco Sannino; Michele Della Morte; Kai Schmidt-Hoberg; Matthias Wilhelm; Giacomo Cacciapaglia; Benjamin Jäger; Pietro Butti; Florian Seefeld; Du Pei; Manuel Del Piano; Vania Vellucci
+
+#unit Astroparticle physics (H.E.S.S., ALPS II)
+parent: University of Southern Denmark
+topics: H.E.S.S., CTAO, ALPS II, axion-like particles
+url: https://www.sdu.dk/en/
+src: https://inspirehep.net/literature?q=aff%20%22Southern%20Denmark%20U.%2C%20CP3-Origins%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Manuel Meyer; Atreya Acharyya; Elmeri Rivasto
+

@@ -1,0 +1,17 @@
+@inst Konkuk University — Department of Physics
+city: seoul
+type: university
+url: https://physics.konkuk.ac.kr/
+research: Theoretical particle physics.
+coverage: limited
+structure: Konkuk University — Department of Physics.
+structureUrl: https://physics.konkuk.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Konkuk U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Konkuk University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.konkuk.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jeonghyeon Song; Jong-Phil Lee; Jamil Muhammad; Dongjoo Kim; Farzana Ahmad
+

@@ -1,0 +1,39 @@
+@city ithaca_ny | Ithaca, NY | -76.50, 42.44 | state=NY
+@inst Cornell University — Department of Physics (LEPP)
+city: ithaca_ny
+type: university
+url: https://physics.cornell.edu/
+research: CMS, Muon g-2, ACC (CLASSE), theoretical particle physics.
+coverage: limited
+structure: Cornell University — Department of Physics (LEPP).
+structureUrl: https://physics.cornell.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Cornell (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Cornell
+topics: CMS
+url: https://physics.cornell.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Cornell%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | James Alexander; Ritchie Patterson; Anders Ryd; Julia Thom; Peter Wittich; Xuan Chen; Gianfranco De Castro; Jennet Elizabeth Dickinson; Alec Duquette; Jason Fan; Xingchen Fan; Joseph David Grassi; Katarzyna Krzyzanska; Jose Andres Monroy Montanez; Gavin Niendorf; Michael Oshiro; Hannsjoerg Artur Weber; Benjamin Parker Weiss; Yuqing Wu; Rui Zou; Lara Zygala; Peace Kotamnives; Derek James Cranshaw; Shaun Hogan; Samuel Bright-Thonney; Michael Reid
+
+#unit Muon g-2
+parent: Cornell
+topics: Muon g-2
+url: https://physics.cornell.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Cornell%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lawrence Gibbons; David Rubin; Tyler Barrett; Antoine Chapelain; Zepyoor Khechadoorian; Kevin Labe; Wren Osar; David Sweigart; David Tarazona
+
+#unit ACC (CLASSE)
+parent: Cornell
+topics: ACC (CLASSE)
+url: https://physics.cornell.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Cornell%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Georg H. Hoffstaetter; Jonathan Unger; Joseph P. Devlin
+
+#unit Theoretical particle physics
+parent: Cornell
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.cornell.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Cornell%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Andreas Schachner; Nate James Lewkowicz MacFadden
+

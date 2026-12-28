@@ -1,0 +1,55 @@
+@city athens | Athens | 23.73, 37.98
+@inst NCSR "Demokritos" — Institute of Nuclear and Particle Physics (INPP)
+city: athens
+type: institute
+url: https://www.inp.demokritos.gr/
+research: CMS (tracker, GEM muon detectors), ATLAS, KM3NeT (neutrino telescope), neutrino physics (ESSnuSB), theoretical high energy physics (scattering amplitudes, string theory, integrability).
+coverage: partial
+structure: Institute of Nuclear and Particle Physics, National Centre for Scientific Research "Demokritos" (Agia Paraskevi, Athens); research groups: High Energy Physics, Astroparticle Physics, Nuclear Physics & Applications.
+structureUrl: https://www.inp.demokritos.gr/
+scope: Chức danh theo People Grid của INPP (phân trang lỗi, chỉ đọc được một phần, không ghi nhóm); xếp nhóm và thành viên còn lại từ INSPIRE-HEP (≥2 bài ghi "Democritos Nucl. Res. Ctr." từ 06/2025). Bỏ nuclear physics & applications.
+
+#unit CMS
+parent: INPP, NCSR Demokritos
+topics: CMS, tracker, GEM detectors, Higgs và BSM searches
+url: https://www.inp.demokritos.gr/
+src: https://www.inp.demokritos.gr/people/ ; https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06
+pp: Director of Research | Georgios Daskalakis
+pp: Senior Researcher | Georgios Anagnostou
+pp: NCS | Patrick Asenov
+pp: EM | Dimitris Loukas
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aristoteles Kyriakis; Alkiviadis Papadopoulos; Anna Stakia
+
+#unit ATLAS
+parent: INPP, NCSR Demokritos
+topics: ATLAS, Micromegas (NSW)
+url: https://www.inp.demokritos.gr/
+src: https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Theodoros Geralis; Eleni Kanellaki; Andreas Psallidas; George Stavropoulos; Olga Zormpa
+
+#unit KM3NeT (Astroparticle Physics)
+parent: INPP, NCSR Demokritos
+topics: KM3NeT, high-energy neutrino astronomy, neutrino oscillations
+url: https://www.inp.demokritos.gr/
+src: https://www.inp.demokritos.gr/people/ ; https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06
+pp: Director of Research | Christos Markou; Ekaterini Tzamariudaki
+pp: Chưa rõ chức danh (nguồn không phân loại) | E. Drakopoulou; C. Karagiannis; V. Tsourapis
+
+#unit Neutrino physics (ESSnuSB)
+parent: INPP, NCSR Demokritos
+topics: ESSnuSB, neutrino beams, CP violation
+url: https://www.inp.demokritos.gr/
+src: https://www.inp.demokritos.gr/people/ ; https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06
+pp: EM | Georgios Fanourakis
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ioannis Karakoulias
+
+#unit Theoretical high energy physics
+parent: INPP, NCSR Demokritos
+topics: Scattering amplitudes, Feynman integrals, string theory, integrability, gauge theories
+url: https://www.inp.demokritos.gr/
+src: https://www.inp.demokritos.gr/people/ ; https://inspirehep.net/literature?q=aff%20%22Democritos%20Nucl.%20Res.%20Ctr.%22%20and%20de%20%3E%202025-06
+pp: Research Associate | Georgios Linardopoulos; Georgios Pastras; Konstantinos Filippas
+pp: NCS | Nikolaos Syrrakos; Dhimiter Canko
+pp: EM | Georgios Savvidis; Minos Axenides
+pp: Chưa rõ chức danh (nguồn không phân loại) | Giuseppe Bevilacqua
+

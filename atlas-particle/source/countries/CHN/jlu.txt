@@ -1,0 +1,32 @@
+@city changchun | Changchun | 125.32, 43.88 | state=Jilin
+@inst Jilin University — College of Physics
+city: changchun
+type: university
+url: https://global.jlu.edu.cn/
+research: BESIII, Theoretical particle physics, Belle II.
+coverage: limited
+structure: Jilin University — College of Physics.
+structureUrl: https://global.jlu.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Jilin U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit BESIII
+parent: Jilin University
+topics: BESIII
+url: https://global.jlu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Jilin%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wei-Min Song; Vindhyawasini Prasad; Xu Gao; Jiading Gong; Peng-Cheng Hong; Junkun Jiao; Yanpeng Li; Conghua Liu; Meihong Liu; Haolin Yang; Jing Yuan; Nan Zhang; Qiu-Yan Zhang; Bianmin Zheng; Jiaying Zhou; Luyi Wang; Zhao-Ling Zhang; Honghong Zhang; Lin Zhu; Yongqing Chen; Xionghao Wu; Xingye Zhai; Amit Pathak; Wenyu Sun
+
+#unit Theoretical particle physics
+parent: Jilin University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://global.jlu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Jilin%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shinya Matsuzaki; Lang Yu; Hiroyuki Umeeda; Yuepeng Guan; YuanXu Wang; Song He; Ping He; Takumi Kuwahara; Yadikaer Maitiniyazi
+
+#unit Belle II
+parent: Jilin University
+topics: Belle II
+url: https://global.jlu.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Jilin%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Fabian Horst Becherer
+

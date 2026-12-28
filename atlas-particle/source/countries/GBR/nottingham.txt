@@ -1,0 +1,24 @@
+@city nottingham | Nottingham | -1.15, 52.95
+
+@inst University of Nottingham — Particle Cosmology group
+city: nottingham
+type: university
+url: https://www.nottingham.ac.uk/physics/research/particle-cosmology/research/research.aspx
+research: Particle cosmology: inflation, cosmic strings và superstring cosmology, dark energy, dark matter và primordial black holes, modified gravity và screening, cosmological phase transitions và gravitational waves, CMB, quantum field theory và cosmological correlators.
+coverage: full
+structure: Nhóm Particle Cosmology thuộc School of Physics and Astronomy (Centre for Astronomy and Particle Theory), liên kết với nhóm Gravity ở School of Mathematical Sciences.
+structureUrl: https://www.nottingham.ac.uk/physics/research/particle-cosmology/people/academic-staff.aspx
+scope: Theo các trang Academic Staff, Postdoctoral Researchers và PhD Students của nhóm (12/2026).
+
+#unit Particle Cosmology
+parent: School of Physics and Astronomy
+topics: Inflation, cosmic strings, dark energy, dark matter, primordial black holes, modified gravity, phase transitions và gravitational waves, cosmological correlators.
+url: https://www.nottingham.ac.uk/physics/research/particle-cosmology/research/research.aspx
+src: https://www.nottingham.ac.uk/physics/research/particle-cosmology/people/academic-staff.aspx ; https://www.nottingham.ac.uk/physics/research/particle-cosmology/people/postdoctoral-researchers.aspx ; https://www.nottingham.ac.uk/physics/research/particle-cosmology/people/phd-students.aspx
+pp: GS | Clare Burrage; Ed Copeland; Anne Green; Antonio Padilla; Paul Saffin
+p: Thomas Sotiriou | Giáo sư (gravitational physics); trưởng mảng Mathematical Physics
+pp: PGS | Anastasios Avgoustidis; Adam Moss
+p: Oliver Gould | Giảng viên (proleptic lecturer); Royal Society Dorothy Hodgkin Fellow
+p: David Stefanyszyn | Giảng viên (proleptic lecturer); Stephen Hawking Fellow
+pp: PD | Joonas Hirvonen; Adam Shaw; Kieran Wood; Qi-Xin Xie
+pp: NCS | Usama Syed Aqeel; Trevor Cheung; Lauren Gaughan; Thomas Martin; Benjamin Muntz; Drande Patogu; Juhan Tiitus Raidal; Sayyed Farbod Rassouli; Mohammed Shafi Hashim Nazeer; Jade White

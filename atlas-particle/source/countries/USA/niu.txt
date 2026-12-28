@@ -1,0 +1,32 @@
+@city dekalb_il | DeKalb, IL | -88.75, 41.93 | state=IL
+@inst Northern Illinois University — Department of Physics
+city: dekalb_il
+type: university
+url: https://www.niu.edu/physics/
+research: ATLAS, DUNE, ACC và TH.
+coverage: limited
+structure: Northern Illinois University — Department of Physics.
+structureUrl: https://www.niu.edu/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation NIU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: NIU
+topics: ATLAS
+url: https://www.niu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22NIU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jahred Adelman; Anthony Maurel Carroll; Hector De La Torre Perez; Will Kostecka; Jack Kraus; Alec Lancaster; Gretel Mercado; Fatima Ariana Rodriguez; Ana Maria Rodriguez Vera; Kevin Sedlaczek; Hayden Michael Shaddix; Lauren Fabre Wills; Ioannis Maznas; Carlo Varni; Brianna Dwyer
+
+#unit DUNE
+parent: NIU
+topics: DUNE
+url: https://www.niu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22NIU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Gerald Blazey; Vishnu Zutshi; Michael Eads; Alexandre S. Dyshkant; Sergey Uzunyan; Gwyndolin Anderson; Dhrubojyoti Basu; William Emark; Kurt Francis; Marceline Gallegos; Abdulrahman Kauther; Tyler Labree; Alexander Rahe; Layne Sauer
+
+#unit ACC và TH
+parent: NIU
+topics: ACC và TH
+url: https://www.niu.edu/physics/
+src: https://inspirehep.net/literature?q=aff%20%22NIU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Vladimir Shiltsev; Dmitry Shatilov; Benjamin Simons; Stephen P. Martin; Nick Pohlman
+

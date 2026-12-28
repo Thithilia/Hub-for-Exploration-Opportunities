@@ -1,0 +1,43 @@
+@inst Ludwig-Maximilians-Universität München (LMU)
+city: munchen
+type: university
+url: https://www.physik.lmu.de/
+research: Experimental particle physics: ATLAS (buồng muon NSW, grid computing), gaseous detectors; lý thuyết: string theory và mathematical physics tại Arnold Sommerfeld Center (ASC), quantum gravity và cosmology (Dvali, Mukhanov).
+coverage: partial
+structure: Khoa Vật lý LMU gồm Chair of Experimental Elementary Particle Physics (ETP) và Arnold Sommerfeld Center for Theoretical Physics; cụm xuất sắc ORIGINS chung với TUM và MPP. Dieter Lüst và Gia Dvali đồng thời là giám đốc tại MPP.
+structureUrl: https://www.asc.physik.lmu.de/MATH/members/index.html
+scope: Nhóm ETP và nhóm Mathematical physics và string theory của ASC theo trang thành viên (12/2026), bỏ thư ký, học viên thạc sĩ và cựu thành viên. Thành viên nhóm Lüst tại MPP đã ghi ở mục MPP. Các nhóm cosmology và field theory khác của ASC chưa được tra.
+
+#unit Experimental elementary particle physics (ETP)
+parent: Fakultät für Physik
+topics: ATLAS: buồng muon Micromegas/sTGC cho New Small Wheel, phân tích Higgs và top, grid computing; gaseous detectors.
+url: https://www.etp.physik.uni-muenchen.de/
+src: https://www.etp.physik.uni-muenchen.de/members/index.html
+p: Otmar Biebel | GS
+p: Dorothee Schaile | GS
+p: Alexander Mann | Privatdozent
+p: Sascha Mehlhase | Privatdozent
+pp: Nhà khoa học (nguồn không phân loại biên chế/postdoc) | Günter Duckeck; Ralf Hertenberger; Valerio D'Amico; Alexander Lory; Chrysostomos Valderanis; Fabian Vogel; Rod Walker
+pp: Nhà khoa học trẻ (M.Sc.; nguồn không phân loại, có thể là NCS) | Stefanie Götz; Eshita Kumar; Lars Linden; Nick Schneider; Celine Stauch
+p: Christoph Anton Mitterer | Kỹ sư công nghệ thông tin
+p: Konrad Kleinknecht | EM
+
+#unit Mathematical physics và string theory (ASC)
+parent: Arnold Sommerfeld Center
+topics: String theory, conformal field theory và tôpô, supersymmetry, mathematical physics.
+url: https://www.asc.physik.lmu.de/
+src: https://www.asc.physik.lmu.de/MATH/members/index.html
+p: Dieter Lüst | GS; phát ngôn viên ASC
+p: Ilka Brunner | GS
+p: Lukas Müller | GS
+p: Michael Haack | Privatdozent; quản lý khoa học ASC
+p: Robert Helling | Nhà khoa học; quản lý chương trình thạc sĩ TMP
+pp: PD | Oleg Andreev; Atakan Hilmi Firat; John Huerta; Thomas Raml; Georgina Staudt
+pp: NCS | Daniel Ruhland; Dayuan Wang
+
+#unit Quantum gravity, cosmology và theoretical particle physics (ASC)
+parent: Arnold Sommerfeld Center
+topics: Lỗ đen và quantum gravity, physics beyond the Standard Model, early-universe cosmology và lạm phát.
+url: https://www.asc.physik.lmu.de/
+src: https://www.mpp.mpg.de/en/about-us/staff/research-groups
+p: Gia Dvali | GS (LMU); giám đốc MPP

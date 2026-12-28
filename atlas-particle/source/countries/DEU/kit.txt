@@ -1,0 +1,55 @@
+@city karlsruhe | Karlsruhe | 8.40, 49.01
+
+@inst KIT — Karlsruher Institut für Technologie, Institut für Theoretische Teilchenphysik (TTP) và nhóm lý thuyết tại IAP
+city: karlsruhe
+type: university
+url: https://www.ttp.kit.edu/
+research: Higher-order calculations QCD và electroweak (nhiều vòng), flavour physics và quark nặng, g−2 của muon, dark matter và astroparticle physics lý thuyết, phenomenology Higgs và new physics.
+coverage: full
+structure: Institute for Theoretical Particle Physics (TTP) thuộc Khoa Vật lý KIT, cùng nhóm theoretical particle physics tại Institute for Astroparticle Physics (IAP, trưởng nhóm Monika Blanke). KIT còn có Institute of Experimental Particle Physics (ETP) và IAP (KATRIN, Auger), chưa đưa vào.
+structureUrl: https://www.ttp.kit.edu/members
+scope: Danh sách đầy đủ theo trang Members của TTP (12/2026), mỗi người có trang riêng. Bỏ thư ký, sinh viên cử nhân và thạc sĩ.
+
+#unit Institut für Theoretische Teilchenphysik (TTP)
+parent: Khoa Vật lý, KIT
+topics: QCD và electroweak nhiều vòng, flavour physics và quark nặng, Higgs, dark matter.
+url: https://www.ttp.kit.edu/
+src: https://www.ttp.kit.edu/members
+p: Felix Kahlhöfer | GS | https://www.ttp.kit.edu/memberpages/kahlhoefer
+p: Kirill Melnikov | GS | https://www.ttp.kit.edu/memberpages/melnikov
+p: Ulrich Nierste | GS | https://www.ttp.kit.edu/memberpages/nierste
+p: Matthias Steinhauser | GS | https://www.ttp.kit.edu/memberpages/steinhauser
+p: Johann Kühn | EM | https://www.ttp.kit.edu/memberpages/kuehn
+p: Hans-Martin Staudenmaier | EM | https://www.ttp.kit.edu/memberpages/staudenmaier
+p: Benedetta Belfatto | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/belfatto
+p: Mateusz Czaja | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/czaja
+p: Dennis Horstmann | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/horstmann
+p: Amir Khan | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/khan
+p: Francesco Moretti | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/moretti
+p: Ivan Novikov | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/novikov
+p: Daniel Stremmer | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/stremmer
+p: Davide Tagliabue | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/tagliabue
+p: Robert Ziegler | Nghiên cứu viên (research staff) | https://www.ttp.kit.edu/memberpages/ziegler
+p: Prem Agarwal | NCS | https://www.ttp.kit.edu/memberpages/agarwal
+p: Xiyuan Gao | NCS | https://www.ttp.kit.edu/memberpages/gao
+p: Dominik Grau | NCS | https://www.ttp.kit.edu/memberpages/grau
+p: Rrapo Hasimaj | NCS | https://www.ttp.kit.edu/memberpages/hasimaj
+p: Tim Robin Kretz | NCS | https://www.ttp.kit.edu/memberpages/kretz
+p: Henda Mansour | NCS | https://www.ttp.kit.edu/memberpages/mansour
+p: Maksym Riabokon | NCS | https://www.ttp.kit.edu/memberpages/riabokon
+p: Matteo Tresoldi | NCS | https://www.ttp.kit.edu/memberpages/tresoldi
+p: Ann Cathrin Wesener | NCS | https://www.ttp.kit.edu/memberpages/wesener
+
+#unit Nhóm Theoretical particle physics tại IAP (Blanke)
+parent: Viện Vật lý hạt thiên văn (IAP), KIT
+topics: Flavour physics và physics beyond the Standard Model, dark matter, phenomenology Higgs.
+url: https://www.ttp.kit.edu/members
+src: https://www.ttp.kit.edu/members
+p: Monika Blanke | Trưởng nhóm | https://www.ttp.kit.edu/memberpages/blanke
+p: Saiyad Ashanujjaman | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/ashanujjaman
+p: Sebastian Biekötter | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/biekoetter
+p: Fatemeh Elahi | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/elahi
+p: Robert Mason | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/mason
+p: Lena Rathmann | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/rathmann
+p: Liangliang Su | Thành viên có bằng TS (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/su
+p: Jakob Müller | Thành viên (nguồn không phân loại) | https://www.ttp.kit.edu/memberpages/mueller

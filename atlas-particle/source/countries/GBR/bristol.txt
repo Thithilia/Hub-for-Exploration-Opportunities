@@ -1,0 +1,41 @@
+@city bristol | Bristol | -2.59, 51.45
+
+@inst University of Bristol — Particle Physics
+city: bristol
+type: university
+url: https://www.bristol.ac.uk/physics/research/particle/
+research: CMS (trigger L1, tracker, direct searches và dark matter), LHCb (B physics và charm), BESIII, DUNE, LZ (dark matter), Detector R&D.
+coverage: partial
+structure: Nhóm Particle physics khoảng 50 thành viên với 8 giảng viên toàn thời gian, thuộc Trường Vật lý.
+structureUrl: https://www.bristol.ac.uk/physics/research/particle/
+scope: Trang nhóm không công bố danh sách thành viên (chỉ có wiki nội bộ) và cổng Pure của trường đặt kiểm tra Cloudflare. Danh sách dựng lại từ INSPIRE-HEP (12/2026): người ghi Bristol làm nơi công tác trên ít nhất 2 bài báo từ 06/2025; chức danh lấy từ hồ sơ INSPIRE nếu có, còn lại để "nguồn không phân loại". Có thể thiếu người mới đến hoặc còn người vừa rời đi.
+
+#unit Nhóm LHCb và BESIII
+parent: School of Physics
+topics: B physics và charm tại LHCb, đo lường tại BESIII.
+url: https://www.bristol.ac.uk/physics/research/particle/
+src: https://www.bristol.ac.uk/physics/research/particle/ ; https://inspirehep.net/literature?q=aff%20%22Bristol%20U.%22%20and%20de%20%3E%202025-06
+p: Jonas Rademacker | GS (LHCb) | https://www.bristol.ac.uk/people/person/Jonas-Rademacker-129430b7-a956-458f-a410-77cbe2ddaf15/
+p: Konstantinos A. Petridis | PGS (LHCb)
+pp: NCS | Shenghui Zeng
+pp: Chưa rõ chức danh (nguồn không phân loại) | Marco Adinolfi; Jaap Velthuis; Zachariah Benjamin Amos; Jozie Cottee Meldrum; Alexander Mclean Marshall; Jake Reich; Anatoly Solomin; Robert Stuart Thornton; Benedict Donald C. Westhenry; Sean James Williams; Zak Williams; Jake Lewis Amey; Zahra Ghorbanimoghaddam; Rui Wang; Camille Normand
+
+#unit Nhóm CMS
+parent: School of Physics
+topics: Trigger cấp 1, tracker, direct searches và dark matter tại CMS.
+url: https://www.bristol.ac.uk/physics/research/particle/
+src: https://inspirehep.net/literature?q=aff%20%22Bristol%20U.%22%20and%20de%20%3E%202025-06
+pp: Cán bộ cấp cao (senior, theo INSPIRE) | David Cussans; Joel Goldstein
+pp: Nhà khoa học (staff, theo INSPIRE) | Helen F. Heath; Vincent J. Smith
+pp: PD | Florian Joel J. Bury
+pp: NCS | Dharmender Dharmender; Muhammad Shahzad Sanjrani
+pp: Chưa rõ chức danh (nguồn không phân loại) | Henning Flaecher; James John Brooke; Aaron Bundock; Emyr Clement; Mei-Li Holmberg; Aikaterini Karakoulaki; Lukasz Kreczko; Sudarshan Paramesvaran; Liam Robertshaw; Jeronimo Antonio Segal; David Benjamin Anthony; Katie Walkingshaw-Pass; Maciej Glowacki
+
+#unit Nhóm neutrino và dark matter (DUNE, LZ)
+parent: School of Physics
+topics: DUNE; dark matter với LZ.
+url: https://www.bristol.ac.uk/physics/research/particle/
+src: https://inspirehep.net/literature?q=aff%20%22Bristol%20U.%22%20and%20de%20%3E%202025-06
+pp: PD | Stoyan Trilov; Diana Antic; S.R. Eriksen
+pp: NCS | Dennis Lindebaum; Parshathi Mohan; Raul Stein; C.J. Wright
+pp: Chưa rõ chức danh (nguồn không phân loại) | Samikshya Kar; V. Mahajan; N.J. Pannifer

@@ -1,0 +1,39 @@
+@city austin_tx | Austin, TX | -97.74, 30.27 | state=TX
+@inst University of Texas at Austin — Department of Physics
+city: austin_tx
+type: university
+url: https://ph.utexas.edu/
+research: ATLAS, ALICE và STAR, NOvA và LZ, TH (Weinberg Institute).
+coverage: limited
+structure: University of Texas at Austin — Department of Physics.
+structureUrl: https://ph.utexas.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UT Austin (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UT Austin
+topics: ATLAS
+url: https://ph.utexas.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Austin%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Timothy Andeen; P.U.E. Onyisi; Kyungeon Choi; Michelle Contreras Cossio; Lauren Larson; Marc Tost; Chenliang Wang; Sahal Yacoob; D.K. Panchal
+
+#unit ALICE và STAR
+parent: UT Austin
+topics: ALICE và STAR
+url: https://ph.utexas.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Austin%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Christina Markert; Lanny Ray; Amanda Nicole Flores; Ryan Patrick Hannigan; Gurleen Kaur; Jonathan Lozano Mayo; Meredith Mckinley Pritchard; Laura Elizabeth Spencer; Andrea Tavira Garcia; Deepa Thomas; Josephina Rae Wright
+
+#unit NOvA và LZ
+parent: UT Austin
+topics: NOvA và LZ
+url: https://ph.utexas.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Austin%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Karol Lang; T.J. Carroll; J.P. Cesar; J. Huang; C. Murthy; D. Myers; D.D. Phan; D. Hunt; S. Kravitz; C.L. O'Brien; G. Sehr
+
+#unit TH (Weinberg Institute)
+parent: UT Austin
+topics: TH (Weinberg Institute)
+url: https://ph.utexas.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Austin%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Katherine Freese; Jacques Distler; Andreas Karch; Can Kilic; Willy Fischler; Hao-Yu Sun; Dionysios P. Theodosopoulos; Hare Krishna; Mianqi Wang; Vaishnavi Patil; Gabriele Montefalcone
+

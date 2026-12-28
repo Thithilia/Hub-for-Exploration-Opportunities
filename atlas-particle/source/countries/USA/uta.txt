@@ -1,0 +1,25 @@
+@city arlington_tx | Arlington, TX | -97.11, 32.74 | state=TX
+@inst University of Texas at Arlington — Department of Physics
+city: arlington_tx
+type: university
+url: https://www.uta.edu/academics/schools-colleges/science/departments/physics
+research: ATLAS, Neutrino physics (DUNE, SBND, ICARUS, NEXT).
+coverage: limited
+structure: University of Texas at Arlington — Department of Physics.
+structureUrl: https://www.uta.edu/academics/schools-colleges/science/departments/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UT Arlington (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: UT Arlington
+topics: ATLAS
+url: https://www.uta.edu/academics/schools-colleges/science/departments/physics
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Arlington%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kaushik De; Andrew White; Andrew Gerhart Brandt; Amir Farbin; Haleh Hadavand; Nurcan Ozturk; Debottam Bakshi Gupta; Blake Oliver Burghgrave; Suman Kandel; Kiran Karki; Ryan Peter Mckenzie; Andrew Joel Myers; Giulio Usai; Juan Carlos Cardenas; Kyle Scott Jones
+
+#unit Neutrino physics (DUNE, SBND, ICARUS, NEXT)
+parent: UT Arlington
+topics: Neutrino physics (DUNE, SBND, ICARUS, NEXT)
+url: https://www.uta.edu/academics/schools-colleges/science/departments/physics
+src: https://inspirehep.net/literature?q=aff%20%22UT%20Arlington%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jaehoon Yu; Jonathan Asaadi; David Nygren; B.J.P. Jones; Leonidas Aliaga Soplin; Raquel Castillo Fernandez; M. Dall'Olio; S. Yadav; Hector Carranza; Ganjendra Gurung; Wooyoung Jang; Francisco Nicolas-Arnaldos; A.A. Dange; Z. Williams; E. Dey; F.W. Foss; R. Madigan; R.L. Miller; K. Mistry; K.E. Navarro; M. Vanga; Y. Mei; N. Byrnes; A. Negi; M.G. Elliott
+

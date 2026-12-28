@@ -1,0 +1,50 @@
+@city egham | Egham (Royal Holloway) | -0.55, 51.43 | -8, 24
+
+@inst Royal Holloway, University of London — Centre for Particle Physics
+city: egham
+type: university
+url: https://www.royalholloway.ac.uk/research-and-education/departments-and-schools/physics/
+research: ATLAS và FASER tại LHC, neutrino (DUNE, T2K), dark matter (LZ, DarkSide-20k, DEAP-3600, QUEST-DMC), một ít particle theory.
+coverage: partial
+structure: Centre for Particle Physics thuộc Khoa Vật lý. Nhóm accelerator science (Viện John Adams) và nhóm gravitational waves không đưa vào.
+structureUrl: https://pure.royalholloway.ac.uk/en/organisations/centre-for-particle-physics/persons/
+scope: Danh bạ Pure của trường đặt kiểm tra chống bot. Danh sách được dựng lại từ INSPIRE-HEP (12/2026): người ghi Royal Holloway làm nơi công tác trên ít nhất 2 bài báo từ 06/2025, hoặc có hồ sơ INSPIRE ghi đang làm ở đây; chức danh lấy từ hồ sơ INSPIRE nếu có, còn lại để "nguồn không phân loại". Có thể thiếu người mới đến hoặc còn người vừa rời đi; tên viết tắt giữ nguyên như trên bài báo.
+
+#unit Nhóm ATLAS và FASER
+parent: Centre for Particle Physics
+topics: ATLAS và FASER tại LHC.
+url: https://www.royalholloway.ac.uk/
+src: https://inspirehep.net/literature?q=aff%20%22Royal%20Holloway%2C%20U.%20of%20London%22%20and%20de%20%3E%202025-06
+p: Veronique Boisvert | GS
+p: Tracey Berry | Giảng viên cao cấp (senior lecturer)
+p: Stephen Gibson | Cán bộ cấp cao (senior, theo INSPIRE)
+p: Pedro Teixeira-Dias | Nhà khoa học (staff, theo INSPIRE)
+pp: PD | Simon George; Davide Malito; Francesca Pastore; Sudha Ahuja
+pp: NCS | Adam Bozson
+pp: Chưa rõ chức danh (nguồn không phân loại) | Glen Cowan; Asim Mohammed Aslam; Enzo Canonero; T.A. Elliot; Emily Hampshire; Rosie Hasan; Jasper Preston; Charlie George Ross; Deshan Kavishka Abhayasinghe; Rose Elisabeth Ardell; Callum Kilby; Benjamin Charles Sowden; Alex Keyken; David William Thomas; Sam Waterhouse; Levi Evans
+
+#unit Nhóm neutrino (DUNE, T2K)
+parent: Centre for Particle Physics
+topics: DUNE và T2K.
+url: https://www.royalholloway.ac.uk/
+src: https://inspirehep.net/literature?q=aff%20%22Royal%20Holloway%2C%20U.%20of%20London%22%20and%20de%20%3E%202025-06
+pp: PD | Callum Cox; Henry Wallace; K. Skwarczynski
+pp: NCS | Alex Carter; Abigail Peake
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alistair Carney; William Panduro Vazquez; Luke Pickering; Ash Melissa Ritchie-Yates; D.H. Langridge
+
+#unit Nhóm dark matter (LZ, DarkSide-20k, DEAP-3600, QUEST-DMC)
+parent: Centre for Particle Physics
+topics: Detector xenon và liquid argon, detector superfluid heli-3 (QUEST-DMC).
+url: https://www.royalholloway.ac.uk/
+src: https://inspirehep.net/literature?q=aff%20%22Royal%20Holloway%2C%20U.%20of%20London%22%20and%20de%20%3E%202025-06
+p: S.M. West | Cán bộ cấp cao (senior, theo INSPIRE)
+pp: PD | Neda Darvishi; J. Walding
+pp: Chưa rõ chức danh (nguồn không phân loại) | Asher Kaboth; A. Chawla; R.J. Matheson; L. Wolf; A. Ting; A. Casey; N. Eng; P.J. Heikkinen; Elizabeth Leason; X. Rojas; J. Saunders; Robert Smith; F. La Zia; Joe McLaughlin; Seraphim Koulosousas; Angus Thompson; N. Fatemighomi; Gyorgy Korga; Daria Santone; Oliver Macfadyen
+
+#unit Lý thuyết
+parent: Centre for Particle Physics
+topics: Particle phenomenology.
+url: https://www.royalholloway.ac.uk/
+src: https://inspirehep.net/literature?q=aff%20%22Royal%20Holloway%2C%20U.%20of%20London%22%20and%20de%20%3E%202025-06
+pp: NCS | Vishakha Lingadahally
+pp: Chưa rõ chức danh (nguồn không phân loại) | Richard Howl

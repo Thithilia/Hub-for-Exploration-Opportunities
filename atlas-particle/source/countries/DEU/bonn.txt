@@ -1,0 +1,166 @@
+@city bonn | Bonn | 7.10, 50.73
+
+@inst Rheinische Friedrich-Wilhelms-Universität Bonn (Physikalisches Institut, BCTP)
+city: bonn
+type: university
+url: https://www.pi.uni-bonn.de/en/
+research: ATLAS, Belle II, FASER, silicon detectors và gaseous detectors, light particle searches (BabyIAXO, Lohengrin, STYX); lý thuyết tại Bethe Center (BCTP): phenomenology new physics, supersymmetry, tích phân Feynman, string theory.
+coverage: full
+structure: Physikalisches Institut (experimental particle physics) và Bethe Center for Theoretical Physics; accelerator ELSA. Florian Bernlochner đồng thời là giám đốc tại MPP München.
+structureUrl: https://www.bctp.uni-bonn.de/research-groups-1
+scope: Theo danh bạ thành viên của Physikalisches Institut (12/2026), các nhóm particle physics và particle theory; bỏ sinh viên cử nhân/thạc sĩ, thư ký, nhóm nuclear physics/hadron (ELSA, Schmieden, Jude), vật lý chất rắn và nguyên tử lạnh. Danh bạ không tách postdoc khỏi nhà khoa học biên chế.
+
+#unit Belle II và flavour physics (Bernlochner, Prim)
+parent: Physikalisches Institut / BCTP
+topics: Belle II tại SuperKEKB: b-hadron flavour physics, semileptonic decays, kiểm tra lepton universality; machine learning trong particle physics.
+url: https://www.pi.uni-bonn.de/bernlochner/
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Florian Bernlochner | Trưởng nhóm nghiên cứu
+p: Markus Prim | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Slavomira Stefkova | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ramses Jose Sanchez Fornica | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Agrim Aggarwal | NCS
+p: Melisa Akdag | NCS
+p: Georgios Alexandris | NCS
+p: Martin Angelsmark | NCS
+p: Tobias Böckh | NCS
+p: Wissal Filali | NCS
+p: Munira Khan | NCS
+p: Sebastian Laudage | NCS
+p: Ilias Tsaklidis | NCS
+
+#unit ATLAS, gaseous detectors và Lohengrin (Desch, Bechtle)
+parent: Physikalisches Institut / BCTP
+topics: ATLAS (Higgs, searches for new physics), gaseous detectors GridPix (GasDet), thí nghiệm dark sector Lohengrin tại ELSA, STYX.
+url: https://www.pi.uni-bonn.de/desch/en
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Klaus Desch | Trưởng nhóm nghiên cứu
+p: Philip Bechtle | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Christian Grefe | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Saime Gürbüz | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: David Hohn | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Jochen Kaminski | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Vladislavs Plesanovs | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Tobias Schiffer | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Florian Kirfel | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Yevgen Bilevych | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Alexander Walsemann | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Patrick Bauer | NCS
+p: Thomas Block | NCS
+p: Cedric Breuning | NCS
+p: Jan Glowacz | NCS
+p: Sabine Hartung | NCS
+p: Laney Klipphahn | NCS
+p: Nico Klein | NCS
+p: Murillo Rebuzzi Ardións Vellasco | NCS
+p: Laura Rodriguez Gomez | NCS
+p: Patrick Schwäbig | NCS
+p: Laily Sultanaliyeva | NCS
+p: Simon Thiele | NCS
+p: Luka Vomberg | NCS
+p: Johanna von Oy | NCS
+p: Alexandra Wald | NCS
+
+#unit ATLAS, FASER và light particle searches (Schott)
+parent: Physikalisches Institut / BCTP
+topics: ATLAS, FASER/FASERν, axion searches và light particles (BabyIAXO, SUPAX, STYX), mạng sensors gravitational waves tần số cao GravNet.
+url: https://www.pi.uni-bonn.de/schott/
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Matthias Schott | Trưởng nhóm nghiên cứu
+p: Kristof Schmieden | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ynyr Harris | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Efstathios Karentzos | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Peter Krämer | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Jörn Mahlstedt | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Dimitrios Efraim Badianoudis | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Stelian Buda | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+x: Christoph Paus | KM
+p: Ek-ong Atthaphan | NCS
+p: Oliver But | NCS
+p: Dhruv Chouhan | NCS
+p: Stefan Michal Horodenski | NCS
+p: Mathias Moors | NCS
+p: Timo Saala | NCS
+p: Tim Schneemann | NCS
+p: Konstantinos Spyrou | NCS
+
+#unit ATLAS, Belle II và phòng thí nghiệm silicon SiLab (Dingfelder, Lenz)
+parent: Physikalisches Institut / BCTP
+topics: Silicon pixel detector (ATLAS ITk, Belle II DEPFET, CMOS sensors), microelectronics; phân tích ATLAS.
+url: https://www.pi.uni-bonn.de/dingfelder/
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Jochen Dingfelder | Trưởng nhóm nghiên cứu
+p: Tatjana Lenz | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Yannick Dieter | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Maike Hansen | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Fabian Hügging | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Hans Krüger | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Eckhard von Törne | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Tetsuichi Kishishita | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Christian Bespin Valero | NCS
+p: Ivan Caicedo Sierra | NCS
+p: Kennedy Caisley | NCS
+p: Satyajit Chakraborty | NCS
+p: Georgios Giakoustidis | NCS
+p: Leila Hamdan | NCS
+p: Johannes Klas | NCS
+p: Silas Müller | NCS
+p: Maximilian Mucha | NCS
+p: Jonathan Pampel | NCS
+p: Rajeshwari Roy | NCS
+p: Jannes Schmitz | NCS
+p: Matthias Schüßler | NCS
+p: Andreas Ulm | NCS
+p: Wolfgang Dietsche | Kỹ thuật viên
+p: Daniel Leinz | Kỹ thuật viên
+p: Robert Rosenthal | Kỹ thuật viên
+p: Susanne Zigann-Wack | Kỹ thuật viên
+p: Norbert Wermes | EM
+
+#unit Brock (STYX) và Kling (phenomenology forward physics)
+parent: Physikalisches Institut / BCTP
+topics: Ian Brock: thí nghiệm STYX; Felix Kling: phenomenology forward physics tại LHC, neutrino collider, FASER.
+url: https://www.pi.uni-bonn.de/
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Ian Brock | Giáo sư
+p: Felix Kling | Giáo sư
+p: Reinaldo Francener | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ojas Bhardwaj | NCS
+p: Ingrid-Maria Gregor | Giáo sư liên kết (DESY)
+
+#unit Elementary particle theory (BCTP)
+parent: Physikalisches Institut / BCTP
+topics: Phenomenology physics beyond the Standard Model, supersymmetry, dark matter (Drees, Dreiner); tích phân Feynman và multi-loop calculations (Duhr); string theory và mathematical physics (Förste, Klemm, Lockhart); integrability trong gauge theory (Loebbert).
+url: https://www.bctp.uni-bonn.de/research-groups-1
+src: https://grp_phy.gitlab-pages.uni-bonn.de/it/web/vcard_generator/list_en/
+p: Manuel Drees | Trưởng nhóm nghiên cứu
+p: Herbert Dreiner | Trưởng nhóm nghiên cứu
+p: Claude Duhr | Trưởng nhóm nghiên cứu
+p: Albrecht Klemm | Trưởng nhóm nghiên cứu
+p: Stefan Förste | Trưởng nhóm nghiên cứu
+p: Guglielmo Paul Lockhart | Trưởng nhóm nghiên cứu
+p: Florian Loebbert | Trưởng nhóm nghiên cứu
+p: Rhitaja Sengupta | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ekta Chaubey Sotnikov | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Federico Gasparotto | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Aniruddha Tamma Venkata | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Yann Proto | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Gwenaël Ferrando | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Jonah Epstein | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Lina Mula Muhammad | NCS
+p: Chenhuan Wang | NCS
+p: Julian Günther | NCS
+p: Martin Schürmann | NCS
+p: Gideon Baur | NCS
+p: Franca Lippert | NCS
+p: Paul Mork | NCS
+p: Florian Schwarz | NCS
+p: Cathrin Semper | NCS
+p: Paul Blesse | NCS
+p: Daniele Ceppi | NCS
+p: Luca Novelli | NCS
+p: Yannic Kruse | NCS
+p: Saurabh Natu | NCS
+p: Zhengchen Song | NCS
+p: Hans Peter Nilles | EM
+p: Rainald Flume | EM

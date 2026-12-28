@@ -1,0 +1,53 @@
+@city nagoya | Nagoya | 136.97, 35.15 | state=Aichi
+@inst Nagoya University — Department of Physics, KMI và ISEE
+city: nagoya
+type: university
+url: https://www.phys.nagoya-u.ac.jp/en/
+research: ATLAS, Belle II, Emulsion và forward physics (FASER, SND@LHC, NINJA), Super-Kamiokande và LHCf (ISEE), TH (KMI), DET và ACC.
+coverage: limited
+structure: Nagoya University — Department of Physics, KMI và ISEE.
+structureUrl: https://www.phys.nagoya-u.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Nagoya University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Nagoya University
+topics: ATLAS
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuyuki Horii; Makoto Tomoto; Haruka Asada; Daisuke Hashimoto; Shota Izumiyama; Yuya Osumi; Arisa Wada; Yuki Mitsumori
+
+#unit Belle II
+parent: Nagoya University
+topics: Belle II
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toru Iijima; Kenji Inami; Petar Rados
+
+#unit Emulsion và forward physics (FASER, SND@LHC, NINJA)
+parent: Nagoya University
+topics: Emulsion và forward physics (FASER, SND@LHC, NINJA)
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiyuki Nakano; Osamu Sato; Hiroki Rokujo; Masahiro Komatsu; Saya Yamamoto; Tsuyoshi Kawahara; Yuya Nakamura
+
+#unit Super-Kamiokande và LHCf (ISEE)
+parent: Nagoya University
+topics: Super-Kamiokande và LHCf (ISEE)
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yoshitaka Itow; Hiroaki Menjo; Y. Yoshioka
+
+#unit TH (KMI)
+parent: Nagoya University
+topics: TH (KMI)
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Junji Hisano; Teppei Kitahara; Masaki Shigemori; Tetsuyuki Muramatsu; Syuhei Iguro; Tatsuya Banno; Shono Shibuya; Kiyoto Ogawa; Leon Miyahara; Yasuhiro Yamaguchi; Marcel R.R. Hughes
+
+#unit DET và ACC
+parent: Nagoya University
+topics: DET và ACC
+url: https://www.phys.nagoya-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Nagoya%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bela Urbschat; Yu Goto; K. Mishima; T. Fukuda
+

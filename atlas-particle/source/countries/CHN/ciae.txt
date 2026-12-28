@@ -1,0 +1,38 @@
+@inst China Institute of Atomic Energy (CIAE)
+city: beijing
+type: institute
+url: https://www.ciae.ac.cn/
+research: ALICE, Theoretical particle physics, CDEX, Detector R&D và instrumentation.
+coverage: limited
+structure: China Institute of Atomic Energy (CIAE).
+structureUrl: https://www.ciae.ac.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Beijing, Inst. Atomic Energy (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: CIAE
+topics: ALICE
+url: https://www.ciae.ac.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Atomic%20Energy%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Xiaomei Li; Shangtai Jin; Zhiyong Lu; Jiacheng Guo; Tao Jiang; Peiyu Li; Shoulong Lin; Pengfei Sun; Xiao Zhuang; Mingrui Zhao; Zhi Yu
+
+#unit Theoretical particle physics
+parent: CIAE
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.ciae.ac.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Atomic%20Energy%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jian-Zhong Gu; Yu-Liang Yan; Ben-Hao Sa
+
+#unit CDEX
+parent: CIAE
+topics: CDEX
+url: https://www.ciae.ac.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Atomic%20Energy%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Han-Xiong Huang; Xichao Ruan; Jie Ren; Z.Y. Zhou
+
+#unit Detector R&D và instrumentation
+parent: CIAE
+topics: Detector development, instrumentation
+url: https://www.ciae.ac.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Beijing%2C%20Inst.%20Atomic%20Energy%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Haotian Luo; Hongyi Wu; X. Bai; S. Zhou
+

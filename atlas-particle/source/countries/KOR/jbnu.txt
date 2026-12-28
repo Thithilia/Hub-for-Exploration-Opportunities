@@ -1,0 +1,46 @@
+@city jeonju | Jeonju | 127.13, 35.85 | state=North Jeolla
+@inst Jeonbuk National University — Department of Physics
+city: jeonju
+type: university
+url: https://physics.jbnu.ac.kr/
+research: ALICE, PHENIX, Theoretical particle physics, DUNE, J-PARC E.
+coverage: limited
+structure: Jeonbuk National University — Department of Physics.
+structureUrl: https://physics.jbnu.ac.kr/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Jeonbuk Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ALICE
+parent: Jeonbuk National University
+topics: ALICE
+url: https://physics.jbnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eun Joo Kim; Hyeongbin Kang; Seoyoung Noh; Jonghan Park; Hyeonjin Yu; Junlee Kim; Jaehyuck Shin
+
+#unit PHENIX
+parent: Jeonbuk National University
+topics: PHENIX
+url: https://physics.jbnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | J.B. Choi; G.H. Lee; S.R. Lee
+
+#unit Theoretical particle physics
+parent: Jeonbuk National University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://physics.jbnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wan-Il Park; Pouya Bakhti
+
+#unit DUNE
+parent: Jeonbuk National University
+topics: DUNE
+url: https://physics.jbnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Seodong Shin
+
+#unit J-PARC E
+parent: Jeonbuk National University
+topics: J-PARC E
+url: https://physics.jbnu.ac.kr/
+src: https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jung Hun Lee
+

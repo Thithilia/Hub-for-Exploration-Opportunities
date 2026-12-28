@@ -1,0 +1,26 @@
+@inst KIT — Institut für Experimentelle Teilchenphysik (ETP)
+city: karlsruhe
+type: institute
+url: https://www.etp.kit.edu/english/
+research: CMS (data analysis, chế tạo tracker silicon, tính toán), Belle II, KATRIN (neutrino mass), XENON/XLZD và DELight (dark matter), Đài quan sát Pierre Auger, FCC-ee, khoa học dữ liệu.
+coverage: full
+structure: Institute of Experimental Particle Physics của KIT, trải trên Campus Nam (CMS, Belle II) và Campus Bắc (KATRIN, Auger, phòng sạch detector); viện trưởng Markus Klute.
+structureUrl: https://www.etp.kit.edu/english/staff.php
+scope: Danh sách đầy đủ theo trang Staff của ETP (12/2026), bỏ thư ký và học viên thạc sĩ. Trang ghi chung "Scientific Staff" nên không tách postdoc với nhà khoa học biên chế.
+
+#unit Institute of Experimental Particle Physics (ETP)
+parent: KIT
+topics: CMS, Belle II, KATRIN, XENON/XLZD, DELight, Pierre Auger, FCC-ee; silicon detectors và grid computing.
+url: https://www.etp.kit.edu/english/
+src: https://www.etp.kit.edu/english/staff.php
+p: Markus Klute | Giáo sư Alexander von Humboldt; viện trưởng (CMS, FCC-ee)
+p: Guido Drexlin | GS (KATRIN)
+p: Ralph Engel | GS (Pierre Auger)
+p: Torben Ferber | GS (Belle II)
+p: Jan Kieseler | GS (CMS, khoa học dữ liệu)
+p: Günter Quast | GS (CMS)
+p: Kathrin Valerius | GS (KATRIN, XENON, XLZD, DELight)
+p: Thomas Müller | Giáo sư cao niên (Senior-Prof.; CMS, Belle II)
+pp: Nhà khoa học (scientific staff; nguồn không phân loại biên chế/postdoc) | Joscha Ahäuser; Davide Bozzato; Erik Butz; Priyanka Cheema; Yi-Mu Chen; Thorsten Chwalek; Florian von Cube; Kaustuv Datta; Alexander Dierlamm; Patrick Ecker; Klaus Eitel; Nils Faltermann; Manuel Giffels; Pablo Goldenzweig; Artur Gottmann; Frank Hartmann; Michael Hoch; Aleksei Lokhov; Stefan Maier; Sophie Mallows; Jingjing Pan; Klaus Rabbertz; Brendan Regnery; Matthias Schnepf; Nikita Shadskiy; Lars Sowa; Lea Stockmeier; Raynette van Tonder; Bogdan Topko; Nicolò Trevisani; Cedric Verstege; Joachim Wolf; Roger Wolf
+pp: NCS | Tristan Brandes; Simon Daigler; Lennard Damer; Lara Fuchs; Marcel Gaisdörfer; Sofia Giappichini; Dorian Guthmann; Johannes Gässler; Lorena Hahn; Lena Hauswald; Johannes Hornung; Bartosz Idzior; Jonas Janik; Cyan Jo; Karlina Kröhnert; Chih-Chun Kuo; Moritz Molch; Artur Monsch; Alejandro Quiroga-Trivino; Niyathikrishna Meenamthuruthil Radhakrishnan; Niklas Reus; Kylian Schmidt; Tatiana Selezneva; Maria Toms; Arda Uenal; Jan Voss; Christian Winter; Dowling Wong
+pp: Kỹ thuật viên | Tobias Barvich; Heinrich Billmann; Luisa La Cascio; Bernd Hoffmann; Kai Krämer; Waldemar Rehm; Andreas Siemens; Murat Toron; Levi Brethauer; Witalij Hinz; Manfred Holatka; Frank Roth; Jonas Streili; Bernd Berger; Anita Weddigen

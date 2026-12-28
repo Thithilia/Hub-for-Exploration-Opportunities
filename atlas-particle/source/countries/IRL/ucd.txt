@@ -1,0 +1,26 @@
+@inst University College Dublin — School of Physics (Experimental Particle Physics)
+city: dublin
+type: university
+url: https://www.ucd.ie/physics/research/particle
+research: CMS (top-quark và Higgs precision measurements, High-Level Trigger), LHCb (electroweak physics in the forward region, W/Z, central exclusive production), Medipix/LGAD detectors in medical physics.
+coverage: partial
+structure: Experimental Particle Physics group, UCD School of Physics (nhóm thực nghiệm LHC duy nhất ở Ireland).
+structureUrl: https://www.ucd.ie/physics/research/particle
+scope: Trưởng nhóm theo trang Particle Physics của UCD; thành viên khác từ INSPIRE-HEP (≥2 bài ghi "University Coll., Dublin" từ 06/2025). Danh sách Research Staff & Graduate Students của trường không ghi nhóm. Bỏ gravitational physics và astrophysics.
+
+#unit CMS
+parent: UCD School of Physics
+topics: CMS, top-quark, Higgs, High-Level Trigger
+url: https://sites.google.com/view/cernireland/home/groups/ucd_cms
+src: https://www.ucd.ie/physics/research/particle ; https://inspirehep.net/literature?q=aff%20%22University%20Coll.%2C%20Dublin%22%20and%20de%20%3E%202025-06
+pp: GS | Martin Grünewald
+pp: Adjunct staff | Marta Felcini
+
+#unit LHCb
+parent: UCD School of Physics
+topics: LHCb, electroweak physics, forward region, central exclusive production
+url: https://sites.google.com/view/ucd-lhcb/home
+src: https://www.ucd.ie/physics/research/particle ; https://inspirehep.net/literature?q=aff%20%22University%20Coll.%2C%20Dublin%22%20and%20de%20%3E%202025-06
+pp: GS | Ronan McNulty
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kate Lynch; Allen Cris John Rubesh Rajan; Amanda May Donohoe; Lucas McConnell
+

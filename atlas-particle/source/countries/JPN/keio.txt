@@ -1,0 +1,24 @@
+@inst Keio University — Department of Physics
+city: yokohama
+type: university
+url: https://www.keio.ac.jp/en/
+research: Theoretical particle physics, Super-Kamiokande / Hyper-Kamiokande.
+coverage: limited
+structure: Keio University — Department of Physics.
+structureUrl: https://www.keio.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Keio University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Keio University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.keio.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Keio%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Muneto Nitta; Minoru Eto; Kei-Ichi Kondo; Tetsutaro Higaki; Kanji Nishii; Ryo Yokokura; Lento Nagano; Yoshihiko Abe; Kazuya Murakami; Hiromasa Watanabe; Yu Miyauchi; Keisuke Ohashi; Yuki Amari; Chiho Nonaka; Hidetoshi Taya; Parada T.P. Hutauruk; Andrzej Wereszczyński; Chihiro Sasaki; Calum Ross; Zebin Qiu; Ryosuke Yoshii; Yu Hamada; Tatsuhiro Misumi
+
+#unit Super-Kamiokande / Hyper-Kamiokande
+parent: Keio University
+topics: Super-Kamiokande / Hyper-Kamiokande
+url: https://www.keio.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Keio%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuhiro Nishimura; A. Kawabata; R. Okazaki; Masamitsu Fukazawa; Y.M. Liu; Yuto Maekawa; A. Oka; Z. Utagawa; S. Horiuchi; M. Kobayashi; H. Tanigawa
+

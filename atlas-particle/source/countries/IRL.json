@@ -1,0 +1,460 @@
+{
+ "cities": [
+  {
+   "id": "maynooth",
+   "city": "Maynooth",
+   "coordinates": [
+    -6.59,
+    53.38
+   ],
+   "institutions": [
+    {
+     "name": "Maynooth University — Department of Theoretical Physics",
+     "type": "university",
+     "research": "Lattice QCD at finite temperature và density (FASTSUM), hadron spectral functions.",
+     "url": "https://www.maynoothuniversity.ie/theoretical-physics",
+     "coverage": "limited",
+     "structure": "Department of Theoretical Physics, Maynooth University.",
+     "structureUrl": "https://www.maynoothuniversity.ie/theoretical-physics",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"NUIM, Maynooth\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Lattice QCD",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics, Maynooth University",
+       "topics": "Lattice QCD, finite temperature, spectral functions, FASTSUM",
+       "url": "https://www.maynoothuniversity.ie/theoretical-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jon-Ivar Skullerud",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NUIM%2C%20Maynooth%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Rachel Horohan D'Arcy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22NUIM%2C%20Maynooth%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22NUIM%2C%20Maynooth%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -18.0,
+    -10.0
+   ]
+  },
+  {
+   "id": "dublin",
+   "city": "Dublin",
+   "coordinates": [
+    -6.26,
+    53.35
+   ],
+   "institutions": [
+    {
+     "name": "Dublin Institute for Advanced Studies — School of Theoretical Physics",
+     "type": "institute",
+     "research": "Particle phenomenology (extended scalar sectors, dark matter), noncommutative geometry, quantum field theory, solitons, effective field theory.",
+     "url": "https://www.dias.ie/stp/",
+     "coverage": "limited",
+     "structure": "School of Theoretical Physics (STP), Dublin Institute for Advanced Studies.",
+     "structureUrl": "https://www.dias.ie/stp/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Dublin Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Trang thành viên DIAS STP có bot challenge (videur-challenge) nên chưa đọc được.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Theoretical Physics, DIAS",
+       "topics": "BSM phenomenology, dark matter, QFT, noncommutative geometry, solitons",
+       "url": "https://www.dias.ie/stp/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Venus Keus",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "C.P. Burgess",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Dmitry Noshchenko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Francesco Costa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Erica Bertolini",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marek Liška",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jasmine Thomson-Cooke",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Brian P. Dolan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "D. H. Tchrakian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrizia Vitale",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Dublin%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Trinity College Dublin — School of Mathematics (Theoretical Physics)",
+     "type": "university",
+     "research": "Lattice QCD (hadron spectroscopy, TrinLat), string theory, integrability, AdS/CFT, scattering amplitudes, conformal field theory.",
+     "url": "https://www.maths.tcd.ie/",
+     "coverage": "full",
+     "structure": "Discipline of Applied Mathematics and Theoretical Physics (AMTP), School of Mathematics, Trinity College Dublin; Hamilton Mathematics Institute cùng toà nhà. TCD không có nhóm thực nghiệm particle physics.",
+     "structureUrl": "https://www.maths.tcd.ie/people/",
+     "scopeNote": "Theo danh sách School of Mathematics Staff (12/2026): chỉ ghi giảng viên, postdoc và emeritus làm theoretical physics (lĩnh vực đối chiếu INSPIRE); nghiên cứu sinh chỉ ghi người có bài hep trên INSPIRE từ 06/2025 (danh sách postgraduate không phân ngành).",
+     "units": [
+      {
+       "name": "Lattice QCD (TrinLat)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Mathematics, Trinity College Dublin",
+       "topics": "Lattice QCD, hadron spectroscopy, heavy-quark physics, HPC",
+       "url": "https://www.maths.tcd.ie/~trinlat/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sinéad Ryan",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Michael Peardon",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Stefan Sint",
+          "role": "Phó giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Patrick Fritzsch",
+          "role": "Giảng viên",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ryan Bignell",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Matteo Bresciani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Juan Andrés Urrea Niño",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ruaidhrí Campion",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.maths.tcd.ie/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.maths.tcd.ie/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Mathematical Physics (string theory, integrability, amplitudes)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Mathematics, Trinity College Dublin",
+       "topics": "String theory, integrability, AdS/CFT, holography, scattering amplitudes, CFT, BPS states",
+       "url": "https://www.maths.tcd.ie/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Samson Shatashvili",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ruth Britto",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Sergey Frolov",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Jan Manschot",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Andrei Parnachev",
+          "role": "Giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Marius de Leeuw",
+          "role": "Phó giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Tristan McLoughlin",
+          "role": "Phó giáo sư",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Manuela Kulaxizi",
+          "role": "Giảng viên",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Filippo Baroni",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ilija Burić",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Nejc Čeplak",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Luke Corcoran",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Andrea Fontanella",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Tommaso Franzini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Juan Miguel Nieto García",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "David Grabovsky",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Elizabeth Helfenberger",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Juan Hernandez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Adolfo Holguin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Felix Tellander",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ivan Gusev",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Joshua Jones",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Koen Schouten",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Nigel Buttimore",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Ana L. Retore",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Yueke Jia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.maths.tcd.ie/people/"
+         },
+         {
+          "name": "Oliver Payne",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.maths.tcd.ie/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.maths.tcd.ie/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University College Dublin — School of Physics (Experimental Particle Physics)",
+     "type": "university",
+     "research": "CMS (top-quark và Higgs precision measurements, High-Level Trigger), LHCb (electroweak physics in the forward region, W/Z, central exclusive production), Medipix/LGAD detectors in medical physics.",
+     "url": "https://www.ucd.ie/physics/research/particle",
+     "coverage": "partial",
+     "structure": "Experimental Particle Physics group, UCD School of Physics (nhóm thực nghiệm LHC duy nhất ở Ireland).",
+     "structureUrl": "https://www.ucd.ie/physics/research/particle",
+     "scopeNote": "Trưởng nhóm theo trang Particle Physics của UCD; thành viên khác từ INSPIRE-HEP (≥2 bài ghi \"University Coll., Dublin\" từ 06/2025). Danh sách Research Staff & Graduate Students của trường không ghi nhóm. Bỏ gravitational physics và astrophysics.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UCD School of Physics",
+       "topics": "CMS, top-quark, Higgs, High-Level Trigger",
+       "url": "https://sites.google.com/view/cernireland/home/groups/ucd_cms",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Grünewald",
+          "role": "Giáo sư",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         },
+         {
+          "name": "Marta Felcini",
+          "role": "Adjunct staff",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucd.ie/physics/research/particle",
+         "https://inspirehep.net/literature?q=aff%20%22University%20Coll.%2C%20Dublin%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "LHCb",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UCD School of Physics",
+       "topics": "LHCb, electroweak physics, forward region, central exclusive production",
+       "url": "https://sites.google.com/view/ucd-lhcb/home",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ronan McNulty",
+          "role": "Giáo sư",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         },
+         {
+          "name": "Kate Lynch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         },
+         {
+          "name": "Allen Cris John Rubesh Rajan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         },
+         {
+          "name": "Amanda May Donohoe",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         },
+         {
+          "name": "Lucas McConnell",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.ucd.ie/physics/research/particle"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucd.ie/physics/research/particle",
+         "https://inspirehep.net/literature?q=aff%20%22University%20Coll.%2C%20Dublin%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IRL",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.maths.tcd.ie/people/"
+}

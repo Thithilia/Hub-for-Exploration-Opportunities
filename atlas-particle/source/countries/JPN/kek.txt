@@ -1,0 +1,67 @@
+@city tsukuba | Tsukuba | 140.08, 36.15 | state=Ibaraki
+@inst KEK — High Energy Accelerator Research Organization
+city: tsukuba
+type: institute
+url: https://www.kek.jp/en/
+research: Theoretical particle physics, Accelerator physics, ATLAS, T2K và Super-K/Hyper-K, Belle II, COMET và muon physics (J-PARC MLF), Hadron physics (J-PARC Hadron Hall), Detector R&D và instrumentation.
+coverage: limited
+structure: KEK — High Energy Accelerator Research Organization.
+structureUrl: https://www.kek.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation KEK (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: KEK
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Toshiaki Kaneko; Shoji Hashimoto; TaeHun Kim; Kyohei Mukaida; Tenta Tsuji; Yuta Hamada; Mihoko Nojiri; Toru Kojo; Shunzo Kumano; Muping Chen
+
+#unit Accelerator physics
+parent: KEK
+topics: Accelerator science
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masashi Otani; Shinji Ogawa; Ersin Cicek; Kenta Futatsukawa; Gaku Mitsuka
+
+#unit ATLAS
+parent: KEK
+topics: ATLAS
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Masato Aoki; Yuji Enari; Kazunori Hanagaki; Yoichi Ikegami; Kazuki Kojima; Kunihiro Nagano; Yu Nakahama Higuchi; Koji Nakamura; Hideyuki Oide; Osamu Sasaki; Shima Shimizu; Yuki Sue; Manabu Togawa; Makoto Tomoto; Yuma Uematsu; Louis Vaslin; Chaowaroj Wanotayaroj; Yohei Yamaguchi; Yosuke Takubo; Yasuhiro Makida; Soshi Tsuno; Yoshinobu Unno; Akira Yamamoto; Shiwen An
+
+#unit T2K và Super-K/Hyper-K
+parent: KEK
+topics: T2K và Super-K/Hyper-K
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Y. Fujii; N.C. Hastings; T.H. Ishida; Y. Nagai; K. Nakayoshi; P. Podlaski; Shota Suzuki; M. Tada; T. Tsukamoto; Takyua Hasegawa; Volodymyr Takhistov; R. Akutsu; M. Friend; Y. Hino; T. Kobayashi; T. Matsubara; T. Nakadaira; Y. Oyama; A.J. Portocarrero Yrey; K. Sakashita; T. Sekiguchi
+
+#unit Belle II
+parent: KEK
+topics: Belle II
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuta Okazaki; Takafumi Hara; Daniel Jeans
+
+#unit COMET và muon physics (J-PARC MLF)
+parent: KEK
+topics: COMET và muon physics (J-PARC MLF)
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hiroshi Sendai; Masayoshi Shoji; Junichi Suzuki; Kazuya Aoki; Youichi Igarashi; Tsutomu Mibe; Naohito Saito; Koichiro Shimomura; Sohtaro Kanda
+
+#unit Hadron physics (J-PARC Hadron Hall)
+parent: KEK
+topics: Hadron physics (J-PARC Hadron Hall)
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shin'ya Sawada; Kyoichiro Ozawa; Mifuyu Ukai; Yuga Nakazawa
+
+#unit Detector R&D và instrumentation
+parent: KEK
+topics: Detector development, instrumentation
+url: https://www.kek.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22KEK%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yowichi Fujita; Tatsuya Kume; Toshikazu Takatomi; Hiroshi Yamaoka; Takayuki Yamazaki
+

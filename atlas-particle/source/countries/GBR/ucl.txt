@@ -1,0 +1,26 @@
+@inst University College London — High Energy Physics Group
+city: london
+type: university
+url: https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/research/research-groups/high-energy-physics
+research: ATLAS, neutrino (DUNE, NOvA, Hyper-K, SuperNEMO, LEGEND), dark matter (LZ, XLZD), muon g-2 và mu2e, future colliders, phenomenology (parton distribution functions, physics beyond the Standard Model).
+coverage: partial
+structure: Nhóm High energy physics thuộc Khoa Vật lý và Thiên văn UCL (trưởng khoa Dave Waters), trưởng nhóm Gavin Hesketh.
+structureUrl: https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/people
+scope: Trang HEP People của nhóm chỉ ghi đầu mối liên hệ. Danh sách lấy từ danh bạ Khoa Vật lý và Thiên văn (12/2026): các mục Academic Staff, Research Fellows, Emeritus & Honorary và Technical Staff có ghi nhóm "High Energy Physics". Danh bạ không có nghiên cứu sinh; nghiên cứu sinh bổ sung theo hồ sơ INSPIRE-HEP (có ghi chức danh PhD tại UCL và có bài từ 06/2025), nên còn thiếu nhiều.
+
+#unit High Energy Physics Group
+parent: Department of Physics and Astronomy
+topics: ATLAS, neutrino, dark matter, muon physics, future colliders, phenomenology.
+url: https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/research/research-groups/high-energy-physics
+src: https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/people/academic-staff ; https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/people/research-fellows ; https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/people/emeritus-honorary-staff
+p: Gavin Hesketh | Giáo sư; trưởng nhóm HEP | https://profiles.ucl.ac.uk/30559-gavin-hesketh
+p: David Waters | Giáo sư; trưởng Khoa Vật lý và Thiên văn | https://profiles.ucl.ac.uk/3604-david-waters
+pp: GS | Jonathan Butterworth; Mario Campanelli; Frank Deppisch; Chamkaur Ghag; Keith Hamilton; Simon Jolly; Nikos Konstantinidis; Andreas Korn; Ryan Nichol; Ruben Saakyan; Tim Scanlon; Jennifer Thomas; Robert Thorne; Matthew Wing
+pp: Giảng viên (cán bộ giảng dạy, tiến sĩ) | Matteo Agostini; Rebecca Chislett; Amy Cottle; Gabriel Facini
+pp: Nghiên cứu viên (research fellow) | Aiham Al Musalhi; Lucy Bailey; Jackson Barr; Anastasia Basharina-Freshville; Joe Bateman; Flavia Cicala; David Cooke; Ferdos Dastgiri; Josh Green; Lucian Harland-Lang; Alex Keshavarzi; Naoki Kimura; Alex Martynwood; Will Quinn; Mikio Sakurai; Artur Sztuc; Sam Waterhouse; Melissa Yexley
+pp: NCS | I. Darlington; J. Siniscalco; J.C. Egan; Peng Wang; A. Marathe; Trinity Rosebud Stenhouse
+pp: Giáo sư danh dự (honorary professor) | Brian Coffey; Emily Nurse; David Sankey
+p: Ciaran Lee | Phó giáo sư danh dự (honorary associate professor)
+pp: Giảng viên danh dự (honorary lecturer) | Jim Dobson; Chris Jones; Liaoshan Shi
+pp: Nghiên cứu viên cao cấp danh dự (honorary senior research fellow) | Jack Araz; Sebastien Rettie; Sam Van Stroud
+pp: Kỹ sư và kỹ thuật viên | Harry Barnett; Gordon Crone; Connor Godden

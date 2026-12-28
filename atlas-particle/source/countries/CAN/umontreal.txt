@@ -1,0 +1,31 @@
+@inst Université de Montréal — Département de physique
+city: montreal_qc
+type: university
+url: https://phys.umontreal.ca/
+research: ATLAS, SuperCDMS, PICO và MoEDAL, Theoretical particle physics.
+coverage: limited
+structure: Université de Montréal — Département de physique.
+structureUrl: https://phys.umontreal.ca/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Montréal (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Montréal
+topics: ATLAS
+url: https://phys.umontreal.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Montréal%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jean-Francois Arguin; Georges Azuelos; Shalini Epari; Dominique Godin; Hoang Dai Nghia Nguyen; Muhammad Usman
+
+#unit SuperCDMS, PICO và MoEDAL
+parent: Montréal
+topics: SuperCDMS, PICO và MoEDAL
+url: https://phys.umontreal.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Montréal%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | A.E. Robinson; M. Laurin; Claude Leroy; D.S. Pedreros; É. Michaud
+
+#unit Theoretical particle physics
+parent: Montréal
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://phys.umontreal.ca/
+src: https://inspirehep.net/literature?q=aff%20%22Montréal%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | David London
+

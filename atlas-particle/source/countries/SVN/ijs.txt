@@ -1,0 +1,51 @@
+@city ljubljana | Ljubljana | 14.51, 46.06
+@inst Jožef Stefan Institute — Experimental Particle Physics (F9) và Theoretical Physics (F1)
+city: ljubljana
+type: institute
+url: https://www-f9.ijs.si/en/
+research: ATLAS (silicon detectors, ITk, radiation hardness, distributed computing, ML), Belle II (ARICH, RICH, flavour physics), Pierre Auger Observatory, detector development (LGAD, medical imaging), flavour physics phenomenology, BSM, lattice QCD, neutrino mass models.
+coverage: partial
+structure: Department of Experimental Particle Physics (F9) và Department of Theoretical Physics (F1), Jožef Stefan Institute; nhiều thành viên đồng thời là giảng viên Faculty of Mathematics and Physics, University of Ljubljana.
+structureUrl: https://www-f9.ijs.si/en/staff/
+scope: F9: đủ theo trang Staff của F9 (12/2026), chức danh theo học hàm ghi trên trang (Prof./Assoc. Prof./Asst. Prof./Dr.; MR = young researcher → NCS), xếp vào ATLAS/Belle II theo INSPIRE; bỏ thư ký và kỹ thuật viên. F1 (theory): chỉ từ INSPIRE-HEP, không chức danh.
+
+#unit ATLAS
+parent: Department of Experimental Particle Physics (F9), Jožef Stefan Institute
+topics: ATLAS, silicon tracking, ITk, radiation hardness, LGAD, distributed computing, machine learning
+url: https://www-f9.ijs.si/en/
+src: https://www-f9.ijs.si/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06
+pp: GS | Andrej Filipčič; Borut Paul Kerševan; Marko Mikuž
+pp: GV | Bojan Hiti; Igor Mandić; Miha Muškinja
+pp: Researcher (Dr.) | Andrej Gorišek; Gregor Kramberger; Tadej Novak; Jakob Novak; Judita Mamužić
+pp: NCS | Iskra Velkovska; Jan Gavranovič; Jernej Debevc; Lenart Jerala; Muhammad Basir Khan; Zoja Rokavec
+pp: Chưa rõ chức danh (nguồn không phân loại) | Boštjan Maček; Vladimir Cindro; Miha Mali; Alissa Shirley-Ann Howard
+
+#unit Belle II
+parent: Department of Experimental Particle Physics (F9), Jožef Stefan Institute
+topics: Belle II, ARICH/RICH detectors, flavour physics, charm, CP violation
+url: https://www-f9.ijs.si/en/
+src: https://www-f9.ijs.si/en/staff/ ; https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06
+pp: Head of Department (GS) | Rok Pestotnik
+pp: GS | Marko Starič; Samo Korpar; Peter Križan; Boštjan Golob
+pp: PGS | Luka Šantelj
+pp: GV | Marko Bračko; Tomaž Podobnik; Rok Dolenec
+pp: Researcher (Dr.) | Eldar Ganiev; Gaetano de Marino; Ihor Prudiiev; Andrej Seljak
+pp: NCS | Andrej Lozar; Krištof Špenko
+
+#unit Other F9 research (detector R&D, Pierre Auger, medical imaging)
+parent: Department of Experimental Particle Physics (F9), Jožef Stefan Institute
+topics: Photodetectors, Cherenkov detectors, PET/medical imaging, Pierre Auger Observatory
+url: https://www-f9.ijs.si/en/
+src: https://www-f9.ijs.si/en/staff/
+pp: GS | Danilo Zavrtanik; Marko Zavrtanik
+pp: GV | Andrej Studen
+pp: Researcher (Dr.) | Dejan Žontar; Blaž Leban; Gašper Razdevšek
+pp: NCS | Ajda Osterman; Alenka Pipuš; Aljaž Hvala; Andraž Tomšič; Anja Novosel; Boris Gardinovački; Connor Michael Pecar; Frank Grijalva; Maj Leandro Klančnik Kunstelj; Marko Puklavec; Matic Orehar; Paul Feichtinger
+
+#unit Theoretical particle physics (F1)
+parent: Department of Theoretical Physics (F1), Jožef Stefan Institute
+topics: Flavour physics, BSM, neutrino mass, lattice QCD, cosmology-particle interface
+url: https://www.ijs.si/ijsw/F1
+src: https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Svjetlana Fajfer; Borut Bajc; Jernej F. Kamenik; Sasa Prelovsek; Nejc Košnik; Miha Nemevšek; Luka Leskovec; Aleks Smolkovič; Jonathan Kriewald; Eric Lescano; Songshaptak De; Lorenzo Ubaldi; Shaikh Saad; Lovre Pavičić; Katarina Trailović; António Torres Manso; Patrick D. Bolton; Zachary Polonsky; Yutaro Shoji; Pietro Baratella
+

@@ -1,0 +1,32 @@
+@city burnaby_bc | Burnaby, BC | -122.92, 49.28 | state=BC
+@inst Simon Fraser University — Department of Physics
+city: burnaby_bc
+type: university
+url: https://www.sfu.ca/physics.html
+research: ATLAS, Neutrino physics (IceCube, P-ONE, LEGEND), TUCAN và TH.
+coverage: limited
+structure: Simon Fraser University — Department of Physics.
+structureUrl: https://www.sfu.ca/physics.html
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation SFU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: SFU
+topics: ATLAS
+url: https://www.sfu.ca/physics.html
+src: https://inspirehep.net/literature?q=aff%20%22SFU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Bernd Stelzer; Michel Joseph Vetterli; Matthias Danninger; Jiayi Chen; Harshit Choudhary; Hamza Hanif; Metea Castilleja Marr; Damian Joseph Sheppard; Anne-Luise Poley; Andrew Curtis Fournier; Stephanie O'Toole; Charles Jackson Osieja; Jackson Carl Burzynski
+
+#unit Neutrino physics (IceCube, P-ONE, LEGEND)
+parent: SFU
+topics: Neutrino physics (IceCube, P-ONE, LEGEND)
+url: https://www.sfu.ca/physics.html
+src: https://inspirehep.net/literature?q=aff%20%22SFU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Darren Grant; Qinrui Liu; Felix Henningsen; Hamish Johnson; A. Gärtner; Dilraj Ghuman; A. Grimes; C. Miller; B. Nichol; Jakub Stacho; B.W. Pointon; P. Krause
+
+#unit TUCAN và TH
+parent: SFU
+topics: TUCAN và TH
+url: https://www.sfu.ca/physics.html
+src: https://inspirehep.net/literature?q=aff%20%22SFU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | R. Picker; R. Chiba; D. Salazar; Gopolang Mohlabeng
+

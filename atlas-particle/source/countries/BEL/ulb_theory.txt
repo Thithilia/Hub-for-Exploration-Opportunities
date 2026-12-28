@@ -1,0 +1,32 @@
+@inst Université libre de Bruxelles — Service de Physique Théorique và Physique Théorique et Mathématique
+city: brussels
+type: university
+url: https://physth.ulb.be/
+research: Service de Physique Théorique (PhysTh): astroparticle physics và cosmology, dark matter, neutrino physics, baryogenesis và leptogenesis, primordial black holes, cosmic rays. Physique Théorique et Mathématique (PTM): gravity và holography, asymptotic symmetries, black holes, higher-spin gauge fields, string theory, supergravity, quantum field theory.
+coverage: full
+structure: Hai nhóm lý thuyết thuộc Physics Department, Faculty of Sciences, campus La Plaine: PhysTh (giám đốc Thomas Hambye) và PTM (trưởng nhóm Geoffrey Compère); liên kết với International Solvay Institutes.
+structureUrl: https://physth.ulb.be/people.html
+scope: PhysTh theo trang People của nhóm (12/2026); bỏ thư ký, sinh viên đại học và cựu thành viên. PTM: website ptm.ulb.be báo lỗi 500 khi mở (12/2026), nên danh sách lấy từ bản lưu của trang Information (không rõ ngày lưu, không ghi chức danh); bỏ học viên thạc sĩ và thư ký.
+
+#unit Service de Physique Théorique (PhysTh)
+parent: Physics Department, ULB
+topics: Dark matter, neutrino physics, leptogenesis, astroparticle physics, cosmology, primordial black holes, ultra-high-energy cosmic rays.
+url: https://physth.ulb.be/
+src: https://physth.ulb.be/people.html
+p: Thomas Hambye | Giám đốc nhóm (group director)
+pp: Cán bộ (staff) | Sébastien Clesse; Laura Lopez Honorez; Peter Tinyakov; Michel Tytgat
+pp: Giáo sư danh dự (emeritus) | Jean-Marie Frère; Marianne Rooman
+pp: KM | Philippe Spindel; Aliaksei Kachanovich; Jean Kimus; Marco Hufnagel
+pp: PD | Giacomo Ferrante; Fabien Lacasa; Afif Omar; Arpan Kar; Federico De Lillo; Sonali Verma; Chengchao Yuan
+pp: NCS | Eleni Bagui; Simon Biot; Dylan Deraed; Guillaume Poth; Justus Schwagereit
+
+#unit Physique Théorique et Mathématique (PTM)
+parent: Physics Department, ULB
+topics: Gravity và holography, asymptotic symmetries, black holes, higher-spin theories, string theory, supergravity.
+url: https://ptm.ulb.be/
+src: https://ptm.ulb.be/information
+p: Geoffrey Compère | Trưởng nhóm (head of group)
+pp: Cán bộ giảng dạy (faculty member) | Riccardo Argurio; Glenn Barnich; Andrès Collinucci; Stéphane Detournay; Frank Ferrari; Marc Henneaux; Chiara Toldo
+pp: PD | Soumyadeep Chaudhuri; Mario De Marco; Sudipta Dutta; Jackson Fliss; Giovanni Galati; Sk Jahanur Hoque; Michele Lenzi; Robinson Mancilla; Kévin Nguyen; Jakob Salzer; Colin Sterckx; Stathis Vitouladitis; Andrea Zanetti
+pp: NCS | Adrien Arbalestrier; Gonzalo Barriga; Augustin Basilavecchia; Giovanni Boldi; Emilie Despontin; Dima Fontaine; Loïc Honet; Wenbin Liu; Louan Mol; Georges Niget; Elise Paznokas; Sébastien Robert; Thomas Smoes; Wendi Tan
+pp: Nhà khoa học liên kết (affiliated scientist) | Jay Armas; Nicolas Boulanger; Andrea Campoleoni; Nathalie Deruelle; Adrien Druart; Guillaume Faye; Gaston Giribet; Gabriel Andres Piovano; Adam Pound; Alexander Sevrin

@@ -1,0 +1,39 @@
+@city chicago_il | Chicago, IL | -87.63, 41.88 | state=IL
+@inst University of Chicago — Enrico Fermi Institute và Department of Physics
+city: chicago_il
+type: university
+url: https://physics.uchicago.edu/
+research: Neutrino physics (DUNE, MicroBooNE, ICARUS), theoretical particle physics, Dark matter (XENON, DAMIC, DarkSide), accelerator physics.
+coverage: limited
+structure: University of Chicago — Enrico Fermi Institute và Department of Physics.
+structureUrl: https://physics.uchicago.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥3 bài ghi affiliation UChicago (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Neutrino physics (DUNE, MicroBooNE, ICARUS)
+parent: UChicago
+topics: Neutrino physics (DUNE, MicroBooNE, ICARUS)
+url: https://physics.uchicago.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Edward Blucher; David Schmitz; B.T. Fleming; Antonio Ereditato; Avinay Bhat; Domenico Franco; Matthew King; Thomas Wester; B.K. Stillwell; Lee Hagaman; Elise Hinkle; Yinrui Liu; Angela White; M. Jung; N. Rowe; L. Tung
+
+#unit Theoretical particle physics
+parent: UChicago
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.uchicago.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lian-Tao Wang; Carlos E.M. Wagner; Marcela Carena; Edward W. Kolb; Clay Cordova; Keisuke Harigaya; Aaron S. Chou; Gordan Krnjaic; Yunjia Bao; Yu Cheng; Jinwei Chu; Savan Kharel; Alberto Castellano; Gio Leone; Dhong Yeon Cheong; Sarunas Verner
+
+#unit Dark matter (XENON, DAMIC, DarkSide)
+parent: UChicago
+topics: Dark matter (XENON, DAMIC, DarkSide)
+url: https://physics.uchicago.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Luca Grandi; Juan Estrada; Emanuele Angelino; David Anton Martin; Lanqing Yuan; Julian Cuevas-Zepeda; Joseph Noonan; Luo Meng; Paolo Salomone; R. Halliday
+
+#unit Accelerator physics
+parent: UChicago
+topics: Accelerator science và technology (arXiv physics.acc-ph)
+url: https://physics.uchicago.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UChicago%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Young-Kee Kim
+

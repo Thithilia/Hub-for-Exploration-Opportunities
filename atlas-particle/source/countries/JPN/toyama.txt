@@ -1,0 +1,18 @@
+@city toyama | Toyama | 137.19, 36.70 | state=Toyama
+@inst University of Toyama — Department of Physics
+city: toyama
+type: university
+url: https://www.u-toyama.ac.jp/en/
+research: TH, Super-K và DET.
+coverage: limited
+structure: University of Toyama — Department of Physics.
+structureUrl: https://www.u-toyama.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation University of Toyama (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit TH, Super-K và DET
+parent: University of Toyama
+topics: TH, Super-K và DET
+url: https://www.u-toyama.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22University%20of%20Toyama%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jisuke Kubo; Motoko Fujiwara; Yuuki Nakano; A. Yankelevich; Yoshiaki Seino
+

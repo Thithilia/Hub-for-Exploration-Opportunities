@@ -1,0 +1,265 @@
+{
+ "cities": [
+  {
+   "id": "yerevan",
+   "city": "Yerevan",
+   "coordinates": [
+    44.51,
+    40.18
+   ],
+   "institutions": [
+    {
+     "name": "A. Alikhanyan National Science Laboratory (Yerevan Physics Institute)",
+     "type": "institute",
+     "research": "CMS, ATLAS, ALICE, DUNE, hadron physics (JLab, ePIC), theoretical physics.",
+     "url": "https://www.aanl.am/",
+     "coverage": "limited",
+     "structure": "Experimental Physics Division và Theoretical Physics Division, AANL.",
+     "structureUrl": "https://www.aanl.am/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Yerevan Phys. Inst.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chỉ ghi người Armenia trong danh sách CMS; nhiều tác giả CMS khác chỉ ghi AANL là affiliation phụ.",
+     "units": [
+      {
+       "name": "Hadron physics (ePIC, JLab)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "Hadron physics (ePIC, JLab)",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hrachya Marukyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Artur Hoghmrtsyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "A. Mkrtchyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "H. Mkrtchyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "V. Tadevosyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "CMS",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Armen Tumasyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aram Hayrapetyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Arzunik Gevorgyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "ATLAS",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Siranush Asatryan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "ALICE",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Smbat Grigoryan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "DUNE",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ara Ioannisian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AANL",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.aanl.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ruben Mkrtchyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Armen Poghosyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Hasmik Poghosyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Martín Molina",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20Phys.%20Inst.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Yerevan State University — Faculty of Physics",
+     "type": "university",
+     "research": "Quantum field theory in curved spacetime, Casimir effect, integrable systems.",
+     "url": "https://www.ysu.am/en",
+     "coverage": "limited",
+     "structure": "Department of Theoretical Physics, Faculty of Physics, YSU.",
+     "structureUrl": "https://www.ysu.am/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Yerevan State U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yerevan State University",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.ysu.am/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "A.A. Saharian",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "R.M. Avagyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tigran Hakobyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Tigran A. Petrosyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "G.V. Mirzoyan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yerevan%20State%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ARM",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

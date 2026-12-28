@@ -1,0 +1,32 @@
+@city toyonaka | Toyonaka | 135.46, 34.80 | state=Osaka
+@inst Osaka University — Department of Physics
+city: toyonaka
+type: university
+url: https://www.phys.sci.osaka-u.ac.jp/en/
+research: ATLAS, Theoretical particle physics, COMET, ACC và DET.
+coverage: limited
+structure: Osaka University — Department of Physics.
+structureUrl: https://www.phys.sci.osaka-u.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Osaka University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Osaka University
+topics: ATLAS
+url: https://www.phys.sci.osaka-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Osaka%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tatsuya Masubuchi; Minoru Hirose; Hajime Nanjo; Rikuto Arakida; Kosuke Itabashi; Rina Kugo; Lakmin Wickremasinghe
+
+#unit Theoretical particle physics
+parent: Osaka University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.sci.osaka-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Osaka%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tetsuya Onogi; Satoshi Yamaguchi; Hidenori Fukaya; Ryosuke Sato; Kanato Goto; Yu Hamada; Jun-ichi Sakamoto; Naoto Kan; Tatsuya Yamaoka; Takumu Yamanaka; Mohammad Aghaie
+
+#unit COMET, ACC và DET
+parent: Osaka University
+topics: COMET, ACC và DET
+url: https://www.phys.sci.osaka-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Osaka%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kazuki Ueno; Taiga Toda; Miki Fukutome
+

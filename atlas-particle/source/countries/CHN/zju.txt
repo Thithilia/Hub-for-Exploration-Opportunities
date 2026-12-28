@@ -1,0 +1,32 @@
+@city hangzhou | Hangzhou | 120.15, 30.27 | state=Zhejiang
+@inst Zhejiang University — Zhejiang Institute of Modern Physics
+city: hangzhou
+type: university
+url: https://www.zju.edu.cn/english/
+research: CMS, Theoretical particle physics, Detector R&D và instrumentation.
+coverage: limited
+structure: Zhejiang University — Zhejiang Institute of Modern Physics.
+structureUrl: https://www.zju.edu.cn/english/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Zhejiang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit CMS
+parent: Zhejiang University
+topics: CMS
+url: https://www.zju.edu.cn/english/
+src: https://inspirehep.net/literature?q=aff%20%22Zhejiang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Meng Xiao; Zhen Lin; Chenfeng Lu; Zhangqier Wang
+
+#unit Theoretical particle physics
+parent: Zhejiang University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.zju.edu.cn/english/
+src: https://inspirehep.net/literature?q=aff%20%22Zhejiang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Li Lin Yang; Koichi Hattori; Norimi Yokozaki; Ellis Ye Yuan; Zhiyi Li; Zhen Xu; Yu-Kun Yan; Bo Wang; Zhongjie Huang; Wei Gu; Hjalte Frellesvig; Wei-Yang Lai; Hong-Ying Jin; Mingxing Luo
+
+#unit Detector R&D và instrumentation
+parent: Zhejiang University
+topics: Detector development, instrumentation
+url: https://www.zju.edu.cn/english/
+src: https://inspirehep.net/literature?q=aff%20%22Zhejiang%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tengfei Wu; Kangchen Xiong; Minhui Yang; Xiao-yu Chen
+

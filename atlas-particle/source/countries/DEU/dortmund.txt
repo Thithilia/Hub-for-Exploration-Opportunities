@@ -1,0 +1,40 @@
+@city dortmund | Dortmund | 7.41, 51.49
+
+@inst Technische Universität Dortmund (Fakultät Physik)
+city: dortmund
+type: university
+url: https://physik.tu-dortmund.de/en/research/research-focus-particle-physics/
+research: LHCb (rare decays, CP violation, charm, phân tích thời gian thực, tracker SciFi), ATLAS (top quark, semiconductor detectors ITk), astroparticle physics (IceCube, MAGIC/CTA); lý thuyết flavour physics và physics beyond the Standard Model (Hiller), neutrino (Päs).
+coverage: partial
+structure: Khoa Vật lý với trọng tâm particle physics: nhóm Albrecht (LHCb) và nhóm Emmy Noether Mitzel, nhóm Kröninger (ATLAS), lý thuyết T3/T4; hợp tác "Color meets Flavor" với Bonn và Siegen.
+structureUrl: https://physik.tu-dortmund.de/en/research/research-focus-particle-physics/
+scope: Nhóm Albrecht, Mitzel và Kröninger liệt kê đầy đủ theo trang thành viên (12/2026), bỏ thư ký và sinh viên. Lý thuyết và astroparticle physics mới ghi trưởng nhóm.
+
+#unit LHCb (Albrecht) và nhóm Emmy Noether (Mitzel)
+parent: Fakultät Physik
+topics: LHCb: rare decays, CP violation, charm physics, QCD và astroparticle physics, trigger thời gian thực; detector R&D scintillating fibres; medical physics.
+url: https://e5.physik.tu-dortmund.de/en
+src: https://e5.physik.tu-dortmund.de/en/group/working-group-albrecht/ ; https://e5.physik.tu-dortmund.de/en/group/junior-research-group-mitzel/
+p: Johannes Albrecht | Giáo sư (Heisenberg); trưởng nhóm
+p: Dominik Mitzel | Trưởng nhóm Emmy Noether
+pp: PD | Dirk Wiedner; Maik Becker; Alessandro Scarabotto; Lukas Witola; Felix Riehn; Mick Mulder; Fuat Üstüner; Carolina Da Silva Bolognani
+pp: NCS | Jannis Speer; Jan Peter Wagner; Noah Behling; Jonas Rönsch; Marco Colonna; Leandra Moeser; Johannes Wintz; Tobias Knospe; Katharina Popp; Lorenzo Nisi; Theodor Zies; Lukas Bertsch; Piera Battista; Nicholas Oldman; Tom Troska; Thomas Ogasa; Riana Shaba; Donata Osthues; Luca Balzani; Christopher Breitfeld
+
+#unit ATLAS và technology transfer (Kröninger)
+parent: Fakultät Physik
+topics: ATLAS: top quark physics, effective field theory; semiconductor detectors cho nâng cấp ITk; medical physics và technology transfer.
+url: https://kroeninger-group.physik.tu-dortmund.de/en/
+src: https://kroeninger-group.physik.tu-dortmund.de/en/group/members/
+p: Kevin Kröninger | GS
+pp: PD | Katrin Albrecht; Marta Baselga Bacardit; Tobias Bisanz; Carsten Daniel Burgard; Abdelkhalek Hammi; Uwe Krämer; Marco Menen; Maria Perganti; Jens Weingarten
+pp: NCS | Janina Bolles; Lucas Cremer; Ian Benjamin Crosby Conget; Chiara Deponte; Niklas Düser; Faiz Ishaqzai; DongYoung Jeong; Andria Michael; André Pousette; Julian Marco Schlimbach; Helen Thews; Giulia Vallari; Janna Zoe Vischer
+p: Mike Richard Muschak | Kỹ thuật viên
+
+#unit Lý thuyết và astroparticle physics
+parent: Fakultät Physik
+topics: Flavour physics, rare decays và charm, an toàn tiệm cận (Hiller); neutrino và physics beyond the Standard Model (Päs); astroparticle physics IceCube, MAGIC/CTA (Rhode).
+url: https://physik.tu-dortmund.de/en/research/research-focus-particle-physics/
+src: https://physik.tu-dortmund.de/en/research/research-focus-particle-physics/
+p: Gudrun Hiller | GS (Theoretische Physik IV)
+p: Heinrich Päs | GS (Theoretische Physik III)
+p: Wolfgang Rhode | GS (astroparticle physics)

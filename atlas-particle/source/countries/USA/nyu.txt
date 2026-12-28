@@ -1,0 +1,24 @@
+@inst New York University — Center for Cosmology and Particle Physics
+city: new_york_ny
+type: university
+url: https://physics.as.nyu.edu/
+research: ATLAS, TH (CCPP).
+coverage: limited
+structure: New York University — Center for Cosmology and Particle Physics.
+structureUrl: https://physics.as.nyu.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation NYU (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: NYU
+topics: ATLAS
+url: https://physics.as.nyu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22NYU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Allen Irving Mincer; Andrew Haas; Rostislav Konoplich; Zubair Bhatti; Matthew Drnevich; J.K. K. Liu; Sebastian Rutherford Colmenares; Edison James Weik; Yiming Abulaiti; Patrick Rieck
+
+#unit TH (CCPP)
+parent: NYU
+topics: TH (CCPP)
+url: https://physics.as.nyu.edu/
+src: https://inspirehep.net/literature?q=aff%20%22NYU%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Neal Weiner; Massimo Porrati; Matthew Kleban; Gaston Giribet; Monica Pate; Grant N. Remmen; Subir Sachdev; Luis A. Anchordoqui; Marius Kongsore; Yifan Wang; Joshua N. Benabou; Shadi Ali Ahmad; Ahmed Almheiri; Cameron Norton; Oleksandr Diatlyk; Anna M. Suliga; Qianshu Lu; Hannah Banks
+

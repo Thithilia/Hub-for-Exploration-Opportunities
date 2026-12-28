@@ -1,0 +1,4912 @@
+{
+ "cities": [
+  {
+   "id": "gwangju",
+   "city": "Gwangju",
+   "coordinates": [
+    126.91,
+    35.18
+   ],
+   "institutions": [
+    {
+     "name": "Chonnam National University — Department of Physics",
+     "type": "university",
+     "research": "CMS, Super-Kamiokande, Theoretical particle physics, Detector R&D và instrumentation, SND, Belle II.",
+     "url": "https://physics.jnu.ac.kr/",
+     "coverage": "limited",
+     "structure": "Chonnam National University — Department of Physics.",
+     "structureUrl": "https://physics.jnu.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chonnam Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "CMS",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dong Ho Moon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Gyeonghwan Bak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Piljun Gwak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyunchul Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hakseong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seonghak Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junhu Seo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Super-Kamiokande",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "Super-Kamiokande",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Da Eun Jung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Ryeong Gyoon Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Byeongsu Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "M.C. Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "C.S. Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jae Sik Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Chan Beom Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cheong Heo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junkyo Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Eungyu Yun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Insung Yeo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Myoung Youl Pac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SND",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "SND",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Y.G. Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chonnam National University",
+       "topics": "Belle II",
+       "url": "https://physics.jnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyung Kwang Joo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chonnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Gwangju"
+  },
+  {
+   "id": "jinju",
+   "city": "Jinju",
+   "coordinates": [
+    128.1,
+    35.15
+   ],
+   "institutions": [
+    {
+     "name": "Gyeongsang National University — Department of Physics",
+     "type": "university",
+     "research": "SND, Theoretical particle physics, Belle II.",
+     "url": "https://www.gnu.ac.kr/eng/",
+     "coverage": "limited",
+     "structure": "Gyeongsang National University — Department of Physics.",
+     "structureUrl": "https://www.gnu.ac.kr/eng/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Gyeongsang Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "SND",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Gyeongsang National University",
+       "topics": "SND",
+       "url": "https://www.gnu.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S.H. Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         },
+         {
+          "name": "K.Y. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         },
+         {
+          "name": "J.Y. Sohn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         },
+         {
+          "name": "C.S. Yoon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Gyeongsang National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.gnu.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chilong Lin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Gyeongsang National University",
+       "topics": "Belle II",
+       "url": "https://www.gnu.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "E.-J. Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Gyeongsang%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "South Gyeongsang"
+  },
+  {
+   "id": "incheon",
+   "city": "Incheon",
+   "coordinates": [
+    126.65,
+    37.45
+   ],
+   "institutions": [
+    {
+     "name": "Inha University — Department of Physics",
+     "type": "university",
+     "research": "ALICE, Theoretical particle physics.",
+     "url": "https://physics.inha.ac.kr/",
+     "coverage": "limited",
+     "structure": "Inha University — Department of Physics.",
+     "structureUrl": "https://physics.inha.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Inha U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Inha University",
+       "topics": "ALICE",
+       "url": "https://physics.inha.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Min Jung Kweon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Jin Hee Yoon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Hyun-Chul Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Jaeyoon Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Soyeon Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Younghoo Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Giyeong Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "June-Young Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Vit Kucera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Seungju Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Hyeong-Woo Noh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Seunghwan Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Inha University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.inha.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nurmukhammad Rakhimov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Ki-Hoon Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Hyeon-Dong Son",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Hui-Jae Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         },
+         {
+          "name": "Yongwoo Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Inha%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Incheon"
+  },
+  {
+   "id": "jeonju",
+   "city": "Jeonju",
+   "coordinates": [
+    127.13,
+    35.85
+   ],
+   "institutions": [
+    {
+     "name": "Jeonbuk National University — Department of Physics",
+     "type": "university",
+     "research": "ALICE, PHENIX, Theoretical particle physics, DUNE, J-PARC E.",
+     "url": "https://physics.jbnu.ac.kr/",
+     "coverage": "limited",
+     "structure": "Jeonbuk National University — Department of Physics.",
+     "structureUrl": "https://physics.jbnu.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Jeonbuk Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jeonbuk National University",
+       "topics": "ALICE",
+       "url": "https://physics.jbnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eun Joo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyeongbin Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seoyoung Noh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jonghan Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyeonjin Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junlee Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jaehyuck Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jeonbuk National University",
+       "topics": "PHENIX",
+       "url": "https://physics.jbnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "J.B. Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "G.H. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "S.R. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jeonbuk National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.jbnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wan-Il Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         },
+         {
+          "name": "Pouya Bakhti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jeonbuk National University",
+       "topics": "DUNE",
+       "url": "https://physics.jbnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seodong Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "J-PARC E",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Jeonbuk National University",
+       "topics": "J-PARC E",
+       "url": "https://physics.jbnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jung Hun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Jeonbuk%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "North Jeolla"
+  },
+  {
+   "id": "daejeon",
+   "city": "Daejeon",
+   "coordinates": [
+    127.36,
+    36.37
+   ],
+   "institutions": [
+    {
+     "name": "Chungnam National University — Department of Physics",
+     "type": "university",
+     "research": "COSINE, Theoretical particle physics, IceCube.",
+     "url": "https://plus.cnu.ac.kr/",
+     "coverage": "limited",
+     "structure": "Chungnam National University — Department of Physics.",
+     "structureUrl": "https://plus.cnu.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chungnam Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chungnam National University",
+       "topics": "COSINE",
+       "url": "https://plus.cnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jong-Chul Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "M.K. Son",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chungnam National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://plus.cnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chang Sub Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jong-Hyun Yoon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         },
+         {
+          "name": "Chang Hyeon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IceCube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chungnam National University",
+       "topics": "IceCube",
+       "url": "https://plus.cnu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "K. Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chungnam%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute for Basic Science (IBS) — CTPU, CUP và CAPP",
+     "type": "institute",
+     "research": "TH (Center for Theoretical Physics of the Universe, CTPU), CEPC, Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE), Super-Kamiokande, Detector R&D và instrumentation.",
+     "url": "https://www.ibs.re.kr/eng.do",
+     "coverage": "limited",
+     "structure": "Institute for Basic Science (IBS) — CTPU, CUP và CAPP.",
+     "structureUrl": "https://www.ibs.re.kr/eng.do",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation IBS, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "TH (Center for Theoretical Physics of the Universe, CTPU)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IBS",
+       "topics": "TH (Center for Theoretical Physics of the Universe, CTPU)",
+       "url": "https://www.ibs.re.kr/eng.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kiwoon Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sang Hui Im",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Seokhoon Yun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Myeonghun Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Tae Hyun Jung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Chang Sub Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sören Kotlewski",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Yuhang Zhu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Fumio Uchida",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Boris Betancourt Kamenetskaia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Rinku Maji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sougata Ganguly",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Seodong Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Jung Woo Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sudhakantha Girmohanta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Chui-Fan Kong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Qianhang Ding",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sung Hak Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Jiayi Wu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Adil Jueid",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Siyao Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Dongwook Ghim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Jinzheng Li",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Yi Chung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "CEPC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IBS",
+       "topics": "CEPC",
+       "url": "https://www.ibs.re.kr/eng.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "Huayang Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Jin Sun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IBS",
+       "topics": "Dark matter và neutrino (Center for Underground Physics — COSINE, AMoRE)",
+       "url": "https://www.ibs.re.kr/eng.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stephen Lars Olsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Hye-Jin Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Kyungwon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "SungHyun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Kyoung-Duck Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Dong Geon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Sungjin Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Olga Gileva",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "E.J. Jeon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "W.G. Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "E.K. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "InSoo Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "MyeongJae Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "K.A. Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Gyunho Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "Won Kyung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Super-Kamiokande",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IBS",
+       "topics": "Super-Kamiokande",
+       "url": "https://www.ibs.re.kr/eng.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "N. Iovine",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IBS",
+       "topics": "Detector development, instrumentation",
+       "url": "https://www.ibs.re.kr/eng.do",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gowoon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         },
+         {
+          "name": "E. Sala",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22IBS%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Advanced Institute of Science and Technology (KAIST) — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://physics.kaist.ac.kr/",
+     "coverage": "limited",
+     "structure": "Korea Advanced Institute of Science and Technology (KAIST) — Department of Physics.",
+     "structureUrl": "https://physics.kaist.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation KAIST, Taejon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KAIST",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.kaist.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hye-Sung Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Minho Son",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Jaewon Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Sungwoo Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Hongseok Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Hyejung Moon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Jehyun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Paul Luis Roehl",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Qiang Jia",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "MinSu Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Young-Jin Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Yu Cheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Sungjoon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Shuailiang Ge",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         },
+         {
+          "name": "Minseok Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22KAIST%2C%20Taejon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Institute of Science and Technology Information (KISTI) — Global Science experimental Data hub Center",
+     "type": "institute",
+     "research": "ALICE, DUNE, Belle II.",
+     "url": "https://www.kisti.re.kr/eng/",
+     "coverage": "limited",
+     "structure": "Korea Institute of Science and Technology Information (KISTI) — Global Science experimental Data hub Center.",
+     "structureUrl": "https://www.kisti.re.kr/eng/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation KISTI, Daejeon (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KISTI",
+       "topics": "ALICE",
+       "url": "https://www.kisti.re.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Byungyun Kong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+         },
+         {
+          "name": "Geonmo Ryu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KISTI",
+       "topics": "DUNE",
+       "url": "https://www.kisti.re.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kihyeon Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KISTI",
+       "topics": "Belle II",
+       "url": "https://www.kisti.re.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kihong Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22KISTI%2C%20Daejeon%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Daejeon"
+  },
+  {
+   "id": "daegu",
+   "city": "Daegu",
+   "coordinates": [
+    128.61,
+    35.89
+   ],
+   "institutions": [
+    {
+     "name": "Kyungpook National University — Department of Physics",
+     "type": "university",
+     "research": "CMS, COSINE, Theoretical particle physics, ePIC, Detector R&D và instrumentation, Belle II.",
+     "url": "https://physics.knu.ac.kr/",
+     "coverage": "limited",
+     "structure": "Kyungpook National University — Department of Physics.",
+     "structureUrl": "https://physics.knu.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyungpook Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "CMS",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chang-Seong Moon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Young Do Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sezen Sekmen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seokhyeon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Joon-Bin Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Deokhyeong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sunil Manohar Dogra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jieun Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Bongho Tae",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Yu Chul Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jongyeob Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Taiwoo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hakseong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Min Sang Ryu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "COSINE",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hongjoo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jaeyoung Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Nguyen Thanh Luan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jungsic Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sedong Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "L.T. Truc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Changhyun Ahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Ho-Meoyng Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Kyu Jung Bae",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Minsu Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seokhoon Yun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Kirill M. Semenov-Tian-Shansky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Yongwoo Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Bhoomika Pandya",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ePIC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "ePIC",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Shin Hyung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Changhui Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "T. Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dongwoo Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Wonjun Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junseop Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         },
+         {
+          "name": "SeoBeom Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyungpook National University",
+       "topics": "Belle II",
+       "url": "https://physics.knu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kookhyun Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyungpook%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Daegu"
+  },
+  {
+   "id": "busan",
+   "city": "Busan",
+   "coordinates": [
+    129.08,
+    35.23
+   ],
+   "institutions": [
+    {
+     "name": "Pusan National University — Department of Physics",
+     "type": "university",
+     "research": "ALICE, Theoretical particle physics, Detector R&D và instrumentation, ePIC.",
+     "url": "https://physics.pusan.ac.kr/",
+     "coverage": "limited",
+     "structure": "Pusan National University — Department of Physics.",
+     "structureUrl": "https://physics.pusan.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Pusan Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Pusan National University",
+       "topics": "ALICE",
+       "url": "https://physics.pusan.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "In Kwon Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sanghoon Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junbeom Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Changhwan Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Meike Charlotte Danisch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Su-Jeong Ji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Minjae Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyunji Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jongho Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jaehyeok Ryu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Krista Lizbeth Smith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jeongsu Bok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Chong Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jongin Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jihye Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Pusan National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.pusan.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deog Ki Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Pusan National University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.pusan.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hangil Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         },
+         {
+          "name": "Kyungrim Woo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ePIC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Pusan National University",
+       "topics": "ePIC",
+       "url": "https://physics.pusan.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoonha Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Pusan%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Busan"
+  },
+  {
+   "id": "pohang",
+   "city": "Pohang",
+   "coordinates": [
+    129.36,
+    36.02
+   ],
+   "institutions": [
+    {
+     "name": "Asia Pacific Center for Theoretical Physics (APCTP)",
+     "type": "institute",
+     "research": "Theoretical particle physics.",
+     "url": "https://www.apctp.org/",
+     "coverage": "limited",
+     "structure": "Asia Pacific Center for Theoretical Physics (APCTP).",
+     "structureUrl": "https://www.apctp.org/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation APCTP, Pohang (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "APCTP",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.apctp.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hee-Cheol Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Sang Pyo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Shohei Okawa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Daniele Bielli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Hyun-Sik Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Aritra Banerjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Heribertus Bayu Hartanto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Ki-Seok Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Yue-Hui Yao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Souvik Bera",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Samson Clymton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Chengcheng Han",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Jinn-Ouk Gong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Aditya Jain",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Atsushi Naruko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Tingyuan Jiang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Matti Järvinen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         },
+         {
+          "name": "Donny Dwiputra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22APCTP%2C%20Pohang%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Pohang University of Science and Technology (POSTECH) — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://physics.postech.ac.kr/",
+     "coverage": "limited",
+     "structure": "Pohang University of Science and Technology (POSTECH) — Department of Physics.",
+     "structureUrl": "https://physics.postech.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation POSTECH (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "POSTECH",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.postech.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ki-Seok Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Seung-il Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Hyeon Jung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Hyun-Sik Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Jin Mo Bok",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Debangshu Mukherjee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Heribertus Bayu Hartanto",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Samson Clymton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Daniele Bielli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Yoon-Seok Choun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Shohei Okawa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Matti Järvinen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         },
+         {
+          "name": "Seung-Jong Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22POSTECH%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "North Gyeongsang"
+  },
+  {
+   "id": "suwon",
+   "city": "Suwon",
+   "coordinates": [
+    126.98,
+    37.29
+   ],
+   "institutions": [
+    {
+     "name": "Sungkyunkwan University (SKKU) — Department of Physics",
+     "type": "university",
+     "research": "ALICE, CMS, Neutrino physics (Super-K/Hyper-K, IceCube), SND, Theoretical particle physics, PHENIX, Belle II.",
+     "url": "https://physics.skku.edu/",
+     "coverage": "limited",
+     "structure": "Sungkyunkwan University (SKKU) — Department of Physics.",
+     "structureUrl": "https://physics.skku.edu/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sungkyunkwan U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "ALICE",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hyun-Yong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Joonsuk Bae",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Yunseul Bae",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Wooseok Ham",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Beomkyu Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Sangwoo Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Yongwook Baek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Dongguk Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "CMS",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Intae Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Younghoon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Minuk Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Neutrino physics (Super-K/Hyper-K, IceCube)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "Neutrino physics (Super-K/Hyper-K, IceCube)",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "E. Kwon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "S. Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "MyeongJae Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "J.W. Seo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "T. Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "S. Minji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "C.D. Rho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "M. Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SND",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "SND",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ki-Young Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "S.M. Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoonbai Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         },
+         {
+          "name": "Erdenebulgan Lkhagvadorj",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "PHENIX",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "June-Young M. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SKKU",
+       "topics": "Belle II",
+       "url": "https://physics.skku.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyungho Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sungkyunkwan%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Gyeonggi"
+  },
+  {
+   "id": "seoul",
+   "city": "Seoul",
+   "coordinates": [
+    126.95,
+    37.46
+   ],
+   "institutions": [
+    {
+     "name": "Chung-Ang University — Department of Physics",
+     "type": "university",
+     "research": "DUNE, CMS, IceCube, BESIII, COSINE, Theoretical particle physics, Detector R&D và instrumentation.",
+     "url": "https://physics.cau.ac.kr/",
+     "coverage": "limited",
+     "structure": "Chung-Ang University — Department of Physics.",
+     "structureUrl": "https://physics.cau.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Chung-Ang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "DUNE",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kim Siyeon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Sunwoo Gwon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Suhyeon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Mehedi Masud",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Hokyeong Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Juseong Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Yujin Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "CMS",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyeongpil Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Younghoon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IceCube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "IceCube",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chang Hyon Ha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Hani Kimku",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "BESIII",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "BESIII",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stephen Lars Olsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Seonghyun Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Amit Pathak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "COSINE",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jinyoung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Byoung-cheol Koh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hyun Min Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Jun-Ho Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Rojalin Padhan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Sarif Khan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Chung-Ang University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.cau.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jaemin Seo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Jongseok Chung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "TongZhou Huang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Minsu Kwak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         },
+         {
+          "name": "Sihyun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Chung-Ang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Ewha Womans University — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics, PHENIX, COSINE.",
+     "url": "https://physics.ewha.ac.kr/",
+     "coverage": "limited",
+     "structure": "Ewha Womans University — Department of Physics.",
+     "structureUrl": "https://physics.ewha.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Ewha Women's U., Seoul (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ewha Womans University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.ewha.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Changrim Ahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "Jinn-Ouk Gong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "Kang-Sin Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "Perseas Christodoulidis",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ewha Womans University",
+       "topics": "PHENIX",
+       "url": "https://physics.ewha.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dae-Yun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "K.I. Hahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "J. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "I.H. Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         },
+         {
+          "name": "S.Y. Han",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ewha Womans University",
+       "topics": "COSINE",
+       "url": "https://physics.ewha.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "I.S. Hahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ewha%20Women%27s%20U.%2C%20Seoul%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Hanyang University — Department of Physics",
+     "type": "university",
+     "research": "CMS, Theoretical particle physics, PHENIX, Belle II, SBND.",
+     "url": "https://physics.hanyang.ac.kr/",
+     "coverage": "limited",
+     "structure": "Hanyang University — Department of Physics.",
+     "structureUrl": "https://physics.hanyang.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Hanyang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hanyang University",
+       "topics": "CMS",
+       "url": "https://physics.hanyang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tae Jeong Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Ece Asilar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Francesco Carnevali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Jieun Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Yeonsu Ryou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Juhee Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Tianyu Justin Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Dong Hyun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Jeremie Alexandre Merlin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hanyang University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.hanyang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sang-Jin Sin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Ji-Seong Chae",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Jae-Hyuk Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Taewon Yuk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Yi-Li Wang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hanyang University",
+       "topics": "PHENIX",
+       "url": "https://physics.hanyang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "B.H. Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "J.S. Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "Yeonsu Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "M.S. Ryu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hanyang University",
+       "topics": "Belle II",
+       "url": "https://physics.hanyang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yuji Unno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         },
+         {
+          "name": "HanEol Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SBND",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hanyang University",
+       "topics": "SBND",
+       "url": "https://physics.hanyang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "S.B. Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Hanyang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Kyung Hee University — Department of Physics",
+     "type": "university",
+     "research": "CMS, Theoretical particle physics, Detector R&D và instrumentation.",
+     "url": "https://physics.khu.ac.kr/",
+     "coverage": "limited",
+     "structure": "Kyung Hee University — Department of Physics.",
+     "structureUrl": "https://physics.khu.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kyung Hee U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyung Hee University",
+       "topics": "CMS",
+       "url": "https://physics.khu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Junghwan Goh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Jeonghyeon Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Seungjin Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyung Hee University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.khu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nakwoo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Ioannis Papadimitriou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Junggi Yoon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Euihun Joung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Tung Tran",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Vatsal Garg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Edoardo Colombo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Enrico Turetta",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Himanshu Parihar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "J.A. Rosabal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Vinay Malvimat",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Yena Suk",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Sinong Liu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Hyundong Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Byoungjoon Ahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyung Hee University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.khu.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hyunho Hwang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         },
+         {
+          "name": "Wonsang Hwang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Kyung%20Hee%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea Institute for Advanced Study (KIAS)",
+     "type": "institute",
+     "research": "Theoretical particle physics, IceCube.",
+     "url": "https://www.kias.re.kr/",
+     "coverage": "limited",
+     "structure": "Korea Institute for Advanced Study (KIAS).",
+     "structureUrl": "https://www.kias.re.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea Inst. Advanced Study, Seoul (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KIAS",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.kias.re.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pyungwon Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Eung Jin Chun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Piljin Yi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Kwang Sik Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Hyun-Chul Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Kyung-Sun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Jaehyeok Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Minsung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Jiakang Bao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Kiyoharu Kawana",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Bin Xu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Yu-Hui Zheng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Yuan Yin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Joern Kersten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Ahmed Hammad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Adil Jueid",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Shaun D. Hampton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Pantelis Panopoulos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Gideon Vos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Sanjoy Mandal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Sungjoon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Raymundo Ramos",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Seodong Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Taewook Youn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Seong Chan Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Merlin Reichard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Chang Sub Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Ban Lin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Jaehoon Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         },
+         {
+          "name": "Tabasum Rahnuma",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IceCube",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KIAS",
+       "topics": "IceCube",
+       "url": "https://www.kias.re.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jinheung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20Inst.%20Advanced%20Study%2C%20Seoul%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Konkuk University — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics.",
+     "url": "https://physics.konkuk.ac.kr/",
+     "coverage": "limited",
+     "structure": "Konkuk University — Department of Physics.",
+     "structureUrl": "https://physics.konkuk.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Konkuk U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Konkuk University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.konkuk.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jeonghyeon Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+         },
+         {
+          "name": "Jong-Phil Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+         },
+         {
+          "name": "Jamil Muhammad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+         },
+         {
+          "name": "Dongjoo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+         },
+         {
+          "name": "Farzana Ahmad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Konkuk%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Korea University — Department of Physics",
+     "type": "university",
+     "research": "CMS, Hadron physics (J-PARC E-experiments), Theoretical particle physics, Belle II, ALICE, PHENIX / sPHENIX, COSINE, Detector R&D và instrumentation.",
+     "url": "https://physics.korea.ac.kr/",
+     "coverage": "limited",
+     "structure": "Korea University — Department of Physics.",
+     "structureUrl": "https://physics.korea.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Korea U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "CMS",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sung Wook Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Sang-Wook Han",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Seungkyu Ha",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Byeong Jin Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Joongheon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Kyong Sei Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Seungkwon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Jayashri Padmanaban",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Bayu Adi Nugraha Putra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Jae Hyeok Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Hoyong Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Sungwoong Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Hadron physics (J-PARC E-experiments)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "Hadron physics (J-PARC E-experiments)",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jung Keun Ahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Hyun-Yong Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "D.H. Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Byung Min Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Seongbae Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Junegone Chay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Hyukjung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Soo-hyeon Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Alexander Rothkopf",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "Belle II",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eunil Won",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "YongHeon Ahn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "ALICE",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seungcheol Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Seungwoo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Naseem Bouchhar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Adrian Fereydon Nassirpour",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX / sPHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "PHENIX / sPHENIX",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sung Keun Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Chaeyeon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Jaein Hwang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "COSINE",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Byeong Rok Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         },
+         {
+          "name": "Hyangkyu Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Korea University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.korea.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eun-San Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Korea%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sejong University — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "CMS, ALICE, Theoretical particle physics, ePIC, STAR.",
+     "url": "https://www.sejong.ac.kr/eng/",
+     "coverage": "limited",
+     "structure": "Sejong University — Department of Physics and Astronomy.",
+     "structureUrl": "https://www.sejong.ac.kr/eng/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sejong U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sejong University",
+       "topics": "CMS",
+       "url": "https://www.sejong.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lida Kalipoliti",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Yechan Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Hyunchul Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Yeonjoon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Byeonghak Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Seunghwan Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Jeongho Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sejong University",
+       "topics": "ALICE",
+       "url": "https://www.sejong.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Saehanseul Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Naseem Bouchhar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Seung-Han Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Adrian Fereydon Nassirpour",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         },
+         {
+          "name": "Geunyoung Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sejong University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://www.sejong.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daekyoung Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ePIC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sejong University",
+       "topics": "ePIC",
+       "url": "https://www.sejong.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gunn Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "STAR",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sejong University",
+       "topics": "STAR",
+       "url": "https://www.sejong.ac.kr/eng/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jeongmyung Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sejong%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Seoul National University — Department of Physics and Astronomy",
+     "type": "university",
+     "research": "CMS, ALICE, Neutrino physics (Super-K/Hyper-K), Theoretical particle physics, COSINE, Detector R&D và instrumentation, PHENIX.",
+     "url": "https://physics.snu.ac.kr/en",
+     "coverage": "limited",
+     "structure": "Seoul National University — Department of Physics and Astronomy.",
+     "structureUrl": "https://physics.snu.ac.kr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul Natl. U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "CMS",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Un Ki Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Inkyu Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Ian James Watson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jaehyeok Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Won Jun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyunyong Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jae Sung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Taehyun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Young Wan Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sang Hyun Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jason Sang Hun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Byung Hun Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jongwon Shin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Inseok Yoon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seung-Sup B. Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "John Leslie Almond",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Ji Hwan Bhyun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sung Bin Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyon San Seo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sungjung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Dong Hyun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Woohyeon Heo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Wonseok Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Youn Jung Roh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyukjoon Kwon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Minseok Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Da Young Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Byeonghak Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Younghoon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "ALICE",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "In Kwon Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Eun Joo Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Junghoon Justin Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Minwoo James Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Changhwan Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Meike Charlotte Danisch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Su-Jeong Ji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyeongbin Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyunji Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seong-Yeop Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seoyoung Noh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jongho Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jaehyeok Ryu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Krista Lizbeth Smith",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyeong Won Yu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Neutrino physics (Super-K/Hyper-K)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "Neutrino physics (Super-K/Hyper-K)",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jonghee Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Sunghoon Jung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "M. Jo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "J.Y. Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sin Kyu Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Soo-Jong Rey",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Kabgyun Jeong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Hyunwoo Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Huijoon Sohn",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Dongmin Gang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Byoungyoon Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seokhyeon Song",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Seungjoo Baek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Jae Hyeok Chang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "Augniva Ray",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "COSINE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "COSINE",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seunghwan Choi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         },
+         {
+          "name": "H.W. Joo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Detector R&D và instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "Detector development, instrumentation",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Myeonghun Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Seoul National University",
+       "topics": "PHENIX",
+       "url": "https://physics.snu.ac.kr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seong Hyeon Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20Natl.%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Sogang University — Department of Physics và CQUeST",
+     "type": "university",
+     "research": "TH (incl. CQUeST).",
+     "url": "https://physics.sogang.ac.kr/",
+     "coverage": "limited",
+     "structure": "Sogang University — Department of Physics và CQUeST.",
+     "structureUrl": "https://physics.sogang.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Sogang U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "TH (incl. CQUeST)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sogang University",
+       "topics": "TH (incl. CQUeST)",
+       "url": "https://physics.sogang.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bum-Hoon Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Jeong-Hyuck Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Stefano Scopel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Wontae Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Sugumi Kanno",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Mu-In Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Y.M. Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Soumya Adhikari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Junho Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Somyadip Thakur",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Sourav Roychowdhury",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Abhishek Roy",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Prasenjit Sanyal",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Sangheon Yun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Chanyoung Joung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Geum Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Gaurav Tomar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Sojeong Cheong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Hun Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Myungseok Eune",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Mungon Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         },
+         {
+          "name": "Sunghyun Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Sogang%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Seoul — Department of Physics",
+     "type": "university",
+     "research": "CMS, Theoretical particle physics.",
+     "url": "https://physics.uos.ac.kr/",
+     "coverage": "limited",
+     "structure": "University of Seoul — Department of Physics.",
+     "structureUrl": "https://physics.uos.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Seoul U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Seoul",
+       "topics": "CMS",
+       "url": "https://physics.uos.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Inkyu Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Ian James Watson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Jason Sang Hun Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Woohyeon Heo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Woojin Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Dong Hyun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Seulgi Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Youn Jung Roh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Da Young Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Byeonghak Ko",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Yunjae Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Simone Calzaferri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Seungjin Yang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Yechan Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Jeremie Alexandre Merlin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Jeewon Heo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Seoul",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.uos.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dongsu Bak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Sang-Heon Yi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Andreas Gustavsson",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         },
+         {
+          "name": "Mungon Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Seoul%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Yonsei University — Department of Physics",
+     "type": "university",
+     "research": "CMS, ALICE, PHENIX, Belle II, Theoretical particle physics, ePIC.",
+     "url": "https://physics.yonsei.ac.kr/",
+     "coverage": "limited",
+     "structure": "Yonsei University — Department of Physics.",
+     "structureUrl": "https://physics.yonsei.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Yonsei U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "CMS",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hwi Dong Yoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Simone Calzaferri",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Guk Cho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Yun Eo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Kyuyeong Hwang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Haeun Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Bobae Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Dongwoon Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Sang Hwan Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Giovanni Mocellin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Kyeongpil Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "ALICE",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Youngjoon Kwon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Younghoon Han",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Yoonha Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Jaeyoung Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Taejun Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Tae Yong Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "PHENIX",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "PHENIX",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seung-Joo Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Sanghoon Lim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Jiwan Kang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "J.H. Do",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "T. Moon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "Belle II",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chong Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Hyungseok Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seong Chan Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Masahide Yamaguchi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Sechul Oh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Joern Kersten",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Liliana Velasco-Sevilla",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Jiakang Bao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Dongwook Lee",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Aaron Park",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Gyeonghyun Min",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Dibyakrupa Sahoo",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Jongheon Baek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Gihwan Nam",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Yongsoo Jho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Hyeonseong Jung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Juhee Hong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Gábor Balassa",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Kyoungsik Kim",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         },
+         {
+          "name": "Hyeongock Yun",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ePIC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yonsei University",
+       "topics": "ePIC",
+       "url": "https://physics.yonsei.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Seo Yun Jang",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Yonsei%20U.%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Seoul"
+  },
+  {
+   "id": "ulsan",
+   "city": "Ulsan",
+   "coordinates": [
+    129.19,
+    35.57
+   ],
+   "institutions": [
+    {
+     "name": "Ulsan National Institute of Science and Technology (UNIST) — Department of Physics",
+     "type": "university",
+     "research": "Theoretical particle physics, DUNE.",
+     "url": "https://physics.unist.ac.kr/",
+     "coverage": "limited",
+     "structure": "Ulsan National Institute of Science and Technology (UNIST) — Department of Physics.",
+     "structureUrl": "https://physics.unist.ac.kr/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UNIST, Ulsan (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves và cosmic-ray / gamma-ray astronomy. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNIST",
+       "topics": "Particle phenomenology, QFT, lattice QCD, string theory",
+       "url": "https://physics.unist.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rak-Kyeong Seong",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+         },
+         {
+          "name": "Juno Kwon",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+         },
+         {
+          "name": "Benjamin Suzzoni",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+         },
+         {
+          "name": "Minsung Kho",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DUNE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNIST",
+       "topics": "DUNE",
+       "url": "https://physics.unist.ac.kr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "M. Chung",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22UNIST%2C%20Ulsan%22"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "Ulsan"
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-27",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ); state = tỉnh / thành phố (do / si).",
+ "listSource": "https://inspirehep.net/"
+}

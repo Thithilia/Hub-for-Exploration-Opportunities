@@ -1,0 +1,523 @@
+{
+ "cities": [
+  {
+   "id": "ljubljana",
+   "city": "Ljubljana",
+   "coordinates": [
+    14.51,
+    46.06
+   ],
+   "institutions": [
+    {
+     "name": "Jožef Stefan Institute — Experimental Particle Physics (F9) và Theoretical Physics (F1)",
+     "type": "institute",
+     "research": "ATLAS (silicon detectors, ITk, radiation hardness, distributed computing, ML), Belle II (ARICH, RICH, flavour physics), Pierre Auger Observatory, detector development (LGAD, medical imaging), flavour physics phenomenology, BSM, lattice QCD, neutrino mass models.",
+     "url": "https://www-f9.ijs.si/en/",
+     "coverage": "partial",
+     "structure": "Department of Experimental Particle Physics (F9) và Department of Theoretical Physics (F1), Jožef Stefan Institute; nhiều thành viên đồng thời là giảng viên Faculty of Mathematics and Physics, University of Ljubljana.",
+     "structureUrl": "https://www-f9.ijs.si/en/staff/",
+     "scopeNote": "F9: đủ theo trang Staff của F9 (12/2026), chức danh theo học hàm ghi trên trang (Prof./Assoc. Prof./Asst. Prof./Dr.; MR = young researcher → NCS), xếp vào ATLAS/Belle II theo INSPIRE; bỏ thư ký và kỹ thuật viên. F1 (theory): chỉ từ INSPIRE-HEP, không chức danh.",
+     "units": [
+      {
+       "name": "ATLAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Experimental Particle Physics (F9), Jožef Stefan Institute",
+       "topics": "ATLAS, silicon tracking, ITk, radiation hardness, LGAD, distributed computing, machine learning",
+       "url": "https://www-f9.ijs.si/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrej Filipčič",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Borut Paul Kerševan",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Marko Mikuž",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Bojan Hiti",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Igor Mandić",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Miha Muškinja",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Andrej Gorišek",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Gregor Kramberger",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Tadej Novak",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Jakob Novak",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Judita Mamužić",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Iskra Velkovska",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Jan Gavranovič",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Jernej Debevc",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Lenart Jerala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Muhammad Basir Khan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Zoja Rokavec",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Boštjan Maček",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Vladimir Cindro",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Miha Mali",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Alissa Shirley-Ann Howard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-f9.ijs.si/en/staff/",
+         "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Belle II",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Experimental Particle Physics (F9), Jožef Stefan Institute",
+       "topics": "Belle II, ARICH/RICH detectors, flavour physics, charm, CP violation",
+       "url": "https://www-f9.ijs.si/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rok Pestotnik",
+          "role": "Head of Department (GS)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Marko Starič",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Samo Korpar",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Peter Križan",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Boštjan Golob",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Luka Šantelj",
+          "role": "Phó giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Marko Bračko",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Tomaž Podobnik",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Rok Dolenec",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Eldar Ganiev",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Gaetano de Marino",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Ihor Prudiiev",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Andrej Seljak",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Andrej Lozar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Krištof Špenko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-f9.ijs.si/en/staff/",
+         "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Other F9 research (detector R&D, Pierre Auger, medical imaging)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Experimental Particle Physics (F9), Jožef Stefan Institute",
+       "topics": "Photodetectors, Cherenkov detectors, PET/medical imaging, Pierre Auger Observatory",
+       "url": "https://www-f9.ijs.si/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Danilo Zavrtanik",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Marko Zavrtanik",
+          "role": "Giáo sư",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Andrej Studen",
+          "role": "Giảng viên",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Dejan Žontar",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Blaž Leban",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Gašper Razdevšek",
+          "role": "Researcher (Dr.)",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Ajda Osterman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Alenka Pipuš",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Aljaž Hvala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Andraž Tomšič",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Anja Novosel",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Boris Gardinovački",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Connor Michael Pecar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Frank Grijalva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Maj Leandro Klančnik Kunstelj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Marko Puklavec",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Matic Orehar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         },
+         {
+          "name": "Paul Feichtinger",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www-f9.ijs.si/en/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-f9.ijs.si/en/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics (F1)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Theoretical Physics (F1), Jožef Stefan Institute",
+       "topics": "Flavour physics, BSM, neutrino mass, lattice QCD, cosmology-particle interface",
+       "url": "https://www.ijs.si/ijsw/F1",
+       "researchers": {
+        "people": [
+         {
+          "name": "Svjetlana Fajfer",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Borut Bajc",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jernej F. Kamenik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Sasa Prelovsek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nejc Košnik",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Miha Nemevšek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Luka Leskovec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Aleks Smolkovič",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Jonathan Kriewald",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eric Lescano",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Songshaptak De",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lorenzo Ubaldi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Shaikh Saad",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Lovre Pavičić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Katarina Trailović",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "António Torres Manso",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Patrick D. Bolton",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zachary Polonsky",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Yutaro Shoji",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Pietro Baratella",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Stefan%20Inst.%2C%20Ljubljana%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Ljubljana — Faculty of Mathematics and Physics",
+     "type": "university",
+     "research": "Holography, relativistic hydrodynamics, QFT.",
+     "url": "https://www.fmf.uni-lj.si/en/",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Mathematics and Physics, University of Ljubljana.",
+     "structureUrl": "https://www.fmf.uni-lj.si/en/",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Ljubljana U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Chỉ ghi người không trùng với Jožef Stefan Institute.",
+     "units": [
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMF, University of Ljubljana",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.fmf.uni-lj.si/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sašo Grozdanov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ljubljana%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Alexander Soloviev",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ljubljana%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mendrit Latifi",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ljubljana%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivan Vujmilovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Ljubljana%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Ljubljana%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SVN",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

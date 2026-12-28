@@ -1,0 +1,5 @@
+@country CHN
+checked: 2026-12-23
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ); state = tỉnh / thành phố trực thuộc trung ương.
+listSource: https://inspirehep.net/

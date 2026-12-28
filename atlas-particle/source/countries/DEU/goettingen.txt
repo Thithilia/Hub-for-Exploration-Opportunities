@@ -1,0 +1,29 @@
+@city goettingen | Göttingen | 9.93, 51.54
+
+@inst Georg-August-Universität Göttingen (II. Physikalisches Institut)
+city: goettingen
+type: university
+url: https://www.uni-goettingen.de/de/II.+Physikalisches+Institut/9.html
+research: ATLAS (top quark physics, Higgs, lepton tau, pixel detector ITk), Belle II (pixel detector DEPFET), machine learning và tính toán trong particle physics.
+coverage: full
+structure: II. Physikalisches Institut – Institute of Nuclear and Particle Physics; các nhóm Quadt, Frey, Lai và giáo sư trẻ chung với DESY Thibaud Humair.
+structureUrl: https://www.uni-goettingen.de/de/mitarbeiter/550261.html
+scope: Danh sách đầy đủ theo trang Mitarbeitende của viện (12/2026), bỏ thư ký, sinh viên cử nhân/thạc sĩ/hè và nhân viên hành chính.
+
+#unit Experimental particle physics (Quadt, Frey, Lai, Humair)
+parent: II. Physikalisches Institut
+topics: ATLAS: top quark, Higgs, tau; detector upgrade pixel ITk; Belle II; machine learning.
+url: https://www.uni-goettingen.de/de/II.+Physikalisches+Institut/9.html
+src: https://www.uni-goettingen.de/de/mitarbeiter/550261.html
+p: Arnulf Quadt | Giáo sư; trưởng ghế Experimental particle physics (ATLAS)
+p: Ariane Frey | Giáo sư; giám đốc điều hành viện (Belle II)
+p: Stan Lai | GS (ATLAS)
+p: Thibaud Humair | Giáo sư trẻ (chung với DESY)
+p: Ralf Bernhard | Privatdozent
+p: Jörn Große-Knetter | Giáo sư ngoài biên chế (apl. Prof.)
+p: Markus Keil | Privatdozent (CERN)
+p: Benjamin Schwenker | Privatdozent
+x: Gerald Eigen | Nhà khoa học khách mời (CERN)
+pp: Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc) | Baida Achkar; Marcello Bindi; Yannik Buch; Maximilian Maria Horzela; Karsten Koeneke; Steffen Korn; Inga Lakomiec; Ali Skaf; André Wilhahn; Sebastian Wozniewski
+pp: NCS | Nana Chychkalo; Ruben Förster; Niklas Grün; Lukas Herzberg; Ughur Mammadzada; Marcel Niemeyer; Timo Pospiech; Athul Sudhakar Ponnu; Philipp Rincke; Nico Schiel; Tim Schlömer; Daniel Torres Arza
+pp: Kỹ thuật viên | Marcel Barz; Andrey Eger; Janek Kluge; Rüdiger Widera

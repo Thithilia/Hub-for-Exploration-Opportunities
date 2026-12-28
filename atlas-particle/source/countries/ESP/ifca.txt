@@ -1,0 +1,26 @@
+@city santander | Santander | -3.85, 43.44
+@inst Instituto de Física de Cantabria (IFCA) — CSIC và Universidad de Cantabria
+city: santander
+type: institute
+url: https://ifca.unican.es/
+research: CMS (muon system và alignment, Higgs, top quark, BSM searches, Spanish Tier-2), silicon detector R&D cho future colliders (LGADs, HL-LHC timing layers, ETL), machine learning và distributed computing cho HEP.
+coverage: full
+structure: Centro mixto của CSIC và Universidad de Cantabria; research line Experimental HEP and Instrumentation (Particle Physics and Instrumentation), bên cạnh astrophysics, cosmology, computing và các mảng khác.
+structureUrl: https://ifca.unican.es/en-us/Paginas/Experimental-HEP-and-Instrumentation.aspx
+scope: Theo danh sách thành viên công khai của IFCA (bảng MembersIFCA mà trang nhóm dùng để hiển thị, 12/2026), chỉ giữ người thuộc research line Experimental HEP and Instrumentation / Particle Physics / High Energy Physics and Instrumentation. Chức danh lấy từ trường "puesto de trabajo" của danh sách.
+
+#unit Experimental HEP and Instrumentation
+parent: IFCA
+topics: CMS, muon alignment, silicon detectors, LGAD, HL-LHC timing, Higgs, top quark, BSM.
+url: https://ifca.unican.es/en-us/Paginas/Experimental-HEP-and-Instrumentation.aspx
+src: https://ifca.unican.es/en-us/Paginas/Experimental-HEP-and-Instrumentation.aspx
+p: Jonatan Piedra Gómez | Deputy director (Laboral fijo, UC)
+pp: GS | Francisco Matorras Weinig; Alberto Ruiz Jimeno
+pp: Research professor (theo danh sách IFCA) | Gervasio Gómez Gramuglio; Celso Martínez Rivero; Luca Scodellaro; Iván Vila Álvarez
+pp: Associate professor | Marcos Fernández García
+p: Rocío Vilar Cortabitarte | University professor
+pp: Ramón y Cajal fellow | Alicia Calderón Tazón; Pablo Martínez Ruiz del Árbol
+p: Javier Andrés Brochero Cifuentes | PD
+pp: Researcher (theo danh sách IFCA) | Jordi Duarte Campderros; Jesús Manuel Vizán García; Nuria Castello Mor; Sergio Blanco Fernández; Alberto Arteche González
+pp: Contract personnel | Francisco Javier González Sánchez; Richard William Jaramillo Echeverría; Rubén López Ruiz; Andrés Molina Ribagorda; Carlos Pobes Aranda; Sandeep Bhowmik; Cristian Quintana San Emeterio; Diego Rosich Velarde
+pp: NCS | Pablo Matorras Cuevas; Agustín Lantero Barreda; Clara Lasaosa García; Efrén Navarrete Ramos; Miguel Ruíz Granda

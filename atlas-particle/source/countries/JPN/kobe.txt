@@ -1,0 +1,32 @@
+@city kobe | Kobe | 135.24, 34.73 | state=Hyogo
+@inst Kobe University — Department of Physics
+city: kobe
+type: university
+url: https://www.phys.sci.kobe-u.ac.jp/
+research: ATLAS, Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON), Theoretical particle physics.
+coverage: limited
+structure: Kobe University — Department of Physics.
+structureUrl: https://www.phys.sci.kobe-u.ac.jp/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kobe University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: Kobe University
+topics: ATLAS
+url: https://www.phys.sci.kobe-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yuji Yamazaki; Hisaya Kurashige; Atsuhiko Ochi; Junpei Maeda; Ryugo Mizuhiki; Satoshi Higashino
+
+#unit Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON)
+parent: Kobe University
+topics: Neutrino và dark matter (Super-K/Hyper-K, T2K, XENON)
+url: https://www.phys.sci.kobe-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yasuo Takeuchi; Kentaro Miuchi; Shigeki Aoki; Hiroshi Ito; Atsumu Suzuki; S.-i. Wada; H. Zhong; S. Aoyama; H. Bambara; Y. Inaba; M. Nishigami; T. Sone; Y. Takagi; K. Kadota
+
+#unit Theoretical particle physics
+parent: Kobe University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.phys.sci.kobe-u.ac.jp/
+src: https://inspirehep.net/literature?q=aff%20%22Kobe%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ryusuke Jinno; Shogo Matake; Wataru Chiba; Natsumi Ikeno; Masashi Kawahira
+

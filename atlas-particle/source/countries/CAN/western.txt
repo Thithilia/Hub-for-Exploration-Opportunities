@@ -1,0 +1,18 @@
+@city london_on | London, ON | -81.27, 43.01 | state=ON
+@inst Western University — Department of Applied Mathematics và Physics
+city: london_on
+type: university
+url: https://www.uwo.ca/physics/
+research: Theoretical particle physics.
+coverage: limited
+structure: Western University — Department of Applied Mathematics và Physics.
+structureUrl: https://www.uwo.ca/physics/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Western (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Western
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://www.uwo.ca/physics/
+src: https://inspirehep.net/literature?q=aff%20%22Western%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alex Buchel; D.G.C. McKeon
+

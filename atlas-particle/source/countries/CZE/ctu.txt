@@ -1,0 +1,45 @@
+@inst Czech Technical University in Prague — FNSPE và IEAP
+city: prague
+type: university
+url: https://www.fjfi.cvut.cz/en/
+research: ATLAS (IEAP: Timepix/ATLAS-TPX, luminosity; FNSPE: jets, top quark), heavy-ion physics (ALICE, STAR, PHENIX, ePIC), neutrino physics (DUNE, KM3NeT, Baikal-GVD, SuperNEMO), COMPASS, theoretical physics (QCD và saturation, heavy-ion theory, mathematical physics, integrable models).
+coverage: limited
+structure: Faculty of Nuclear Sciences and Physical Engineering (FNSPE/FJFI: Department of Physics) và Institute of Experimental and Applied Physics (IEAP/ÚTEF), Czech Technical University in Prague.
+structureUrl: https://www.fjfi.cvut.cz/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Prague, Tech. U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ nuclear structure theory. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit ATLAS
+parent: CTU Prague
+topics: ATLAS, Timepix, luminosity, top quark, jets
+url: https://www.fjfi.cvut.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Stanislav Pospisil; Andre Sopczak; Zdenek Hubacek; Vic Vacek; Petr Jacka; Benedikt Ludwig Bergmann; Karel Smolek; Petr Smolyanskiy; Kamil Augsten; Petr Fiedler; Ondrej Matousek; Miroslav Myska; Radek Novotny; Vlasios Petousis; Lukas Vicenik; Ota Zaplatilek; Azad Afandizada; Babar Ali; Viktoriia Lysenko; Henry Day-Hall
+
+#unit Heavy-ion physics (ALICE, STAR, PHENIX)
+parent: CTU Prague
+topics: ALICE, STAR, PHENIX, ePIC, ultraperipheral collisions, quark-gluon plasma
+url: https://www.fjfi.cvut.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jesus Guillermo Contreras Nuno; Jaroslav Bielcik; Michal Broz; Petr Chaloupka; Jana Bielcikova; Karel Safarik; Vaclav Vrba; Barbara Trzeciak; Jaroslav Adam; Katarina Krizkova Gajdosova; Roman Lavicka; Daniel Battistini; Raffaele Del Grande; Roberta Ferioli; Sara Haidlova; Vendulka Humlova; Diana Maria Janik; Jakub Juracka; Alexian Marc Lejeune; Mariia Paroviak; Solangel Rojas Torres; David Grund; Tomas Herman; D. Berezovska; Jakub Ceska; Gabriel Dale-Gau; David Kapukchyan; Ondrej Lomicky; Oliver Matonoha; Subhadip Pal; Alexandr Prozorov; Lukas Holub; Veronika Prozorova; Tomas Truhlar; Ayanabha Das; Petr Gallus; M. Virius; O. Javakhishvili
+
+#unit Neutrino physics (DUNE, KM3NeT, Baikal-GVD)
+parent: CTU Prague
+topics: DUNE, KM3NeT, Baikal-GVD, SuperNEMO
+url: https://www.fjfi.cvut.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | I. Štekl; Yu. A. Shitov; F. Mamedov; Z. Beňušová; E. Eckerová; R. Dvornický; Petr Mánek; Vaclav Kus; Jiri Franc; Anna Gartman; Michaela Zabloudil
+
+#unit COMPASS
+parent: CTU Prague
+topics: COMPASS, AMBER, data acquisition
+url: https://www.fjfi.cvut.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | V. Jary; K. Lavickova; J. Nový; M. Zemko
+
+#unit Theoretical physics
+parent: CTU Prague
+topics: QCD saturation, heavy-ion theory, quantum field theory, mathematical physics, gravitation
+url: https://www.fjfi.cvut.cz/en/
+src: https://inspirehep.net/literature?q=aff%20%22Prague%2C%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Boris Tomášik; Iurii Karpenko; J. Nemchik; J. Cepila; Ladislav Hlavatý; Petr Jizba; Ivo Petr; Petr Novotný; Peter Lichard; Adam Smetana; Filip Blaschke; Marek Matas; Jaroslava Obertova; A. Ridzikova; Bithika Karmakar; H. B. Câmara; Tereza Lehečková
+

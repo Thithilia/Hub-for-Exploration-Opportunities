@@ -1,0 +1,18 @@
+@city trondheim | Trondheim | 10.40, 63.43
+@inst Norwegian University of Science and Technology (NTNU) — Department of Physics
+city: trondheim
+type: university
+url: https://www.ntnu.edu/physics
+research: Theoretical particle và astroparticle physics: QCD phase diagram, cosmic rays và high-energy neutrinos, Casimir physics.
+coverage: limited
+structure: Department of Physics, NTNU (Trondheim).
+structureUrl: https://www.ntnu.edu/physics
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Norwegian U. Sci. Tech." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle và astroparticle physics
+parent: NTNU
+topics: QCD at finite density, cosmic rays, neutrino astrophysics, Casimir effect
+url: https://www.ntnu.edu/physics
+src: https://inspirehep.net/literature?q=aff%20%22Norwegian%20U.%20Sci.%20Tech.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Jens O. Andersen; Michael Kachelrieß; Foteini Oikonomou; Iver H. Brevik; Mathias P. Nødtvedt; M. Aa. Solberg; Vittoria Vecchiotti; Egor Podlesnyi
+

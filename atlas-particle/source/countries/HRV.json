@@ -1,0 +1,570 @@
+{
+ "cities": [
+  {
+   "id": "zagreb",
+   "city": "Zagreb",
+   "coordinates": [
+    15.98,
+    45.81
+   ],
+   "institutions": [
+    {
+     "name": "Ruđer Bošković Institute — Laboratory for Particle Physics và Division of Theoretical Physics",
+     "type": "institute",
+     "research": "CMS (tracker, Higgs, BSM, top), ESSnuSB (neutrino physics), theoretical particle physics (hadron physics, flavour physics, perturbative QCD, string theory, noncommutative field theory, supergravity).",
+     "url": "https://www.irb.hr/eng",
+     "coverage": "partial",
+     "structure": "Laboratory for Particle Physics (Division of Experimental Physics) và Laboratory for Particle Physics and Cosmology / Laboratory for Theoretical Physics (Division of Theoretical Physics), Ruđer Bošković Institute (Zagreb).",
+     "structureUrl": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees",
+     "scopeNote": "CMS: đủ theo danh sách nhân viên Laboratory for Particle Physics (12/2026). Theory: chức danh theo trang Employees của Division of Theoretical Physics (chỉ đọc được trang đầu, A–I, phân trang không truy cập được); người còn lại từ INSPIRE-HEP. ESSnuSB: từ INSPIRE (Stipčević thuộc Photonics and Quantum Optics).",
+     "units": [
+      {
+       "name": "Laboratory for Particle Physics (CMS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Division of Experimental Physics, Ruđer Bošković Institute",
+       "topics": "CMS, silicon tracker, Higgs, BSM, top quark, hadron spectroscopy",
+       "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vuko Brigljević",
+          "role": "Head of laboratory",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Pedrame Bargassa",
+          "role": "Senior scientist",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Dinko Ferenček",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Tatjana Šuša",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Saša Ceci",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Krešimir Jakovčić",
+          "role": "Research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Antonija Utrobičić",
+          "role": "Research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Patrick Asenov",
+          "role": "Research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Kuldeep Deka",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Sacha Samson Nohan Cormenier",
+          "role": "Project associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Erwan Sebastien Larie-Kerboull",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Andrei Starodumov",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Bhakti Kanulal Chitroda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         },
+         {
+          "name": "Tania Robens",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irb.hr/eng/Divisions/Division-of-Experimental-Physics/Laboratory-for-particle-physics/Employees",
+         "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ESSnuSB và neutrino physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Division of Experimental Physics, Ruđer Bošković Institute",
+       "topics": "ESSnuSB, neutrino beams, CP violation",
+       "url": "https://www.irb.hr/eng",
+       "researchers": {
+        "people": [
+         {
+          "name": "Budimir Kliček",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mario Stipčević",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Doris Barčot",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "E. Abad Díaz",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Monojit Ghosh",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Leon Halić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Mahesh Jakkapu",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "B. Kovač",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Division of Theoretical Physics, Ruđer Bošković Institute",
+       "topics": "Hadron physics, flavour physics, perturbative QCD, string theory, higher gauge theory, noncommutative field theory, supergravity, BSM",
+       "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Blaženka Melić",
+          "role": "Head of laboratory",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Athanasios Chatzistavrakidis",
+          "role": "Head of laboratory",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Goran Duplančić",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Anđelo Samsarov",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Ivan Nišandžić",
+          "role": "Senior research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Alexandros Spyridon Arvanitakis",
+          "role": "Research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Danijel Jurman",
+          "role": "Research associate",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Andrea Gurgone",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Anjali Abirami Kugarajh",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Oleg Antipin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Jan Rosseel",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Rakhi Mahbubani",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Milivoj Uroić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         },
+         {
+          "name": "Mohamed Ouchemhou",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irb.hr/eng/Divisions/Division-of-Theoretical-Physics/Employees",
+         "https://inspirehep.net/literature?q=aff%20%22Boskovic%20Inst.%2C%20Zagreb%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Zagreb — Faculty of Science, Department of Physics",
+     "type": "university",
+     "research": "ALICE, hadron physics (GPDs, ePIC, PHENIX), n_TOF, theoretical particle physics (small-x QCD, neutrino mass, leptogenesis).",
+     "url": "https://www.phy.pmf.unizg.hr/en",
+     "coverage": "limited",
+     "structure": "Department of Physics, Faculty of Science, University of Zagreb.",
+     "structureUrl": "https://www.phy.pmf.unizg.hr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Zagreb U.\" / \"Zagreb U., Phys. Dept.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Zagreb",
+       "topics": "ALICE",
+       "url": "https://www.phy.pmf.unizg.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mirko Planinic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nikola Poljak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marko Husar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Nino Kovacic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "David Karatovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%2C%20Phys.%20Dept.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Hadron physics (PHENIX, n_TOF, ePIC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Zagreb",
+       "topics": "Hadron physics (PHENIX, n_TOF, ePIC)",
+       "url": "https://www.phy.pmf.unizg.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krešimir Kumerički",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "M. Makek",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "N. Vukman",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damir Bosnar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Petar Žugec",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%2C%20Phys.%20Dept.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics, University of Zagreb",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.phy.pmf.unizg.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sanjin Benić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Juraj Klarić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Boris Šarić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Raoul Serao",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "B. Zauner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Eric Andreas Vivoda",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Zagreb%20U.%2C%20Phys.%20Dept.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "city": "Split",
+   "coordinates": [
+    16.44,
+    43.51
+   ],
+   "institutions": [
+    {
+     "name": "University of Split — FESB và Faculty of Science",
+     "type": "university",
+     "research": "CMS (Higgs, ECAL), ALICE (computing), theoretical particle physics (GUTs, leptoquarks).",
+     "url": "https://www.fesb.unist.hr/en",
+     "coverage": "limited",
+     "structure": "FESB (Faculty of Electrical Engineering, Mechanical Engineering and Naval Architecture) và Faculty of Science, University of Split.",
+     "structureUrl": "https://www.fesb.unist.hr/en",
+     "scopeNote": "Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation \"Split Tech. U.\" / \"Split U.\" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.",
+     "units": [
+      {
+       "name": "CMS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Split",
+       "topics": "CMS",
+       "url": "https://www.fesb.unist.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nikola Godinovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ivica Puljak",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Damir Lelas",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Ana Sculac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Toni Sculac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marko Kovac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Andro Petkovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Duje Giljanovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Zeljko Antunovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Arijana Burazin Mišura",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Josip Musić",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Marina Prvan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Split%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "ALICE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Split",
+       "topics": "ALICE",
+       "url": "https://www.fesb.unist.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sven Gotovac",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Linda Vickovic",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Split%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      },
+      {
+       "name": "Theoretical particle physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Split",
+       "topics": "Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)",
+       "url": "https://www.fesb.unist.hr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilja Dorsner",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         },
+         {
+          "name": "Vladimir Tello",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://inspirehep.net/literature?q=aff%20%22Split%20Tech.%20U.%22%20and%20de%20%3E%202025-06",
+         "https://inspirehep.net/literature?q=aff%20%22Split%20U.%22%20and%20de%20%3E%202025-06"
+        ],
+        "note": "",
+        "checked": "2026-12-20"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HRV",
+ "checked": "2026-12-20",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://inspirehep.net/"
+}

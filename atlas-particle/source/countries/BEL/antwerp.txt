@@ -1,0 +1,22 @@
+@city antwerp | Antwerp (Antwerpen) | 4.40, 51.22
+@inst University of Antwerp — Particle Physics Group (EDF)
+city: antwerp
+type: university
+url: https://www.uantwerpen.be/en/research-groups/particle-physics-group/
+research: CMS (QCD, jets, forward physics, TMD parton distributions và Parton Branching method, charm-Higgs coupling), SoLid (sterile neutrinos tại SCK CEN, Mol), gravitational waves (Einstein Telescope, ETpathfinder, LIGO/Virgo stochastic background), phenomenology (3D hadron structure, Monte Carlo generators cho EIC).
+coverage: full
+structure: Research group của Department of Physics, Faculty of Science, campus Groenenborger.
+structureUrl: https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members
+scope: Theo trang PPG Members (12/2026); trang không ghi chức danh cho phần lớn thành viên (chỉ phân spokesperson, member, voluntary member, emeritus). Chức danh giáo sư lấy từ trang "Courses given by members".
+
+#unit Particle Physics Group
+parent: Department of Physics, UAntwerpen
+topics: CMS, SoLid, Einstein Telescope, ETpathfinder, TMD parton distributions, QCD phenomenology.
+url: https://www.uantwerpen.be/en/research-groups/particle-physics-group/
+src: https://www.uantwerpen.be/en/research-groups/particle-physics-group/organisation/members ; https://www.uantwerpen.be/en/research-groups/particle-physics-group/study-physics/courses-given-by-mem/
+p: Pierre Van Mechelen | Giáo sư, spokesperson
+pp: GS | Nick Van Remortel; Hans Van Haevermaet
+p: Alexander Sevrin | Giáo sư (thành viên, chính tại VUB)
+pp: Thành viên (danh sách nhóm không ghi chức danh) | Wim Beaumont; Stef Bordo; Ginevra De Lauretis; Federico De Lillo; Hugo Einsle; Tahys Janssen; Saikat Karmakar; Anoop Nagesh Koushik; Kumar Akhil Kukkadapu; Aleksandra Lelek; Pengbo Li; Fabrizio Norcia; Daniel Ocampo Henao; Fatima Zahra Raissouni; Romain Rougny; Pieter Taels; Josja Van Bever; Thomas Van Laer
+pp: Thành viên tự nguyện (voluntary member) | Igor Cherednikov; Hannes Jung
+pp: EM | Albert De Roeck; Eddi De Wolf

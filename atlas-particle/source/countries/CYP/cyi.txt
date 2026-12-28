@@ -1,0 +1,17 @@
+@inst The Cyprus Institute — Computation-based Science and Technology Research Center (CaSToRC)
+city: nicosia
+type: institute
+url: https://www.cyi.ac.cy/
+research: Lattice QCD, quantum computing for lattice field theory.
+coverage: limited
+structure: CaSToRC, The Cyprus Institute.
+structureUrl: https://www.cyi.ac.cy/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Cyprus Inst." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: The Cyprus Institute
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.cyi.ac.cy/
+src: https://inspirehep.net/literature?q=aff%20%22Cyprus%20Inst.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Karl Jansen; Giannis Koutsou; Andreas Athenodorou; Yan Li; Ferenc Pittler; Bhavna Prasad; Luis Alberto Rodriguez Chacon; Bolun Hu
+

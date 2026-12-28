@@ -1,0 +1,52 @@
+@inst Peking University — School of Physics
+city: beijing
+type: university
+url: https://english.phy.pku.edu.cn/
+research: Theoretical particle physics, CMS, CEPC, BESIII, LHCb, Detector R&D và instrumentation.
+coverage: limited
+structure: Peking University — School of Physics.
+structureUrl: https://english.phy.pku.edu.cn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Peking U. (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ cosmic-ray/gamma-ray astronomy (LHAASO, DAMPE, HERD), CMB (AliCPT), gravitational waves và astrophysics; danh sách lấy mẫu từ ~240 bài gần nhất mỗi cơ quan. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Peking University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ren-Jie Ying; Zhao-Long Zhang; Ao Tan; Mian Fu; Hong-Hao Zhuang; Dong-shan Jian; Bo-xuan Shi; Sheng-Qi Zhang; Bing-Hong Li; Cheng-en Liu; Ran Luo; Mingxuan Liu; Shan-Ming Ruan; Jinchang Liu; Jing Shu; Shengyi Guan; Jing-Zhe Song; Wei-Lin Wu; Shi-Lin Zhu; Zhengyuan Du; Tian Lin; Hao-Yang Cheng; Qi-Yuan Luo; Xin-Cheng Mao; Rui-Jun Huang; Xin-He Zheng; Liang-Zhen Wen; Jichen Pan; Hao Dang; Yongchao Liu; Zhenbang Gu; Bin Chen; Zezhou Hu; Haoyang Zhang; Leyun Gao; Yu Xu; Hong-Jian He; Yangyu Lu; Jinlong Dang; Haobo Yan; Zheng-Li Luo; Haotian Qi; Wen-Li Yuan; Alim Ruzi; Dongyi Yang; Chenxi Sun; Ding Yu Shao; Boyang Yu; Zhi-zhong Xing; Go Noshita; Rundong Fang; Jian-Ping Ma; Aoying Wang; Yanjie Zeng; Masanori Tanaka; Dao-Ming Mu; Cai-Ping Jia; Bin Yan; Qinjian Lou; Rongfeng Zhang; Jincheng Xu; Jinning Li; Dan Guo
+
+#unit CMS
+parent: Peking University
+topics: CMS
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yong Ban; Alexandra Carvalho Antunes De Oliveira; Sen Deng; Xinyue Geng; Botao Guo; Qianying Guo; Zongsheng He; Chuqiao Jiang; Andrew Michael Levin; Congqiao Li; Leyan Li; Qingyu Li; Yajun Mao; Sitian Qian; Claudio Quaranta; Xiaohu Sun; Dayong Wang; Jun-Chen Wang; Tianyu Justin Yang; Mingxuan Zhang; Yuzhe Zhao; Chen Zhou; Meng Xiao; Xuelong Qin; Antonios Agapitos; Heng Yang; Dawei Fu; Ruobing Jiang; Jiehan He; Liang-Qi Zhang; Chunyin Chen; Tianyu Mu
+
+#unit CEPC
+parent: Peking University
+topics: CEPC
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Hua Xing Zhu; Xu Feng; Qing-Hong Cao; Bo-Qiang Ma; Jingbiao Chen; Sibo Cheng; Zilin Dai; Zhongtian Dong; Zihan Gao; Jiankui Hao; Zixun Kou; Yuming Lin; Rui-Qing Xiao; Haoliang Ying
+
+#unit BESIII
+parent: Peking University
+topics: BESIII
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yan-Qing Ma; Xiaoqing Yuan; Jing-Jun Zhang; Xinyu Chai; Xiaoxuan Ding; Yuanning Gao; Chengzhi He; Xin-Qiang Li; Hongxiang Shen; Yun-Xuan Song; Jinfei Wu; Minghan Ye; Xudong Yu; Peng Zhang; Yixiang Li; Xiaopeng Xie; Jiazhen Yan; Peicheng Jiang; Xiaoyang Wang; Teng Xiang; Yun Zheng
+
+#unit LHCb
+parent: Peking University
+topics: LHCb
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Yongfeng Wang; Yousheng Zhang; Zhi-Cheng Yang; Zheng-Zheng Li; Liupan An; Shaokun Gong; Shuotian Lyu; Zeqing Mu; Mingkai Sun; Guanyue Wan; Yajing Wei; Xiao-Fei Yang; Mingrui Zhao; Zhihong Shen; Jianfeng Shen; Youpeng Wu; Tianhao Wu; Yuhang Cao; Chencheng Feng; Yury Guz; Yuyang Jiang; Anatoly Konoplyannikov; Yiheng Luo; Qucheng Qian; Tianze Rong; Yanfei Shang; Xingyu Tong; Chenxu Yu; Chenjia Zhang; Shuang Zheng; Tianwen Zhou; Xinchen Dai; Wenhua Hu; Miroslav Saur; Zhiyang Yuan
+
+#unit Detector R&D và instrumentation
+parent: Peking University
+topics: Detector development, instrumentation
+url: https://english.phy.pku.edu.cn/
+src: https://inspirehep.net/literature?q=aff%20%22Peking%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Zibo Qin; Siguang Wang
+

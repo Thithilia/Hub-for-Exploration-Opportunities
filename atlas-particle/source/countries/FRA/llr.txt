@@ -1,0 +1,126 @@
+@city palaiseau | Palaiseau | 2.21, 48.71 | -24, 4
+
+@inst LLR — Laboratoire Leprince-Ringuet (CNRS/IN2P3, École polytechnique)
+city: palaiseau
+type: institute
+url: https://llr.in2p3.fr/
+research: CMS tại LHC (Higgs, HGCAL), heavy ions tại CMS và EIC, LHCb, neutrino (T2K/Hyper-K), collider e+e− tương lai, gamma-ray astronomy (Fermi, H.E.S.S., CTAO), plasma acceleration.
+coverage: full
+structure: Phòng thí nghiệm hỗn hợp của CNRS/IN2P3 và École polytechnique (Viện Bách khoa Paris), chia theo nhóm thí nghiệm.
+structureUrl: https://llr.in2p3.fr/language/en/directory/
+scope: Theo danh bạ trên trang LLR (12/2026), bỏ nhân viên hành chính, kỹ thuật, thực tập sinh. Danh bạ gộp nhân viên biên chế và hợp đồng vào chung mục "Chercheur". Các trang cuối của danh bạ (họ từ S đến Z) được đọc lại bằng trình duyệt (12/2026); chức danh lấy từ trang hồ sơ của từng người.
+
+#unit Nhóm CMS
+parent: LLR
+topics: Data analysis CMS (Higgs, tau, searches for new physics), calorimeter độ phân giải cao HGCAL cho HL-LHC, trigger.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Ruth Amella Ranz | NCS
+p: Florian Beaudette | Nhà nghiên cứu (chercheur)
+p: Kirill Biriukov | NCS
+p: Flavia Cetorelli | Nhà nghiên cứu (chercheur)
+p: Claude Charlot | Nhà nghiên cứu (chercheur)
+p: Olivier Davignon | Nhà nghiên cứu (chercheur)
+p: Adinda de Wit | Nhà nghiên cứu (chercheur)
+p: Belén Duran Gonzalez | NCS
+p: Andrew Gilbert | Nhà nghiên cứu (chercheur)
+x: Ruobing Jiang | Khách mời dài hạn
+p: Mathieu Markovitch | Nhà nghiên cứu (chercheur)
+p: Christophe Ochando | Nhà nghiên cứu (chercheur)
+p: Stefano Pivato | NCS
+p: Léa-Maria Rabour | NCS
+p: Roberto Salerno | Nhà nghiên cứu (chercheur)
+p: Jean-Baptiste Sauvan | Nhà nghiên cứu (chercheur)
+p: Amina Zghiche | Nhà nghiên cứu (chercheur)
+p: Yves Sirois | Nhà nghiên cứu (chercheur)
+p: Gamze Sokmen Sahin | Nhà nghiên cứu (chercheur)
+p: Alexandre Zabi | Nhà nghiên cứu (chercheur)
+p: Yuekai Song | NCS
+p: Alper Tezcan | NCS
+p: Mijail Tokarev-Penaloza | NCS
+p: Bastien Voirin | NCS
+x: Alessandro Tarabini | Khách mời dài hạn
+p: Haider Zaidi | Chưa rõ chức danh (nguồn không phân loại)
+
+#unit Nhóm CMS & EPIC@EIC (heavy ions)
+parent: LLR
+topics: Heavy-ion collisions tại CMS (quark–gluon plasma) và thí nghiệm ePIC tại collider electron–ion EIC.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Raphael Granier de Cassagnac | Nhà nghiên cứu (chercheur)
+p: Matthew Nguyen | Nhà nghiên cứu (chercheur)
+p: Stepan Obraztsov | Nhà nghiên cứu (chercheur)
+p: Afnan Shatat | Nhà nghiên cứu (chercheur)
+p: Zoe Zaidan Cordero | NCS
+
+#unit Nhóm LHCb
+parent: LLR
+topics: Flavour physics và heavy hadrons tại LHCb, chương trình mục tiêu cố định SMOG.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Juliette Authier | NCS
+p: Vladislav Balagura | Nhà nghiên cứu (chercheur)
+p: Frederic Fleuret | Nhà nghiên cứu (chercheur)
+p: Qiuchan Lu | Nhà nghiên cứu (chercheur)
+p: Emilie Maurice | Giảng viên – nghiên cứu viên
+p: Élisabeth Niel | Nhà nghiên cứu (chercheur)
+p: Aleksandra Petkovic | NCS
+
+#unit Nhóm Physique des neutrinos
+parent: LLR
+topics: Neutrino oscillations với T2K và Hyper-Kamiokande, near detector ND280 và IWCD.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Margherita Buizza Avanzini | Nhà nghiên cứu (chercheur)
+p: Nicola Calabria | Nhà nghiên cứu (chercheur)
+p: Ahmed Chahlaoui | NCS
+x: Carrie Davis | Khách mời dài hạn
+p: Olivier Drapier | Nhà nghiên cứu (chercheur)
+p: Mathieu Ferey | NCS
+p: Zhuojun Hu | Nhà nghiên cứu (chercheur)
+p: Erwan Le Blevec | NCS
+p: Nicolas Lemaire | NCS
+p: Thomas Leplumey | NCS
+p: Thomas Mueller | Nhà nghiên cứu (chercheur)
+p: Kajetan Niewczas | Nhà nghiên cứu (chercheur)
+p: Pascal Paganini | Nhà nghiên cứu (chercheur)
+p: Jean-Baptiste Plancon | NCS
+p: Rory Ramsden | Nhà nghiên cứu (chercheur)
+
+#unit Nhóm FCC – collider e+e−
+parent: LLR
+topics: Highly granular calorimeter và thiết kế detector cho collider e+e− tương lai (FCC-ee).
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Vincent Boudry | Nhà nghiên cứu (chercheur)
+p: Jean-Claude Brient | Nhà nghiên cứu (chercheur)
+p: Hao Liang | Nhà nghiên cứu (chercheur)
+
+#unit Nhóm Astroparticle physics
+parent: LLR
+topics: High-energy gamma-ray astronomy và rất cao (Fermi-LAT, H.E.S.S., CTAO), gamma-ray polarimetry.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Denis Bernard | Nhà nghiên cứu (chercheur)
+p: Philippe Bruel | Nhà nghiên cứu (chercheur)
+x: Cara Dignam | KM
+p: Stephen Fegan | Nhà nghiên cứu (chercheur)
+p: Deirdre Horan | Nhà nghiên cứu (chercheur)
+p: Mathieu Jacobe de Naurois | Nhà nghiên cứu (chercheur)
+p: Alessandro Montanari | Nhà nghiên cứu (chercheur)
+p: Wassim Si Said | NCS
+
+#unit Nhóm Hadron và heavy ions
+parent: LLR
+topics: Hadron physics và heavy ions.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Piera Battista | Nhà nghiên cứu (chercheur)
+
+#unit Nhóm Plasma acceleration
+parent: LLR
+topics: Laser-plasma particle acceleration.
+url: https://llr.in2p3.fr/language/en/directory/
+src: https://llr.in2p3.fr/language/en/directory/
+p: Ahmed Houeibib | Nhà nghiên cứu (chercheur)
+p: Arnd Specka | Nhà nghiên cứu (chercheur)

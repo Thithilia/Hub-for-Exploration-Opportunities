@@ -1,0 +1,32 @@
+@city pittsburgh_pa | Pittsburgh, PA | -79.99, 40.44 | state=PA
+@inst University of Pittsburgh — Department of Physics and Astronomy (PITT PACC)
+city: pittsburgh_pa
+type: university
+url: https://www.physicsandastronomy.pitt.edu/
+research: ATLAS, Neutrino physics (DUNE, NOvA, MicroBooNE, CUORE), TH (PITT PACC).
+coverage: limited
+structure: University of Pittsburgh — Department of Physics and Astronomy (PITT PACC).
+structureUrl: https://www.physicsandastronomy.pitt.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Pitt (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit ATLAS
+parent: Pitt
+topics: ATLAS
+url: https://www.physicsandastronomy.pitt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Pitt%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Joseph Boudreau; Tae Min Hong; James Alfred Mueller; Marilena Bandieramonte; Riccardo Maria Bianchi; B.T. Carlson; Sergey Alexander Scoville; Joerg Stelzer; Rui Xue; Lining Mao; Rajat Gupta
+
+#unit Neutrino physics (DUNE, NOvA, MicroBooNE, CUORE)
+parent: Pitt
+topics: Neutrino physics (DUNE, NOvA, MicroBooNE, CUORE)
+url: https://www.physicsandastronomy.pitt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Pitt%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Donna Naples; Vittorio Paolone; Steven Dytman; Vladimir Savinov; W. Wu; Fengyi Gao; Saurav Saha; Dihan Senadheera; Amelia Camino; Matthew Judah; L. Cooper-Troendle; M.S. Ismail; P.T. Surukuchi
+
+#unit TH (PITT PACC)
+parent: Pitt
+topics: TH (PITT PACC)
+url: https://www.physicsandastronomy.pitt.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Pitt%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tao Han; Ayres Freitas; Brian Batell; Eric S. Swanson; Daniel Boyanovsky; Morgan E. Cassidy; Kun Cheng; Arnab Dasgupta; Amit Bhoonah; Francis M. Burk; Zahra Tabrizi; Samuel D. Homiller; Shahriyar Jafarzade; Swapnil Dutta; Akshay Ghalsasi
+

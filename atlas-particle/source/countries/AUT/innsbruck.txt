@@ -1,0 +1,41 @@
+@city innsbruck | Innsbruck | 11.39, 47.27
+@inst University of Innsbruck — Institute for Astro- and Particle Physics
+city: innsbruck
+type: university
+url: https://www.uibk.ac.at/en/astro/
+research: ATLAS (B physics, CP violation trong B_s decays, semi-rare B decays, detector software, Austrian Tier-2), gamma-ray astroparticle physics (H.E.S.S., CTAO), theoretical và computational astroparticle physics (cosmic-ray transport, AGN, neutrino sources).
+coverage: full
+structure: Các research group Experimental Particle Physics, Astroparticle Physics, Theoretical Astroparticle Physics và Computational Astroparticle Physics thuộc Institut für Astro- und Teilchenphysik, Faculty of Mathematics, Computer Science and Physics.
+structureUrl: https://www.uibk.ac.at/en/astro/staff/
+scope: Theo trang Staff của viện (12/2026), chỉ giữ các nhóm particle và astroparticle; bỏ astrophysics và nhân viên hành chính. Nhóm ATLAS bổ sung thêm các thành viên ATLAS ghi Innsbruck trên INSPIRE-HEP (từ 06/2025) nhưng không có trên trang Staff.
+
+#unit Experimental Particle Physics (ATLAS)
+parent: Institut für Astro- und Teilchenphysik
+topics: ATLAS, B physics, CP violation, Tier-2 computing.
+url: https://www.uibk.ac.at/en/astro/research/experimental-particle-physics/
+src: https://www.uibk.ac.at/en/astro/staff/ ; https://inspirehep.net/literature?q=aff%20%22Innsbruck%20U.%22%20and%20de%20%3E%202025-06
+p: Dietmar Kuhn | GS
+p: Emmerich Kneringer | PGS
+p: Anatoli Romaniouk | Senior scientist
+pp: EM | Peter Girtler; Gerald Rudolph
+p: Emanuel Oswald | NCS
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alexander Thaler; Alexander J. Pfleger; Michael Bauer; Carlo Varni
+
+#unit Astroparticle Physics (H.E.S.S., CTAO)
+parent: Institut für Astro- und Teilchenphysik
+topics: H.E.S.S., CTAO, gamma-ray astronomy.
+url: https://www.uibk.ac.at/en/astro/
+src: https://www.uibk.ac.at/en/astro/staff/
+p: Olaf Reimer | GS
+p: Markus Holler | Senior scientist
+p: Qixin Yu | PD
+pp: NCS | Josefine Hessl; Tobias Preis; Sebastian Panny; Julia Thaler
+
+#unit Theoretical và Computational Astroparticle Physics
+parent: Institut für Astro- und Teilchenphysik
+topics: Cosmic-ray transport, AGN, high-energy neutrinos, numerical astroparticle physics.
+url: https://www.uibk.ac.at/en/astro/
+src: https://www.uibk.ac.at/en/astro/staff/
+p: Anita Reimer | GS
+p: Ralf Kissmann | PGS
+pp: NCS | Frans van der Merwe; Manuel Rocamora; Stefan Kis; Andrés Ramirez

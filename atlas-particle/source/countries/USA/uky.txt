@@ -1,0 +1,25 @@
+@city lexington_ky | Lexington, KY | -84.50, 38.04 | state=KY
+@inst University of Kentucky — Department of Physics and Astronomy
+city: lexington_ky
+type: university
+url: https://pa.as.uky.edu/
+research: Precision physics (Muon g-2, nEDM) và STAR, TH (incl. lattice QCD).
+coverage: limited
+structure: University of Kentucky — Department of Physics and Astronomy.
+structureUrl: https://pa.as.uky.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kentucky (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit Precision physics (Muon g-2, nEDM) và STAR
+parent: Kentucky
+topics: Precision physics (Muon g-2, nEDM) và STAR
+url: https://pa.as.uky.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kentucky%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Tim Gorringe; Wesley Gohn; Brad Plaster; Renee Fatemi; Ritwika Chakraborty; Anna Driutti; Sean Foster; Fang Han; Ran Hong; Laura Kelton; Abel Lorente Campos; Joseph Peck; Alexander Tewsley-Booth; Andrew Mullins; Dmitry Kalinkin; Christopher Larson; Manuel Rosales Aguilar; Hannah Harrison-Smith; R. MacLellan; T. Bhatta; Himal Acharya; Austin Nelsen
+
+#unit TH (incl. lattice QCD)
+parent: Kentucky
+topics: TH (incl. lattice QCD)
+url: https://pa.as.uky.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kentucky%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Keh-Fei Liu; Richard J. Hill; Anatoly Dymarsky; Alexey Milekhin; Zehua Cao; Peter Vander Griend; Justin Cammarota; John Carlton; Christian Zimmermann; Ahmed Barbar
+

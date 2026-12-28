@@ -1,0 +1,39 @@
+@city davis_ca | Davis, CA | -121.74, 38.54 | state=CA
+@inst University of California, Davis — Department of Physics and Astronomy
+city: davis_ca
+type: university
+url: https://physics.ucdavis.edu/
+research: CMS, STAR, Neutrino và dark matter (DUNE, DarkSide, LZ), ACC và TH.
+coverage: limited
+structure: University of California, Davis — Department of Physics and Astronomy.
+structureUrl: https://physics.ucdavis.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC Davis (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UC Davis
+topics: CMS
+url: https://physics.ucdavis.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Davis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | John Conway; Robin Erbacher; Maxwell Chertok; Richard Breedon; Manuel Calderon De La Barca Sanchez; Michael J. Mulhearn; Samantha Abbott; Sweta Baradia; Benjamin Neal Barton; Huacheng Cai; Ethan Michael Cannaert; Matthew Daniel Citron; Tim Cox; Florian Eble; Caleb Walker Fairchild; Tianyi Jian; Ota Kukral; Sydney Barton; Itzelli Salazar Segovia; Jacob Henry Steenis; Juan Salvador Tafoya Vargas; Wei Wei; Saeahram Yoo; Christopher Brainerd; Frank Jensen; Giovanni Mocellin; Peter Timothy Cox; Sydney Ostrom; Fengwangdong Zhang
+
+#unit STAR
+parent: UC Davis
+topics: STAR
+url: https://physics.ucdavis.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Davis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Daniel Cebra; Matthew Harasty; Mathias C. Labonte; Zachary Sweger
+
+#unit Neutrino và dark matter (DUNE, DarkSide, LZ)
+parent: UC Davis
+topics: Neutrino và dark matter (DUNE, DarkSide, LZ)
+url: https://physics.ucdavis.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Davis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Robert Svoboda; Emilija Pantic; M. Tripathi; Yashwanth Bezawada; Gian Caceres Vera; Nicholas Carrara; Tyler Erjavec; Junying Huang; Luca Pagani; Jaydip Singh; Dylon Fleming; Ludovico Luzzi; Aaron Elersich; Olga Lychagina; B. Boxer
+
+#unit ACC và TH
+parent: UC Davis
+topics: ACC và TH
+url: https://physics.ucdavis.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20Davis%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Eric Prebys; Ryan Hensley; Umut Oktem
+

@@ -1,0 +1,25 @@
+@city niigata | Niigata | 138.94, 37.87 | state=Niigata
+@inst Niigata University — Department of Physics
+city: niigata
+type: university
+url: https://www.niigata-u.ac.jp/en/
+research: Belle II, TH và DET.
+coverage: limited
+structure: Niigata University — Department of Physics.
+structureUrl: https://www.niigata-u.ac.jp/en/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Niigata University (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ gravitational waves (KAGRA), CMB (LiteBIRD), gamma-ray astronomy (CTA), astrophysics. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Belle II
+parent: Niigata University
+topics: Belle II
+url: https://www.niigata-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Niigata%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Shohei Nishida; Hiroaki Ono; Yoshiaki Seino; Yosuke Yusa
+
+#unit TH và DET
+parent: Niigata University
+topics: TH và DET
+url: https://www.niigata-u.ac.jp/en/
+src: https://inspirehep.net/literature?q=aff%20%22Niigata%20University%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Morimitsu Tanimoto; Kunio Kaneta; Tsuyoshi Okubo; Yuki Fujimoto; Seiso Fukumura; Yutaro Sato
+

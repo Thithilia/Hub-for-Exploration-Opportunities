@@ -1,0 +1,39 @@
+@city la_jolla_ca | La Jolla, CA | -117.27, 32.84 | state=CA
+@inst University of California, San Diego — Department of Physics
+city: la_jolla_ca
+type: university
+url: https://physics.ucsd.edu/
+research: CMS, XENON, theoretical particle physics, detector R&D.
+coverage: limited
+structure: University of California, San Diego — Department of Physics.
+structureUrl: https://physics.ucsd.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation UC San Diego (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: UC San Diego
+topics: CMS
+url: https://physics.ucsd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20San%20Diego%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Avraham Yagil; James Gordon Branson; Frank Würthwein; Vivek Sharma; Javier Mauricio Duarte; Sergio Cittolin; Marco Pieri; James Letts; Matevz Tadel; Vyacheslav Krutelyov; Anthony Vizcaino Aportela; Aashay Arora; Jade Chismar; Brunella D'Anzi; Daniel Diaz; Leonardo Giannini; Yanxi Gu; Jonathan Guiang; Chris Hoang; Robert John Lee; Haoyang Li; Russell Marroquin Solares; Mario Masciovecchio; Srecko Morovic; Swagata Mukherjee; Daniel Primosch; Melissa Quinnan; Alexander Naip Tuna; Emmanouil Vourliotis; Zihan Zhao; Farouk Mokhtar; Stephane Brunet Cooperstein; Raghav Kansal; Yifan Xiang; Balaji Venkat Sathia Narayanan
+
+#unit XENON
+parent: UC San Diego
+topics: XENON
+url: https://physics.ucsd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20San%20Diego%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Kaixuan Ni; A. Guerrero Ramos; Noah Frederick Hood; Aobo Li; S.Y. Li; Yue Ma; Liang Yang; Min Zhong; H. Xu
+
+#unit Theoretical particle physics
+parent: UC San Diego
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.ucsd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20San%20Diego%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Aneesh V. Manohar; Kenneth Intriligator; John McGreevy; Daniel Green; R. Sekhar Chivukula; Rolando Ramirez Camasca; Xiang Li; Ting-Chun Lin; Eric Y. Yang; Eugene Chen; Kshitij Gupta; Yiheng Xu
+
+#unit Detector R&D và instrumentation
+parent: UC San Diego
+topics: Detector development, instrumentation (arXiv physics.ins-det)
+url: https://physics.ucsd.edu/
+src: https://inspirehep.net/literature?q=aff%20%22UC%20San%20Diego%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | P. Knauss; M. Medina-Peregrina; Jason Weitz; Nicholas Antipa
+

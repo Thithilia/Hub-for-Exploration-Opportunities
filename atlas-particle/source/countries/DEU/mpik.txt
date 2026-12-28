@@ -1,0 +1,36 @@
+@inst Max-Planck-Institut für Kernphysik (MPIK)
+city: heidelberg
+type: institute
+url: https://www.mpi-hd.mpg.de/mpi/en/
+research: Neutrino và dark matter: KATRIN/TRISTAN (neutrino mass và sterile neutrinos), LEGEND (double beta decay), XENONnT/DARWIN, CONUS+ (coherent elastic neutrino–nucleus scattering (CEvNS)), IAXO; particle theory và astroparticle physics: neutrino, dark matter, electroweak symmetry breaking; gamma-ray astronomy (H.E.S.S., CTAO).
+coverage: partial
+structure: Astroparticle Physics division (giám đốc Susanne Mertens), phân ban Particle and astroparticle physics (Manfred Lindner, lý thuyết), nhóm nghiên cứu trẻ Max Planck của Florian Goertz; phân ban Non-thermal astrophysics (Jim Hinton).
+structureUrl: https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/astroparticle-physics/members
+scope: Phân ban Mertens và phân ban Lindner liệt kê đầy đủ theo trang thành viên (12/2026), bỏ thư ký, sinh viên cử nhân/thạc sĩ và thành viên cũ. Phân ban gamma-ray astronomy (Hinton) không đưa vào vì thuộc thiên văn.
+
+#unit Astroparticle Physics division (Mertens)
+parent: MPIK
+topics: KATRIN và TRISTAN, LEGEND, XENON, CONUS+, IAXO, kỹ thuật low background (H-RD).
+url: https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/astroparticle-physics/members
+src: https://www.mpi-hd.mpg.de/mpi/en/research/scientific-divisions-and-groups/astroparticle-physics/members
+p: Susanne Mertens | Giám đốc (director) MPIK; Giáo sư
+p: Christian Buck | Trưởng nhóm nghiên cứu (CONUS+, IAXO)
+p: Teresa Marrodán Undagoitia | Trưởng nhóm nghiên cứu (XENON, TRISTAN)
+p: Hardy Simgen | Trưởng nhóm nghiên cứu (H-RD, XENON, LEGEND)
+p: Christoph Wiesinger | Trưởng nhóm nghiên cứu (LEGEND, KATRIN, IAXO)
+pp: PD | Nicola Ackermann; Andrew Gavin; Chloé Goupy; Christoph Köhler; Matthias Meier; Elizabeth Mondragón Cortés; Anthony Onillon; Edgar Sánchez García; Alessandro Schwemmer; Giovanni Volta; Sid El Moctar Ahmed Maouloud; Florian Jörg
+pp: NCS | Marjolein Troost; Sophie Armbruster; Patrick Bongratz; Raphael Brunet; Luca Fallböhmer; Christian Forstner; Andreas Gieb; Florian Henkes; Leo Laschinger; Dario Piani; Jan Plößner; Jonas Schlegel; Lucinda Schönfeld; Daniela Spreng; Xaver Stribl; Juan Pablo Ulloa Beteta
+pp: Kỹ sư | Hannes Bonet; Steffen Form; Benjamin Gramlich; Michael Reißfelder; Herbert Strecker; Jonas Westermann
+pp: LK | Thomas Kihm; Simon Sailer
+xx: KM | Evgeny Akhmedov; Wolfgang Hampel; Gerd Heusser; Till Kirsten
+
+#unit Particle and Astroparticle Physics division (Lindner) và nhóm Goertz
+parent: MPIK
+topics: Lý thuyết neutrino, dark matter, physics beyond the Standard Model, electroweak symmetry breaking và Higgs potential, SMEFT; tham gia XENON, DARWIN, CONUS.
+url: https://www.mpi-hd.mpg.de/lin/
+src: https://www.mpi-hd.mpg.de/lin/group_members.en.html
+p: Manfred Lindner | Giám đốc (director) MPIK; Giáo sư
+p: Florian Goertz | Trưởng nhóm nghiên cứu trẻ Max Planck
+p: Werner Rodejohann | Privatdozent, nhà khoa học biên chế | https://www.physik.uni-heidelberg.de/personen/16836
+pp: PD | Saereh Najjari; Thomas Rink
+pp: NCS | Silvia Lucia Correa Angel; Juan Pablo Garces Varas; Maya Hager; Aika Marie Tada

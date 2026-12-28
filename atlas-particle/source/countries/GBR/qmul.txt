@@ -1,0 +1,26 @@
+@inst Queen Mary University of London — Experimental Particle Physics
+city: london
+type: university
+url: https://www.qmul.ac.uk/spcs/epp/
+research: ATLAS (Higgs, Standard Model, searches for new physics, trigger L1Calo), neutrino (NOvA, DUNE), ANITA/PUEO, Belle II, nhóm phenomenology UTfit, grid computing.
+coverage: full
+structure: Nhóm Experimental particle physics thuộc Trường Khoa học Vật lý và Hoá học; Marcella Bona đứng đầu Trung tâm Vật lý thực nghiệm và Quantum technologies.
+structureUrl: https://www.qmul.ac.uk/spcs/epp/group-members/
+scope: Danh sách đầy đủ theo trang Group Members (12/2026).
+
+#unit Experimental Particle Physics (EPP)
+parent: School of Physical and Chemical Sciences
+topics: ATLAS, NOvA, DUNE, ANITA/PUEO, Belle II, UTfit.
+url: https://www.qmul.ac.uk/spcs/epp/
+src: https://www.qmul.ac.uk/spcs/epp/group-members/
+p: Marcella Bona | Giáo sư; trưởng Trung tâm Vật lý thực nghiệm và Quantum technologies
+p: Adrian Bevan | Giáo sư; trưởng Trường Khoa học Vật lý và Hoá học
+pp: GS | Jon Hays; Eram Rizvi
+p: Seth Zenz | Reader (tương đương phó giáo sư)
+pp: Giảng viên cao cấp (senior lecturer) | Ulla Blumenschein; Abbey Waldron
+p: Nicola McConkey | Ernest Rutherford Fellow; giảng viên
+pp: Nghiên cứu viên cao cấp (senior research fellow) | Graham Beck; Ian Dawson
+pp: PD | Aled Horner; Paul Miyagawa; Gitanjali Poddar
+pp: Kỹ sư/kỹ thuật | Murrough Landon; Alex Owen; Daniel Traynor
+pp: NCS | Alexander Arnold; Arnav Avad; Luke Baines; Oscar Chow; Yoshita Dabburi; Karsten Dever; Albanik Gashi; Alex Gavin; Divij Gupta; Akeem Hart; Fergus Howell; James Inglis; Samuel Manchester; Mehrunnisa Mirza; Sam Moss; Yuka Okada; Callum Reynolds; Jocelyn Richardson; Valeria Legaria Santiago; Talha Shameem; Kento Shiba; Marvin Taylor; Saashiv Valjee; Kevin Vockerodt; Freddie Vosper; Mohammad Waris
+pp: EM | Peter Kalmus; Steve Lloyd

@@ -1,0 +1,29 @@
+@city dresden | Dresden | 13.74, 51.05
+
+@inst Technische Universität Dresden (Institut für Kern- und Teilchenphysik, IKTP)
+city: dresden
+type: university
+url: https://tu-dresden.de/mn/physik/iktp
+research: ATLAS (vector boson scattering, tương tác gauge, event generation Sherpa), liquid argon calorimeter electronics và trigger của ATLAS, neutrino physics và double beta decay.
+coverage: partial
+structure: Institute of Nuclear and Particle Physics (IKTP) với các nhóm Particle physics (Kobel, Siegert), ATLAS/detector electronics (Straessner) và Neutrino physics (Zuber).
+structureUrl: https://tu-dresden.de/mn/physik/iktp/arbeitsgruppen/teilchenphysik/mitarbeiter
+scope: Nhóm Particle physics (Kobel, Siegert) liệt kê đầy đủ theo trang Members (12/2026), bỏ học viên thạc sĩ và cử nhân. Các nhóm Straessner và Zuber mới ghi trưởng nhóm.
+
+#unit Particle physics (Kobel, Siegert)
+parent: IKTP
+topics: ATLAS: vector boson scattering, tương tác tự thân của boson gauge, effective theories; event generation bằng Sherpa.
+url: https://tu-dresden.de/mn/physik/iktp/arbeitsgruppen/teilchenphysik
+src: https://tu-dresden.de/mn/physik/iktp/arbeitsgruppen/teilchenphysik/mitarbeiter
+p: Frank Siegert | Giáo sư; trưởng nhóm
+p: Michael Kobel | Giáo sư; trưởng nhóm
+pp: PD | Philip Sommer; Tim Herrmann; Baptiste Ravina
+pp: NCS | Orçun Kolay; Mareen Hoppe; Erik Bachmann; Maren Bühring; Florens Förster
+
+#unit Các nhóm khác của IKTP
+parent: IKTP
+topics: Liquid argon calorimeter electronics và trigger cho ATLAS (Straessner); neutrino physics và double beta decay (Zuber).
+url: https://tu-dresden.de/mn/physik/iktp
+src: https://tu-dresden.de/mn/physik/iktp
+p: Arno Straessner | GS (ATLAS, detector electronics)
+p: Kai Zuber | GS (neutrino physics)

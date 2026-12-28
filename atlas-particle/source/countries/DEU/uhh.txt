@@ -1,0 +1,171 @@
+@inst Universität Hamburg (Institut für Experimentalphysik, II. Institut für Theoretische Physik)
+city: hamburg
+type: university
+url: https://www.physik.uni-hamburg.de/iexp.html
+research: CMS (top quark, supersymmetry, machine learning), ATLAS, detector R&D, neutrino (JUNO), astroparticle physics và axion searches; hợp tác chặt với DESY trong cụm xuất sắc Quantum Universe.
+coverage: full
+structure: Viện Vật lý Thực nghiệm (IEXP) tại campus Bahrenfeld cạnh DESY; II. Institute for Theoretical Physics (particle theory và string theory) cùng cụm xuất sắc Quantum Universe.
+structureUrl: https://www.physik.uni-hamburg.de/iexp/personen.html
+scope: Các nhóm particle and astroparticle physics của IEXP liệt kê đầy đủ theo trang "Team IEXP" (12/2026), bỏ trợ lý, sinh viên cử nhân/thạc sĩ, thực tập sinh. II. Institute for Theoretical Physics (II. ITP) liệt kê đầy đủ theo trang Personen (12/2026).
+
+#unit Detector R&D (Garutti)
+parent: Institut für Experimentalphysik
+topics: Silicon detectors và calorimeter độ phân giải cao (CALICE), sensors cho CMS và ATLAS, quantum detectors.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-garutti.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Erika Garutti | Giáo sư; trưởng nhóm
+p: Massimiliano Antonello | PD
+p: Christoph Krieger | PD
+p: Jörn Schwandt | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Georg Steinbrück | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Lukas Brinkmann | NCS
+p: Jacob Egge | NCS
+p: Chin-Chia Kuo | NCS
+p: Chuan Liao | NCS
+p: Jack Rolph | NCS
+p: Carmen Villalba | NCS
+p: Bianca Raciti | NCS
+p: Jens Schaarschmidt | Kỹ thuật viên
+p: Jörg Wellhausen | Kỹ thuật viên
+
+#unit Neutrino physics (Hagner)
+parent: Institut für Experimentalphysik
+topics: Neutrino oscillations: JUNO, OPERA; liquid scintillator neutrino detector.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-hagner.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Caren Hagner | Giáo sư; trưởng nhóm
+p: Walter Schmidt-Parzefall | EM
+p: Richard Wuttke | Kỹ thuật viên
+p: Marvin Ascencio Sosa | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Daniel Bick | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Mikhail Smirnov | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Tamer Tolba | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Milo Charavet | NCS
+p: Wei-Chieh Marty Lee | NCS
+
+#unit CMS — top quark và searches for new physics (Haller)
+parent: Institut für Experimentalphysik
+topics: Phân tích CMS: top quark, tìm kiếm heavy resonances, fit electroweak toàn cục (Gfitter), machine learning.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-haller.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Johannes Haller | Giáo sư; trưởng nhóm
+p: Matteo Bonanomi | Nhà khoa học biên chế
+p: Alexander Grohsjean | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Artur Lobanov | Nhà khoa học (habilitand)
+p: Matthias Schröder | Nhà khoa học biên chế
+p: Lukas Ebeling | NCS
+p: Yannick Fischer | NCS
+p: Mathis Frahm | NCS
+p: Balduin Letzer | NCS
+p: Lara Sophie Markus | NCS
+p: Johanna Matthiesen | NCS
+p: Christian Sammoray | NCS
+
+#unit Astroparticle physics và axion searches (Horns)
+parent: Institut für Experimentalphysik
+topics: Gamma-ray astronomy (HAWC, TAIGA, CTA), axion searches và light particles bằng thí nghiệm trong phòng (MADMAX, ALPS), dark matter.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-horns.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Dieter Horns | Giáo sư; trưởng nhóm
+p: Marios Maroudas | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Martin Tluczykont | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ali Baktash | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Alaa Kuotb Awad | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Le Hoang Nguyen | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+x: Andrei Lobanov | KM
+x: Ludmilla Dirson | KM
+x: Antonios Gardikiotis | KM
+x: Qixin Yu | KM
+p: Josep Maria Batllori Berenguer | NCS
+p: Alaa Elazab | NCS
+p: Jasper Jödicke | NCS
+p: Sara Porras Bedmar | NCS
+p: Matías Sotomayor | NCS
+p: Monireh Yamrali | NCS
+p: Zhongyue Zhang | NCS
+p: Michael Blank | NCS
+p: Yikun Gu | NCS
+p: Haritha Retnakaran | NCS
+p: Kin Hang Yeung | NCS
+p: Marko Ekmedžić | Kỹ thuật viên
+
+#unit CMS và machine learning cho particle physics (Kasieczka)
+parent: Institut für Experimentalphysik
+topics: Machine learning trong particle physics: phát hiện bất thường, mô hình sinh, gắn nhãn jet; phân tích CMS.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-kasieczka.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Gregor Kasieczka | Giáo sư; trưởng nhóm; giám đốc IEXP
+p: Steffen Albrecht | PD
+p: Carsten Daniel Burgard | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Karim El Morabit | PD
+p: Anna Hallin | PD
+p: Louis Moureaux | PD
+x: Laurits Tani | KM
+p: Joschka Birk | NCS
+p: Sven Bollweg | NCS
+p: Asu Guvenli | NCS
+p: Mascha Hackmann | NCS
+p: Tim Lukas | NCS
+p: Martina Mozzanica | NCS
+p: Henning Rose | NCS
+p: Lorenzo Valente | NCS
+p: Tore von Schwartz | NCS
+p: Kristian Warnholz | NCS
+p: Chitrakshee Yede | NCS
+
+#unit ATLAS và tìm light dark matter (Nikolopoulos)
+parent: Institut für Experimentalphysik
+topics: ATLAS: Higgs và searches for new physics; gaseous detectors cầu (NEWS-G) tìm light dark matter; phát triển thiết bị.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-nikolopoulos.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Konstantinos Nikolopoulos | Giáo sư; trưởng nhóm
+p: Theodoros Avgitas | Kỹ sư
+p: Philipp Gadow | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ioannis Manthos | Kỹ sư
+p: Lex Millins | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Isabella Oceano | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Dimitrios Papoulias | PD
+p: Dimitra Spathara | PD
+p: Robert Ward | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Zoe Balmforth | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Mahtab Jalal Vandi | NCS
+p: Jialiang Sun | NCS
+p: Christos Toukmenidis | NCS
+
+#unit CMS — supersymmetry và jet calibration (Schleper)
+parent: Institut für Experimentalphysik
+topics: Phân tích CMS, tìm supersymmetry, jet energy calibration, tracker silicon.
+url: https://www.physik.uni-hamburg.de/iexp/gruppe-schleper.html
+src: https://www.physik.uni-hamburg.de/iexp/personen.html
+p: Peter Schleper | Giáo sư; trưởng nhóm
+p: Johannes Lange | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Marcel Rieger | PD
+p: Hartmut Stadie | Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc)
+p: Ana Andrade | NCS
+p: Lennert Griesing | NCS
+p: Tobias Kramer | NCS
+p: Nathan Prouvost | NCS
+p: Bogdan Wiederspan | NCS
+p: Moritz Wolf | NCS
+p: Andreas Barduhn | Kỹ thuật viên
+p: Rainer Peter Feller | Kỹ thuật viên
+p: Dirk Lechner | Kỹ thuật viên
+
+#unit II. Institut für Theoretische Physik
+parent: Fachbereich Physik
+topics: perturbative QCD và parton distribution functions (Moch, Kniehl), collider phenomenology tương lai và Higgs (Moortgat-Pick), particle cosmology và chuyển pha (Servant), astroparticle physics và cosmic rays (Sigl), string theory và compact hoá F-theory (Weigand, Louis, Wiesner), integrability và gauge theory supersymmetry (Arutyunov, Pomoni).
+url: https://www.physik.uni-hamburg.de/th2.html
+src: https://www.physik.uni-hamburg.de/th2/personen.html
+p: Gleb Arutyunov | Giáo sư; trưởng nhóm
+p: Bernd Andreas Kniehl | Giáo sư; trưởng nhóm
+p: Jan Louis | Giáo sư; trưởng nhóm
+p: Sven-Olaf Moch | Giáo sư; trưởng nhóm
+p: Gudrid Moortgat-Pick | Giáo sư; trưởng nhóm
+p: Elli Pomoni | Giáo sư; trưởng nhóm
+p: Geraldine Servant | Giáo sư; trưởng nhóm
+p: Günter Sigl | Giáo sư; trưởng nhóm; giám đốc điều hành viện
+p: Timo Weigand | Giáo sư; trưởng nhóm; phó giám đốc điều hành
+p: Max Wiesner | Trưởng nhóm nghiên cứu
+pp: Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc) | Roberta Angius; Maxim Bezuglov; Maria Vittoria Garzelli; Niclas Hamann; Maryam Hamidi; Zhiguo He; Craig Lawrie; Alexander Manashov; Jeroen Monnee; Carmine Montella; Leonel Morejon; Pooja Mukherjee; Sergey Ostapchenko; Antonia Paraskevopoulou; Davide Polvara; Oliver Schnetz; Vitaly Velizhanin; Oleg Veretin; Oleksandr Zenaiev
+pp: NCS | Jonah Baerman; Tobias Bruschke; Lucas Cesinger; Mrigankamauli Chakraborty; Ferdy Ellen; Minghao Gao; Lukas Hardi; Lukas Kaufmann; Guru Partap Khalsa; Giacomo Maggiorotti; Tobias Porsche; Hannah Röttgen; Benedetta Russo; Riccardo Sacerdoti; Francesco Ventola
+pp: EM | Jochen Bartels; Klaus Fredenhagen; Gustav Kramer

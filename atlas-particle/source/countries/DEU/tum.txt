@@ -1,0 +1,64 @@
+@inst Technische Universität München (Physik-Department, Garching)
+city: munchen
+type: university
+url: https://www.ph.nat.tum.de/
+research: Particle theory: effective field theory và flavour physics (Beneke), QCD và quarkonium (Brambilla), early-universe cosmology và leptogenesis (Garbrecht), dark matter và neutrino (Ibarra), physics beyond the Standard Model (Weiler), biên độ đa vòng (Tancredi); thực nghiệm: neutrino astronomy IceCube và P-ONE (Resconi), LEGEND và liquid argon (Schönert), cryogenic dark matter searches (Schäffner), COMPASS/AMBER và cold neutrons (Paul, Zimmer), low-energy particle physics (Märkisch), ATLAS và machine learning (Heinrich).
+coverage: partial
+structure: Khoa Vật lý thuộc TUM School of Natural Sciences tại campus Garching; cụm xuất sắc ORIGINS chung với LMU, MPP và các viện Max Planck.
+structureUrl: https://www.ph.nat.tum.de/en/tpp/
+scope: Các nhóm T31 (Beneke), T30f (Brambilla) và T70 (Garbrecht) liệt kê đầy đủ theo trang thành viên của từng nhóm (12/2026), bỏ thư ký và học viên. Các nhóm khác mới ghi trưởng nhóm theo trang particle theory TUM, danh mục ghế giáo sư và danh sách giảng viên IMPRS của MPP.
+
+#unit Chair of Theoretical Elementary Particle Physics (T31, Beneke)
+parent: Physik-Department
+topics: Effective field theory (SCET), flavour physics và hadron b, higher-order calculations cho collider, dark matter, cosmology.
+url: https://www.ph.nat.tum.de/t31/startseite/
+src: https://www.ph.nat.tum.de/t31/group-members/
+p: Martin Beneke | GS
+p: Mathias Garny | Privatdozent, nhà khoa học biên chế
+pp: PD | Michał Iglicki; Aleksey Rusov; Jakob Christoph Schönleber; Francesco Verdiani; Hiromasa Takaura
+pp: NCS | Nick Proff; María Santana Sánchez; Ludwig Schmidt; Erik Sünderhauf
+x: Johann Kühn | Khách mời dài hạn (KIT)
+
+#unit Particle theory và hạt nhân (T30f, Brambilla)
+parent: Physik-Department
+topics: Effective field theory phi tương đối tính, quarkonium, hadron lạ, lattice QCD, open quantum systems.
+url: https://users.ph.nat.tum.de/T30f/index.html
+src: https://users.ph.nat.tum.de/T30f/members.html
+p: Nora Brambilla | GS; trưởng nhóm
+x: Andreas Kronfeld | Giáo sư khách mời (Fermilab); TUM-IAS Hans Fischer Fellow
+x: Johannes Heinrich Weber | Thành viên khách mời (BNL)
+pp: PD | Yao Ma; Yannis Trimis; Fang-Zheng Peng; Sipaz Sharma; Magnus Schaaf; Fabian Zierler; Roberto Bruschini
+pp: NCS | Tommaso Scirpa; Tom Magorsch; Panayiotis Panayiotou; Paul Pütz; Simon Hibler; Konrad Brandts; Armando De La Cruz Rangel Pantoja; Florian Höfer
+
+#unit Theoretical physics early universe (T70, Garbrecht)
+parent: Physik-Department
+topics: Baryogenesis và leptogenesis từ nguyên lý đầu của quantum field theory, lạm phát, chuyển pha bậc nhất, instanton và CP violation trong QCD.
+url: https://users.ph.nat.tum.de/t70/
+src: https://users.ph.nat.tum.de/t70/
+p: Björn Garbrecht | GS; trưởng nhóm
+pp: PD | Viola Gattus; Silvia Pla
+pp: NCS | Matthias Carosi; Bahaa Ilyas; Raza Mir; Nils Wagner
+
+#unit Các nhóm particle theory khác
+parent: Physik-Department
+topics: Dark matter và neutrino (T30d), physics beyond the Standard Model (T75), scattering amplitudes và mathematical physics (T35).
+url: https://www.ph.nat.tum.de/en/tpp/research-groups/
+src: https://www.ph.nat.tum.de/en/tpp/
+p: Alejandro Ibarra | GS (T30d)
+p: Andreas Weiler | GS (T75)
+p: Lorenzo Tancredi | GS (T35)
+p: Andrzej J. Buras | EM
+
+#unit Experimental particle and astroparticle physics
+parent: Physik-Department
+topics: IceCube và P-ONE, LEGEND, CRESST/COSINUS, COMPASS/AMBER, phép đo cold neutrons và low-energy physics, ATLAS.
+url: https://www.ph.nat.tum.de/
+src: https://mediatum.ub.tum.de/1625469 ; https://www.mpp.mpg.de/en/about-us/organization
+p: Elisa Resconi | GS; trưởng Khoa Vật lý (IceCube, P-ONE)
+p: Stefan Schönert | GS (LEGEND)
+p: Karoline Schäffner | GS (dark matter và neutrino)
+p: Stephan Paul | GS (COMPASS/AMBER, hadron physics)
+p: Oliver Zimmer | GS (E18, high energy physics và neutron)
+p: Bastian Märkisch | GS (low-energy particle physics)
+p: Lukas Heinrich | GS (ATLAS, machine learning)
+p: Francesca Capel | Trưởng nhóm Minerva (cosmic rays và neutrino)

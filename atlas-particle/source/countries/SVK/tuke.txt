@@ -1,0 +1,17 @@
+@inst Technical University of Košice — Department of Cybernetics and Artificial Intelligence (ALICE)
+city: kosice
+type: university
+url: https://www.tuke.sk/
+research: ALICE.
+coverage: limited
+structure: Faculty of Electrical Engineering and Informatics, TUKE (ALICE detector control system).
+structureUrl: https://www.tuke.sk/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Kosice Tech. U." từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Bỏ các thành viên ALICE trùng với UPJŠ.
+
+#unit ALICE
+parent: TUKE
+topics: ALICE
+url: https://www.tuke.sk/
+src: https://inspirehep.net/literature?q=aff%20%22Kosice%20Tech.%20U.%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Anna Jadlovska; Slavka Jadlovska; Mikulas Kozlej; Dominika Liskova; Jan Jadlovsky
+

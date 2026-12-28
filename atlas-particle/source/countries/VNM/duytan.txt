@@ -1,0 +1,25 @@
+@city da_nang | Đà Nẵng | 108.22, 16.06
+@inst Duy Tan University — Institute of Fundamental and Applied Sciences
+city: da_nang
+type: university
+url: https://duytan.edu.vn/
+research: Theoretical particle physics, Detector R&D và instrumentation.
+coverage: limited
+structure: Duy Tan University — Institute of Fundamental and Applied Sciences.
+structureUrl: https://duytan.edu.vn/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Duy Tan U. (theo INSPIRE) từ 06/2023, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; vì cộng đồng nhỏ nên lấy mốc từ 06/2023. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Duy Tan University
+topics: Particle phenomenology, QFT, lattice QCD, string theory
+url: https://duytan.edu.vn/
+src: https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Khiem Hong Phan; David Vercauteren; Shingo Takeuchi; Cao H. Nam; Dzung Tri Tran; Tran N. Hung
+
+#unit Detector R&D và instrumentation
+parent: Duy Tan University
+topics: Detector development, instrumentation
+url: https://duytan.edu.vn/
+src: https://inspirehep.net/literature?q=aff%20%22Duy%20Tan%20U.%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Thanh Nguyen
+

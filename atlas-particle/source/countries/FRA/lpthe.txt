@@ -1,0 +1,21 @@
+@inst LPTHE — Laboratoire de Physique Théorique et Hautes Énergies (CNRS, Sorbonne Université)
+city: paris
+type: institute
+url: https://www.lpthe.jussieu.fr/static/en/
+research: Phenomenology particle physics (QCD và jet, Higgs và supersymmetry, top physics, dark matter), string theory và supergravity, field theory và hệ khả tích, particle cosmology.
+coverage: full
+structure: Phòng thí nghiệm hỗn hợp của CNRS và Sorbonne Université ở khuôn viên Jussieu (Paris).
+structureUrl: https://www.lpthe.jussieu.fr/static/en/annuaire.html
+scope: Danh sách theo trang Personnel của LPTHE (12/2026). Chỉ giữ nhà nghiên cứu biên chế làm particle physics, string theory và field theory; bỏ nhóm statistical physics và chất ngưng tụ, và nhân viên hành chính. Postdoc và nghiên cứu sinh giữ nguyên vì trang không ghi lĩnh vực. Mỗi người có trang ở lpthe.jussieu.fr/static/en/members/.
+
+#unit LPTHE — high energy physics
+parent: LPTHE
+topics: QCD và jet tại LHC, Higgs và supersymmetry, phenomenology top, dark matter và particle cosmology, string theory, supergravity, hệ khả tích.
+url: https://www.lpthe.jussieu.fr/static/en/
+src: https://www.lpthe.jussieu.fr/static/en/annuaire.html
+pp: Nghiên cứu viên CNRS | Ignatios Antoniadis; Laurent Baulieu; Marc Bellon; Karim Benakli; Giacomo Cacciapaglia; Baptiste Cercle; Marco Cirelli; Michele Frigerio; Victor Godet; Mark Goodsell; Bruno Le Floch; Severin Lüst; Boris Pioline; Filippo Sala; Hua-Sheng Shao; Pietro Slavich; Fedor Smirnov; Emilio Trevisani
+pp: Giảng viên – nghiên cứu viên (Sorbonne Université) | Benjamin Fuks; Dan Israël; Sylvain Lacroix; Silvia Manconi; Michela Petrini; Sofian Teber; Paul Windey; Jean-Bernard Zuber
+p: Matteo Cacciari | Giảng viên – nghiên cứu viên (Université Paris Cité)
+pp: PD | Sowmiya Balan; Luca Maxia; Angela Riva
+pp: NCS | Daniele Atzori; Paul Balavoine; Léo Buisine; Théodore Fischer; Arno Goudeau; Matteo Guicheneuy; Vincent Martinez; Eliott Morgensztern; Léandre Muñoz; Damien Ribière; Ayla Rossboth; Margherita Scuderi; Edwyn Tecedor; Lorenzo Tonetti
+xx: KM | Adam Falkowski; Ruben Minasian; Redamy Perez-Ramos; Marios Petropoulos; Joe Silk; Gregory Soyez

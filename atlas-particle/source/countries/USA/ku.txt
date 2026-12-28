@@ -1,0 +1,39 @@
+@city lawrence_ks | Lawrence, KS | -95.24, 38.97 | state=KS
+@inst University of Kansas — Department of Physics and Astronomy
+city: lawrence_ks
+type: university
+url: https://physics.ku.edu/
+research: CMS, ALICE, Neutrino physics (IceCube/RNO-G, DUNE, MicroBooNE), theoretical particle physics.
+coverage: limited
+structure: University of Kansas — Department of Physics and Astronomy.
+structureUrl: https://physics.ku.edu/
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation Kansas (theo INSPIRE) từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, cosmology, gravitational waves, quantum information. Chưa đối chiếu với trang thành viên chính thức; không có chức danh. Danh sách collaboration lớn chỉ phản ánh tác giả xuất hiện trong ~240–320 bài gần nhất.
+
+#unit CMS
+parent: Kansas
+topics: CMS
+url: https://physics.ku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Alice Bean; Philip Shively Baringer; Michael Murray; Christophe Royon; Graham Wilson; Christopher Rogan; Stephen James Sanders; Nicola Minafra; Andres Abreu; Luis Fernando Alcerro Alcerro; Justin Anguiano; Saray Arteaga Escatel; Rajarshi Bhattacharya; Michael RAPULU Chukwuka; Zachary Flowers; Derek William Grove; Jack King; Georgios K. Krintiras; Margaret Rose Lazarovits; Cole Douglas Le Mahieu; Juan Daniel Marquez; Matthew Nickel; Elliot Reynolds; Sahithi Rudrabhatla; Jesus Alberto Velazquez Corral; Caleb James Smith; Michael Pitt; Riccardo Salvatico; Quan Wang; Istvan Szanyi; Sorina Popescu
+
+#unit ALICE
+parent: Kansas
+topics: ALICE
+url: https://physics.ku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Daniel Jesus Tapia Takaki; Shubham Bangalia; Anna Binoy; Amrit Gautam; Tommaso Isidori; Levi Colt Van Ryder; Austin Gene Stejskal; Anisa Khatun; Sumit Bhattarai; Pramil Paudel
+
+#unit Neutrino physics (IceCube/RNO-G, DUNE, MicroBooNE)
+parent: Kansas
+topics: Neutrino physics (IceCube/RNO-G, DUNE, MicroBooNE)
+url: https://physics.ku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Dave Z. Besson; Shoukat Ali; Mohammad Ful Hossain Seikh; R. Young; Kyoungchul Kong; Maria Brigida Brunetti
+
+#unit Theoretical particle physics
+parent: Kansas
+topics: Particle phenomenology, QFT, lattice QCD, string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://physics.ku.edu/
+src: https://inspirehep.net/literature?q=aff%20%22Kansas%22
+pp: Chưa rõ chức danh (nguồn không phân loại) | Ian M. Lewis; Vivan Bhatt; Miguel Angel Soto Alcaraz
+

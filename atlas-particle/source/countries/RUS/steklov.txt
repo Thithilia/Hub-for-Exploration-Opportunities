@@ -1,0 +1,17 @@
+@inst Steklov Mathematical Institute of the Russian Academy of Sciences — Department of Mathematical Physics
+city: moscow
+type: institute
+url: https://www.mi-ras.ru/eng
+research: Holography, quark-gluon plasma, integrable QFT, string field theory.
+coverage: limited
+structure: Department of Mathematical Physics, Steklov Mathematical Institute RAS.
+structureUrl: https://www.mi-ras.ru/eng
+scope: Dựng lại từ INSPIRE-HEP: người có ≥2 bài ghi affiliation "Steklov Math. Inst., Moscow" từ 06/2025, xếp nhóm theo collaboration hoặc lĩnh vực arXiv; bỏ astrophysics, gravitation, quantum information, nuclear. Chưa đối chiếu với trang thành viên chính thức; không có chức danh.
+
+#unit Theoretical particle physics
+parent: Steklov Mathematical Institute
+topics: Particle phenomenology, QFT, BSM, lattice/string theory (theo arXiv hep-th/hep-ph/hep-lat)
+url: https://www.mi-ras.ru/eng
+src: https://inspirehep.net/literature?q=aff%20%22Steklov%20Math.%20Inst.%2C%20Moscow%22%20and%20de%20%3E%202025-06
+pp: Chưa rõ chức danh (nguồn không phân loại) | Irina Ya. Aref'eva; Dmitry S. Ageev; Pavel S. Slepov; Vasilii V. Pushkarev; Artyom P. Nevecheria; Vladimir A. Bykov; Ali Hajilou; R. Potapov; Pavel V. Antonenko; Pavel A. Valinevich
+

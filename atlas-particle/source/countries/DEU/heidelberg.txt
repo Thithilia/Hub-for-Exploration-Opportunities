@@ -1,0 +1,137 @@
+@city heidelberg | Heidelberg | 8.67, 49.40
+
+@inst Ruprecht-Karls-Universität Heidelberg (Physikalisches Institut, KIP, ITP)
+city: heidelberg
+type: university
+url: https://www.physik.uni-heidelberg.de/
+research: LHCb (Uwer, Hansmann-Menzemer), Mu3e, ATLAS và sensors HV-MAPS (Schöning), low-energy particle physics và fundamental symmetries (Degenkolb), ATLAS calorimeter/trigger tại KIP (Schultz-Coulon), dark matter (von Krosigk); particle theory tại ITP: phenomenology LHC và machine learning (Plehn), light particles và axion (Jaeckel), string theory và cosmology (Hebecker), quantum gravity (Eichhorn).
+coverage: partial
+structure: Khoa Vật lý và Thiên văn gồm Physikalisches Institut (PI), Kirchhoff-Institut für Physik (KIP) và Institut für Theoretische Physik (ITP); cụm xuất sắc STRUCTURES.
+structureUrl: https://www.physik.uni-heidelberg.de/personen?lang=en
+scope: Các nhóm particle physics tại PI liệt kê đầy đủ theo danh bạ nhân viên PI (12/2026; chức danh suy từ học vị ghi trong danh bạ). KIP mới ghi giáo sư theo danh bạ Khoa (lĩnh vực particle physics). ITP theo các trang Personen của viện (12/2026, đọc bằng trình duyệt); vì danh sách ITP không ghi nhóm, nhân viên khoa học và nghiên cứu sinh được chọn khi có bài trên INSPIRE-HEP thuộc mảng hep-ph/hep-th/hep-lat, nên có thể thiếu người chưa có bài báo. Bỏ nhóm ALICE/CBM (nuclear physics).
+
+#unit LHCb (Uwer, Hansmann-Menzemer)
+parent: Physikalisches Institut
+topics: CP violation và rare decays của hadron b và c tại LHCb; scintillating fibre tracker SciFi và nâng cấp Upgrade II.
+url: https://www.physi.uni-heidelberg.de/Forschung/he/LHCb/
+src: https://www.physi.uni-heidelberg.de/Mitarbeiter/
+p: Sebastian Bachmann | Nhà khoa học biên chế (Akademischer Oberrat)
+p: Jonas Berggren | Chưa rõ chức danh (nguồn không phân loại)
+p: Antoine Chauvin | NCS
+p: Carlos Cocha Toapaxi | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Lucas Dittmann | NCS
+p: Dirk Dubbers | EM
+p: Fabian Glaser | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Xiaoxue Han | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Stephanie Hansmann-Menzemer | Giáo sư
+p: Daniel Heuchel | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Johann Himbert | NCS
+p: Penelope Hoffmann | Chưa rõ chức danh (nguồn không phân loại)
+p: Markus Kleinbach | Chưa rõ chức danh (nguồn không phân loại)
+p: Ruben Kolb | NCS
+p: David Kuhn | Chưa rõ chức danh (nguồn không phân loại)
+p: Christoph Langenbruch | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Blake Leverington | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Mads Madsen | THS
+p: Tobiasz Makarczyk | Chưa rõ chức danh (nguồn không phân loại)
+p: Jörg Marks | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Maurice Morgenthaler | NCS
+p: Sascha Müller | Chưa rõ chức danh (nguồn không phân loại)
+p: Davide Nicotra | NCS
+p: Miguel Ruiz Diaz | Chưa rõ chức danh (nguồn không phân loại)
+p: Claudia Schudy | Chưa rõ chức danh (nguồn không phân loại)
+p: Sidney Schwarz | Chưa rõ chức danh (nguồn không phân loại)
+p: Stefan Schütt | Chưa rõ chức danh (nguồn không phân loại)
+p: Julian Sing | Chưa rõ chức danh (nguồn không phân loại)
+p: Martin Tat | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Giulia Tuci | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Lennart Uecker | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Ulrich Uwer | Giáo sư
+p: Chishuai Wang | NCS
+p: Celina Welschoff | NCS
+p: Nicolas Winkel | Chưa rõ chức danh (nguồn không phân loại)
+p: Tom Wolf | NCS
+p: Ya Zhao | NCS
+p: Yukai Zhao | Chưa rõ chức danh (nguồn không phân loại)
+p: Alexey Zhelezov | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Gisbert Zu Putlitz | EM
+
+#unit Mu3e, ATLAS và HV-MAPS (Schöning)
+parent: Physikalisches Institut
+topics: Tìm lepton-flavour-violating decays μ→eee (Mu3e tại PSI), ATLAS, high-voltage CMOS pixel sensors (HV-MAPS); nguyên là H1.
+url: https://www.physi.uni-heidelberg.de/Forschung/he/mu3e/
+src: https://www.physi.uni-heidelberg.de/Mitarbeiter/
+p: Heiko Augustin | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Rudolf Avganti | Chưa rõ chức danh (nguồn không phân loại)
+p: Afiq Bin Rishinsa | NCS
+p: Peter Bock | EM
+p: Elmar Bremer | Chưa rõ chức danh (nguồn không phân loại)
+p: Marek Chrustowski | Chưa rõ chức danh (nguồn không phân loại)
+p: Sebastian Dittmeier | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Franz Eisele | Giáo sư
+p: Giulia Fazzino | NCS
+p: David Fritz | NCS
+p: Anna Lelia Fuchs | Chưa rõ chức danh (nguồn không phân loại)
+p: Yannik Hoffmann | Chưa rõ chức danh (nguồn không phân loại)
+p: Jules Hübinger | Chưa rõ chức danh (nguồn không phân loại)
+p: Hendrik Illmer | Chưa rõ chức danh (nguồn không phân loại)
+p: David Immig | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Tamasi Kar | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: David Karres | Chưa rõ chức danh (nguồn không phân loại)
+p: Justus Kissel | THS
+p: Lukas Mandok | NCS
+p: Abhirikshma Nandi | NCS
+p: Simon Schmidt | Chưa rõ chức danh (nguồn không phân loại)
+p: Thomas Schwartze | NCS
+p: André Schöning | Giáo sư
+p: Luigi Vigani | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Benjamin Weinläder | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Christoph Werner | Chưa rõ chức danh (nguồn không phân loại)
+p: Effrosyni Zachou | THS
+
+#unit Low-energy particle physics (LEPP) và fundamental symmetries
+parent: Physikalisches Institut
+topics: Precision measurements với neutron và nguyên tử: electric dipole moment, neutron beta decay, thí nghiệm HeXe và ABSE.
+url: https://www.physi.uni-heidelberg.de/
+src: https://www.physi.uni-heidelberg.de/Mitarbeiter/
+p: Fabian Allmendinger | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Oliver Frank Cullis | NCS
+p: Skyler Degenkolb | Giáo sư
+p: Maarten DeKieviet | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+p: Örs Detre | NCS
+p: Lukas Dimmler | Chưa rõ chức danh (nguồn không phân loại)
+p: Jan-Lukas Feist | Chưa rõ chức danh (nguồn không phân loại)
+p: Ben Grieve | Chưa rõ chức danh (nguồn không phân loại)
+p: Thomas Hepworth | THS
+p: Husain Manasawala | NCS
+p: Altay Tuna Polat | THS
+p: Timmo Reinisch | THS
+p: Felix Schaaf | Chưa rõ chức danh (nguồn không phân loại)
+p: Ulrich Schmidt | Giáo sư ngoài biên chế (apl. Prof.)
+p: Daniel Schub | Chưa rõ chức danh (nguồn không phân loại)
+p: Josef Tremmel | NCS
+p: Sean Vanbergen | Nhà khoa học (tiến sĩ; nguồn không phân loại biên chế/postdoc)
+
+#unit KIP — giáo sư particle physics
+parent: Kirchhoff-Institut für Physik
+topics: ATLAS (liquid argon calorimeter, trigger), cryogenic dark matter searches.
+url: https://www.physik.uni-heidelberg.de/personen?lang=en
+src: https://www.physik.uni-heidelberg.de/personen?lang=en
+p: Hans-Christian Schultz-Coulon | Giáo sư (KIP, ATLAS)
+p: Belina von Krosigk | Giáo sư (KIP, dark matter)
+p: Monica Dunford | Giáo sư ngoài biên chế (apl. Prof., KIP, ATLAS)
+p: Yvonne Pachmayer | Privatdozentin (PI)
+
+#unit ITP — theoretical particle physics, field theory và quantum gravity
+parent: Institut für Theoretische Physik
+topics: Phenomenology LHC và machine learning (Plehn, Butter), axion và hidden sector (Jaeckel), string theory và beyond the Standard Model (Hebecker), functional renormalisation và QCD (Berges, Pawlowski, Wetterich), asymptotically safe quantum gravity (Eichhorn, Knorr), gravitational theory (Heisenberg), many-body QCD in high-energy collisions (Mazeliauskas).
+url: https://www.thphys.uni-heidelberg.de/
+src: https://www.thphys.uni-heidelberg.de/index.php?n1=people&n2=professors ; https://www.thphys.uni-heidelberg.de/index.php?n1=people&n2=associates ; https://www.thphys.uni-heidelberg.de/index.php?n1=people&n2=doctoral ; https://www.thphys.uni-heidelberg.de/index.php?n1=research&n2=groups
+p: Tilman Plehn | Giáo sư (ITP) | https://www.thphys.uni-heidelberg.de/~plehn/
+pp: GS | Jörg Jaeckel; Arthur Hebecker; Astrid Eichhorn; Lavinia Heisenberg; Jürgen Berges; Jan Martin Pawlowski; Christof Wetterich
+pp: Trưởng nhóm trẻ (Gruppenleiter) | Anja Butter; Sascha Diefenbacher; Benjamin Knorr; Aleksas Mazeliauskas
+pp: Giáo sư ngoài biên chế (apl. Prof.) | Carlo Ewerz; Ion-Olimpiu Stamatescu; Georg Wolschin
+pp: Nhà khoa học (wiss. Mitarbeiter; nguồn không phân loại biên chế/postdoc) | Sergio Barrera Cabodevila; Diego Buccio; Federica Capellino; Pierluca Carenza; Blanca Alicia Castro Bermudez; Ranit Das; Chuang Huang; Friederike Ihssen; Toshali Mitra; Andreas Schachner; Fabian Wagner
+pp: KM | Gustavo Brito; Vladimir Skokov; Jonas Wessely
+pp: NCS | Pallavi Bhardwaj; Giovanni De Crescenzo; Eugen Dizer; Suprio Dubey; Jannis Gebhard; Gerrit Gerhartz; Moritz Geßner; Jingqian Gou; Zois Gyftopoulos; Sander Hummerich; Renzo Kapust; Konrad Kockler; Javier Mariño Villadamigo; Antoine Petitjean; Cedric Quint; Rebecca Revelli; Daniel Schiller; Uri Sharell; Gaetano Sifo; Jonathan Steiner; Sophia Vent; Lorenz Vogel
+pp: EM | Hans Günter Dosch; Dieter Gromes; Otto Nachtmann; Hans Pirner; Michael G. Schmidt; Werner Wetzel
