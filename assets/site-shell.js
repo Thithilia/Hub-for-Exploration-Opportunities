@@ -319,7 +319,8 @@
 
   function renderHeader() {
     if (!headerRoot) return;
-    const renderFlag = (item) => `<img class="lang-flag" src="${root}assets/flags/${item.flag}" alt="" width="24" height="16">`;
+    const globeIcon = `<svg class="lang-trigger__globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/></svg>`;
+    const chevronIcon = `<svg class="lang-trigger__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>`;
     const menu = renderNav(config.nav);
     const languageNames = { vi: "Tiếng Việt", en: "English", fr: "Français" };
     const languageLabel = { vi: "Đổi ngôn ngữ", en: "Switch language", fr: "Changer de langue" }[locale];
@@ -328,7 +329,7 @@
       const href = localeHref(key, targetPage);
       const current = key === locale ? ' aria-current="page"' : "";
       const fallbackLabel = targetPage === page ? "" : (key === "vi" ? "Trang chủ" : key === "fr" ? "Accueil" : "Home");
-      return `<li><a href="${href}" data-locale="${key}" lang="${key}" aria-label="${languageNames[key]}${fallbackLabel ? " · " + fallbackLabel : ""}"${current}><span class="lang-menu__identity">${renderFlag(localeConfig[key])}<span class="lang-label">${localeConfig[key].code}</span></span><span>${fallbackLabel}</span></a></li>`;
+      return `<li><a href="${href}" data-locale="${key}" lang="${key}" aria-label="${languageNames[key]}${fallbackLabel ? " · " + fallbackLabel : ""}"${current}><span class="lang-menu__identity"><span class="lang-label">${localeConfig[key].code}</span><span class="lang-name">${languageNames[key]}</span></span>${fallbackLabel ? `<span class="lang-menu__fallback">${fallbackLabel}</span>` : ""}</a></li>`;
     }).join("");
 
     headerRoot.innerHTML = `
@@ -349,8 +350,9 @@
           <nav class="main-nav" aria-label="Main navigation">${menu}</nav>
           <div class="lang-switcher">
             <button class="lang-trigger" type="button" aria-label="${languageLabel}: ${languageNames[locale]}" aria-controls="language-options" aria-expanded="false">
-              ${renderFlag(config)}
-              <span>${config.code}</span>
+              ${globeIcon}
+              <span class="lang-trigger__code">${config.code}</span>
+              ${chevronIcon}
             </button>
             <ul id="language-options" class="lang-menu" aria-label="${languageLabel}">${langMenu}</ul>
           </div>

@@ -129,23 +129,43 @@ test.describe("site smoke checks", () => {
     }
   });
 
-  test("language switcher renders image flags instead of regional letter glyphs", async ({ page }) => {
+  test("language switcher renders minimal globe trigger without box or flags", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/vi/index.html", { waitUntil: "domcontentloaded" });
     await page.locator(".menu-toggle").click();
     await expect(page.locator(".lang-switcher")).toBeVisible();
-    await page.locator(".lang-trigger").click();
+
+    const trigger = page.locator(".lang-trigger");
+    await expect(trigger.locator(".lang-trigger__globe")).toHaveCount(1);
+    await expect(trigger.locator(".lang-trigger__globe")).toBeVisible();
+    await expect(trigger.locator(".lang-trigger__chevron")).toHaveCount(1);
+    await expect(trigger.locator(".lang-trigger__chevron")).toBeVisible();
+
+    const styles = await trigger.evaluate((el) => {
+      const cs = getComputedStyle(el);
+      return {
+        bg: cs.backgroundColor,
+        borderTop: cs.borderTopWidth,
+        borderRight: cs.borderRightWidth,
+        borderBottom: cs.borderBottomWidth,
+        borderLeft: cs.borderLeftWidth,
+      };
+    });
+    expect(styles.bg).toBe("rgba(0, 0, 0, 0)");
+    expect(styles.borderTop).toBe("0px");
+    expect(styles.borderRight).toBe("0px");
+    expect(styles.borderBottom).toBe("0px");
+    expect(styles.borderLeft).toBe("0px");
+
+    await trigger.click();
     await expect(page.locator(".lang-menu")).toBeVisible();
+    await expect(page.locator(".lang-flag")).toHaveCount(0);
 
-    const flags = page.locator(".lang-trigger .lang-flag, .lang-menu .lang-flag");
-    await expect(flags).toHaveCount(4);
-    await expect(page.locator('.lang-menu .lang-flag[src$="/assets/flags/vi.svg"]')).toHaveCount(1);
-    await expect(page.locator('.lang-menu .lang-flag[src$="/assets/flags/gb.svg"]')).toHaveCount(1);
-    await expect(page.locator('.lang-menu .lang-flag[src$="/assets/flags/fr.svg"]')).toHaveCount(1);
-
-    for (const flag of await flags.all()) {
-      await expect.poll(() => flag.evaluate((image) => image.complete && image.naturalWidth > 0)).toBeTruthy();
-    }
+    const localeLinks = page.locator(".lang-menu a[data-locale]");
+    await expect(localeLinks).toHaveCount(3);
+    await expect(page.locator('.lang-menu a[data-locale="vi"]')).toHaveCount(1);
+    await expect(page.locator('.lang-menu a[data-locale="en"]')).toHaveCount(1);
+    await expect(page.locator('.lang-menu a[data-locale="fr"]')).toHaveCount(1);
   });
 
   test("English and French home pages match the translated home experience", async ({ page }) => {
