@@ -137,7 +137,7 @@ function main() {
 
   console.log('\nAUDIT-REPORT.md rows (na / eu / apac):');
   for (const line of auditTxt.split(/\r?\n/)) {
-    if (/^\| `(astro|earth|rs|sat|particle)` \| `(na|eu|apac)` \|/.test(line)) {
+    if (/^\| `(astro|earth|rs|sat|particle|space)` \| `(na|eu|apac)` \|/.test(line)) {
       console.log(' ', line);
     }
   }

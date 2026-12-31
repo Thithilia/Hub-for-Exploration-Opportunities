@@ -1,0 +1,37 @@
+@country USA
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.bu.edu/csp/profiles
+@city durham_nh | Durham, NH | -70.93, 43.13 | 6, -4 | state=NH
+@city boston | Boston, MA | -71.1, 42.35 | 6, 4 | state=MA
+@city newark | Newark, NJ | -74.18, 40.74 | state=NJ
+@city los_angeles | Los Angeles, CA | -118.44, 34.07 | state=CA
+@city berkeley | Berkeley, CA | -122.25, 37.88 | state=CA
+@city fairbanks | Fairbanks, AK | -147.82, 64.86 | state=AK
+@city iowa_city | Iowa City, IA | -91.53, 41.66 | state=IA
+@city ann_arbor | Ann Arbor, MI | -83.74, 42.29 | state=MI
+@city boulder | Boulder, CO | -105.25, 40.01 | state=CO
+@city huntsville | Huntsville, AL | -86.64, 34.73 | state=AL
+@city richardson | Richardson, TX | -96.75, 32.99 | state=TX
+@city minneapolis | Minneapolis, MN | -93.23, 44.97 | state=MN
+@city clemson | Clemson, SC | -82.84, 34.68 | state=SC
+@city daytona_beach | Daytona Beach, FL | -81.05, 29.19 | state=FL
+@city greenbelt | Greenbelt, MD | -76.85, 39.0 | 6, 6 | state=MD
+@city laurel | Laurel, MD | -76.85, 39.16 | 6, -6 | state=MD
+@city washington_dc | Washington, DC | -77.02, 38.82 | -8, 6 | state=DC
+@city westford | Westford, MA | -71.49, 42.62 | -8, -4 | state=MA
+@city princeton | Princeton, NJ | -74.65, 40.35 | -8, 4 | state=NJ
+@city pasadena | Pasadena, CA | -118.13, 34.14 | 6, -4 | state=CA
+@city stanford | Stanford, CA | -122.17, 37.43 | -6, 6 | state=CA
+@city hanover_nh | Hanover, NH | -72.29, 43.7 | -6, -4 | state=NH
+@city houston | Houston, TX | -95.4, 29.72 | state=TX
+@city san_antonio | San Antonio, TX | -98.62, 29.45 | state=TX
+@city los_alamos | Los Alamos, NM | -106.3, 35.88 | state=NM
+@city palo_alto | Palo Alto, CA | -122.14, 37.42 | 6, 8 | state=CA
+@city newton_ma | Newton, MA | -71.21, 42.34 | -8, 6 | state=MA
+@city ithaca | Ithaca, NY | -76.48, 42.45 | state=NY
+@city blacksburg | Blacksburg, VA | -80.42, 37.23 | state=VA
+@city logan_ut | Logan, UT | -111.81, 41.74 | state=UT
+@city la_jolla | La Jolla, CA | -117.24, 32.88 | state=CA
+@city tucson | Tucson, AZ | -110.95, 32.23 | state=AZ

@@ -1,0 +1,17 @@
+@inst University of Glasgow — Astronomy & Astrophysics Group (solar physics)
+city: glasgow
+type: university
+url: https://www.astro.gla.ac.uk/research/solar/
+research: Solar flares, energetic particles, X-ray và radio diagnostics, spectroscopy, plasma physics.
+coverage: leaders
+structure: Astronomy and Astrophysics Group, SUPA School of Physics & Astronomy.
+structureUrl: https://www.astro.gla.ac.uk/?p=865
+scope: Các nhân viên có danh sách công bố trên trang Publications của nhóm (gồm cả radio/cosmology).
+
+#unit Solar Physics
+parent: School of Physics & Astronomy
+topics: Solar physics, Space plasma & space weather
+url: https://www.astro.gla.ac.uk/research/solar/
+src: https://www.astro.gla.ac.uk/?p=865
+pp: Chưa rõ chức danh (nguồn không phân loại) | Lyndsay Fletcher; Eduard Kontar; Iain Hannah; Nicolas Labrosse; Declan Diver; Xingyao Chen; Sargam Mulay
+

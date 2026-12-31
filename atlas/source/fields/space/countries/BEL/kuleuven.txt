@@ -1,0 +1,84 @@
+@inst KU Leuven — Centre for mathematical Plasma Astrophysics (CmPA)
+city: leuven
+type: university
+url: https://wis.kuleuven.be/CmPA
+research: Solar physics và space weather modelling (EUHFORIA, ICARUS), MHD waves & coronal seismology, MPI-AMRVAC, particle-in-cell simulations, solar wind kinetic instabilities.
+coverage: full
+structure: Đơn vị Plasma-astrophysics thuộc Department of Mathematics.
+structureUrl: https://wis.kuleuven.be/CmPA/staff-members-test
+scope: Danh sách đầy đủ theo KU Leuven Who’s who (đơn vị 50000434), gộp với trang CmPA Members để lấy chức danh.
+
+#unit Plasma-astrophysics (CmPA)
+parent: Department of Mathematics
+topics: Solar physics, Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics
+url: https://www.kuleuven.be/wieiswie/en/unit/regional/50000434
+src: https://www.kuleuven.be/wieiswie/en/unit/regional/50000434
+p: Tom Van Doorsselaere | Head of unit, Faculty
+p: Fabio Bacchini | Faculty
+p: Rony Keppens | Faculty
+p: Jasmina Magdalenić Zhukov | Faculty
+p: Stefaan Poedts | Faculty
+p: Johan De Keyser | Visiting Professor
+p: Miho Janvier | Visiting Professor
+p: Andrea Lani | Research Expert
+p: Marian Lazar | Research Expert
+p: Marcel Goossens | Emeritus
+p: Ketevan Arabuli | Academic staff (BAP: PhD/postdoc)
+p: Xanthos Argyropoulos | Academic staff (BAP: PhD/postdoc)
+p: Luka Banović | Academic staff (BAP: PhD/postdoc)
+p: Tinatin Baratashvili | Academic staff (BAP: PhD/postdoc)
+p: Francesco Carella | Academic staff (BAP: PhD/postdoc)
+p: Martina Condoluci | Academic staff (BAP: PhD/postdoc)
+p: Pietro Dazzi | Academic staff (BAP: PhD/postdoc)
+p: Bert De Groef | Academic staff (BAP: PhD/postdoc)
+p: Jordi De Jonghe | Academic staff (BAP: PhD/postdoc)
+p: Felipe Nathan de Oliveira Lopes | Academic staff (BAP: PhD/postdoc)
+p: Yari De Paep | Academic staff (BAP: PhD/postdoc)
+p: Rayan Dhib | Academic staff (BAP: PhD/postdoc)
+p: Lingyu Dong | Academic staff (BAP: PhD/postdoc)
+p: Paul Els | Academic staff (BAP: PhD/postdoc)
+p: Silvia Ferro | Academic staff (BAP: PhD/postdoc)
+p: Myrthe Flossie | Academic staff (BAP: PhD/postdoc)
+p: Vincent Giangaspero | Academic staff (BAP: PhD/postdoc)
+p: Panagiotis Gonidakis | Academic staff (BAP: PhD/postdoc)
+p: Camille Granier | Academic staff (BAP: PhD/postdoc)
+p: Hyun-Jin Jeong | Academic staff (BAP: PhD/postdoc)
+p: Veronika Jercic | Academic staff (BAP: PhD/postdoc)
+p: Adrian Kelly | Academic staff (BAP: PhD/postdoc)
+p: Anna Krupka | Academic staff (BAP: PhD/postdoc)
+p: Rong Lin | Academic staff (BAP: PhD/postdoc)
+p: Hongtao Liu | Academic staff (BAP: PhD/postdoc)
+p: Camille Yasmina Lorfing | Academic staff (BAP: PhD/postdoc)
+p: José Miguel Luzia Murteira | Academic staff (BAP: PhD/postdoc)
+p: Davide Manzini | Academic staff (BAP: PhD/postdoc)
+p: Max McMurdo | Academic staff (BAP: PhD/postdoc)
+p: Lars Meulenijzer | Academic staff (BAP: PhD/postdoc)
+p: George Miloshevich | Academic staff (BAP: PhD/postdoc)
+p: Nicolas Moens | Academic staff (BAP: PhD/postdoc)
+p: Clarissa Mora | Academic staff (BAP: PhD/postdoc)
+p: Angeles Moreno Guedes | Academic staff (BAP: PhD/postdoc)
+p: Mahdi Najafiziyazi | Academic staff (BAP: PhD/postdoc)
+p: Quentin Noraz | Academic staff (BAP: PhD/postdoc)
+p: Shaonwita Pal | Academic staff (BAP: PhD/postdoc)
+p: Saksham Pande | Academic staff (BAP: PhD/postdoc)
+p: Barbara Perri | Academic staff (BAP: PhD/postdoc)
+p: Luca Pezzini | Academic staff (BAP: PhD/postdoc)
+p: Maximilien Péters de Bonhome | Academic staff (BAP: PhD/postdoc)
+p: Nadja Reisinger | Academic staff (BAP: PhD/postdoc)
+p: Ephrem Seba | Academic staff (BAP: PhD/postdoc)
+p: Jannis Teunissen | Academic staff (BAP: PhD/postdoc)
+p: Angelo Valentino | Academic staff (BAP: PhD/postdoc)
+p: Alexander Vinogradov | Academic staff (BAP: PhD/postdoc)
+p: Haopeng Wang | Academic staff (BAP: PhD/postdoc)
+p: Paul Wilhelm | Academic staff (BAP: PhD/postdoc)
+p: Olaf Willocx | Academic staff (BAP: PhD/postdoc)
+p: Sihui Zhong | Academic staff (BAP: PhD/postdoc)
+p: María Luisa Alonso Tagle | Doctoral researcher
+p: Vasanth Anandan | Doctoral researcher
+p: Lidiya Annie John | Doctoral researcher
+p: Sophie Chabanski | Doctoral researcher
+p: Andreas Debrabandere | Doctoral researcher
+p: Brenda Daniela Dorsch | Doctoral researcher
+p: Jinhan Guo | Doctoral researcher
+p: Philippe Vong | Doctoral researcher
+

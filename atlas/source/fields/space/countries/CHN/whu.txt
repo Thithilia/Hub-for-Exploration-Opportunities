@@ -1,0 +1,19 @@
+@inst Wuhan University — Department of Space Physics, School of Electronic Information
+city: wuhan
+type: university
+url: https://eis.whu.edu.cn/
+research: Ionospheric radio sounding (ionosondes, HF radar), ionospheric irregularities & scintillation, lightning electromagnetic pulses in the Earth–ionosphere waveguide, Wuhan MST radar.
+coverage: leaders
+structure: Department of Space Physics thuộc School of Electronic Information.
+structureUrl: https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e
+scope: Chỉ nhà nghiên cứu ghi affiliation Department of Space Physics trong cơ sở dữ liệu công bố.
+
+#unit Department of Space Physics
+parent: School of Electronic Information
+topics: Ionosphere, thermosphere & aurora
+url: https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e
+src: https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e
+p: Chen Zhou | Researcher
+p: Zhengyu Zhao | Researcher
+p: Moran Liu | Researcher
+

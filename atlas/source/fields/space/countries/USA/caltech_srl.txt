@@ -1,0 +1,19 @@
+@inst Caltech — Space Radiation Laboratory (SRL)
+city: pasadena
+type: university
+url: https://www.srl.caltech.edu/
+research: Solar energetic particles & cosmic rays: ACE, STEREO, Parker Solar Probe IS☉IS, IMAP instruments; SuperTIGER balloon.
+coverage: leaders
+structure: Phòng thí nghiệm thuộc Division of Physics, Mathematics and Astronomy.
+structureUrl: https://www.pma.caltech.edu/people/christina-cohen
+scope: Nhà khoa học có hồ sơ Caltech.
+
+#unit Space Radiation Laboratory
+parent: Caltech PMA
+topics: Heliosphere & solar wind
+url: https://www.pma.caltech.edu/people/christina-cohen
+src: https://feeds.library.caltech.edu/people/Cohen-Christina-M
+p: Christina M. S. Cohen | Staff Scientist
+p: Richard A. Mewaldt | Researcher
+p: Richard A. Leske | Researcher
+

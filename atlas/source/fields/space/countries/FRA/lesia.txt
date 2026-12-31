@@ -1,0 +1,16 @@
+@inst LESIA — Observatoire de Paris (pôle Héliosphère et plasmas astrophysiques)
+city: meudon
+type: institute
+url: https://www.sorbonne-universite.fr/structures-de-recherche/lesia
+research: Pôle HPA: plasmas astrophysiques và héliosphère (thường magnetized, ít va chạm); radioastronomie basses fréquences, analyseurs d’onde plasma (Solar Orbiter RPW, Parker Solar Probe FIELDS), coronographie.
+coverage: limited
+structure: UMR 8109; 4 pôles scientifiques: Étoile, HRAA, Héliosphère et plasmas astrophysiques (HPA), Planétologie.
+structureUrl: https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024138-ST3-LESIA-RF.pdf
+scope: Chưa có danh sách người của pôle HPA (xem CAN_XU_LY).
+
+#unit Héliosphère et plasmas astrophysiques (HPA)
+parent: LESIA
+topics: Heliosphere & solar wind, Solar physics, Space plasma & space weather
+url: https://www.sorbonne-universite.fr/structures-de-recherche/lesia
+src: https://www.sorbonne-universite.fr/structures-de-recherche/lesia
+

@@ -1,0 +1,20 @@
+@inst Kyung Hee University — School of Space Research / Department of Astronomy & Space Science
+city: yongin
+type: university
+url: https://sunspaceweather.khu.ac.kr/
+research: Solar & heliospheric physics, space weather (AI forecasting), magnetospheric ULF waves, space instrumentation (SSIL).
+coverage: leaders
+structure: Department of Astronomy & Space Science (từ 1985) và School of Space Research.
+structureUrl: https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf
+scope: Giáo sư nêu ở trang nhóm và brochure khoa.
+
+#unit Solar, heliospheric & space physics faculty
+parent: Kyung Hee University
+topics: Solar physics, Heliosphere & solar wind, Magnetospheric physics
+url: https://sunspaceweather.khu.ac.kr/members/prof-y-j-moon
+src: https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf
+p: Yong-Jae Moon | Professor
+p: Khan-Hyuk Kim | Professor (School of Space Research)
+p: Gwangson Choe | Professor (solar & heliospheric physics, plasma)
+p: Kap-Sung Kim | Professor (solar & heliospheric physics)
+

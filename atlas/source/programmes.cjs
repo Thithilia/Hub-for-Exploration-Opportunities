@@ -2,7 +2,7 @@
 // và sinh PROGRAMMES-SOURCES.md. Thành phố có cityId dùng lại đúng toạ độ của Atlas để chấm hai chế độ trùng nhau.
 const fs = require('fs');
 const isUrl = u => /^https?:\/\//.test(u || '');
-const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const TEXT_FIELDS = ['name', 'degree', 'summary', 'duration', 'language', 'tuition', 'deadline'];
 
 /** Validate programmes.json and index its sites by country → city. `fieldsOrCountries` can be the FIELDS map or a flat country map. */

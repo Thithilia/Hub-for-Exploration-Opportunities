@@ -1,0 +1,17 @@
+@inst Pushkov Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation (IZMIRAN)
+city: troitsk
+type: institute
+url: https://www.izmiran.ru/
+research: Solar & solar-terrestrial physics, cosmic rays, ionosphere & magnetosphere, geomagnetism, radio wave propagation; space experiments (CORONAS-F, Interball).
+coverage: leaders
+structure: Viện RAS tại Troitsk (Moscow), ~750 người; chi nhánh St. Petersburg và Kaliningrad.
+structureUrl: https://www.mathnet.ru/eng/org873
+scope: Chỉ người đứng đầu nêu ở nguồn công khai.
+
+#unit IZMIRAN leadership
+parent: RAS
+topics: Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.izmiran.ru/
+src: https://izmiran.ru/IZMIRAN75/STP/Kuznetsov.pdf
+p: V. D. Kuznetsov | Director (space research overview author)
+

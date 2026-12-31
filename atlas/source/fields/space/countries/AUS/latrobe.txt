@@ -1,0 +1,18 @@
+@inst La Trobe University — TIGER SuperDARN radars
+city: melbourne
+type: university
+url: https://www.newcastle.edu.au/research/centre/csp/hf-radar
+research: Tasman International Geospace Environment Radar (TIGER, Bruny Island & Unwin NZ) – mid-latitude SuperDARN HF radars; radar engineering.
+coverage: leaders
+structure: Vận hành từ campus Bundoora, Melbourne; consortium TIGER do La Trobe đứng đầu.
+structureUrl: https://www.criticalcomms.com.au/content/industry/article/australian-over-the-horizon-digital-radar-is-a-winner-955296842
+scope: Người nêu trong tin về TIGER (thông tin cũ, cần kiểm tra lại).
+
+#unit TIGER radar team
+parent: La Trobe University
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.newcastle.edu.au/research/centre/csp/hf-radar
+src: https://www.newcastle.edu.au/research/centre/csp/hf-radar
+p: John Devlin | Professor of Electronic Engineering (TIGER development lead)
+p: Peter Dyson | Emeritus Professor of Physics (TIGER PI)
+

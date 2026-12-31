@@ -1,0 +1,21 @@
+@inst HUN-REN Institute of Earth Physics and Space Science (EPSS)
+city: sopron
+type: institute
+url: https://epss.hun-ren.hu/en/research/research-themes/space-plasma-and-near-earth-processes/
+research: Space plasma và near-Earth processes: plasmasphere (whistlers), ionosphere, geomagnetic observatory (Nagycenk), Swarm DISC space weather products cho ESA.
+coverage: leaders
+structure: Viện HUN-REN tại Sopron; hợp tác với ELTE Space Research Group (Budapest).
+structureUrl: https://real-j.mtak.hu/28618/1/GOR2024.pdf
+scope: Chỉ tác giả báo cáo quan trắc và nhà nghiên cứu nêu trong tin chính thức.
+
+#unit Space plasma & near-Earth processes
+parent: EPSS
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://epss.hun-ren.hu/en/research/research-themes/space-plasma-and-near-earth-processes/
+src: https://real-j.mtak.hu/28618/1/GOR2024.pdf
+p: Balázs Heilig | Researcher (geomagnetic observatory)
+p: Árpád Kis | Researcher
+p: István Lemperger | Researcher
+p: János Lichtenberger | Researcher (HUN-REN–ELTE Space Research Group)
+p: Tamás Bozóki | Research fellow (Swarm space weather products)
+

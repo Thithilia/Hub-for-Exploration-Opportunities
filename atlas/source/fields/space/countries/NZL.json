@@ -1,0 +1,100 @@
+{
+ "cities": [
+  {
+   "id": "dunedin",
+   "city": "Dunedin",
+   "coordinates": [
+    170.51,
+    -45.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Otago — Space Physics Research Group",
+     "type": "university",
+     "research": "Radiation belt electron precipitation (AARDDVARK VLF network), space weather impacts on NZ power grid (GIC), atmospheric effects of energetic particles & ozone, plasma turbulence theory; WWLLN processing.",
+     "url": "https://space.physics.otago.ac.nz/people/",
+     "coverage": "full",
+     "structure": "Nhóm thuộc Department of Physics.",
+     "structureUrl": "https://space.physics.otago.ac.nz/people/",
+     "scopeNote": "Toàn bộ Current Members (không tính học viên).",
+     "units": [
+      {
+       "name": "Space Physics Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://space.physics.otago.ac.nz/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Craig Rodger",
+          "role": "Professor (Beverly Professor of Physics, Otago Distinguished Professor), group lead",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Annika Seppälä",
+          "role": "Professor",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Jono Squire",
+          "role": "Associate Professor",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Neil Thomson",
+          "role": "Associate Professor (retired)",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Mikhail Kruglyakov",
+          "role": "Research Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "James Brundell",
+          "role": "Part-time Research Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Daniel Mac Manus",
+          "role": "Research Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Johnny Malone-Leigh",
+          "role": "Postdoctoral Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Hannah Kessenich",
+          "role": "Postdoctoral Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         },
+         {
+          "name": "Lisa Evans",
+          "role": "Assistant Research Fellow",
+          "url": "https://space.physics.otago.ac.nz/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.physics.otago.ac.nz/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NZL",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://space.physics.otago.ac.nz/people/"
+}

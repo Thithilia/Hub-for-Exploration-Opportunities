@@ -1,0 +1,488 @@
+{
+ "cities": [
+  {
+   "id": "oslo",
+   "city": "Oslo",
+   "coordinates": [
+    10.72,
+    59.94
+   ],
+   "institutions": [
+    {
+     "name": "University of Oslo — Plasma and Space Physics",
+     "type": "university",
+     "research": "Ionospheric plasma instabilities và turbulence ở vùng cực, space weather, sounding rockets (ICI series), Swarm, GNSS scintillation; host 4DSpace Strategic Research Initiative.",
+     "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/",
+     "coverage": "full",
+     "structure": "Section for Plasma and Space Physics, Department of Physics.",
+     "structureUrl": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/",
+     "scopeNote": "Danh sách thành viên theo trang nhóm; trang không ghi chức danh.",
+     "units": [
+      {
+       "name": "Plasma and Space Physics (4DSpace)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/",
+       "note": "Wojciech J. Miloch là người liên hệ của nhóm.",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wojciech J. Miloch",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Lasse Clausen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Jøran Idar Moen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Yaqi Jin",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Daria Kotova",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Espen Trondsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Jonas Birkeland Carlsen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Gaute Arnesson Holen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Eloi Paul Etienne Martaille Richard",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Rinku Mishra",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Anders Johan Eklund",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Sayan Adhikari",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Jan Kenneth Bekkeng",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Per Høeg",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Hans Laszlo Pecseli",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Johan Emilian Moan",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Arne Pedersen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Jan Anstein Holtet",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Arne Dahlback",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         },
+         {
+          "name": "Nicholas Ssessanga",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/fysikk/english/research/groups/plasma/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bergen",
+   "city": "Bergen",
+   "coordinates": [
+    5.32,
+    60.38
+   ],
+   "institutions": [
+    {
+     "name": "University of Bergen — Space Physics Group",
+     "type": "university",
+     "research": "Dynamics of the asymmetric geospace, energetic particle precipitation, hard radiation from thunderstorms (ASIM, TGF), space plasma physics và space weather; phần cứng cho SMILE, EISCAT 3D. Từng dẫn dắt Birkeland Centre for Space Science (2013–2023).",
+     "url": "https://www.uib.no/en/research/research-groups/space-physics",
+     "coverage": "full",
+     "structure": "Nhóm thuộc Department of Physics and Technology.",
+     "structureUrl": "https://www.uib.no/en/research/research-groups/space-physics",
+     "scopeNote": "Danh sách theo mục People trên trang nhóm.",
+     "units": [
+      {
+       "name": "Space Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Technology",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://www.uib.no/en/research/research-groups/space-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kjellmar Oksavik",
+          "role": "Professor, Leader of Space Physics group",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Martino Marisaldi",
+          "role": "Professor",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Hilde Nesse",
+          "role": "Professor",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Kjartan Olafsson",
+          "role": "Associate Professor (40%)",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Karl Magnus Laundal",
+          "role": "Associate Professor (20%)",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Nikolai Østgaard",
+          "role": "Emeritus",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Beatrice Annemone Popescu Braileanu",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Margot Emilie Decotte",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Spencer Mark Hatch",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Nikolai Grigorievich Lehtinen",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Fasil Tesema Kebede",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Norah Kaggwa Kwagala",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Andrey Mezentsev",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "David Alexandre Stephan Sarria",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Andreas Sæther Skeidsvoll",
+          "role": "Researcher",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Maja Elise Rostad",
+          "role": "Senior Engineer",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Ingrid Bjørge-Engeland",
+          "role": "Postdoctoral Fellow",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Øystein Håvard Færder",
+          "role": "Postdoctoral Fellow",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Paolo Calabretto",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Anders Nødland Fuglestad",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Sivert Hagane",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Jens Christian Hessen",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Arnlaug Høgås Skjæveland",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Farangis Takdehghan",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Kristoffer Taule Vassdal",
+          "role": "PhD Candidate",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         },
+         {
+          "name": "Emma Dineke Siebons",
+          "role": "Master student",
+          "url": "https://www.uib.no/en/research/research-groups/space-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uib.no/en/research/research-groups/space-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tromso",
+   "city": "Tromsø",
+   "coordinates": [
+    18.96,
+    69.65
+   ],
+   "institutions": [
+    {
+     "name": "UiT The Arctic University of Norway — Space Physics",
+     "type": "university",
+     "research": "Upper atmosphere, ionosphere, magnetosphere; dusty plasma và cosmic dust, radar/radio remote sensing, planetary radar, space debris; dẫn dắt phần Na Uy của EISCAT3D. Tromsø Geophysical Observatory và Norwegian Centre for Space Weather (NOSWE).",
+     "url": "https://en.uit.no/go/target/397987/",
+     "coverage": "full",
+     "structure": "Nhóm Space Physics thuộc Department of Physics and Technology; Tromsø Geophysical Observatory (TGO) là đơn vị trực thuộc Faculty of Science and Technology.",
+     "structureUrl": "https://en.uit.no/go/target/397987/",
+     "scopeNote": "Space Physics: danh sách Members chính thức; TGO: danh sách nhân sự trên trang TGO (cập nhật 01/2025).",
+     "units": [
+      {
+       "name": "Space Physics group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Technology",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather, Planetary space physics",
+       "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andres Spicher",
+          "role": "Professor, Group leader",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Ingrid Mann",
+          "role": "Professor",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Björn Johan Gustavsson",
+          "role": "Professor",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Patrick Guio",
+          "role": "Professor",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Juha Vierinen",
+          "role": "Professor",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Andreas Kvammen",
+          "role": "Researcher",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Margaretha Myrvang",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Torbjørn Tveito",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Mini Gupta",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Oliver Stalder",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Etienne Gavazzi",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Ingeborg Frøystein",
+          "role": "PhD Student",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         },
+         {
+          "name": "Asgeir Brekke",
+          "role": "Professor Emeritus",
+          "url": "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Tromsø Geophysical Observatory (TGO) / NOSWE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Science and Technology",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://tgo.uit.no/about/about.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Magnar Gullikstad Johnsen",
+          "role": "Scientist and head of the group",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Njål Gulbrandsen",
+          "role": "Scientist",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Erkka Petteri Heino",
+          "role": "Scientist",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Nina Kristine Eriksen",
+          "role": "Space Weather Forecaster",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Håkon Johan Seiness",
+          "role": "Senior Engineer",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Bjørn Ove Husøy",
+          "role": "Senior engineer",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Per Ivar Emanuelsen",
+          "role": "IT engineer",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Mali Tungen",
+          "role": "Technician",
+          "url": "https://tgo.uit.no/about/about.html"
+         },
+         {
+          "name": "Erlend Alexander Danielsen",
+          "role": "Staff engineer",
+          "url": "https://tgo.uit.no/about/about.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tgo.uit.no/about/about.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NOR",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.uib.no/en/research/research-groups/space-physics"
+}

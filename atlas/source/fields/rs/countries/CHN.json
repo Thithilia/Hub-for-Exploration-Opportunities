@@ -2810,6 +2810,208 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "shanghai",
+   "city": "Shanghai",
+   "coordinates": [
+    121.47,
+    31.23
+   ],
+   "institutions": [
+    {
+     "name": "Shanghai Jiao Tong University — School of Oceanography",
+     "type": "university",
+     "research": "Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.",
+     "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+     "scopeNote": "Đã rà năm chuyên ngành của Khoa Hải dương học, giữ người có hướng nghiên cứu hoặc công trình dùng viễn thám vệ tinh và radar. Còn rà các đơn vị khác và học viên.",
+     "units": [
+      {
+       "name": "Hóa học biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ouyang Zhangxian",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/ouyangzhangxuan.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Hải dương học vật lý",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zhou Meng",
+          "role": "Giáo sư (Chair Professor,Dean)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoumeng.html"
+         },
+         {
+          "name": "Wang Xianwei",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wangxianwei.html"
+         },
+         {
+          "name": "Zhang Zhaoru",
+          "role": "Giáo sư (Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhangzhaoru.html"
+         },
+         {
+          "name": "Zhou Lei",
+          "role": "Giáo sư (Distinguished Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoulei.html"
+         },
+         {
+          "name": "Zhong Yisen",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhongyisen.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Tang Xueyuan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/tangxueyuan.html"
+         },
+         {
+          "name": "Huang Daji",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/huangdaji.html"
+         },
+         {
+          "name": "Wu Qiaoyan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wuqiaoyan.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Công nghệ quan trắc biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [],
+        "external": [
+         {
+          "name": "Mao Zhihua",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/maozhihua.html"
+         },
+         {
+          "name": "Pan Delu",
+          "role": "Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/pandelu.html"
+         },
+         {
+          "name": "He Xianqiang",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/hexianqiang.html"
+         },
+         {
+          "name": "Zhang Huaguo",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhanghuaguo.html"
+         },
+         {
+          "name": "Bai Yan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/baiyan.html"
+         },
+         {
+          "name": "Yang Jingsong",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/yangjinsong.html"
+         },
+         {
+          "name": "Chen Jianyu",
+          "role": "Giáo sư nghiên cứu kiêm nhiệm (Dual-employed Faculty)",
+          "url": "https://soo.sjtu.edu.cn/teacher-list/chenjianyu.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Địa chất biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Đánh giá nhiệt độ mặt biển từ dữ liệu vệ tinh.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [],
+        "external": [
+         {
+          "name": "Han Xiqiu",
+          "role": "Giáo sư nghiên cứu kiêm nhiệm (Dual-employed Faculty)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/hanxiqiu.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Sinh địa hóa và sinh học biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Ảnh vệ tinh và màu đại dương tại vùng băng biển.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Smith Orson Walker",
+          "role": "Giáo sư (Chair Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/234.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

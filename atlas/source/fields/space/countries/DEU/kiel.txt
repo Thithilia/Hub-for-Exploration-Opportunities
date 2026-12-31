@@ -1,0 +1,19 @@
+@inst Kiel University — Extraterrestrial Physics (IEAP)
+city: kiel
+type: university
+url: https://www.ieap.uni-kiel.de/et/
+research: Energetic particle instruments (SOHO/EPHIN, STEREO/SEPT, Solar Orbiter EPD, MSL/RAD, Chang’e 4 LND), solar energetic particles, cosmic rays, neutron monitor database (NMDB).
+coverage: leaders
+structure: Abteilung Extraterrestrische Physik, Institut für Experimentelle und Angewandte Physik.
+structureUrl: https://www.nmdb.eu/impressum/
+scope: Danh sách Mitarbeiter trên trang nhóm đã cũ (chỉ viết tắt tên) nên chỉ ghi giáo sư nêu ở nguồn chính thức.
+
+#unit Extraterrestrial Physics
+parent: IEAP
+topics: Heliosphere & solar wind, Solar physics, Planetary space physics
+url: https://www.ieap.uni-kiel.de/et/
+src: https://www.nmdb.eu/impressum/
+p: Robert Wimmer-Schweingruber | Professor, Head
+p: Bernd Heber | Professor
+p: Christian T. Steigies | Scientist (NMDB)
+

@@ -1,0 +1,16 @@
+@inst Royal Observatory of Belgium — Solar Physics and Space Weather (SIDC)
+city: uccle
+type: institute
+url: https://www.sidc.be/
+research: Solar Influences Data analysis Center: sunspot index (WDC SILSO), ISES Regional Warning Centre, ESA space weather services, PROBA2/SWAP & LYRA, Solar Orbiter EUI, Proba-3 ASPIICS, Humain radio station.
+coverage: limited
+structure: Operational Directorate Solar Physics and Space Weather; thành viên Solar-Terrestrial Centre of Excellence (STCE) cùng BIRA-IASB và RMI.
+structureUrl: https://sidc.be/aboutSIDC
+scope: Chưa có danh sách người (xem CAN_XU_LY).
+
+#unit SIDC
+parent: ROB
+topics: Solar physics, Heliosphere & solar wind
+url: https://www.sidc.be/
+src: https://www.sidc.be/
+

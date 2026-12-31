@@ -1,0 +1,78 @@
+@inst Laboratoire de Physique des Plasmas (LPP)
+city: palaiseau
+type: institute
+url: https://lpp.ip-paris.fr/
+research: Plasmas naturels du système solaire: magnetosphere, solar wind turbulence, magnetic reconnection (MMS, Cluster), search-coil magnetometers (SCM) cho JUICE, HelioSwarm, Solar Orbiter; mô phỏng hybrid (PHARE).
+coverage: full
+structure: UMR (CNRS, École polytechnique, Sorbonne Université, Université Paris-Saclay, Observatoire de Paris); équipe Plasmas spatiaux.
+structureUrl: https://lpp.ip-paris.fr/en/node/112
+scope: Danh sách theo trang équipe Plasmas Spatiaux chính thức (không gồm cựu thành viên); chercheurs associés ghi riêng.
+
+#unit Plasmas spatiaux
+parent: LPP
+topics: Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind, Planetary space physics
+url: https://lpp.ip-paris.fr/en/node/112
+src: https://lpp.ip-paris.fr/en/node/112
+p: Sae Aizawa | Chercheur CNRS
+p: Nicolas Aunai | Chercheur CNRS (responsable de l’équipe)
+p: Matthieu Berthomier | Chercheur CNRS
+p: Thomas Chust | Chercheur CNRS
+p: Alexandre Chuvatin | Chercheur CNRS
+p: Lina Hadid | Chercheur CNRS
+p: Olivier Le Contel | Chercheur CNRS
+p: Alessandro Retino | Chercheur CNRS
+p: Fouad Sahraoui | Chercheur CNRS
+p: Sébastien Galtier | Enseignant-chercheur
+p: Catherine Krafft | Enseignant-chercheur
+p: Philippe Savoini | Enseignant-chercheur
+p: Pauline Simon | Enseignant-chercheur
+p: Roch Smets | Enseignant-chercheur
+p: Guillaume Aulanier | Astronome
+p: Sophie Masson | Astronome
+p: Gérard Belmont | Chercheur CNRS émérite
+p: Patrick Canu | Chercheur CNRS émérite
+p: Gérard Chanteur | Chercheur CNRS émérite
+p: Dominique Delcourt | Chercheur CNRS émérite
+p: Dominique Fontaine | Chercheur CNRS émérite
+p: Laurence Rezeau | Enseignant-chercheur émérite
+p: Roland Grappin | Astronome émérite
+p: Yvon Alata | Ingénieur
+p: Dominique Alison | Ingénieur
+p: Frédéric Leblanc | Ingénieur
+p: Laurent Mirioni | Ingénieur
+p: Fatima Mehrez | Ingénieur
+p: Jean-Denis Techer | Ingénieur
+p: Hassirou Ba | Ingénieur non permanent
+p: Gwendal Henaff | Ingénieur non permanent
+p: Théo Stassen | Ingénieur non permanent
+p: Philip Deegan | Ingénieur non permanent
+p: Khanh Le | Ingénieur non permanent
+p: Corentin Le Bomin | Ingénieur non permanent
+p: Gabriel Poggia | Ingénieur non permanent
+p: Evan Seneret | Ingénieur non permanent
+p: Léa D'Herbomez | Doctorant
+p: Pierre Raynal | Doctorant
+p: Jorge Romero Castaneda | Doctorant
+p: Thershi Seebaruth | Doctorant
+p: Ulysse Caromel | Doctorant
+p: Ewan Bataille | Doctorant
+p: Thomas Faure | Doctorant
+p: Camille Coustillet | Doctorant
+p: Soboh Alqeeq | Post-doc
+p: Giulio Ballerini | Post-doc
+p: Mohammed Baraka | Post-doc
+p: Jérémy Dargent | Post-doc
+p: Ivan Girault | Post-doc
+p: Sebastien Verkercke | Post-doc
+p: Jesse Coburn | Post-doc
+p: Xue Wang | Post-doc
+p: Ambre Ghisalberti | Post-doc
+p: Francisco Polanco Rodriguez | Post-doc
+
+#unit Plasmas spatiaux — chercheurs associés
+parent: LPP
+topics: Space plasma & space weather, Magnetospheric physics
+url: https://lpp.ip-paris.fr/en/node/112
+src: https://lpp.ip-paris.fr/en/node/112
+pp: Chercheur associé | Christine Amory-Mazaudier; Nahuel Andres; Jean-Jacques Berthelier; Hugo Breuillard; Francesco Califano; Nicolas Dorville; Gaëtan Gauthier; Benjamin Grison; Ronan Modolo; Victor Montagud Camps; Joël Moutoussamy; Etienne Pariat; Raymond Pottelette; Chien Thang Nguyen; Patrick Robert
+

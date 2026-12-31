@@ -1,0 +1,23 @@
+@inst Korea Astronomy and Space Science Institute (KASI) — Solar and Space Weather Group
+city: daejeon
+type: institute
+url: https://www.kasi.re.kr/eng/pageView/73
+research: CMEs & solar flares, Sun–Earth connection, magnetosphere, ionosphere/upper atmosphere; Korean Space Weather Prediction Center (2007), SNIPE nanosatellites, Goode Solar Telescope (BBSO) partnership, đề xuất L4 heliosphere observatory.
+coverage: leaders
+structure: Solar and Space Weather Group thuộc Space Science Division, KASI.
+structureUrl: https://koreascience.kr/article/CFKO201023859913693.page?lang=en
+scope: Tác giả các báo cáo nhóm (2010–2024); danh sách có thể đã thay đổi.
+
+#unit Solar and Space Weather Group
+parent: Space Science Division
+topics: Solar physics, Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora
+url: https://www.kasi.re.kr/eng/pageView/73
+src: https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html
+p: Kyung-Suk Cho | Researcher (space weather lead)
+p: Young-Deuk Park | Researcher
+p: Jae-Jin Lee | Researcher
+p: Su-Chan Bong | Researcher
+p: Yeon-Han Kim | Researcher
+p: Junga Hwang | Researcher
+p: Seonghwan Choi | Researcher
+

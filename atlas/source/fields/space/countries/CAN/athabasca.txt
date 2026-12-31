@@ -1,0 +1,19 @@
+@inst Athabasca University — Geophysical Observatory (AUGO / AUGO II)
+city: athabasca
+type: university
+url: https://augo.athabascau.ca/
+research: Subauroral observatory: proton aurora imaging, magnetometers (AUTUMN network), substorm current systems, space weather impacts on ground systems; collaboration with Nagoya ISEE.
+coverage: leaders
+structure: Faculty of Science and Technology; hai trạm AUGO (campus) và AUGO II.
+structureUrl: https://www.athabascau.ca/news/research-and-innovation/science-and-environment/space-weather-researchers-look-through-a-human-impact-lens.html
+scope: Người nêu trong tin chính thức Athabasca.
+
+#unit AUGO
+parent: Faculty of Science and Technology
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://augo.athabascau.ca/
+src: https://augo.athabascau.ca/
+p: Martin Connors | Professor, founder & director AUGO II
+p: Darcy Cordell | Researcher
+p: Ian Schofield | Researcher
+

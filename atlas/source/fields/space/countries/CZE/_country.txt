@@ -1,0 +1,7 @@
+@country CZE
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+@city prague | Prague | 14.47, 50.04
+@city ondrejov | Ondřejov | 14.78, 49.91

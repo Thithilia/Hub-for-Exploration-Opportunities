@@ -1,0 +1,19 @@
+@inst Institute of Ionosphere (NAS of Ukraine & MES of Ukraine)
+city: kharkiv
+type: institute
+url: https://iion.org.ua/
+research: Ionosphere và plasmasphere bằng incoherent scatter radar (Kharkiv IS radar, Zmiiv), ionosonde, ionospheric disturbances.
+coverage: leaders
+structure: Viện thuộc NAS Ukraine và Bộ Giáo dục; khởi nguồn từ phòng thí nghiệm tại NTU “Kharkiv Polytechnic Institute”.
+structureUrl: https://iion.org.ua/?p=686
+scope: Chỉ người nêu trong bài báo mô tả radar và danh bạ viện; có thể đã thay đổi.
+
+#unit Incoherent scatter radar
+parent: Institute of Ionosphere
+topics: Ionosphere, thermosphere & aurora
+url: https://iion.org.ua/?p=686
+src: https://core.ac.uk/download/50580272.pdf
+p: Igor F. Domnin | Director, Professor
+p: Leonid Ya. Emelyanov | Head of department
+p: Dmytro V. Kotov | Research scientist
+

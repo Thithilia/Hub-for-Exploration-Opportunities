@@ -1,0 +1,42 @@
+@inst University of New Hampshire — Space Science Center (SSC)
+city: durham_nh
+type: university
+url: https://eos.unh.edu/space-science-center
+research: CMEs, cosmic rays, experimental space plasma, lightning physics, magnetospheres, space plasma theory; thiết bị cho MMS, IBEX, IMAP-Lo, HelioSwarm, Solar Orbiter, STEREO.
+coverage: full
+structure: Trung tâm thuộc Institute for the Study of Earth, Oceans, and Space (EOS); giảng viên Physics & Astronomy.
+structureUrl: https://eos.unh.edu/space-science-center/people/faculty-scientific-staff
+scope: Danh sách Faculty and Scientific Staff; chưa gồm technical staff và nghiên cứu sinh.
+
+#unit Faculty and Scientific Staff
+parent: EOS
+topics: Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind, Solar physics
+url: https://eos.unh.edu/space-science-center/people/faculty-scientific-staff
+src: https://eos.unh.edu/space-science-center/people/faculty-scientific-staff
+p: Nada AlHaddad | Research associate professor
+p: Matthew Argall | Research associate professor
+p: Benjamin Chandran | Professor
+p: James Clemmons | Professor
+p: James Connell | Professor
+p: Joseph Dwyer | Professor
+p: Antoinette Galvin | Research professor; director - n.h. space grant consortium
+p: Kai Germaschewski | Professor
+p: Chia-Lin Huang | Faculty (trang không ghi chức danh)
+p: Philip Isenberg | Adjunct research professor
+p: Amy Keesee | Professor
+p: Fabian Kislat | Associate professor
+p: Lynn Kistler | Professor; director - space science center
+p: Harald Kucharek | Research professor emeritus
+p: Marc Lessard | Research professor/affiliate professor
+p: Ningyu Liu | Professor
+p: Noe Lugaz | Research professor
+p: Mark McConnell | Professor emeritus
+p: Christoforos Mouikis | Research professor
+p: Joachim Raeder | Faculty (trang không ghi chức danh)
+p: Fatemeh Rahmanifard | Research assistant professor
+p: James Ryan | Faculty (trang không ghi chức danh)
+p: Jason Shuster | Research assistant professor
+p: Charles Smith | Research professor
+p: Bernard Vasquez | Research professor
+p: Bin Zhuang | Research assistant professor
+

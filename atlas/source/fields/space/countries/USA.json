@@ -1,0 +1,3847 @@
+{
+ "cities": [
+  {
+   "id": "durham_nh",
+   "city": "Durham, NH",
+   "coordinates": [
+    -70.93,
+    43.13
+   ],
+   "institutions": [
+    {
+     "name": "University of New Hampshire — Space Science Center (SSC)",
+     "type": "university",
+     "research": "CMEs, cosmic rays, experimental space plasma, lightning physics, magnetospheres, space plasma theory; thiết bị cho MMS, IBEX, IMAP-Lo, HelioSwarm, Solar Orbiter, STEREO.",
+     "url": "https://eos.unh.edu/space-science-center",
+     "coverage": "full",
+     "structure": "Trung tâm thuộc Institute for the Study of Earth, Oceans, and Space (EOS); giảng viên Physics & Astronomy.",
+     "structureUrl": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff",
+     "scopeNote": "Danh sách Faculty and Scientific Staff; chưa gồm technical staff và nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Faculty and Scientific Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EOS",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind, Solar physics",
+       "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nada AlHaddad",
+          "role": "Research associate professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Matthew Argall",
+          "role": "Research associate professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Benjamin Chandran",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "James Clemmons",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "James Connell",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Joseph Dwyer",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Antoinette Galvin",
+          "role": "Research professor; director - n.h. space grant consortium",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Kai Germaschewski",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Chia-Lin Huang",
+          "role": "Faculty (trang không ghi chức danh)",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Philip Isenberg",
+          "role": "Adjunct research professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Amy Keesee",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Fabian Kislat",
+          "role": "Associate professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Lynn Kistler",
+          "role": "Professor; director - space science center",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Harald Kucharek",
+          "role": "Research professor emeritus",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Marc Lessard",
+          "role": "Research professor/affiliate professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Ningyu Liu",
+          "role": "Professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Noe Lugaz",
+          "role": "Research professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Mark McConnell",
+          "role": "Professor emeritus",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Christoforos Mouikis",
+          "role": "Research professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Joachim Raeder",
+          "role": "Faculty (trang không ghi chức danh)",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Fatemeh Rahmanifard",
+          "role": "Research assistant professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "James Ryan",
+          "role": "Faculty (trang không ghi chức danh)",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Jason Shuster",
+          "role": "Research assistant professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Charles Smith",
+          "role": "Research professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Bernard Vasquez",
+          "role": "Research professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         },
+         {
+          "name": "Bin Zhuang",
+          "role": "Research assistant professor",
+          "url": "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eos.unh.edu/space-science-center/people/faculty-scientific-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    -4.0
+   ],
+   "state": "NH"
+  },
+  {
+   "id": "boston",
+   "city": "Boston, MA",
+   "coordinates": [
+    -71.1,
+    42.35
+   ],
+   "institutions": [
+    {
+     "name": "Boston University — Center for Space Physics (CSP)",
+     "type": "university",
+     "research": "Heliospheric physics (heliosphere–interstellar medium), magnetospheric physics & radiation belts, numerical space plasma physics, upper atmosphere & ionosphere (all-sky imagers), planetary & cometary atmospheres, instrumentation (CubeSats).",
+     "url": "https://www.bu.edu/csp/",
+     "coverage": "full",
+     "structure": "Trung tâm liên khoa (Astronomy, ECE, Mechanical Engineering); Director Joshua Semeter.",
+     "structureUrl": "https://www.bu.edu/csp/profiles",
+     "scopeNote": "Profile directory của CSP (bỏ nhân viên tài chính/hành chính); thành viên liên kết bên ngoài giữ nguyên ghi chú.",
+     "units": [
+      {
+       "name": "CSP members",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Boston University",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Space plasma & space weather, Planetary space physics",
+       "url": "https://www.bu.edu/csp/profiles",
+       "researchers": {
+        "people": [
+         {
+          "name": "Omakshi Agiwal",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ashley Antony Gomez",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Emil Atz",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Jesse Batson",
+          "role": "Research Assistant",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Jeffrey Baumgardner",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Dolon Bhattacharyya",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Thomas Bifano",
+          "role": "Professor of Mechanical Engineering",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Luisa Capannolo",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Rui Chen",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "John Clarke",
+          "role": "Professor Emeritus of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Drew Coffin",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Cadin Connor",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Alexandra Cramer",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Nancy Crooker",
+          "role": "Research Professor Emerita of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Alec Daly",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Katherine Davidson",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Joaquín Díaz Peña",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Yakov Dimant",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Chuanfei Dong",
+          "role": "Assistant Professor, Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Senbei Du",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Samuel Evans",
+          "role": "Research Fellow",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Marianna Felici",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ted Fritz",
+          "role": "Professor Emeritus of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Longzhi Gan",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Jiawei Gao",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Candace Gray",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Alex Green",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Nicholas Gross",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Kerry Hensley",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Michael Hirsch",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Sheng Huang",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ziyu Huang",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "W. Clem Karl",
+          "role": "Chair and Professor, Electrical and Computer Engineering",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Hoyoung Kim",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Myeong Joon Kim",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ronald Knepper",
+          "role": "Professor of Electrical and Computer Engineering",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Marc Kornbleuth",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Meghan Lemay",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Wen Li",
+          "role": "Associate Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Xinmin Li",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "William Longley",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Qianli Ma",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Carlos Martinis",
+          "role": "Research Assistant Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Majd Mayyasi",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Michael Mendillo",
+          "role": "Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Adam Michael",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Jesse Miller",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Luke Moore",
+          "role": "Research Assistant Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ray Nagem",
+          "role": "Associate Professor of Mechanical Engineering",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Van Naldoza",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Clara Narvaez",
+          "role": "Research Fellow",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Toshi Nishimura",
+          "role": "Associate Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Niloufar Nowrouzi",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Connor O'Brien",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Merav Opher",
+          "role": "Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Meers Oppenheim",
+          "role": "Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Catriana Paw U",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Phillip Phipps",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Erick Powell",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Murong Qin",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Ramiz Qudsi",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Matthew Rutala",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "William Saunders",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Carl Schmidt",
+          "role": "Research Assistant Professor of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Joshua Semeter",
+          "role": "Professor of Electrical and Computer Engineering; Director of CSP",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Simin Shekarpaz",
+          "role": "Postdoctoral Associate",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Xiaochen Shen",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "George Siscoe",
+          "role": "Research Professor Emeritus of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Nithin Sivadas",
+          "role": "Member (trang không ghi chức danh)",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Steven Smith",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Yudai Suzuki",
+          "role": "Postdoctoral Fellow",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Judit Szente",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Patrick Tamburo",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Bartholomeus Van Der Holst",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Marissa Vogt",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Brian Walsh",
+          "role": "Associate Professor of Mechanical Engineering",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Liang Wang",
+          "role": "Senior Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Paul Withers",
+          "role": "Professor of Astronomy; Chair of Astronomy",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Joei Wroten",
+          "role": "Research Fellow",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Quanzhi Ye",
+          "role": "Visiting Researcher",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Waqar Younas",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Chi Zhang",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Wei Zhang",
+          "role": "Graduate Student",
+          "url": "https://www.bu.edu/csp/profiles"
+         },
+         {
+          "name": "Hongyang Zhou",
+          "role": "Research Scientist",
+          "url": "https://www.bu.edu/csp/profiles"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bu.edu/csp/profiles"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    4.0
+   ],
+   "state": "MA"
+  },
+  {
+   "id": "newark",
+   "city": "Newark, NJ",
+   "coordinates": [
+    -74.18,
+    40.74
+   ],
+   "institutions": [
+    {
+     "name": "New Jersey Institute of Technology — Center for Solar-Terrestrial Research (CSTR)",
+     "type": "university",
+     "research": "Solar physics (Big Bear Solar Observatory, Expanded Owens Valley Solar Array), geospace & polar instrumentation (Polar Engineering Development Center), ionosphere/thermosphere FPIs, space weather (Institute for Space Weather Sciences).",
+     "url": "https://research.njit.edu/cstr",
+     "coverage": "leaders",
+     "structure": "CSTR thuộc Department of Physics; ~37 FTE gồm 5 tenure-track, 3 distinguished research professors, 9 research professors.",
+     "structureUrl": "https://research.njit.edu/cstr/node/16",
+     "scopeNote": "Trang People hiện chỉ còn key staff; ghép từ bài giảng CSTR của giám đốc, trang OVSA, MagLab, ISWS.",
+     "units": [
+      {
+       "name": "CSTR",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://research.njit.edu/cstr/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrew Gerrard",
+          "role": "Professor, Department Chair, Director of CSTR",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Wenda Cao",
+          "role": "Professor, Director of BBSO",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Dale Gary",
+          "role": "Distinguished Professor, Director of EOVSA",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Bin Chen",
+          "role": "Associate Professor",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Hyomin Kim",
+          "role": "Assistant Professor, Deputy Director PEDC",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Sijie Yu",
+          "role": "Associate Research Professor",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Vasyl Yurchyshyn",
+          "role": "Research scientist",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "William Longley",
+          "role": "Research scientist",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Gelu Nita",
+          "role": "Research Professor",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         },
+         {
+          "name": "Surajit Mondal",
+          "role": "Postdoctoral Research Associate",
+          "url": "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "NJ"
+  },
+  {
+   "id": "los_angeles",
+   "city": "Los Angeles, CA",
+   "coordinates": [
+    -118.44,
+    34.07
+   ],
+   "institutions": [
+    {
+     "name": "UCLA — Space physics (EPSS & AOS)",
+     "type": "university",
+     "research": "Magnetospheric physics (THEMIS/ARTEMIS, ELFIN), radiation belts & machine learning, solar physics (Marco Velli, Parker Solar Probe), planetary magnetism, ionosphere & geospace (AMISR).",
+     "url": "https://space.ucla.edu/",
+     "coverage": "full",
+     "structure": "Space physics trải qua Department of Earth, Planetary, and Space Sciences (EPSS), Department of Atmospheric and Oceanic Sciences (AOS) và Physics & Astronomy; UCLA SPACE Institute.",
+     "structureUrl": "https://space.ucla.edu/leadership",
+     "scopeNote": "Danh sách faculty Space Physics của EPSS và trang Space Physics của AOS (gồm researcher, postdoc, PhD).",
+     "units": [
+      {
+       "name": "EPSS — Faculty in Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EPSS",
+       "topics": "Magnetospheric physics, Solar physics, Planetary space physics",
+       "url": "https://epss.ucla.edu/space-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vassilis Angelopoulos",
+          "role": "Professor",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Hao Cao",
+          "role": "Assistant Professor",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Marco Velli",
+          "role": "Professor",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Christopher Russell",
+          "role": "Professor Emeritus & Distinguished Research Professor",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Margaret Kivelson",
+          "role": "Professor Emerita",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Robert McPherron",
+          "role": "Professor Emeritus",
+          "url": "https://epss.ucla.edu/space-physics/"
+         },
+         {
+          "name": "Ray Walker",
+          "role": "Professor Emeritus",
+          "url": "https://epss.ucla.edu/space-physics/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epss.ucla.edu/space-physics/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "AOS — Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AOS",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://atmos.ucla.edu/research/space-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jacob Bortnik",
+          "role": "Professor",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Roger Varney",
+          "role": "Assistant Professor",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Larry Lyons",
+          "role": "Emeritus Professor",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Adam Kellerman",
+          "role": "Associate Researcher",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Chih-Ping Wang",
+          "role": "Researcher",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Heejeong Kim",
+          "role": "Associate Project Scientist",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Jinxing Li",
+          "role": "Assistant Researcher",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Wen Li",
+          "role": "Associate Researcher",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Yukitoshi Nishimura",
+          "role": "Associate Researcher",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Ning Kang",
+          "role": "Postdoctoral Scholar",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Souvik Roy",
+          "role": "Postdoctoral Scholar",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Cameron Petrusevski",
+          "role": "PhD Student",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Dominique Stumbaugh",
+          "role": "PhD Student",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Jose Espinoza Acosta",
+          "role": "PhD Student",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Ryoma Matsuura",
+          "role": "PhD Student",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         },
+         {
+          "name": "Yizhe Zhang",
+          "role": "PhD Student",
+          "url": "https://atmos.ucla.edu/research/space-physics/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://atmos.ucla.edu/research/space-physics/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "berkeley",
+   "city": "Berkeley, CA",
+   "coordinates": [
+    -122.25,
+    37.88
+   ],
+   "institutions": [
+    {
+     "name": "UC Berkeley — Space Sciences Laboratory (SSL)",
+     "type": "university",
+     "research": "Heliophysics và geospace: Parker Solar Probe FIELDS, THEMIS, MAVEN, ICON, Wind, STEREO; magnetic reconnection, solar flares (X-ray), aurora imaging; vận hành nhiệm vụ (MOS).",
+     "url": "https://www.ssl.berkeley.edu/",
+     "coverage": "partial",
+     "structure": "Organized Research Unit; mảng Sun–Heliophysics và Earth–Geospace (cùng astrophysics, planetary).",
+     "structureUrl": "https://www.ssl.berkeley.edu/full-directory",
+     "scopeNote": "Chỉ những nhà khoa học space physics/heliophysics thấy trong SSL Full Directory qua kết quả tìm kiếm; directory gộp cả astrophysics nên chưa lọc đầy đủ.",
+     "units": [
+      {
+       "name": "Heliophysics & Geospace",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SSL",
+       "topics": "Heliosphere & solar wind, Solar physics, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://www.ssl.berkeley.edu/full-directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stuart Bale",
+          "role": "Professor of Physics",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Phyllis Whittlesey",
+          "role": "Associate Director of Solar and Heliophysics",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Christopher Chaston",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "David Mitchell",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Marit Oieroset",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Stephen Mende",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Andreas Keiling",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Hugh Hudson",
+          "role": "Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Mitsuo Oka",
+          "role": "Associate Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Benjamin Lynch",
+          "role": "Associate Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Arthur Hull",
+          "role": "Assistant Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Milo Buitrago-Casas",
+          "role": "Assistant Research Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "John Bonnell",
+          "role": "Project Physicist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Trevor Bowen",
+          "role": "Research Scientist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Samuel Walton",
+          "role": "Research Scientist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "David Anderson",
+          "role": "Research Scientist",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Christina Lee",
+          "role": "Associate Researcher",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Thomas Immel",
+          "role": "Researcher (ICON PI)",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Abigail Azari",
+          "role": "Post-Doctoral Scholar",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Krushna Chandra Barik",
+          "role": "Postdoctoral Scholar",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Kyung-Eun Choi",
+          "role": "Postdoctoral Researcher",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         },
+         {
+          "name": "Wenwen Wei",
+          "role": "Postdoctoral Researcher",
+          "url": "https://www.ssl.berkeley.edu/full-directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ssl.berkeley.edu/full-directory"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "fairbanks",
+   "city": "Fairbanks, AK",
+   "coordinates": [
+    -147.82,
+    64.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Alaska Fairbanks — Geophysical Institute, Space Physics & Aeronomy",
+     "type": "university",
+     "research": "Auroral studies, experimental space plasma physics (Poker Flat Research Range, HAARP, PFISR), ionospheric physics & aeronomy, magnetospheric physics & simulation, space weather.",
+     "url": "https://www.gi.alaska.edu/research/space-physics-and-aeronomy",
+     "coverage": "full",
+     "structure": "Một trong bảy research groups của Geophysical Institute; liên kết với UAF Physics và Electrical Engineering.",
+     "structureUrl": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy",
+     "scopeNote": "Danh sách researchers và staff/affiliates theo trang People của nhóm.",
+     "units": [
+      {
+       "name": "Space Physics & Aeronomy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Geophysical Institute",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul A. Bernhardt",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Mark Conde",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Peter Damiano",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Peter Delamere",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Vishnu Rajendra Kumar",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "David Newman",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Chung-Sang Ng",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Doğacan Ozturk",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Amani Reddy",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Mykhaylo Shumko",
+          "role": "Researcher",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Denise Thorsen",
+          "role": "Students, Staff and Affiliates",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Craig Heinselman",
+          "role": "Students, Staff and Affiliates",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Rajan Itani",
+          "role": "Students, Staff and Affiliates",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Jake Montgomery",
+          "role": "Students, Staff and Affiliates",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         },
+         {
+          "name": "Magdalina Moses",
+          "role": "Students, Staff and Affiliates",
+          "url": "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gi.alaska.edu/people/space-physics-and-aeronomy"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "AK"
+  },
+  {
+   "id": "iowa_city",
+   "city": "Iowa City, IA",
+   "coordinates": [
+    -91.53,
+    41.66
+   ],
+   "institutions": [
+    {
+     "name": "University of Iowa — Space Physics (Department of Physics & Astronomy)",
+     "type": "university",
+     "research": "Radiation belts & ring current, plasma waves (Juno Waves, Voyager), solar wind turbulence theory, charged particle instruments (MAVEN SWIA, PSP SPAN, TRACERS — PI institution).",
+     "url": "https://space.physics.uiowa.edu/",
+     "coverage": "leaders",
+     "structure": "Department of Physics & Astronomy, Van Allen Hall.",
+     "structureUrl": "https://physics.uiowa.edu/research/space-physics",
+     "scopeNote": "Chỉ các giáo sư có trang hồ sơ chính thức xuất hiện trong tìm kiếm.",
+     "units": [
+      {
+       "name": "Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics & Astronomy",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind, Planetary space physics",
+       "url": "https://physics.uiowa.edu/research/space-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gregory G. Howes",
+          "role": "Professor, Departmental Executive Officer",
+          "url": "https://physics.uiowa.edu/research/space-physics"
+         },
+         {
+          "name": "Jasper S. Halekas",
+          "role": "Professor",
+          "url": "https://physics.uiowa.edu/research/space-physics"
+         },
+         {
+          "name": "Allison N. Jaynes",
+          "role": "Associate Professor, Director of Graduate Studies",
+          "url": "https://physics.uiowa.edu/research/space-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.uiowa.edu/research/space-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "IA"
+  },
+  {
+   "id": "ann_arbor",
+   "city": "Ann Arbor, MI",
+   "coordinates": [
+    -83.74,
+    42.29
+   ],
+   "institutions": [
+    {
+     "name": "University of Michigan — Climate and Space Sciences and Engineering (CLaSP)",
+     "type": "university",
+     "research": "Space physics & heliophysics: magnetosphere modelling (SWMF), ionosphere–thermosphere (GITM), Parker Solar Probe SWEAP, planetary magnetospheres, Space Physics Research Laboratory (SPRL).",
+     "url": "https://clasp.engin.umich.edu/",
+     "coverage": "leaders",
+     "structure": "Department CLaSP, College of Engineering; Space Physics Research Laboratory; U-M Space Institute.",
+     "structureUrl": "https://clasp.engin.umich.edu/research-area/space-planetary-sciences",
+     "scopeNote": "Chỉ giáo sư space physics nêu trên các trang chính thức tìm được; directory đầy đủ chưa trích.",
+     "units": [
+      {
+       "name": "Space Sciences",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CLaSP",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Heliosphere & solar wind, Planetary space physics",
+       "url": "https://clasp.engin.umich.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Liemohn",
+          "role": "Professor",
+          "url": "https://mipse.eecs.umich.edu/members.php"
+         },
+         {
+          "name": "Mark Moldwin",
+          "role": "Arthur F. Thurnau Professor",
+          "url": "https://mipse.eecs.umich.edu/members.php"
+         },
+         {
+          "name": "Aaron Ridley",
+          "role": "Professor",
+          "url": "https://mipse.eecs.umich.edu/members.php"
+         },
+         {
+          "name": "Xianzhe Jia",
+          "role": "Professor",
+          "url": "https://mipse.eecs.umich.edu/members.php"
+         },
+         {
+          "name": "Justin C. Kasper",
+          "role": "Professor",
+          "url": "https://mipse.eecs.umich.edu/members.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mipse.eecs.umich.edu/members.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "MI"
+  },
+  {
+   "id": "boulder",
+   "city": "Boulder, CO",
+   "coordinates": [
+    -105.25,
+    40.01
+   ],
+   "institutions": [
+    {
+     "name": "NSF NCAR — High Altitude Observatory (HAO)",
+     "type": "institute",
+     "research": "Solar physics (MURaM, solar dynamo, coronal magnetism, Mauna Loa Solar Observatory, COSMO), ionosphere–thermosphere modelling (TIEGCM, WACCM-X, AMIE), magnetosphere–ionosphere coupling (CMIT, LFM), space weather.",
+     "url": "https://www2.hao.ucar.edu/",
+     "coverage": "full",
+     "structure": "Phòng thí nghiệm của NSF NCAR tại Boulder; các section solar và geospace.",
+     "structureUrl": "https://www2.hao.ucar.edu/taxonomy/term/95",
+     "scopeNote": "Toàn bộ danh sách HAO Staff (6 trang), bỏ nhân viên hành chính, ngân sách và IT.",
+     "units": [
+      {
+       "name": "HAO staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSF NCAR",
+       "topics": "Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics, Heliosphere & solar wind",
+       "url": "https://www2.hao.ucar.edu/taxonomy/term/95",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mike Wiltberger",
+          "role": "Interim HAO Director",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Rebeca Centeno",
+          "role": "Interim Deputy Lab Director",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Hanli Liu",
+          "role": "Senior Scientist and Section Head",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Matthias Rempel",
+          "role": "Senior Scientist and Section Head",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Thomas Berger",
+          "role": "Senior Research Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Roberto Casini",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Mausumi Dikpati",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Yuhong Fan",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Liying Qian",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Sarah Gibson",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Wenbin Wang",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Qian Wu",
+          "role": "Senior Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Giuliana de Toma",
+          "role": "Scientist VI",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Paul Bryans",
+          "role": "Scientist VI",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Nicholas Pedatella",
+          "role": "Scientist VI",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Alfred de Wijn",
+          "role": "Engineering Scientist VI",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Ben Berkey",
+          "role": "Scientist V",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Anna Malanushenko",
+          "role": "Scientist V",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Kevin Pham",
+          "role": "Scientist V",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Maurice Wilson",
+          "role": "Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Marc Cotter",
+          "role": "Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Chih-Ting Hsu",
+          "role": "Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Daniela Lacatus",
+          "role": "Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Soudeh Kamali",
+          "role": "Engineering Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Jordi Vila-Pérez",
+          "role": "Scientist III",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Haonan Wu",
+          "role": "Scientist III",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Joe McInerney",
+          "role": "Scientist III",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Lisa Perez-Gonzalez",
+          "role": "Scientist II",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Delaney Farrell",
+          "role": "Computational Data Scientist",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Joan Burkepile",
+          "role": "Casual-Associate Scientist VI",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Barbara Emery",
+          "role": "Casual–Associate Scientist IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Mary Hudson",
+          "role": "Casual Senior Research Associate",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Delores Knipp",
+          "role": "Casual Senior Research Associate",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Bill Lotko",
+          "role": "Casual Senior Research Associate",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Andrew Skumanich",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Peter Gilman",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Bruce Lites",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Gang Lu",
+          "role": "Senior Scientist Emerita",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Art Richmond",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Ray Roble",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Maura Hagan",
+          "role": "Senior Scientist Emerita",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Michael Knölker",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Nir Patel",
+          "role": "Engineer II",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Elizabeth Bernhardt",
+          "role": "Engineer I",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Andrew Carlile",
+          "role": "Acting Manager, Instrumentation Group",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Mike Galloy",
+          "role": "Software Engineer/Programmer IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Francis Vitt",
+          "role": "Software Engineer/Programmer IV",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         },
+         {
+          "name": "Nikhil Rao",
+          "role": "Software Engineer/Programmer I",
+          "url": "https://www2.hao.ucar.edu/taxonomy/term/95"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www2.hao.ucar.edu/taxonomy/term/95"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Colorado Boulder — LASP & SWx TREC",
+     "type": "university",
+     "research": "Solar irradiance (SORCE, TSIS, SDO/EVE), planetary magnetospheres (Juno), radiation belts, ionosphere–thermosphere (GOLD), space weather research (SWx TREC).",
+     "url": "https://lasp.colorado.edu/",
+     "coverage": "leaders",
+     "structure": "Laboratory for Atmospheric and Space Physics (LASP) và Space Weather Technology, Research and Education Center (SWx TREC).",
+     "structureUrl": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future",
+     "scopeNote": "Chỉ các nhà khoa học CU Boulder tham gia Decadal Survey Heliophysics 2024–2033 và PI các nhiệm vụ LASP.",
+     "units": [
+      {
+       "name": "Heliophysics scientists",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LASP / SWx TREC",
+       "topics": "Solar physics, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://lasp.colorado.edu/2023/02/27/heliophysics-pilot/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frances Bagenal",
+          "role": "Senior Research Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Thomas Berger",
+          "role": "Director SWx TREC theo báo cáo 2022–23 (nay ở NCAR HAO)",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Hazel Bain",
+          "role": "Research Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Lauren Blum",
+          "role": "Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Katelynn Greer",
+          "role": "Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Adam Kowalski",
+          "role": "Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "David Malaspina",
+          "role": "Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Thomas N. Woods",
+          "role": "Associate Director of LASP (EVE PI)",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         },
+         {
+          "name": "Francis G. Eparvier",
+          "role": "EVE Project Scientist",
+          "url": "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "NSF National Solar Observatory (NSO)",
+     "type": "institute",
+     "research": "Daniel K. Inouye Solar Telescope (DKIST, Maui), NSO Integrated Synoptic Program (GONG), helioseismology, solar magnetism & chromosphere.",
+     "url": "https://nso.edu/about/nso-scientific-staff/",
+     "coverage": "full",
+     "structure": "Trụ sở Boulder; nhân sự ở Maui (DKIST) và Tucson. Các chương trình DKIST, NISP, NCSP.",
+     "structureUrl": "https://nso.edu/about/nso-scientific-staff/",
+     "scopeNote": "Toàn bộ danh sách NSO Scientific Staff (gắn vào Boulder).",
+     "units": [
+      {
+       "name": "NSO Scientific Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSO",
+       "topics": "Solar physics",
+       "url": "https://nso.edu/about/nso-scientific-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Keller",
+          "role": "NSO Director",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Alexei Pevtsov",
+          "role": "Associate Director – NISP",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Alexandra Tritschler",
+          "role": "Senior Scientist – DKIST Program Scientist for Operations",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Friedrich Wöger",
+          "role": "Senior Scientist – DKIST Program Scientist for Instrumentation",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Luca Bertello",
+          "role": "Scientist – Head, Solar Atmosphere Science group",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Kiran Jain",
+          "role": "Scientist – Farside Project Lead Scientist",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Sushanta Tripathy",
+          "role": "Scientist – NISP Interior Program Lead Scientist",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Christian Beck",
+          "role": "Scientist – DKIST (Maui)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Tetsu Anan",
+          "role": "Associate Scientist – DKIST (Maui)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Sarah Jaeggli",
+          "role": "Associate Astronomer – DL-NIRSP Instrument Scientist (Maui)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Thomas Schad",
+          "role": "Associate Astronomer – DKIST Scientist (Maui)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Sanjay Gosain",
+          "role": "Observatory Scientist",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "David Kuridze",
+          "role": "Assistant Astronomer",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Lucas Tarr",
+          "role": "Assistant Astronomer (Maui)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Maria Kazachenko",
+          "role": "Assistant Professor at CU Boulder, LASP and NSO",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Joao da Silva Santos",
+          "role": "Postdoc",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Mark Giampapa",
+          "role": "Astronomer Emeritus (Tucson)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "John (Jack) Harvey",
+          "role": "Astronomer Emeritus (Tucson)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "Frank Hill",
+          "role": "Senior Scientist Emeritus",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         },
+         {
+          "name": "John Leibacher",
+          "role": "Astronomer Emeritus (Tucson)",
+          "url": "https://nso.edu/about/nso-scientific-staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nso.edu/about/nso-scientific-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "NOAA Space Weather Prediction Center (SWPC)",
+     "type": "institute",
+     "research": "Nation’s official civilian space weather forecasts, alerts and warnings; Space Weather Prediction Testbed; SWFO-L1 operations.",
+     "url": "https://www.swpc.noaa.gov/",
+     "coverage": "leaders",
+     "structure": "Một trong các National Centers for Environmental Prediction của NOAA National Weather Service.",
+     "structureUrl": "https://www.weather.gov/organization/wallace_clinton",
+     "scopeNote": "Lãnh đạo theo trang NWS/SWPC.",
+     "units": [
+      {
+       "name": "Office of the Director",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NWS",
+       "topics": "Space plasma & space weather, Solar physics",
+       "url": "https://www.weather.gov/organization/wallace_clinton",
+       "researchers": {
+        "people": [
+         {
+          "name": "Clinton Wallace",
+          "role": "Director (từ 03/2019)",
+          "url": "https://www.weather.gov/media/notification/pdf_2026/scn26-66_Display_Product_NOAA_SOLAR-1_and_NASA_IMAP_In-Situ_Instruments_T2O.pdf"
+         },
+         {
+          "name": "Brent Gordon",
+          "role": "Deputy Director",
+          "url": "https://www.weather.gov/media/notification/pdf_2026/scn26-66_Display_Product_NOAA_SOLAR-1_and_NASA_IMAP_In-Situ_Instruments_T2O.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.weather.gov/media/notification/pdf_2026/scn26-66_Display_Product_NOAA_SOLAR-1_and_NASA_IMAP_In-Situ_Instruments_T2O.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "CO"
+  },
+  {
+   "id": "huntsville",
+   "city": "Huntsville, AL",
+   "coordinates": [
+    -86.64,
+    34.73
+   ],
+   "institutions": [
+    {
+     "name": "University of Alabama in Huntsville — Center for Space Plasma and Aeronomic Research (CSPAR)",
+     "type": "university",
+     "research": "Heliosphere–interstellar medium interaction (IBEX, MS-FLUKSS), solar wind turbulence, energetic particles & cosmic ray transport, flux ropes, space weather modelling; một phần high-energy astrophysics (gamma-ray bursts).",
+     "url": "https://www.uah.edu/cspar",
+     "coverage": "full",
+     "structure": "Trung tâm nghiên cứu gắn với Department of Space Science, UAH.",
+     "structureUrl": "https://www.uah.edu/cspar/people/faculty-and-staff",
+     "scopeNote": "Faculty và Researchers theo trang chính thức (bỏ administration/EPSCoR); một số người làm gamma-ray astrophysics.",
+     "units": [
+      {
+       "name": "Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Space Science",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather, Solar physics",
+       "url": "https://www.uah.edu/cspar/people/faculty-and-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gary Zank",
+          "role": "Distinguished Professor, Director of CSPAR, Aerojet-Rocketdyne Chair in Space Science",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Vladimir Florinski",
+          "role": "Professor, Department Chair (Space Science)",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Laxman Adhikari",
+          "role": "Assistant Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Xin An",
+          "role": "Assistant Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Subramania Athiray Panchapakesan",
+          "role": "Assistant Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Haihong Che",
+          "role": "Associate Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Qiang Hu",
+          "role": "Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Jakobus le Roux",
+          "role": "Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Nikolai Pogorelov",
+          "role": "Distinguished Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Robert Preece",
+          "role": "Adjunct Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Peter Veres",
+          "role": "Assistant Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Lingling Zhao",
+          "role": "Associate Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uah.edu/cspar/people/faculty-and-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Researchers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CSPAR",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather, Solar physics",
+       "url": "https://www.uah.edu/cspar/people/faculty-and-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Briggs",
+          "role": "Assistant Director CSPAR, Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Mehmet Sarp Yalim",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "James H. Adams, Jr.",
+          "role": "Principal Research Scientist (affiliate)",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Satyam Agarwal",
+          "role": "Postdoctoral Research Assistant",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Narayana P. Bhat",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Massimiliano Bonamente",
+          "role": "Professor",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Federico Fraternale",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Gilmer Gary",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Dinesha V. Hegde",
+          "role": "Research Associate",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Junxiang Hu",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Yifan Huang",
+          "role": "Postdoctoral Research Assistant",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Peter A Jenke",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Krishna Khanal",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Tae Kim",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Vladimir Kolobov",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Evgeny N. Kuznetsov",
+          "role": "Research Engineer",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Biswajit Mondal",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Ronald Moore",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Masaru Nakanotani",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Lucius Schoenbaum",
+          "role": "Postdoctoral Research Assistant",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Lorenzo Scotton",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Bingbing Wang",
+          "role": "Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Yihong Wu",
+          "role": "Postdoctoral Research Assistant",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Xingyu Zhu",
+          "role": "Postdoctoral Research Assistant",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Eric J. Zirnstein",
+          "role": "Principal Research Scientist",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         },
+         {
+          "name": "Sailee Sawant",
+          "role": "Postdoctoral Researcher (remote)",
+          "url": "https://www.uah.edu/cspar/people/faculty-and-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uah.edu/cspar/people/faculty-and-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "AL"
+  },
+  {
+   "id": "richardson",
+   "city": "Richardson, TX",
+   "coordinates": [
+    -96.75,
+    32.99
+   ],
+   "institutions": [
+    {
+     "name": "UT Dallas — William B. Hanson Center for Space Sciences",
+     "type": "university",
+     "research": "Space plasma sensors for spacecraft (ion drift meters, ICON/IVM heritage), ionospheric irregularities & scintillation, radiation belt wave–particle interactions, radio remote sensing of the upper atmosphere.",
+     "url": "https://physics.utdallas.edu/welcome/space-sciences/",
+     "coverage": "full",
+     "structure": "Trung tâm thuộc Department of Physics.",
+     "structureUrl": "https://physics.utdallas.edu/welcome/space-sciences/",
+     "scopeNote": "Toàn bộ faculty liệt kê trên trang Space Sciences.",
+     "units": [
+      {
+       "name": "Center for Space Sciences",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://physics.utdallas.edu/welcome/space-sciences/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Phillip Anderson",
+          "role": "Professor",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         },
+         {
+          "name": "Lunjin Chen",
+          "role": "Professor",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         },
+         {
+          "name": "Roderick Heelis",
+          "role": "Research Scientist – Faculty",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         },
+         {
+          "name": "David J. Lary",
+          "role": "Professor",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         },
+         {
+          "name": "Fabiano Rodrigues",
+          "role": "Professor (Upper Atmosphere Remote Sensing Lab)",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         },
+         {
+          "name": "Xiaojia Zhang",
+          "role": "Associate Professor",
+          "url": "https://physics.utdallas.edu/welcome/space-sciences/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.utdallas.edu/welcome/space-sciences/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "TX"
+  },
+  {
+   "id": "minneapolis",
+   "city": "Minneapolis, MN",
+   "coordinates": [
+    -93.23,
+    44.97
+   ],
+   "institutions": [
+    {
+     "name": "University of Minnesota — Space Physics (School of Physics and Astronomy)",
+     "type": "university",
+     "research": "Kinetic Alfvén waves & auroral acceleration, magnetic reconnection theory, giant-planet magnetospheres & plasma waves (Cassini, Juno), solar flare X-ray instruments (FOXSI, CubeSats), electric-field instruments (Van Allen Probes, Parker Solar Probe FIELDS).",
+     "url": "https://cse.umn.edu/physics/research/spacephysics",
+     "coverage": "full",
+     "structure": "Nhóm Space Physics trong School of Physics and Astronomy.",
+     "structureUrl": "https://cse.umn.edu/physics/spacephysics/faculty",
+     "scopeNote": "Faculty, emeriti và research scientists theo hai trang của nhóm.",
+     "units": [
+      {
+       "name": "Space Physics Faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Physics and Astronomy",
+       "topics": "Solar physics, Magnetospheric physics, Space plasma & space weather, Planetary space physics",
+       "url": "https://cse.umn.edu/physics/spacephysics/faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lindsay Glesener",
+          "role": "Faculty (solar flares, X-ray instruments)",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         },
+         {
+          "name": "Bob Lysak",
+          "role": "Faculty (auroral plasma theory)",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         },
+         {
+          "name": "Ali Sulaiman",
+          "role": "Faculty (planetary magnetospheres)",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         },
+         {
+          "name": "Cynthia Cattell",
+          "role": "Emeritus",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         },
+         {
+          "name": "John Wygant",
+          "role": "Emeritus",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         },
+         {
+          "name": "Yan Song",
+          "role": "Senior Researcher",
+          "url": "https://cse.umn.edu/physics/spacephysics/faculty"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cse.umn.edu/physics/spacephysics/faculty"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Space Physics Research Scientists",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Physics and Astronomy",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind",
+       "url": "https://cse.umn.edu/physics/space-physics-research-scientists",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aaron Breneman",
+          "role": "Senior Researcher",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "Chris Colpitts",
+          "role": "Senior Researcher",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "John Dombeck",
+          "role": "Senior Researcher",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "Keith Goetz",
+          "role": "Research Director",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "Sheng Tian",
+          "role": "Researcher",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "Wondwossen Eshetu",
+          "role": "Postdoctoral Associate",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         },
+         {
+          "name": "Aaron Flavius West",
+          "role": "Postdoctoral Associate",
+          "url": "https://cse.umn.edu/physics/space-physics-research-scientists"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cse.umn.edu/physics/space-physics-research-scientists"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "MN"
+  },
+  {
+   "id": "clemson",
+   "city": "Clemson, SC",
+   "coordinates": [
+    -82.84,
+    34.68
+   ],
+   "institutions": [
+    {
+     "name": "Clemson University — Atmospheric and Space Physics",
+     "type": "university",
+     "research": "Magnetic reconnection theory, auroral & ionospheric electrodynamics, sounding rockets and incoherent scatter radar, atmospheric tides/waves and MIT coupling, space weather modeling.",
+     "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html",
+     "coverage": "full",
+     "structure": "Nhóm thuộc Department of Physics and Astronomy.",
+     "structureUrl": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html",
+     "scopeNote": "Toàn bộ faculty trên trang nhóm.",
+     "units": [
+      {
+       "name": "Atmospheric and Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy",
+       "topics": "Space plasma & space weather, Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul Cassak",
+          "role": "Provost's Distinguished Professor",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         },
+         {
+          "name": "Steve Kaeppler",
+          "role": "Associate Professor",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         },
+         {
+          "name": "Dong Lin",
+          "role": "Assistant Professor",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         },
+         {
+          "name": "Xian Lu",
+          "role": "Associate Professor",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         },
+         {
+          "name": "Jens Oberheide",
+          "role": "Professor, Graduate Program Coordinator",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         },
+         {
+          "name": "Xueling Shi",
+          "role": "Assistant Professor",
+          "url": "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "SC"
+  },
+  {
+   "id": "daytona_beach",
+   "city": "Daytona Beach, FL",
+   "coordinates": [
+    -81.05,
+    29.19
+   ],
+   "institutions": [
+    {
+     "name": "Embry-Riddle Aeronautical University — Center for Space and Atmospheric Research (CSAR)",
+     "type": "university",
+     "research": "Sounding-rocket & CubeSat plasma probes (SAIL), solar wind–magnetosphere–ionosphere coupling theory & simulation (LASMIR), gravity waves and upper-atmosphere dynamics; B.S. và PhD Space Physics / Engineering Physics.",
+     "url": "https://erau.edu/research-and-innovation/groups/sail",
+     "coverage": "leaders",
+     "structure": "CSAR trong Physical Sciences Department; các lab SAIL và LASMIR.",
+     "structureUrl": "https://erau.edu/research-and-innovation/groups/sail",
+     "scopeNote": "Giám đốc lab và người có tên trên trang lab (trang nhân sự SAIL sites.erau.edu lỗi chứng chỉ TLS, không mở).",
+     "units": [
+      {
+       "name": "Space and Atmospheric Instrumentation Lab (SAIL)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CSAR",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://erau.edu/research-and-innovation/groups/sail",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aroh Barjatya",
+          "role": "Professor, Director SAIL",
+          "url": "https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory"
+         },
+         {
+          "name": "Byonghoon Seo",
+          "role": "Assistant Professor",
+          "url": "https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory"
+         },
+         {
+          "name": "Jeremy Riousset",
+          "role": "Assistant Professor",
+          "url": "https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory"
+         },
+         {
+          "name": "Robert Clayton",
+          "role": "Research Scientist",
+          "url": "https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Lab for Solar-Magnetosphere-Ionosphere Research (LASMIR)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CSAR",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Ionosphere, thermosphere & aurora",
+       "url": "https://daytonabeach.erau.edu/about/labs/lasmir",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katariina Nykyri",
+          "role": "Lab Director",
+          "url": "https://daytonabeach.erau.edu/about/labs/lasmir"
+         },
+         {
+          "name": "Anatoly Streltsov",
+          "role": "Lab Director",
+          "url": "https://daytonabeach.erau.edu/about/labs/lasmir"
+         },
+         {
+          "name": "Wenjun Dong",
+          "role": "Researcher (CSAR)",
+          "url": "https://daytonabeach.erau.edu/about/labs/lasmir"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://daytonabeach.erau.edu/about/labs/lasmir"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "FL"
+  },
+  {
+   "id": "greenbelt",
+   "city": "Greenbelt, MD",
+   "coordinates": [
+    -76.85,
+    39.0
+   ],
+   "institutions": [
+    {
+     "name": "NASA Goddard Space Flight Center — Heliophysics Science Division (Code 670)",
+     "type": "institute",
+     "research": "Solar physics, heliosphere & solar wind, geospace, ITM physics, space weather (CCMC/M2M); leads/operates many heliophysics missions and instruments.",
+     "url": "https://science.gsfc.nasa.gov/heliophysics/",
+     "coverage": "leaders",
+     "structure": "Division Code 670 với các branch 671 Mission Systems & Innovation, 672 Scientific Research & Analysis, 673 Space Weather Integration. Danh bạ chung có khoảng 350 người (lẫn kỹ sư, hợp đồng) nên chưa đưa vào.",
+     "structureUrl": "https://science.gsfc.nasa.gov/heliophysics/staff",
+     "scopeNote": "Ban lãnh đạo division và branch 672 theo trang chính thức.",
+     "units": [
+      {
+       "name": "Division leadership",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Heliophysics Science Division",
+       "topics": "Solar physics, Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://science.gsfc.nasa.gov/heliophysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marlo M. Maddox",
+          "role": "Director",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/"
+         },
+         {
+          "name": "Gina A. DiBraccio",
+          "role": "Deputy Director",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/"
+         },
+         {
+          "name": "David G. Sibeck",
+          "role": "Chief Scientist",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/"
+         },
+         {
+          "name": "Nikolaos P. Paschalidis",
+          "role": "Chief Technologist",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/"
+         },
+         {
+          "name": "C. Alex Young",
+          "role": "Associate Director for Science Communication",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://science.gsfc.nasa.gov/heliophysics/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Scientific Research & Analysis Branch (672)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Heliophysics Science Division",
+       "topics": "Heliosphere & solar wind, Solar physics, Magnetospheric physics",
+       "url": "https://science.gsfc.nasa.gov/heliophysics/heliospheric",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Szabo",
+          "role": "Chief",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/heliospheric"
+         },
+         {
+          "name": "Eric R. Christian",
+          "role": "Associate Chief",
+          "url": "https://science.gsfc.nasa.gov/heliophysics/heliospheric"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://science.gsfc.nasa.gov/heliophysics/heliospheric"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    6.0
+   ],
+   "state": "MD"
+  },
+  {
+   "id": "laurel",
+   "city": "Laurel, MD",
+   "coordinates": [
+    -76.85,
+    39.16
+   ],
+   "institutions": [
+    {
+     "name": "Johns Hopkins University Applied Physics Laboratory (APL) — Space Exploration Sector",
+     "type": "institute",
+     "research": "Solar & Space Physics Group: magnetospheres (Earth, Jupiter, Saturn), radiation belts & ring current, geospace modeling (MAGE), heliophysics (Parker Solar Probe, IMAP spacecraft), ionospheric physics; nhiều instrument hạt năng lượng.",
+     "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people",
+     "coverage": "partial",
+     "structure": "Space Exploration Sector → Space Science and Instrumentation Branch → Solar and Space Physics Group (~50 nhân sự) và Atmospheres and Ionospheres Group.",
+     "structureUrl": "https://mailman.ucar.edu/pipermail/cedar_email/2025-February/004413.html",
+     "scopeNote": "Chỉ những người có trang hồ sơ trên APL với chức danh thuộc space physics / heliophysics / ionospheric physics.",
+     "units": [
+      {
+       "name": "Sector leadership",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Exploration Sector",
+       "topics": "Heliosphere & solar wind, Planetary space physics",
+       "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert (Bobby) Braun",
+          "role": "Sector Head, Space Exploration",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Nancy Chabot",
+          "role": "Chief Scientist, Space Exploration",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Solar and Space Physics (profiles)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Science and Instrumentation Branch",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind, Solar physics, Space plasma & space weather, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Cohen",
+          "role": "Supervisor, Solar and Space Physics Group",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Harry Arnold",
+          "role": "Space Plasma Physics Modeler",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Grant D. Berland",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Pietro Bernasconi",
+          "role": "Solar Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Paul Burke",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Alex Chartier",
+          "role": "Senior Staff Scientist in Ionospheric Physics",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "George Clark",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Emmanouil (Manolis) Georgoulis",
+          "role": "Heliophysicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Matina Gkioulidou",
+          "role": "Heliophysicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Vamsee Krishna Jagarlamudi",
+          "role": "Scientist, Solar and Space Physics",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Christina Kay",
+          "role": "Heliophysicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Hyosub Kil",
+          "role": "Ionospheric Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Peter Kollmann",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Haje Korth",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Athanasios Kouloumvakos",
+          "role": "Senior Solar Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Kan Liou",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Barry Mauk",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Viacheslav Merkin",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Donald Mitchell",
+          "role": "Planetary Magnetospheres / Heliospheric Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Parisa Mostafavi",
+          "role": "Senior Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Sophie Musset",
+          "role": "Solar Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Shin-ichi Ohtani",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Evangelos Paouris",
+          "role": "Heliophysicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Elena Provornikova",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Savvas Raptis",
+          "role": "Space Plasma Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Abigail Rymer",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Mikhail Sitnov",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Howard Smith",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Kareem Sorathia",
+          "role": "Geospace Scientist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Kazue Takahashi",
+          "role": "Magnetospheric Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Drew L. Turner",
+          "role": "Heliophysicist/Astrophysicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Sasha Ukhorskiy",
+          "role": "Space Plasma Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Jon Vandegriff",
+          "role": "Space Physics Data Scientist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Yongliang Zhang",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         },
+         {
+          "name": "Ying Zou",
+          "role": "Space Physicist",
+          "url": "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.jhuapl.edu/work/impact/space-science-and-engineering/people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    -6.0
+   ],
+   "state": "MD"
+  },
+  {
+   "id": "washington_dc",
+   "city": "Washington, DC",
+   "coordinates": [
+    -77.02,
+    38.82
+   ],
+   "institutions": [
+    {
+     "name": "U.S. Naval Research Laboratory — Space Science Division",
+     "type": "institute",
+     "research": "Solar & heliospheric physics (SoloHI, WISPR on Parker Solar Probe, LASCO heritage, Wang–Sheeley–Arge model), geospace science & technology, upper atmosphere.",
+     "url": "https://www.nrl.navy.mil/ssd/",
+     "coverage": "leaders",
+     "structure": "Space Science Division (~120 nhân sự): Geospace Science & Technology, Solar & Heliospheric Physics, High-Energy Space Environment.",
+     "structureUrl": "https://diversity.usnlx.com/naval-research-laboratory-dc/superintendent-space-science-division/70AF906D66B44D3CB6A2303CB25C3E0D/job",
+     "scopeNote": "Người nêu trong tin chính thức NRL và tài liệu HPAC 2024; trang NRL không có danh sách nhân sự.",
+     "units": [
+      {
+       "name": "Space Science Division",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NRL",
+       "topics": "Solar physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora",
+       "url": "https://www.nrl.navy.mil/ssd/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chris Englert",
+          "role": "Superintendent, Space Science Division (theo HPAC 2024)",
+          "url": "https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf"
+         },
+         {
+          "name": "Yi-Ming Wang",
+          "role": "Senior Solar Physicist (Hale Prize 2026)",
+          "url": "https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf"
+         },
+         {
+          "name": "Russell Howard",
+          "role": "Head, Solar and Heliospheric Physics Flight Projects Section (2019)",
+          "url": "https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf"
+         },
+         {
+          "name": "Mark Linton",
+          "role": "WISPR (Parker Solar Probe)",
+          "url": "https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -8.0,
+    6.0
+   ],
+   "state": "DC"
+  },
+  {
+   "id": "westford",
+   "city": "Westford, MA",
+   "coordinates": [
+    -71.49,
+    42.62
+   ],
+   "institutions": [
+    {
+     "name": "MIT Haystack Observatory — Atmospheric and Geospace Sciences",
+     "type": "institute",
+     "research": "Millstone Hill incoherent scatter radar (Millstone Hill Geospace Facility), GNSS TEC & Madrigal database, plasmasphere–ionosphere coupling, AERO smallsat mission.",
+     "url": "https://www.haystack.mit.edu/geospace/geospace-and-atmospheric-science",
+     "coverage": "leaders",
+     "structure": "Nhóm Atmospheric and Geospace Sciences của MIT Haystack.",
+     "structureUrl": "https://www.haystack.mit.edu/haystack-directory",
+     "scopeNote": "Người có trang researcher chính thức.",
+     "units": [
+      {
+       "name": "Atmospheric and Geospace Sciences",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MIT Haystack Observatory",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://www.haystack.mit.edu/geospace/geospace-and-atmospheric-science",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philip J. Erickson",
+          "role": "Director; Principal Research Scientist (group lead)",
+          "url": "https://www.haystack.mit.edu/researcher/philip-j-erickson"
+         },
+         {
+          "name": "Anthea J. Coster",
+          "role": "Assistant Director; Principal Research Scientist",
+          "url": "https://www.haystack.mit.edu/researcher/philip-j-erickson"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.haystack.mit.edu/researcher/philip-j-erickson"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -8.0,
+    -4.0
+   ],
+   "state": "MA"
+  },
+  {
+   "id": "princeton",
+   "city": "Princeton, NJ",
+   "coordinates": [
+    -74.65,
+    40.35
+   ],
+   "institutions": [
+    {
+     "name": "Princeton University — Space Physics at Princeton (Department of Astrophysical Sciences)",
+     "type": "university",
+     "research": "Experimental heliophysics: IMAP mission (PI institution), SWAPI instrument built on campus, Parker Solar Probe IS☉IS, IBEX; solar wind, pickup ions, energetic particles.",
+     "url": "https://discovery.princeton.edu/2022/12/12/soaking-up-the-sun/",
+     "coverage": "leaders",
+     "structure": "Space Physics Laboratory trong Department of Astrophysical Sciences.",
+     "structureUrl": "https://www.princeton.edu/news/2026/03/04/imap-opens-new-era-heliosphere-science-and-space-weather",
+     "scopeNote": "Người được nêu trong tin chính thức của Princeton.",
+     "units": [
+      {
+       "name": "Space Physics Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Astrophysical Sciences",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather",
+       "url": "https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin",
+       "researchers": {
+        "people": [
+         {
+          "name": "David McComas",
+          "role": "Professor, group lead, IMAP PI",
+          "url": "https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin"
+         },
+         {
+          "name": "Jamie Rankin",
+          "role": "Research Scholar & Lecturer (SWAPI instrument lead)",
+          "url": "https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin"
+         },
+         {
+          "name": "Jamey Szalay",
+          "role": "Research Scholar",
+          "url": "https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -8.0,
+    4.0
+   ],
+   "state": "NJ"
+  },
+  {
+   "id": "pasadena",
+   "city": "Pasadena, CA",
+   "coordinates": [
+    -118.13,
+    34.14
+   ],
+   "institutions": [
+    {
+     "name": "Caltech — Space Radiation Laboratory (SRL)",
+     "type": "university",
+     "research": "Solar energetic particles & cosmic rays: ACE, STEREO, Parker Solar Probe IS☉IS, IMAP instruments; SuperTIGER balloon.",
+     "url": "https://www.srl.caltech.edu/",
+     "coverage": "leaders",
+     "structure": "Phòng thí nghiệm thuộc Division of Physics, Mathematics and Astronomy.",
+     "structureUrl": "https://www.pma.caltech.edu/people/christina-cohen",
+     "scopeNote": "Nhà khoa học có hồ sơ Caltech.",
+     "units": [
+      {
+       "name": "Space Radiation Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Caltech PMA",
+       "topics": "Heliosphere & solar wind",
+       "url": "https://www.pma.caltech.edu/people/christina-cohen",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christina M. S. Cohen",
+          "role": "Staff Scientist",
+          "url": "https://feeds.library.caltech.edu/people/Cohen-Christina-M"
+         },
+         {
+          "name": "Richard A. Mewaldt",
+          "role": "Researcher",
+          "url": "https://feeds.library.caltech.edu/people/Cohen-Christina-M"
+         },
+         {
+          "name": "Richard A. Leske",
+          "role": "Researcher",
+          "url": "https://feeds.library.caltech.edu/people/Cohen-Christina-M"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://feeds.library.caltech.edu/people/Cohen-Christina-M"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    -4.0
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "stanford",
+   "city": "Stanford, CA",
+   "coordinates": [
+    -122.17,
+    37.43
+   ],
+   "institutions": [
+    {
+     "name": "Stanford University — Solar Observatories Group (HEPL)",
+     "type": "university",
+     "research": "Solar magnetic field & helioseismology: Wilcox Solar Observatory, SOHO/MDI, SDO/HMI; COFFIES NASA DRIVE Science Center.",
+     "url": "https://coffies.stanford.edu/people",
+     "coverage": "leaders",
+     "structure": "Solar Observatories Group thuộc W. W. Hansen Experimental Physics Laboratory.",
+     "structureUrl": "https://coffies.stanford.edu/people/todd_hoeksema",
+     "scopeNote": "Nhân sự Stanford có trong hồ sơ Stanford Profiles / COFFIES.",
+     "units": [
+      {
+       "name": "Solar Observatories Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "HEPL",
+       "topics": "Solar physics",
+       "url": "https://coffies.stanford.edu/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Todd Hoeksema",
+          "role": "Professor (Research) of Physics, group lead, COFFIES PI",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Junwei Zhao",
+          "role": "Senior Research Scientist",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Aimee Norton",
+          "role": "Senior Research Scientist",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Thomas Duvall",
+          "role": "Senior Research Scientist",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Richard Bogart",
+          "role": "Senior Research Scientist",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Yang Liu",
+          "role": "Senior Research Scientist",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Shea Hess Webber",
+          "role": "Researcher (COFFIES)",
+          "url": "https://profiles.stanford.edu/188024"
+         },
+         {
+          "name": "Matthias Waidele",
+          "role": "Postdoctoral Scholar",
+          "url": "https://profiles.stanford.edu/188024"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://profiles.stanford.edu/188024"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -6.0,
+    6.0
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "hanover_nh",
+   "city": "Hanover, NH",
+   "coordinates": [
+    -72.29,
+    43.7
+   ],
+   "institutions": [
+    {
+     "name": "Dartmouth College — Plasma and Space Physics",
+     "type": "university",
+     "research": "Auroral ionosphere sounding rockets (Lynch Rocket Lab), auroral radio emissions & balloon campaigns, magnetic reconnection & global magnetosphere simulations.",
+     "url": "https://physics.dartmouth.edu/node/971",
+     "coverage": "leaders",
+     "structure": "Department of Physics and Astronomy và Thayer School of Engineering.",
+     "structureUrl": "https://physics.dartmouth.edu/node/971",
+     "scopeNote": "Chỉ người có tên trong kết quả tìm kiếm (trang Dartmouth có kiểm tra Cloudflare, không vào).",
+     "units": [
+      {
+       "name": "Plasma and Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather, Magnetospheric physics",
+       "url": "https://physics.dartmouth.edu/node/971",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kristina Lynch",
+          "role": "Professor of Physics and Astronomy",
+          "url": "https://physics.dartmouth.edu/node/971"
+         },
+         {
+          "name": "James LaBelle",
+          "role": "Professor (Lois L. Rodgers Professor)",
+          "url": "https://physics.dartmouth.edu/node/971"
+         },
+         {
+          "name": "Barrett Rogers",
+          "role": "Faculty (reconnection, magnetosphere simulation)",
+          "url": "https://physics.dartmouth.edu/node/971"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physics.dartmouth.edu/node/971"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -6.0,
+    -4.0
+   ],
+   "state": "NH"
+  },
+  {
+   "id": "houston",
+   "city": "Houston, TX",
+   "coordinates": [
+    -95.4,
+    29.72
+   ],
+   "institutions": [
+    {
+     "name": "Rice University — Space Plasma Physics (Department of Physics and Astronomy)",
+     "type": "university",
+     "research": "Magnetospheric physics & space weather, radiation belt electron dynamics theory, solar physics; Rice Space Institute.",
+     "url": "https://physics.rice.edu/",
+     "coverage": "leaders",
+     "structure": "Department of Physics and Astronomy; Rice Space Institute.",
+     "structureUrl": "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics",
+     "scopeNote": "Người nêu trong tin chính thức Rice và hồ sơ UCAR.",
+     "units": [
+      {
+       "name": "Space plasma & solar physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy",
+       "topics": "Magnetospheric physics, Solar physics, Space plasma & space weather",
+       "url": "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Alexander",
+          "role": "Professor, Director Rice Space Institute (solar physics)",
+          "url": "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics"
+         },
+         {
+          "name": "Patricia Reiff",
+          "role": "Professor (magnetospheric physics, space weather)",
+          "url": "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics"
+         },
+         {
+          "name": "Anthony Chan",
+          "role": "Professor (radiation belt theory)",
+          "url": "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "TX"
+  },
+  {
+   "id": "san_antonio",
+   "city": "San Antonio, TX",
+   "coordinates": [
+    -98.62,
+    29.45
+   ],
+   "institutions": [
+    {
+     "name": "Southwest Research Institute (SwRI) — Space Science Division & Solar System Science Division",
+     "type": "institute",
+     "research": "Heliophysics instruments & missions (MMS – PI institution, IMAP, Juno JADE, PUNCH, CATE), magnetospheric physics, solar & heliospheric physics (Boulder).",
+     "url": "https://www.swri.org/industries/space-science",
+     "coverage": "leaders",
+     "structure": "Space Sector: Space Science Division (San Antonio), Solar System Science Division (Boulder, có Department of Solar & Heliospheric Physics), Space Systems Division.",
+     "structureUrl": "https://www.swri.org/press-release/swri-creates-space-sector-two-new-divisions-support-space-research-development",
+     "scopeNote": "Ban lãnh đạo theo thông cáo SwRI; trang Boulder không gắn nhân sự với bộ môn.",
+     "units": [
+      {
+       "name": "Space Sector leadership",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SwRI",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind, Solar physics",
+       "url": "https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division",
+       "researchers": {
+        "people": [
+         {
+          "name": "James L. Burch",
+          "role": "Senior Vice President, Space Sector",
+          "url": "https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division"
+         },
+         {
+          "name": "Stephen Fuselier",
+          "role": "Vice President, Space Science Division (từ 02/2026)",
+          "url": "https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division"
+         },
+         {
+          "name": "Robin Canup",
+          "role": "Lead, Solar System Science Division (Boulder, từ 2022)",
+          "url": "https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "TX"
+  },
+  {
+   "id": "los_alamos",
+   "city": "Los Alamos, NM",
+   "coordinates": [
+    -106.3,
+    35.88
+   ],
+   "institutions": [
+    {
+     "name": "Los Alamos National Laboratory — Space Science and Applications (ISR-1)",
+     "type": "institute",
+     "research": "Energetic particle & plasma instruments (LEO/MEO/GEO, Van Allen Probes heritage), magnetosphere & ring current modeling, substorms, solar wind–magnetosphere coupling.",
+     "url": "https://www.lanl.gov/engage/organizations/isr/isr-1",
+     "coverage": "leaders",
+     "structure": "Group ISR-1 trong Intelligence and Space Research division.",
+     "structureUrl": "https://www.lanl.gov/engage/organizations/isr/isr-1",
+     "scopeNote": "Nhà khoa học có trang LANL hoặc trong hội đồng CSES; trang danh sách nhân sự 404.",
+     "units": [
+      {
+       "name": "ISR-1 Space Science and Applications",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Intelligence and Space Research Division",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind, Space plasma & space weather",
+       "url": "https://www.lanl.gov/engage/organizations/isr/isr-1",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vania Jordanova",
+          "role": "Staff Scientist (space plasma physics, magnetosphere modeling)",
+          "url": "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+         },
+         {
+          "name": "Michael Henderson",
+          "role": "Space Scientist (substorms)",
+          "url": "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+         },
+         {
+          "name": "Jane Burward-Hoy",
+          "role": "Staff Scientist (energetic particles)",
+          "url": "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+         },
+         {
+          "name": "John Steinberg",
+          "role": "Staff Scientist (space plasma instrumentation)",
+          "url": "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+         },
+         {
+          "name": "Russ Terry",
+          "role": "Staff Scientist",
+          "url": "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "NM"
+  },
+  {
+   "id": "palo_alto",
+   "city": "Palo Alto, CA",
+   "coordinates": [
+    -122.14,
+    37.42
+   ],
+   "institutions": [
+    {
+     "name": "Lockheed Martin Solar and Astrophysics Laboratory (LMSAL)",
+     "type": "institute",
+     "research": "Solar instruments & missions: SDO/AIA, IRIS, Hinode, MUSE, EUVST; solar corona, chromosphere and flare research.",
+     "url": "https://www.lmsal.com/",
+     "coverage": "leaders",
+     "structure": "Phòng thuộc Space Sciences & Instrumentation directorate, Lockheed Martin Advanced Technology Center.",
+     "structureUrl": "https://aas.org/jobregister/ad/9a33df91",
+     "scopeNote": "Lãnh đạo và nhà khoa học có hồ sơ UCAR/NASA.",
+     "units": [
+      {
+       "name": "LMSAL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Lockheed Martin ATC",
+       "topics": "Solar physics",
+       "url": "https://www.lmsal.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alison Nordt",
+          "role": "Director, Space Sciences & Instrumentation (ATC)",
+          "url": "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+         },
+         {
+          "name": "Bart De Pontieu",
+          "role": "Principal Physicist (IRIS)",
+          "url": "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+         },
+         {
+          "name": "Georgios Chintzoglou",
+          "role": "Senior Research Scientist",
+          "url": "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+         },
+         {
+          "name": "Sanjiv Tiwari",
+          "role": "Scientist",
+          "url": "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+         },
+         {
+          "name": "Navdeep Panesar",
+          "role": "Scientist",
+          "url": "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    8.0
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "newton_ma",
+   "city": "Newton, MA",
+   "coordinates": [
+    -71.21,
+    42.34
+   ],
+   "institutions": [
+    {
+     "name": "Boston College — Institute for Scientific Research (ISR)",
+     "type": "institute",
+     "research": "Ionospheric scintillation & GNSS space weather (SPARTA NASA Space Weather Center of Excellence), ionospheric studies, SCOSTEP secretariat.",
+     "url": "https://www.bc.edu/bc-web/research/sites/institute-for-scientific-research.html",
+     "coverage": "leaders",
+     "structure": "Viện nghiên cứu có tài trợ lớn nhất của Boston College (văn phòng Newton, MA).",
+     "structureUrl": "https://www.bc.edu/bc-web/research/sites/institute-for-scientific-research/people/profiles.html",
+     "scopeNote": "Người nêu trong tin chính thức BC/ISR; trang Profiles không trích được danh sách.",
+     "units": [
+      {
+       "name": "ISR space weather",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Boston College",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Keith Groves",
+          "role": "Associate Director (Interim Director 2023), SPARTA PI",
+          "url": "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html"
+         },
+         {
+          "name": "Rezy Pradipta",
+          "role": "Researcher",
+          "url": "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html"
+         },
+         {
+          "name": "Dima Paznukhov",
+          "role": "Researcher",
+          "url": "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html"
+         },
+         {
+          "name": "Charles (Chuck) Rino",
+          "role": "Researcher",
+          "url": "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -8.0,
+    6.0
+   ],
+   "state": "MA"
+  },
+  {
+   "id": "ithaca",
+   "city": "Ithaca, NY",
+   "coordinates": [
+    -76.48,
+    42.45
+   ],
+   "institutions": [
+    {
+     "name": "Cornell University — Space plasma physics & aeronomy",
+     "type": "university",
+     "research": "Ionospheric plasma instabilities & irregularities, radar remote sensing (PI institution of Jicamarca cooperative agreement), auroral plasma theory and simulation.",
+     "url": "https://landau.geo.cornell.edu/",
+     "coverage": "leaders",
+     "structure": "Earth and Atmospheric Sciences, Electrical and Computer Engineering, Laboratory of Plasma Studies.",
+     "structureUrl": "https://sites.coecis.cornell.edu/ecelps/?p=396",
+     "scopeNote": "Người có trang chính thức.",
+     "units": [
+      {
+       "name": "Space plasma & aeronomy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Cornell Engineering",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://landau.geo.cornell.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Hysell",
+          "role": "Thomas R. Briggs Professor in Engineering (EAS), Jicamarca PI",
+          "url": "https://www.duffield.cornell.edu/people/david-lee-hysell/"
+         },
+         {
+          "name": "Charles E. Seyler",
+          "role": "Emeritus Professor (ECE), auroral plasma theory",
+          "url": "https://www.duffield.cornell.edu/people/david-lee-hysell/"
+         },
+         {
+          "name": "Steven Powell",
+          "role": "Research Support Specialist (ECE), GNSS ionospheric receivers",
+          "url": "https://www.duffield.cornell.edu/people/david-lee-hysell/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.duffield.cornell.edu/people/david-lee-hysell/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "NY"
+  },
+  {
+   "id": "blacksburg",
+   "city": "Blacksburg, VA",
+   "coordinates": [
+    -80.42,
+    37.23
+   ],
+   "institutions": [
+    {
+     "name": "Virginia Tech — Space@VT",
+     "type": "university",
+     "research": "SuperDARN HF radars, ionospheric plasma & active experiments, mesosphere/upper atmosphere (AIM, ICON), magnetosphere–ionosphere coupling, CubeSats.",
+     "url": "https://www.space.vt.edu/people.html",
+     "coverage": "partial",
+     "structure": "Space@VT thuộc College of Engineering (ECE, AOE) cùng khoa Physics/Geosciences.",
+     "structureUrl": "https://www.space.vt.edu/people.html",
+     "scopeNote": "Chỉ những người trên trang People có hướng space physics/aeronomy (bỏ các kỹ sư hệ thống, viễn thám thuỷ văn, quản trị).",
+     "units": [
+      {
+       "name": "Space@VT (space physics & aeronomy)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Virginia Tech",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://www.space.vt.edu/people.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Scott Bailey",
+          "role": "Professor & Director, Space@VT",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Joseph Baker",
+          "role": "Professor",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Scott England",
+          "role": "Professor",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "J. Michael Ruohoniemi",
+          "role": "Professor",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Wayne Scales",
+          "role": "J. Byron Maupin Professor of Engineering",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Brentha Thurairajah",
+          "role": "Research Assistant Professor",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Kevin Sterne",
+          "role": "Senior Research Associate, Mission Systems Division",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Robert Clauer",
+          "role": "Professor Emeritus",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Gregory Earle",
+          "role": "Professor Emeritus",
+          "url": "https://www.space.vt.edu/people.html"
+         },
+         {
+          "name": "Ray Greenwald",
+          "role": "Research Professor Emeritus",
+          "url": "https://www.space.vt.edu/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.vt.edu/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "VA"
+  },
+  {
+   "id": "logan_ut",
+   "city": "Logan, UT",
+   "coordinates": [
+    -111.81,
+    41.74
+   ],
+   "institutions": [
+    {
+     "name": "Utah State University — Center for Atmospheric and Space Sciences (CASS)",
+     "type": "university",
+     "research": "Ionospheric plasma drifts & electrodynamics, ionosphere modeling & data assimilation, mesosphere lidar & airglow imaging (AWE mission on ISS).",
+     "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space",
+     "coverage": "full",
+     "structure": "CASS cùng Department of Physics, liên kết Space Dynamics Laboratory.",
+     "structureUrl": "https://artsci.usu.edu/physics/research/atmospheric-and-space",
+     "scopeNote": "Faculty liệt kê trên trang Atmospheric and Space Science.",
+     "units": [
+      {
+       "name": "Atmospheric and Space Science",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics / CASS",
+       "topics": "Ionosphere, thermosphere & aurora",
+       "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Sojka",
+          "role": "Department Head, Assistant Director CASS",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         },
+         {
+          "name": "Bela Fejer",
+          "role": "Research Professor",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         },
+         {
+          "name": "Ludger Scherliess",
+          "role": "Faculty",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         },
+         {
+          "name": "Titus Yuan",
+          "role": "Faculty",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         },
+         {
+          "name": "Dominique Pautet",
+          "role": "Researcher II",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         },
+         {
+          "name": "Yucheng Zhao",
+          "role": "Faculty",
+          "url": "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://artsci.usu.edu/physics/research/atmospheric-and-space"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "UT"
+  },
+  {
+   "id": "la_jolla",
+   "city": "La Jolla, CA",
+   "coordinates": [
+    -117.24,
+    32.88
+   ],
+   "institutions": [
+    {
+     "name": "UC San Diego — Center for Astrophysics and Space Sciences, IPS heliospheric tomography group",
+     "type": "university",
+     "research": "3D heliospheric tomography from interplanetary scintillation (IPS) and Thomson scattering (SMEI); solar wind & CME forecasting.",
+     "url": "https://ips.ucsd.edu/",
+     "coverage": "leaders",
+     "structure": "Nhóm thuộc Center for Astrophysics and Space Sciences (CASS).",
+     "structureUrl": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf",
+     "scopeNote": "Thành viên nhóm theo ISEE Award 2019 (có thể đã thay đổi).",
+     "units": [
+      {
+       "name": "UCSD IPS group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CASS",
+       "topics": "Heliosphere & solar wind",
+       "url": "https://ips.ucsd.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bernard V. Jackson",
+          "role": "Group lead",
+          "url": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+         },
+         {
+          "name": "Hsiu-Shan Yu",
+          "role": "Researcher",
+          "url": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+         },
+         {
+          "name": "P. Paul Hick",
+          "role": "Researcher",
+          "url": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+         },
+         {
+          "name": "Andrew Buffington",
+          "role": "Researcher",
+          "url": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+         },
+         {
+          "name": "Dusan Odstrcil",
+          "role": "Researcher",
+          "url": "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "CA"
+  },
+  {
+   "id": "tucson",
+   "city": "Tucson, AZ",
+   "coordinates": [
+    -110.95,
+    32.23
+   ],
+   "institutions": [
+    {
+     "name": "University of Arizona — Lunar and Planetary Laboratory, Solar and Heliospheric Research Group",
+     "type": "university",
+     "research": "Cosmic-ray & solar energetic particle acceleration/transport theory, solar wind turbulence & kinetic physics, Parker Solar Probe, IMAP, Voyager.",
+     "url": "https://www.lpl.arizona.edu/giacalone/people",
+     "coverage": "partial",
+     "structure": "Nhóm Solar and Heliospheric Research trong Lunar and Planetary Laboratory / Department of Planetary Sciences.",
+     "structureUrl": "https://www.lpl.arizona.edu/research/heliophysics",
+     "scopeNote": "Nhân sự khoa học trên trang nhóm (không tính học viên).",
+     "units": [
+      {
+       "name": "Solar and Heliospheric Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPL",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather, Solar physics",
+       "url": "https://www.lpl.arizona.edu/giacalone/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Joe Giacalone",
+          "role": "Professor",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Kristopher Klein",
+          "role": "Associate Professor",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Walter Harris",
+          "role": "Professor",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Jozsef Kota",
+          "role": "Senior Research Scientist",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Federico Fraschetti",
+          "role": "Research Scientist/Associate Staff Scientist",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Jason Corliss",
+          "role": "Research Scientist/Senior Staff Scientist",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Ashraf Moradi",
+          "role": "Postdoctoral Researcher",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "Marcia Neugebauer",
+          "role": "DCC Visiting Research Scientist",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         },
+         {
+          "name": "J. R. (Randy) Jokipii",
+          "role": "Regents Professor Emeritus",
+          "url": "https://www.lpl.arizona.edu/research/heliophysics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lpl.arizona.edu/research/heliophysics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "state": "AZ"
+  }
+ ],
+ "networks": {},
+ "country": "USA",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.bu.edu/csp/profiles"
+}

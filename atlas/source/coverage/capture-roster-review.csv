@@ -111,7 +111,7 @@ sat,https://openalex.org/I150229711,CN,University of Electronic Science and Tech
 earth,https://openalex.org/I4210141476,CN,Institute of Tibetan Plateau Research,far,79,76,http://english.itpcas.cas.cn/,pending,0,,
 earth,https://openalex.org/I4391768282,CN,State Key Laboratory of Earthquake Dynamics,far,80,76,https://www.eqlab.ac.cn,pending,0,,
 rs,https://openalex.org/I143868143,CN,Anhui University,far,77,76,https://www.ahu.edu.cn,pending,0,,
-rs,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,77,76,https://www.sjtu.edu.cn,pending,0,,
+rs,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,77,76,https://www.sjtu.edu.cn,partial,18,https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html ; https://soo.sjtu.edu.cn/teacher-list/chenjianyu.html,"Đã rà năm chuyên ngành của Khoa Hải dương học, giữ người có hướng nghiên cứu hoặc công trình dùng viễn thám vệ tinh và radar. Còn rà các đơn vị khác và học viên."
 earth,https://openalex.org/I24943067,CN,Fudan University,far,75,75,https://fudan.edu.cn,pending,0,,
 earth,https://openalex.org/I4210159790,CN,Institute of Earth Environment,far,79,75,http://english.ieecas.cn/,pending,0,,
 rs,https://openalex.org/I173899330,CN,Henan University,far,76,75,https://www.henu.edu.cn,pending,0,,
@@ -160,7 +160,7 @@ astro,https://openalex.org/I189210763,CN,Yunnan University,far,75,59,https://www
 astro,https://openalex.org/I25254941,CN,Beijing Normal University,near,94,59,https://www.bnu.edu.cn,partial,28,https://yz.bnu.edu.cn/content/zyml/2027/bsxx_yxsm-050.html,"28 người hướng dẫn tiến sĩ theo danh sách tuyển sinh 2027. Còn rà các nhóm, sau tiến sĩ và nghiên cứu sinh."
 rs,https://openalex.org/I119454577,CN,Nanjing Agricultural University,far,62,59,https://www.njau.edu.cn,pending,0,,
 rs,https://openalex.org/I4387154144,ID,National Research and Innovation Agency,far,59,59,https://www.brin.go.id,pending,0,,
-earth,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,65,58,https://www.sjtu.edu.cn,pending,0,,
+earth,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,far,65,58,https://www.sjtu.edu.cn,partial,92,https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html,"Đã rà năm chuyên ngành của Khoa Hải dương học. Trong nhóm sinh học biển, giữ tám hồ sơ về chu trình sinh địa hóa, khí hậu và băng biển. Còn rà học viên và các đơn vị khác."
 rs,https://openalex.org/I1284762954,CN,Zhejiang A & F University,far,59,58,https://www.zafu.edu.cn,pending,0,,
 rs,https://openalex.org/I4391767971,CN,State Key Laboratory of Resources and Environmental Information System,near,60,58,http://www.lreis.ac.cn,pending,0,,
 sat,https://openalex.org/I139660479,CN,Central South University,far,59,58,https://www.csu.edu.cn,pending,0,,
@@ -242,7 +242,7 @@ earth,https://openalex.org/I98358874,NL,Delft University of Technology,far,47,43
 rs,https://openalex.org/I4210114891,CN,Institute of Forest Resource Information Techniques,near,45,43,http://www.ifrit.ac.cn/,pending,0,,
 rs,https://openalex.org/I889458895,CN,University of Hong Kong,far,44,43,https://www.hku.hk,pending,0,,
 sat,https://openalex.org/I151727225,CN,Harbin Engineering University,far,43,43,http://www.hrbeu.edu.cn,pending,0,,
-astro,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,near,61,42,https://www.sjtu.edu.cn,pending,0,,
+astro,https://openalex.org/I183067930,CN,Shanghai Jiao Tong University,near,61,42,https://www.sjtu.edu.cn,partial,56,https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member,Danh bạ bộ phận thiên văn và vật lý thiên văn của TDLI. Đã gộp ba tên lặp ở phần lãnh đạo. Còn rà các nhóm ngoài viện và nghiên cứu sinh.
 earth,https://openalex.org/I4210090744,CN,Guangzhou Marine Geological Survey,far,42,42,http://www.gmgs.com.cn/old/english.asp,pending,0,,
 earth,https://openalex.org/I4391768066,CN,State Key Laboratory of Space Weather,far,44,42,,pending,0,,
 rs,https://openalex.org/I62921916,BR,Universidade Federal Rural de Pernambuco,far,42,42,https://www.ufrpe.br,pending,0,,

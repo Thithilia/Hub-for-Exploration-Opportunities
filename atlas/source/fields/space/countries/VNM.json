@@ -1,0 +1,80 @@
+{
+ "cities": [
+  {
+   "id": "hanoi",
+   "city": "Hà Nội",
+   "coordinates": [
+    105.8,
+    21.03
+   ],
+   "institutions": [
+    {
+     "name": "Viện Vật lý Địa cầu — Vietnam Academy of Science and Technology (VAST)",
+     "type": "institute",
+     "research": "Ionosphere xích đạo (equatorial ionization anomaly), TEC từ mạng GPS liên tục, ionospheric scintillation, foF2 (Phủ Thụy), magnetic storms; hợp tác với LPP (Pháp).",
+     "url": "https://igp-vast.vn/",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu tầng điện ly, Institute of Geophysics, VAST.",
+     "structureUrl": "https://vjs.ac.vn/index.php/jse/article/download/8714/pdf/36563",
+     "scopeNote": "Các tác giả Institute of Geophysics trong các bài báo về TEC/ionosphere (2014–2016).",
+     "units": [
+      {
+       "name": "Ionosphere research",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Geophysics",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lê Huy Minh",
+          "role": "Researcher (group lead)",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         },
+         {
+          "name": "Trần Thị Lan",
+          "role": "Researcher",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         },
+         {
+          "name": "Nguyễn Chiến Thắng",
+          "role": "Researcher",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         },
+         {
+          "name": "Lê Trường Thanh",
+          "role": "Researcher",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         },
+         {
+          "name": "Nguyễn Hà Thành",
+          "role": "Researcher",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         },
+         {
+          "name": "Phạm Thị Thu Hồng",
+          "role": "Researcher",
+          "url": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "VNM",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://hal.sorbonne-universite.fr/hal-01484667v1/document"
+}

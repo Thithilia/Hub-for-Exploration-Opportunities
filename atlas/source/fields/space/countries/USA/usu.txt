@@ -1,0 +1,22 @@
+@inst Utah State University — Center for Atmospheric and Space Sciences (CASS)
+city: logan_ut
+type: university
+url: https://artsci.usu.edu/physics/research/atmospheric-and-space
+research: Ionospheric plasma drifts & electrodynamics, ionosphere modeling & data assimilation, mesosphere lidar & airglow imaging (AWE mission on ISS).
+coverage: full
+structure: CASS cùng Department of Physics, liên kết Space Dynamics Laboratory.
+structureUrl: https://artsci.usu.edu/physics/research/atmospheric-and-space
+scope: Faculty liệt kê trên trang Atmospheric and Space Science.
+
+#unit Atmospheric and Space Science
+parent: Department of Physics / CASS
+topics: Ionosphere, thermosphere & aurora
+url: https://artsci.usu.edu/physics/research/atmospheric-and-space
+src: https://artsci.usu.edu/physics/research/atmospheric-and-space
+p: Jan Sojka | Department Head, Assistant Director CASS
+p: Bela Fejer | Research Professor
+p: Ludger Scherliess | Faculty
+p: Titus Yuan | Faculty
+p: Dominique Pautet | Researcher II
+p: Yucheng Zhao | Faculty
+

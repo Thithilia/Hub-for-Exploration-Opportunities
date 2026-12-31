@@ -1,0 +1,19 @@
+@inst Western University — Western Meteor Physics Group
+city: london_on
+type: university
+url: https://aquarid.physics.uwo.ca/
+research: Meteoroids in the upper atmosphere: Canadian Meteor Orbit Radar (CMOR), CAMO optical system, infrasound, all-sky cameras; meteoroid environment models for NASA.
+coverage: leaders
+structure: Department of Physics and Astronomy; Institute for Earth and Space Exploration.
+structureUrl: https://physics.uwo.ca/research/
+scope: Giảng viên có trang chính thức.
+
+#unit Western Meteor Physics Group
+parent: Department of Physics and Astronomy
+topics: Planetary space physics, Ionosphere, thermosphere & aurora
+url: https://aquarid.physics.uwo.ca/
+src: https://expertise.uwo.ca/313-peter-g-brown
+p: Peter G. Brown | Professor, Canada Research Chair Tier 1
+p: Denis Vida | Professor (Global Meteor Network)
+p: Margaret Campbell-Brown | Researcher
+

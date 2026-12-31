@@ -1,0 +1,7 @@
+@country POL
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://pasific.pan.pl/supervisors-of-space-research-centre-pas/
+@city warsaw | Warsaw | 21.0, 52.23
+@city wroclaw | Wrocław | 17.03, 51.11

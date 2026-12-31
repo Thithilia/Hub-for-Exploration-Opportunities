@@ -1,0 +1,110 @@
+{
+ "cities": [
+  {
+   "id": "zagreb",
+   "city": "Zagreb",
+   "coordinates": [
+    15.98,
+    45.81
+   ],
+   "institutions": [
+    {
+     "name": "University of Zagreb — Hvar Observatory (Faculty of Geodesy)",
+     "type": "university",
+     "research": "Solar và heliospheric physics: CMEs/ICMEs (drag-based model), solar rotation & activity, solar radio astronomy, space weather.",
+     "url": "https://oh.geof.unizg.hr/",
+     "coverage": "full",
+     "structure": "Đơn vị của Faculty of Geodesy; văn phòng tại Zagreb, đài quan sát trên đảo Hvar.",
+     "structureUrl": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff",
+     "scopeNote": "Danh sách Staff đầy đủ.",
+     "units": [
+      {
+       "name": "Hvar Observatory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Geodesy",
+       "topics": "Solar physics, Heliosphere & solar wind",
+       "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Domagoj Ruždjak",
+          "role": "Head, research associate",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Mateja Dumbović",
+          "role": "Vice-head, senior research associate",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Roman Brajša",
+          "role": "Scientific adviser",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Bojan Vršnak",
+          "role": "Scientific adviser",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Davor Sudar",
+          "role": "Scientific adviser",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Jaša Čalogović",
+          "role": "Research associate",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Filip Matković",
+          "role": "PostDoc",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Jose Ivan Campos Rozo",
+          "role": "PostDoc",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Akshay Kumar Remeshan",
+          "role": "PhD student",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Melike Tirnakci",
+          "role": "PhD student",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Toni Visković",
+          "role": "Technician",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         },
+         {
+          "name": "Hrvoje Božić",
+          "role": "Scientific adviser (retired)",
+          "url": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HRV",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff"
+}

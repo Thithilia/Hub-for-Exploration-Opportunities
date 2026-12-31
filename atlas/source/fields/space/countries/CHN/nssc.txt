@@ -1,0 +1,19 @@
+@inst National Space Science Center, CAS — State Key Laboratory of Solar Activity and Space Weather
+city: beijing
+type: institute
+url: https://english.nssc.ac.cn/research/202407/t20240701_671768.html
+research: Space weather numerical modelling (corona–interplanetary), magnetosphere–ionosphere, space weather forecast; Meridian Project; Double Star, SMILE; China-Brazil Joint Laboratory for Space Weather.
+coverage: leaders
+structure: NSSC (~810 người); State Key Laboratory thành lập 1993 (nay State Key Laboratory of Solar Activity and Space Weather).
+structureUrl: https://english.nssc.cas.cn/about/structure/
+scope: Chỉ người có hồ sơ chính thức trên spaceweather.ac.cn.
+
+#unit State Key Laboratory of Solar Activity and Space Weather
+parent: NSSC
+topics: Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics
+url: https://english.nssc.ac.cn/research/202407/t20240701_671768.html
+src: https://www.spaceweather.ac.cn/fshen
+p: Fang Shen | Professor, Vice-Director of the State Key Laboratory
+p: Hui Li | Professor
+p: Yongcun Zhang | Associate Professor
+

@@ -1,0 +1,26 @@
+@inst HUN-REN Wigner Research Centre for Physics — RMI Space Physics Department
+city: budapest
+type: institute
+url: https://wigner.hu/en/deppages/uo
+research: Interplanetary space, solar wind, cometary & planetary plasma (Rosetta, Cassini, BepiColombo, Comet Interceptor), magnetosphere simulation.
+coverage: full
+structure: Space Physics Department của Institute for Particle and Nuclear Physics (RMI), Wigner RCP.
+structureUrl: https://wigner.hu/en/deppages/uo
+scope: Space Physics Research Group theo trang phòng; chưa gồm nhóm Space Technology.
+
+#unit Space Physics Research Group
+parent: RMI
+topics: Heliosphere & solar wind, Planetary space physics, Space plasma & space weather, Magnetospheric physics
+url: https://wigner.hu/en/deppages/uo
+src: https://wigner.hu/en/deppages/uo
+p: Zoltán Németh | Department leader, senior research fellow
+p: Gábor Facskó | Senior research fellow
+p: Antal Juhász | Senior research fellow
+p: Péter Gábor Kovács | Senior research fellow
+p: Zsófia Bebesi | Senior research fellow
+p: Andrea Opitz | Senior research fellow
+p: Ákos Madár | Research fellow
+p: Teodóra Heim | PhD student, junior research fellow
+p: Géza Erdős | Scientific advisor (retired)
+p: Sándor Szalai | Professor emeritus
+

@@ -1,0 +1,22 @@
+@inst Clemson University — Atmospheric and Space Physics
+city: clemson
+type: university
+url: https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html
+research: Magnetic reconnection theory, auroral & ionospheric electrodynamics, sounding rockets and incoherent scatter radar, atmospheric tides/waves and MIT coupling, space weather modeling.
+coverage: full
+structure: Nhóm thuộc Department of Physics and Astronomy.
+structureUrl: https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html
+scope: Toàn bộ faculty trên trang nhóm.
+
+#unit Atmospheric and Space Physics
+parent: Department of Physics and Astronomy
+topics: Space plasma & space weather, Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html
+src: https://www.clemson.edu/science/academics/departments/physics/research/research-areas/atmos-dir.html
+p: Paul Cassak | Provost's Distinguished Professor
+p: Steve Kaeppler | Associate Professor
+p: Dong Lin | Assistant Professor
+p: Xian Lu | Associate Professor
+p: Jens Oberheide | Professor, Graduate Program Coordinator
+p: Xueling Shi | Assistant Professor
+

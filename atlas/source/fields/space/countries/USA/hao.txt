@@ -1,0 +1,64 @@
+@inst NSF NCAR — High Altitude Observatory (HAO)
+city: boulder
+type: institute
+url: https://www2.hao.ucar.edu/
+research: Solar physics (MURaM, solar dynamo, coronal magnetism, Mauna Loa Solar Observatory, COSMO), ionosphere–thermosphere modelling (TIEGCM, WACCM-X, AMIE), magnetosphere–ionosphere coupling (CMIT, LFM), space weather.
+coverage: full
+structure: Phòng thí nghiệm của NSF NCAR tại Boulder; các section solar và geospace.
+structureUrl: https://www2.hao.ucar.edu/taxonomy/term/95
+scope: Toàn bộ danh sách HAO Staff (6 trang), bỏ nhân viên hành chính, ngân sách và IT.
+
+#unit HAO staff
+parent: NSF NCAR
+topics: Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics, Heliosphere & solar wind
+url: https://www2.hao.ucar.edu/taxonomy/term/95
+src: https://www2.hao.ucar.edu/taxonomy/term/95
+p: Mike Wiltberger | Interim HAO Director
+p: Rebeca Centeno | Interim Deputy Lab Director
+p: Hanli Liu | Senior Scientist and Section Head
+p: Matthias Rempel | Senior Scientist and Section Head
+p: Thomas Berger | Senior Research Scientist
+p: Roberto Casini | Senior Scientist
+p: Mausumi Dikpati | Senior Scientist
+p: Yuhong Fan | Senior Scientist
+p: Liying Qian | Senior Scientist
+p: Sarah Gibson | Senior Scientist
+p: Wenbin Wang | Senior Scientist
+p: Qian Wu | Senior Scientist
+p: Giuliana de Toma | Scientist VI
+p: Paul Bryans | Scientist VI
+p: Nicholas Pedatella | Scientist VI
+p: Alfred de Wijn | Engineering Scientist VI
+p: Ben Berkey | Scientist V
+p: Anna Malanushenko | Scientist V
+p: Kevin Pham | Scientist V
+p: Maurice Wilson | Scientist IV
+p: Marc Cotter | Scientist IV
+p: Chih-Ting Hsu | Scientist IV
+p: Daniela Lacatus | Scientist IV
+p: Soudeh Kamali | Engineering Scientist IV
+p: Jordi Vila-Pérez | Scientist III
+p: Haonan Wu | Scientist III
+p: Joe McInerney | Scientist III
+p: Lisa Perez-Gonzalez | Scientist II
+p: Delaney Farrell | Computational Data Scientist
+p: Joan Burkepile | Casual-Associate Scientist VI
+p: Barbara Emery | Casual–Associate Scientist IV
+p: Mary Hudson | Casual Senior Research Associate
+p: Delores Knipp | Casual Senior Research Associate
+p: Bill Lotko | Casual Senior Research Associate
+p: Andrew Skumanich | Senior Scientist Emeritus
+p: Peter Gilman | Senior Scientist Emeritus
+p: Bruce Lites | Senior Scientist Emeritus
+p: Gang Lu | Senior Scientist Emerita
+p: Art Richmond | Senior Scientist Emeritus
+p: Ray Roble | Senior Scientist Emeritus
+p: Maura Hagan | Senior Scientist Emerita
+p: Michael Knölker | Senior Scientist Emeritus
+p: Nir Patel | Engineer II
+p: Elizabeth Bernhardt | Engineer I
+p: Andrew Carlile | Acting Manager, Instrumentation Group
+p: Mike Galloy | Software Engineer/Programmer IV
+p: Francis Vitt | Software Engineer/Programmer IV
+p: Nikhil Rao | Software Engineer/Programmer I
+

@@ -9,15 +9,17 @@ const IS_URL = u => /^https?:\/\//.test(u || '');
 const normFuzzy = s => s
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
+  .replace(/[đĐ]/g, 'd')
   .toLowerCase()
   .replace(/,?\s*\b(jr|sr|ii|iii|iv)\b\.?$/i, '')
-  .replace(/[^a-z0-9\u0370-\u03ff\u0400-\u04ff]+/g, ' ')
+  .replace(/[^\p{L}\p{N}]+/gu, ' ')
   .trim();
 const normTokens = s => s
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
+  .replace(/[đĐ]/g, 'd')
   .toLowerCase()
-  .replace(/[^a-z\s]/g, ' ')
+  .replace(/[^\p{L}\s]/gu, ' ')
   .replace(/\s+/g, ' ')
   .trim()
   .split(' ')
@@ -175,7 +177,7 @@ function auditAtlas({ FIELDS, progData, countryReg, regions = ['eu', 'na', 'apac
         errors.push(`[PROG_COORD] ${p.id}/${s.city}: invalid coordinates`);
       }
       const normInst = s.institution.replace(/\s*\(.*\)$/, '').trim();
-      const key = normInst.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      const key = normInst.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
       if (!instVariantsMap.has(key)) instVariantsMap.set(key, new Set());
       instVariantsMap.get(key).add(normInst);
     }

@@ -1,0 +1,145 @@
+{
+ "cities": [
+  {
+   "id": "daejeon",
+   "city": "Daejeon",
+   "coordinates": [
+    127.37,
+    36.37
+   ],
+   "institutions": [
+    {
+     "name": "Korea Astronomy and Space Science Institute (KASI) — Solar and Space Weather Group",
+     "type": "institute",
+     "research": "CMEs & solar flares, Sun–Earth connection, magnetosphere, ionosphere/upper atmosphere; Korean Space Weather Prediction Center (2007), SNIPE nanosatellites, Goode Solar Telescope (BBSO) partnership, đề xuất L4 heliosphere observatory.",
+     "url": "https://www.kasi.re.kr/eng/pageView/73",
+     "coverage": "leaders",
+     "structure": "Solar and Space Weather Group thuộc Space Science Division, KASI.",
+     "structureUrl": "https://koreascience.kr/article/CFKO201023859913693.page?lang=en",
+     "scopeNote": "Tác giả các báo cáo nhóm (2010–2024); danh sách có thể đã thay đổi.",
+     "units": [
+      {
+       "name": "Solar and Space Weather Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Science Division",
+       "topics": "Solar physics, Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora",
+       "url": "https://www.kasi.re.kr/eng/pageView/73",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyung-Suk Cho",
+          "role": "Researcher (space weather lead)",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Young-Deuk Park",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Jae-Jin Lee",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Su-Chan Bong",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Yeon-Han Kim",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Junga Hwang",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         },
+         {
+          "name": "Seonghwan Choi",
+          "role": "Researcher",
+          "url": "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ams.confex.com/ams/104ANNUAL/webprogram/Paper435200.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "yongin",
+   "city": "Yongin (Kyung Hee Global Campus)",
+   "coordinates": [
+    127.08,
+    37.24
+   ],
+   "institutions": [
+    {
+     "name": "Kyung Hee University — School of Space Research / Department of Astronomy & Space Science",
+     "type": "university",
+     "research": "Solar & heliospheric physics, space weather (AI forecasting), magnetospheric ULF waves, space instrumentation (SSIL).",
+     "url": "https://sunspaceweather.khu.ac.kr/",
+     "coverage": "leaders",
+     "structure": "Department of Astronomy & Space Science (từ 1985) và School of Space Research.",
+     "structureUrl": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf",
+     "scopeNote": "Giáo sư nêu ở trang nhóm và brochure khoa.",
+     "units": [
+      {
+       "name": "Solar, heliospheric & space physics faculty",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kyung Hee University",
+       "topics": "Solar physics, Heliosphere & solar wind, Magnetospheric physics",
+       "url": "https://sunspaceweather.khu.ac.kr/members/prof-y-j-moon",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yong-Jae Moon",
+          "role": "Professor",
+          "url": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf"
+         },
+         {
+          "name": "Khan-Hyuk Kim",
+          "role": "Professor (School of Space Research)",
+          "url": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf"
+         },
+         {
+          "name": "Gwangson Choe",
+          "role": "Professor (solar & heliospheric physics, plasma)",
+          "url": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf"
+         },
+         {
+          "name": "Kap-Sung Kim",
+          "role": "Professor (solar & heliospheric physics)",
+          "url": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "KOR",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.kasi.re.kr/eng/pageView/73"
+}

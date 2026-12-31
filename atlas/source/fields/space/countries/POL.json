@@ -1,0 +1,150 @@
+{
+ "cities": [
+  {
+   "id": "warsaw",
+   "city": "Warsaw",
+   "coordinates": [
+    21.0,
+    52.23
+   ],
+   "institutions": [
+    {
+     "name": "Space Research Centre of the Polish Academy of Sciences (CBK PAN)",
+     "type": "institute",
+     "research": "Sun physics, interplanetary space physics, plasma physics (solar wind turbulence, multifractals), heliosphere (IBEX), instruments cho BepiColombo, TARANIS; Solar Physics Division tại Wrocław.",
+     "url": "https://www.cbk.waw.pl/",
+     "coverage": "leaders",
+     "structure": "Viện liên ngành PAN; Solar Physics Division (Wrocław), Plasma Physics Laboratory, Laboratory for Solar System Physics and Astrophysics.",
+     "structureUrl": "https://navisp.esa.int/actors-involved/details/164/show",
+     "scopeNote": "Chỉ người được nêu là supervisor về space plasma trên trang PASIFIC.",
+     "units": [
+      {
+       "name": "Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CBK PAN",
+       "topics": "Space plasma & space weather, Heliosphere & solar wind",
+       "url": "https://www.cbk.waw.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Wawrzaszek",
+          "role": "Associate Professor",
+          "url": "https://pasific.pan.pl/supervisors-of-space-research-centre-pas/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://pasific.pan.pl/supervisors-of-space-research-centre-pas/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wroclaw",
+   "city": "Wrocław",
+   "coordinates": [
+    17.03,
+    51.11
+   ],
+   "institutions": [
+    {
+     "name": "University of Wrocław — Division of Heliophysics and Space Physics",
+     "type": "university",
+     "research": "Solar flares (energy release, hot flare plasma, X-ray — RHESSI, STIX), coronal heating & oscillations, prominences (53-cm Large Coronagraph tại Białków, MSDP spectrograph).",
+     "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/",
+     "coverage": "full",
+     "structure": "Division thuộc Astronomical Institute, Faculty of Physics and Astronomy (IA UWr).",
+     "structureUrl": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/",
+     "scopeNote": "Danh sách theo trang division (nguồn chỉ ghi chữ cái đầu của tên riêng).",
+     "units": [
+      {
+       "name": "Division of Heliophysics and Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomical Institute",
+       "topics": "Solar physics",
+       "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "U. Bąk-Stęślicka",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "A. Berlicki",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "R. Falewicz",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "R. Getko",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "J. Jakimiec",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "T. Mrozek",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "P. Preś",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "K. Radziszewski",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "P. Rudawy",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "M. Tomczak",
+          "role": "Scientist",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         },
+         {
+          "name": "B. Rompolt",
+          "role": "Professor (retired)",
+          "url": "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "POL",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://pasific.pan.pl/supervisors-of-space-research-centre-pas/"
+}

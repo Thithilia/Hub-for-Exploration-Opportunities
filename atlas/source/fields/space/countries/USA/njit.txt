@@ -1,0 +1,26 @@
+@inst New Jersey Institute of Technology — Center for Solar-Terrestrial Research (CSTR)
+city: newark
+type: university
+url: https://research.njit.edu/cstr
+research: Solar physics (Big Bear Solar Observatory, Expanded Owens Valley Solar Array), geospace & polar instrumentation (Polar Engineering Development Center), ionosphere/thermosphere FPIs, space weather (Institute for Space Weather Sciences).
+coverage: leaders
+structure: CSTR thuộc Department of Physics; ~37 FTE gồm 5 tenure-track, 3 distinguished research professors, 9 research professors.
+structureUrl: https://research.njit.edu/cstr/node/16
+scope: Trang People hiện chỉ còn key staff; ghép từ bài giảng CSTR của giám đốc, trang OVSA, MagLab, ISWS.
+
+#unit CSTR
+parent: Department of Physics
+topics: Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://research.njit.edu/cstr/people
+src: https://web.njit.edu/~gerrard/FILES/Gerrard-CSTR-Spring2025.pdf
+p: Andrew Gerrard | Professor, Department Chair, Director of CSTR
+p: Wenda Cao | Professor, Director of BBSO
+p: Dale Gary | Distinguished Professor, Director of EOVSA
+p: Bin Chen | Associate Professor
+p: Hyomin Kim | Assistant Professor, Deputy Director PEDC
+p: Sijie Yu | Associate Research Professor
+p: Vasyl Yurchyshyn | Research scientist
+p: William Longley | Research scientist
+p: Gelu Nita | Research Professor
+p: Surajit Mondal | Postdoctoral Research Associate
+

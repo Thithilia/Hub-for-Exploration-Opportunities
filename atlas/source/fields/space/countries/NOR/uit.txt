@@ -1,0 +1,44 @@
+@inst UiT The Arctic University of Norway — Space Physics
+city: tromso
+type: university
+url: https://en.uit.no/go/target/397987/
+research: Upper atmosphere, ionosphere, magnetosphere; dusty plasma và cosmic dust, radar/radio remote sensing, planetary radar, space debris; dẫn dắt phần Na Uy của EISCAT3D. Tromsø Geophysical Observatory và Norwegian Centre for Space Weather (NOSWE).
+coverage: full
+structure: Nhóm Space Physics thuộc Department of Physics and Technology; Tromsø Geophysical Observatory (TGO) là đơn vị trực thuộc Faculty of Science and Technology.
+structureUrl: https://en.uit.no/go/target/397987/
+scope: Space Physics: danh sách Members chính thức; TGO: danh sách nhân sự trên trang TGO (cập nhật 01/2025).
+
+#unit Space Physics group
+parent: Department of Physics and Technology
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather, Planetary space physics
+url: https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987
+src: https://en.uit.no/forskning/forskningsgrupper/medlemmer?p_document_id=397987
+p: Andres Spicher | Professor, Group leader
+p: Ingrid Mann | Professor
+p: Björn Johan Gustavsson | Professor
+p: Patrick Guio | Professor
+p: Juha Vierinen | Professor
+p: Andreas Kvammen | Researcher
+p: Margaretha Myrvang | PhD Student
+p: Torbjørn Tveito | PhD Student
+p: Mini Gupta | PhD Student
+p: Oliver Stalder | PhD Student
+p: Etienne Gavazzi | PhD Student
+p: Ingeborg Frøystein | PhD Student
+p: Asgeir Brekke | Professor Emeritus
+
+#unit Tromsø Geophysical Observatory (TGO) / NOSWE
+parent: Faculty of Science and Technology
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://tgo.uit.no/about/about.html
+src: https://tgo.uit.no/about/about.html
+p: Magnar Gullikstad Johnsen | Scientist and head of the group
+p: Njål Gulbrandsen | Scientist
+p: Erkka Petteri Heino | Scientist
+p: Nina Kristine Eriksen | Space Weather Forecaster
+p: Håkon Johan Seiness | Senior Engineer
+p: Bjørn Ove Husøy | Senior engineer
+p: Per Ivar Emanuelsen | IT engineer
+p: Mali Tungen | Technician
+p: Erlend Alexander Danielsen | Staff engineer
+

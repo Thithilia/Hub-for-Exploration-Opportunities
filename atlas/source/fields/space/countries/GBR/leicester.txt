@@ -1,0 +1,60 @@
+@inst University of Leicester — Planetary Science Group
+city: leicester
+type: university
+url: https://le.ac.uk/physics/research/planetary-science
+research: Planetary magnetospheres và ionospheres, ionospheric physics (SuperDARN), space plasma physics, planetary atmospheres; MIXS trên BepiColombo.
+coverage: full
+structure: Planetary Science Group (trước là Radio and Space Plasma Physics, RSPP), School of Physics and Astronomy; gắn với Space Park Leicester.
+structureUrl: https://le.ac.uk/physics/research/planetary-science/group-contacts
+scope: Danh sách theo trang Group contacts; bỏ các thành viên thuần planetary surfaces / instrumentation và nhân viên kỹ thuật.
+
+#unit Planetary Science Group (space plasma & ionosphere)
+parent: School of Physics and Astronomy
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics, Space plasma & space weather
+url: https://le.ac.uk/physics/research/planetary-science/group-contacts
+src: https://le.ac.uk/physics/research/planetary-science/group-contacts
+p: Tim Yeoman | Professor, Head of Group (Magnetospheric Physics)
+p: Emma Bunce | Professor (Planetary Plasma Physics)
+p: Jenny Carter | Lecturer (Planetary Magnetospheres)
+p: Stan Cowley | Professor Emeritus (Solar-Planetary Physics)
+p: Leigh Fletcher | Professor (Planetary Atmospheres)
+p: Suzanne Imber | Professor (Planetary Magnetospheres)
+p: Tudor Jones | Professor Emeritus (Ionospheric Physics)
+p: Mark Lester | Professor (Ionospheric Physics)
+p: Steve Milan | Professor (Space Plasma Physics)
+p: Jon Nichols | Professor (Planetary Magnetospheres)
+p: Terry Robinson | Professor Emeritus (Space Plasma Physics)
+p: Beatriz Sanchez-Cano | Lecturer (Planetary Ionospheres)
+p: Darren Wright | Lecturer (Ionospheric Physics)
+p: Gemma Bower | Research staff (Planetary Magnetospheres)
+p: Rosie Hodnett | Research staff (Space Plasma Physics)
+p: Simon Joyce | Research staff (Planetary Ionospheres)
+p: Katie Knowles | Research staff (Planetary Magnetospheres)
+p: Dikshita Meggi | Research staff (Planetary Ionospheres)
+p: Michaela Mooney | Research staff (Planetary Magnetospheres)
+p: Jasmine Sandhu | Research staff (Planetary Magnetospheres)
+p: Yasir Soobiah | Research staff (Planetary Magnetospheres)
+p: Katerina Stergiopoulou | Research staff (Planetary Ionospheres)
+p: Lukas Adam | PhD student
+p: Ullas Bhat | PhD student
+p: Tom Buteux | PhD student
+p: Rebecca Coulson | PhD student
+p: Adam Fox | PhD student
+p: Sam Frampton | PhD student
+p: Jack Fuller | PhD student
+p: Caitlin Hanna | PhD student
+p: Jenni Jones | PhD student
+p: Sidhi Karavadra | PhD student
+p: Gregory Kennedy | PhD student
+p: Dom Kubanek | PhD student
+p: Joseph Mayes | PhD student
+p: Alec McCrea | PhD student
+p: Conan Murgatroyd | PhD student
+p: Simona Nitti | PhD student
+p: Abbie Robinson | PhD student
+p: Mark Sharman | PhD student
+p: Jack Strachan-Deol | PhD student
+p: Simon Toogood | PhD student
+p: Niamh Topping | PhD student
+p: Danielle Vosper | PhD student
+

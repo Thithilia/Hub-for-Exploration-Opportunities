@@ -1,0 +1,715 @@
+{
+ "cities": [
+  {
+   "id": "palaiseau",
+   "city": "Palaiseau",
+   "coordinates": [
+    2.21,
+    48.71
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire de Physique des Plasmas (LPP)",
+     "type": "institute",
+     "research": "Plasmas naturels du système solaire: magnetosphere, solar wind turbulence, magnetic reconnection (MMS, Cluster), search-coil magnetometers (SCM) cho JUICE, HelioSwarm, Solar Orbiter; mô phỏng hybrid (PHARE).",
+     "url": "https://lpp.ip-paris.fr/",
+     "coverage": "full",
+     "structure": "UMR (CNRS, École polytechnique, Sorbonne Université, Université Paris-Saclay, Observatoire de Paris); équipe Plasmas spatiaux.",
+     "structureUrl": "https://lpp.ip-paris.fr/en/node/112",
+     "scopeNote": "Danh sách theo trang équipe Plasmas Spatiaux chính thức (không gồm cựu thành viên); chercheurs associés ghi riêng.",
+     "units": [
+      {
+       "name": "Plasmas spatiaux",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPP",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind, Planetary space physics",
+       "url": "https://lpp.ip-paris.fr/en/node/112",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sae Aizawa",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Nicolas Aunai",
+          "role": "Chercheur CNRS (responsable de l’équipe)",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Matthieu Berthomier",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thomas Chust",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Alexandre Chuvatin",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Lina Hadid",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Olivier Le Contel",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Alessandro Retino",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Fouad Sahraoui",
+          "role": "Chercheur CNRS",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sébastien Galtier",
+          "role": "Enseignant-chercheur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Catherine Krafft",
+          "role": "Enseignant-chercheur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Philippe Savoini",
+          "role": "Enseignant-chercheur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Pauline Simon",
+          "role": "Enseignant-chercheur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Roch Smets",
+          "role": "Enseignant-chercheur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Guillaume Aulanier",
+          "role": "Astronome",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sophie Masson",
+          "role": "Astronome",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gérard Belmont",
+          "role": "Chercheur CNRS émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Patrick Canu",
+          "role": "Chercheur CNRS émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gérard Chanteur",
+          "role": "Chercheur CNRS émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Delcourt",
+          "role": "Chercheur CNRS émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Fontaine",
+          "role": "Chercheur CNRS émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Laurence Rezeau",
+          "role": "Enseignant-chercheur émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Roland Grappin",
+          "role": "Astronome émérite",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Yvon Alata",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Dominique Alison",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Frédéric Leblanc",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Laurent Mirioni",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Fatima Mehrez",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jean-Denis Techer",
+          "role": "Ingénieur",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Hassirou Ba",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gwendal Henaff",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Théo Stassen",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Philip Deegan",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Khanh Le",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Corentin Le Bomin",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gabriel Poggia",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Evan Seneret",
+          "role": "Ingénieur non permanent",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Léa D'Herbomez",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Pierre Raynal",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jorge Romero Castaneda",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thershi Seebaruth",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ulysse Caromel",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ewan Bataille",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Thomas Faure",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Camille Coustillet",
+          "role": "Doctorant",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Soboh Alqeeq",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Giulio Ballerini",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Mohammed Baraka",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jérémy Dargent",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ivan Girault",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Sebastien Verkercke",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jesse Coburn",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Xue Wang",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ambre Ghisalberti",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Francisco Polanco Rodriguez",
+          "role": "Post-doc",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lpp.ip-paris.fr/en/node/112"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Plasmas spatiaux — chercheurs associés",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPP",
+       "topics": "Space plasma & space weather, Magnetospheric physics",
+       "url": "https://lpp.ip-paris.fr/en/node/112",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christine Amory-Mazaudier",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Nahuel Andres",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Jean-Jacques Berthelier",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Hugo Breuillard",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Francesco Califano",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Nicolas Dorville",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Gaëtan Gauthier",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Benjamin Grison",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Ronan Modolo",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Victor Montagud Camps",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Joël Moutoussamy",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Etienne Pariat",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Raymond Pottelette",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Chien Thang Nguyen",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         },
+         {
+          "name": "Patrick Robert",
+          "role": "Chercheur associé",
+          "url": "https://lpp.ip-paris.fr/en/node/112"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lpp.ip-paris.fr/en/node/112"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "orleans",
+   "city": "Orléans",
+   "coordinates": [
+    1.9,
+    47.84
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace (LPC2E)",
+     "type": "institute",
+     "research": "Sun–Earth relations, atmosphere–ionosphere–magnetosphere coupling, planetary plasmas; electric và magnetic sensors cho Solar Orbiter, Parker Solar Probe, CLUSTER, JUICE, BepiColombo, Comet Interceptor.",
+     "url": "https://www.lpc2e.cnrs.fr/en/",
+     "coverage": "full",
+     "structure": "UMR 7328 (CNRS, Université d’Orléans, CNES); 3 équipes: SAMPLE, ESPACE (plasmas spatiaux), ASTRO.",
+     "structureUrl": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2",
+     "scopeNote": "Danh sách thành viên équipe ESPACE theo trang chính thức.",
+     "units": [
+      {
+       "name": "ESPACE — Plasmas spatiaux",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LPC2E",
+       "topics": "Space plasma & space weather, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sébastien Célestin",
+          "role": "Teacher-researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Thierry Dudok de Wit",
+          "role": "Teacher-researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Youssef Kebbati",
+          "role": "Teacher-researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Matthieu Kretzschmar",
+          "role": "Teacher-researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Clara Froment",
+          "role": "CNRS researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Pierre Henri",
+          "role": "CNRS researcher",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Chirelle Aziz",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Bellana Carme",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Mehul Chakraborty",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Dillon Elliot",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Hannah Kirkwood",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Nicolas Le Nestour",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Sambatra Randriamampionona",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Avital Sievers",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Panisara Thepthong",
+          "role": "PhD student",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Alexandros Chasapis",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Giulia Cozzani",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Anthony Jeseněk",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Nicolas Poirier",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Luis Preisser",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Gabriel Suen",
+          "role": "PostDoc",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Mélody Pallu",
+          "role": "ATER",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         },
+         {
+          "name": "Vladimir Krasnoselskikh",
+          "role": "Senior researcher (active retired)",
+          "url": "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toulouse",
+   "city": "Toulouse",
+   "coordinates": [
+    1.48,
+    43.56
+   ],
+   "institutions": [
+    {
+     "name": "Institut de Recherche en Astrophysique et Planétologie (IRAP)",
+     "type": "institute",
+     "research": "Groupe PEPS: plasmas planétaires và terrestres, space weather, Sun–heliosphere, Mercury (BepiColombo), Mars, Venus, Jupiter (JUICE/JENI), CDPP (Centre de Données de la Physique des Plasmas).",
+     "url": "https://www.irap.omp.eu/",
+     "coverage": "leaders",
+     "structure": "UMR (CNRS, Université Toulouse III, CNES); groupe thématique Planètes, Environnements, Plasmas Spatiaux (PEPS).",
+     "structureUrl": "https://www.irap.omp.eu/?p=12748",
+     "scopeNote": "Chỉ trưởng và phó nhóm PEPS theo trang nhóm; annuaire chưa trích.",
+     "units": [
+      {
+       "name": "Planets, Environments and Space Plasmas (PEPS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRAP",
+       "topics": "Planetary space physics, Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics",
+       "url": "https://www.irap.omp.eu/?p=12748",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vincent Génot",
+          "role": "Leader",
+          "url": "https://www.irap.omp.eu/?p=12748"
+         },
+         {
+          "name": "Philippe Garnier",
+          "role": "Deputy",
+          "url": "https://www.irap.omp.eu/?p=12748"
+         },
+         {
+          "name": "Jérémie Lasue",
+          "role": "Deputy",
+          "url": "https://www.irap.omp.eu/?p=12748"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irap.omp.eu/?p=12748"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guyancourt",
+   "city": "Guyancourt",
+   "coordinates": [
+    2.07,
+    48.77
+   ],
+   "institutions": [
+    {
+     "name": "Laboratoire Atmosphères, Observations Spatiales (LATMOS)",
+     "type": "institute",
+     "research": "Équipe HEPPI: physique de l’héliosphère, exosphères planétaires và plasmas du système solaire; thiết bị UV, magnetometer.",
+     "url": "https://latmos.ipsl.fr/",
+     "coverage": "leaders",
+     "structure": "UMR 8190 (CNRS, Sorbonne Université, UVSQ), thuộc IPSL; 5 équipes gồm HEPPI (Exosphère – héliosphère) và IMPEC (planétologie).",
+     "structureUrl": "https://www.ovsq.uvsq.fr/latmos-1",
+     "scopeNote": "Chỉ lãnh đạo phòng thí nghiệm có chuyên môn plasmas theo báo cáo HCERES 2026; chưa có danh sách HEPPI.",
+     "units": [
+      {
+       "name": "HEPPI — Exosphère, héliosphère",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LATMOS",
+       "topics": "Heliosphere & solar wind, Planetary space physics",
+       "url": "https://latmos.ipsl.fr/?p=7574",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ronan Modolo",
+          "role": "Directeur adjoint du laboratoire",
+          "url": "https://www.hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/E2026-EV-0781944P-DER-ER-DER-PUR260024908-ST3-LATMOS-RF.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/E2026-EV-0781944P-DER-ER-DER-PUR260024908-ST3-LATMOS-RF.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "meudon",
+   "city": "Meudon",
+   "coordinates": [
+    2.23,
+    48.8
+   ],
+   "institutions": [
+    {
+     "name": "LESIA — Observatoire de Paris (pôle Héliosphère et plasmas astrophysiques)",
+     "type": "institute",
+     "research": "Pôle HPA: plasmas astrophysiques và héliosphère (thường magnetized, ít va chạm); radioastronomie basses fréquences, analyseurs d’onde plasma (Solar Orbiter RPW, Parker Solar Probe FIELDS), coronographie.",
+     "url": "https://www.sorbonne-universite.fr/structures-de-recherche/lesia",
+     "coverage": "limited",
+     "structure": "UMR 8109; 4 pôles scientifiques: Étoile, HRAA, Héliosphère et plasmas astrophysiques (HPA), Planétologie.",
+     "structureUrl": "https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/D2025-EV-0756036D-DER-ER-DER-PUR250024138-ST3-LESIA-RF.pdf",
+     "scopeNote": "Chưa có danh sách người của pôle HPA (xem CAN_XU_LY).",
+     "units": [
+      {
+       "name": "Héliosphère et plasmas astrophysiques (HPA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LESIA",
+       "topics": "Heliosphere & solar wind, Solar physics, Space plasma & space weather",
+       "url": "https://www.sorbonne-universite.fr/structures-de-recherche/lesia",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.sorbonne-universite.fr/structures-de-recherche/lesia"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -8.0,
+    4.0
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "FRA",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://lpp.ip-paris.fr/en/node/112"
+}

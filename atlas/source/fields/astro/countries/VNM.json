@@ -16,7 +16,7 @@
      "coverage": "full",
      "structure": "Trung tâm Vật lý thiên văn và Khám phá vũ trụ (CASE / tiền thân là Phòng Vật lý Thiên văn DAP), trực thuộc Trung tâm Vũ trụ Việt Nam (VNSC), Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST), Hà Nội.",
      "structureUrl": "https://dap.vnsc.org.vn/#members",
-     "scopeNote": "Đủ 10 thành viên hiện tại trên trang chính thức Phòng Vật lý Thiên văn (dap.vnsc.org.vn/#members, kèm liên kết hồ sơ cá nhân của từng thành viên; bỏ mục Former Members).",
+     "scopeNote": "Gồm 9 thành viên hiện tại (nhà nghiên cứu và NCS) trên trang chính thức Phòng Vật lý Thiên văn (dap.vnsc.org.vn/#members, kèm liên kết hồ sơ cá nhân của từng thành viên; bỏ sinh viên thực tập và mục Former Members).",
      "units": [
       {
        "name": "Phòng Vật lý Thiên văn (DAP)",
@@ -53,7 +53,7 @@
          },
          {
           "name": "Nguyễn Thị Phương",
-          "role": "Nghiên cứu viên (Tiến sĩ; liên kết SAGI)",
+          "role": "Nghiên cứu viên (Tiến sĩ)",
           "url": "https://sites.google.com/view/nt-phuong/home"
          },
          {
@@ -70,11 +70,6 @@
           "name": "Mai Nhật Tân",
           "role": "Nghiên cứu sinh",
           "url": "https://sites.google.com/view/mainhattan/home"
-         },
-         {
-          "name": "Nguyễn Tất Thắng",
-          "role": "Sinh viên thực tập (Intern Student; liên kết SAGI)",
-          "url": "https://sites.google.com/view/nguyen-tat-thang/home"
          }
         ],
         "external": [],
@@ -489,7 +484,7 @@
      "coverage": "partial",
      "structure": "Nhóm Vật lý Thiên văn Simons (SAGI) đặt tại Viện Nghiên cứu Liên ngành Khoa học và Giáo dục (IFIRSE / ICISE), Quy Nhơn.",
      "structureUrl": "https://ifirse.icise.vn/sagi-group.html",
-     "scopeNote": "Gồm thành viên cơ sở tại chỗ xác minh qua trang sagi-group.html và danh sách hội viên VAS (2026). Các điều phối viên quốc tế/hải ngoại (Nguyễn Trọng Hiền — JPL/NASA, Hoàng Chí Thiêm — KASI, Nguyễn Lương Quang — AUP/CEA) và thành viên từ VNSC (Nguyễn Thị Phương, Nguyễn Tất Thắng) được ghi mục x: để tránh đếm trùng quốc gia/viện.",
+     "scopeNote": "Gồm thành viên cơ sở tại chỗ xác minh qua trang sagi-group.html và danh sách hội viên VAS (2026). Các điều phối viên quốc tế/hải ngoại (Nguyễn Trọng Hiền — JPL/NASA, Hoàng Chí Thiêm — KASI, Nguyễn Lương Quang — AUP/CEA) và thành viên từ VNSC (Nguyễn Thị Phương) được ghi mục x: để tránh đếm trùng quốc gia/viện.",
      "units": [
       {
        "name": "SAGI — Simons Astrophysics Group at ICISE",
@@ -528,11 +523,6 @@
          },
          {
           "name": "Nguyễn Thị Phương",
-          "role": "Thành viên liên kết (VNSC)",
-          "url": "https://hoithienvan.vn/hoi-vien/thong-ke.html"
-         },
-         {
-          "name": "Nguyễn Tất Thắng",
           "role": "Thành viên liên kết (VNSC)",
           "url": "https://hoithienvan.vn/hoi-vien/thong-ke.html"
          }

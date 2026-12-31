@@ -1,0 +1,19 @@
+@inst Princeton University — Space Physics at Princeton (Department of Astrophysical Sciences)
+city: princeton
+type: university
+url: https://discovery.princeton.edu/2022/12/12/soaking-up-the-sun/
+research: Experimental heliophysics: IMAP mission (PI institution), SWAPI instrument built on campus, Parker Solar Probe IS☉IS, IBEX; solar wind, pickup ions, energetic particles.
+coverage: leaders
+structure: Space Physics Laboratory trong Department of Astrophysical Sciences.
+structureUrl: https://www.princeton.edu/news/2026/03/04/imap-opens-new-era-heliosphere-science-and-space-weather
+scope: Người được nêu trong tin chính thức của Princeton.
+
+#unit Space Physics Laboratory
+parent: Department of Astrophysical Sciences
+topics: Heliosphere & solar wind, Space plasma & space weather
+url: https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin
+src: https://www.princeton.edu/news/2025/09/21/meet-imap-leaders-dave-mccomas-and-jamie-rankin
+p: David McComas | Professor, group lead, IMAP PI
+p: Jamie Rankin | Research Scholar & Lecturer (SWAPI instrument lead)
+p: Jamey Szalay | Research Scholar
+

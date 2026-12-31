@@ -1,0 +1,76 @@
+@inst Shanghai Jiao Tong University — Tsung-Dao Lee Institute (TDLI)
+city: shanghai
+type: university
+url: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+research: Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.
+coverage: partial
+structureUrl: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+scope: Danh bạ bộ phận thiên văn và vật lý thiên văn của TDLI. Đã gộp ba tên lặp ở phần lãnh đạo. Còn rà các nhóm ngoài viện và nghiên cứu sinh.
+
+#unit Nghiên cứu và thiết bị
+kind: Nhóm nghiên cứu
+topics: Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.
+url: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+src: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+p: Dong Lai | Giáo sư (T. D. Lee Chair Professor, Division Head) | https://tdli.sjtu.edu.cn/en/people/41258/dong-lai
+p: Jie Zhang | Giáo sư (T. D. Lee Chair Professor, Director) | https://tdli.sjtu.edu.cn/en/people/41215/jie-zhang
+p: Yipeng Jing | Giáo sư (T. D. Lee Chair Professor, Division Head) | https://tdli.sjtu.edu.cn/en/people/41225/yipeng-jing
+p: Liejia Qian | Nghiên cứu viên xuất sắc (Distinguished Fellow) | https://tdli.sjtu.edu.cn/en/people/41270/liejia-qian
+p: Pengjie Zhang | Nghiên cứu viên xuất sắc (Distinguished Fellow, Deputy Division Head) | https://tdli.sjtu.edu.cn/en/people/41259/pengjie-zhang
+p: Xiaohu Yang | Nghiên cứu viên xuất sắc (Distinguished Fellow, Deputy Director) | https://tdli.sjtu.edu.cn/en/people/41272/xiaohu-yang
+p: Zhengming Sheng | Nghiên cứu viên xuất sắc (Distinguished Fellow) | https://tdli.sjtu.edu.cn/en/people/41269/zhengming-sheng
+p: Fabo Feng | Nghiên cứu viên thường trực (Tenured Fellow) | https://tdli.sjtu.edu.cn/en/people/41220/fabo-feng
+p: Ying Zu | Nghiên cứu viên thường trực (Tenured Fellow) | https://tdli.sjtu.edu.cn/en/people/40984/ying-zu
+p: Yosuke Mizuno | Nghiên cứu viên thường trực (Tenured Fellow) | https://tdli.sjtu.edu.cn/en/people/41219/yosuke-mizuno
+p: Darius Modirrousta-Galian | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/42602/darius-modirrousta-galian
+p: Hao Zhou | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/41271/hao-zhou
+p: Jieshuang Wang | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/41275/jieshuang-wang
+p: Longqing Yi | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/40681/longqing-yi
+p: Masahiro Ogihara | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/41206/masahiro-ogihara
+p: Mengtao Tang | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/43985/mengtao-tang
+p: Xianyu Tan | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/40675/xianyu-tan
+p: Yipeng Wu | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/40981/yipeng-wu
+p: Zhen Pan | Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow) | https://tdli.sjtu.edu.cn/en/people/40678/zhen-pan
+p: Haijiao Jiang | Nghiên cứu viên (Associate Scientist of JUST) | https://tdli.sjtu.edu.cn/en/people/44367/haijiao-jiang
+p: Kai Yang | Nghiên cứu viên (Assistant Scientist of JUST) | https://tdli.sjtu.edu.cn/en/people/45623/kai-yang
+p: Pengfei Zhu | Nghiên cứu viên (Associate Scientist of Experimental Platform for Laboratory Astrophysics) | https://tdli.sjtu.edu.cn/en/people/40966/pengfei-zhu
+p: Qinghui Sun | Nghiên cứu viên (Associate Scientist of JUST) | https://tdli.sjtu.edu.cn/en/people/40941/qinghui-sun
+p: Xianzhong Zheng | Nghiên cứu viên (Senior Scientist of JUST) | https://tdli.sjtu.edu.cn/en/people/40950/xianzhong-zheng
+p: Xiaojun Huang | Nghiên cứu viên (Scientist of Experimental Platform for Laboratory Astrophysics) | https://tdli.sjtu.edu.cn/en/people/40962/xiaojun-huang
+p: Xulei Ge | Nghiên cứu viên (Assistant Scientist of Experimental Platform for Laboratory Astrophysics) | https://tdli.sjtu.edu.cn/en/people/40969/xulei-ge
+p: Yizhou Gu | Nghiên cứu viên (Assistant Scientist of Jiaotong University Spectroscopic Telescope JUST) | https://tdli.sjtu.edu.cn/en/people/40960/yizhou-gu
+p: Peng Yuan | Kỹ sư (Engineer of Experimental Platform for Laboratory Astrophysics) | https://tdli.sjtu.edu.cn/en/people/40959/peng-yuan
+p: Umut Mahmut | Kỹ sư (Assistant Engineer) | https://tdli.sjtu.edu.cn/en/people/42439/umut-mahmut
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.
+url: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+src: https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member
+p: Cong Zhou | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/45941/cong-zhou
+p: Guangwei Wang | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/45621/guangwei-wang
+p: Guangzhou Guo | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43064/guangzhou-guo
+p: Hong-Yi Zhang | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/40973/hong-yi-zhang
+p: Jinglong Liu | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43048/jinglong-liu
+p: Jun Yan Lau | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/42240/jun-yan-lau
+p: Kangrou Guo | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/41158/kangrou-guo
+p: Meng Zhang | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/44529/meng-zhang
+p: Panfei Geng | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/40956/panfei-geng
+p: Qingcang Shui | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/45974/qingcang-shui
+p: Rishabh Singh Teja | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/44117/rishabh-singh-teja
+p: Run Wen | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43060/run-wen
+p: Sandeep Kumar Mondal | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43056/sandeep-kumar-mondal
+p: Sergio Hernández Cadena | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/40979/sergio-hernández-cadena
+p: Shiming Gu | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/46167/shiming-gu
+p: Shuo Huang | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/45609/shuo-huang
+p: Tamami Okamoto | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43052/tamami-okamoto
+p: Thomas Baycroft | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/44377/thomas-baycroft
+p: Xiaotian Xu | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/44502/xiaotian-xu
+p: Xiaowei Duan | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/41309/xiaowei-duan
+p: Xiaozhou Zou | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/44597/xiaozhou-zou
+p: Yanhong Lai | Nghiên cứu sau tiến sĩ (Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/40952/yanhong-lai
+p: Yehui Hou | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/43828/yehui-hou
+p: Yingzhong Xu | Nghiên cứu sau tiến sĩ (Postdoc) | https://tdli.sjtu.edu.cn/en/people/44121/yingzhong-xu
+p: Yiwei Bao | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/20591/yiwei-bao
+p: Zhiqiang Miao | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/41019/zhiqiang-miao
+p: Zhuowen Zhang | Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar) | https://tdli.sjtu.edu.cn/en/people/41279/zhuowen-zhang

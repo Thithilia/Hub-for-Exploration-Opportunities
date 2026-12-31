@@ -1,0 +1,489 @@
+{
+ "cities": [
+  {
+   "id": "leuven",
+   "city": "Leuven",
+   "coordinates": [
+    4.7,
+    50.86
+   ],
+   "institutions": [
+    {
+     "name": "KU Leuven — Centre for mathematical Plasma Astrophysics (CmPA)",
+     "type": "university",
+     "research": "Solar physics và space weather modelling (EUHFORIA, ICARUS), MHD waves & coronal seismology, MPI-AMRVAC, particle-in-cell simulations, solar wind kinetic instabilities.",
+     "url": "https://wis.kuleuven.be/CmPA",
+     "coverage": "full",
+     "structure": "Đơn vị Plasma-astrophysics thuộc Department of Mathematics.",
+     "structureUrl": "https://wis.kuleuven.be/CmPA/staff-members-test",
+     "scopeNote": "Danh sách đầy đủ theo KU Leuven Who’s who (đơn vị 50000434), gộp với trang CmPA Members để lấy chức danh.",
+     "units": [
+      {
+       "name": "Plasma-astrophysics (CmPA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Mathematics",
+       "topics": "Solar physics, Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics",
+       "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tom Van Doorsselaere",
+          "role": "Head of unit, Faculty",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Fabio Bacchini",
+          "role": "Faculty",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Rony Keppens",
+          "role": "Faculty",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Jasmina Magdalenić Zhukov",
+          "role": "Faculty",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Stefaan Poedts",
+          "role": "Faculty",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Johan De Keyser",
+          "role": "Visiting Professor",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Miho Janvier",
+          "role": "Visiting Professor",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Andrea Lani",
+          "role": "Research Expert",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Marian Lazar",
+          "role": "Research Expert",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Marcel Goossens",
+          "role": "Emeritus",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Ketevan Arabuli",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Xanthos Argyropoulos",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Luka Banović",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Tinatin Baratashvili",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Francesco Carella",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Martina Condoluci",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Pietro Dazzi",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Bert De Groef",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Jordi De Jonghe",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Felipe Nathan de Oliveira Lopes",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Yari De Paep",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Rayan Dhib",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Lingyu Dong",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Paul Els",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Silvia Ferro",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Myrthe Flossie",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Vincent Giangaspero",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Panagiotis Gonidakis",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Camille Granier",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Hyun-Jin Jeong",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Veronika Jercic",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Adrian Kelly",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Anna Krupka",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Rong Lin",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Hongtao Liu",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Camille Yasmina Lorfing",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "José Miguel Luzia Murteira",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Davide Manzini",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Max McMurdo",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Lars Meulenijzer",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "George Miloshevich",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Nicolas Moens",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Clarissa Mora",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Angeles Moreno Guedes",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Mahdi Najafiziyazi",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Quentin Noraz",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Shaonwita Pal",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Saksham Pande",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Barbara Perri",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Luca Pezzini",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Maximilien Péters de Bonhome",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Nadja Reisinger",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Ephrem Seba",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Jannis Teunissen",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Angelo Valentino",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Alexander Vinogradov",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Haopeng Wang",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Paul Wilhelm",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Olaf Willocx",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Sihui Zhong",
+          "role": "Academic staff (BAP: PhD/postdoc)",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "María Luisa Alonso Tagle",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Vasanth Anandan",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Lidiya Annie John",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Sophie Chabanski",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Andreas Debrabandere",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Brenda Daniela Dorsch",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Jinhan Guo",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         },
+         {
+          "name": "Philippe Vong",
+          "role": "Doctoral researcher",
+          "url": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "uccle",
+   "city": "Uccle (Brussels)",
+   "coordinates": [
+    4.36,
+    50.8
+   ],
+   "institutions": [
+    {
+     "name": "Royal Belgian Institute for Space Aeronomy (BIRA-IASB) — Space Physics division",
+     "type": "institute",
+     "research": "Magnetosphere modelling, magnetosphere–ionosphere coupling và aurora, plasmasphere model, space radiation (ESA SSA Expert Service Centre), comet 67P (ROSINA), BRAMS meteor network.",
+     "url": "https://bira-iasb.be/en/researchdomains/space-physics",
+     "coverage": "partial",
+     "structure": "Division Space Physics (head Johan De Keyser); nhóm D11-Magnetosphere 6 người.",
+     "structureUrl": "https://magnetosphere.aeronomie.be/team",
+     "scopeNote": "Chỉ nhóm D11-Magnetosphere có danh sách; các nhóm khác của division chưa có.",
+     "units": [
+      {
+       "name": "D11-Magnetosphere",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Physics division",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://magnetosphere.aeronomie.be/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Johan De Keyser",
+          "role": "Head of the Space Physics Division",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         },
+         {
+          "name": "Luisa Alonso Tagle",
+          "role": "Team member",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         },
+         {
+          "name": "Gaël Cessateur",
+          "role": "Team member",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         },
+         {
+          "name": "Fabien Darrouzet",
+          "role": "Team member",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         },
+         {
+          "name": "Frederik Dhooghe",
+          "role": "Team member",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         },
+         {
+          "name": "Romain Maggiolo",
+          "role": "Team member",
+          "url": "https://magnetosphere.aeronomie.be/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://magnetosphere.aeronomie.be/team"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Royal Observatory of Belgium — Solar Physics and Space Weather (SIDC)",
+     "type": "institute",
+     "research": "Solar Influences Data analysis Center: sunspot index (WDC SILSO), ISES Regional Warning Centre, ESA space weather services, PROBA2/SWAP & LYRA, Solar Orbiter EUI, Proba-3 ASPIICS, Humain radio station.",
+     "url": "https://www.sidc.be/",
+     "coverage": "limited",
+     "structure": "Operational Directorate Solar Physics and Space Weather; thành viên Solar-Terrestrial Centre of Excellence (STCE) cùng BIRA-IASB và RMI.",
+     "structureUrl": "https://sidc.be/aboutSIDC",
+     "scopeNote": "Chưa có danh sách người (xem CAN_XU_LY).",
+     "units": [
+      {
+       "name": "SIDC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ROB",
+       "topics": "Solar physics, Heliosphere & solar wind",
+       "url": "https://www.sidc.be/",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://www.sidc.be/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BEL",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.kuleuven.be/wieiswie/en/unit/regional/50000434"
+}

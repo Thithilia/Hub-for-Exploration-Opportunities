@@ -1,0 +1,26 @@
+@inst Virginia Tech — Space@VT
+city: blacksburg
+type: university
+url: https://www.space.vt.edu/people.html
+research: SuperDARN HF radars, ionospheric plasma & active experiments, mesosphere/upper atmosphere (AIM, ICON), magnetosphere–ionosphere coupling, CubeSats.
+coverage: partial
+structure: Space@VT thuộc College of Engineering (ECE, AOE) cùng khoa Physics/Geosciences.
+structureUrl: https://www.space.vt.edu/people.html
+scope: Chỉ những người trên trang People có hướng space physics/aeronomy (bỏ các kỹ sư hệ thống, viễn thám thuỷ văn, quản trị).
+
+#unit Space@VT (space physics & aeronomy)
+parent: Virginia Tech
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://www.space.vt.edu/people.html
+src: https://www.space.vt.edu/people.html
+p: Scott Bailey | Professor & Director, Space@VT
+p: Joseph Baker | Professor
+p: Scott England | Professor
+p: J. Michael Ruohoniemi | Professor
+p: Wayne Scales | J. Byron Maupin Professor of Engineering
+p: Brentha Thurairajah | Research Assistant Professor
+p: Kevin Sterne | Senior Research Associate, Mission Systems Division
+p: Robert Clauer | Professor Emeritus
+p: Gregory Earle | Professor Emeritus
+p: Ray Greenwald | Research Professor Emeritus
+

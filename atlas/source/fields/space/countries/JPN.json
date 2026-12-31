@@ -1,0 +1,596 @@
+{
+ "cities": [
+  {
+   "id": "nagoya",
+   "city": "Nagoya",
+   "coordinates": [
+    136.97,
+    35.15
+   ],
+   "institutions": [
+    {
+     "name": "Nagoya University — Institute for Space–Earth Environmental Research (ISEE)",
+     "type": "university",
+     "research": "Ionosphere–magnetosphere coupling, aurora, EISCAT, ground networks (OMTIs, SuperDARN Hokkaido), Arase (ERG) science center, heliospheric research (interplanetary scintillation), cosmic rays.",
+     "url": "https://www.isee.nagoya-u.ac.jp/en/",
+     "coverage": "partial",
+     "structure": "Viện thuộc Nagoya University (thành lập 2015 từ STEL); các Division for Integrated Studies, Cosmic-Ray, Heliospheric, Ionospheric and Magnetospheric Research; Director Kazuo Shiokawa.",
+     "structureUrl": "https://www.isee.nagoya-u.ac.jp/pub/en/pamphlet/pamphlet_2025_en.pdf",
+     "scopeNote": "Danh sách đầy đủ cho Ground Network Observation Group; các nhóm khác chỉ có giáo sư nêu trong annual report/OPTN.",
+     "units": [
+      {
+       "name": "Division for Ionospheric and Magnetospheric Research — Ground Network Observation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISEE",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kazuo Shiokawa",
+          "role": "Professor, ISEE Director",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Nozomu Nishitani",
+          "role": "Associate Professor",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Yuichi Otsuka",
+          "role": "Associate Professor",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Taku Nakajima",
+          "role": "Assistant Professor",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Atsuki Shinbori",
+          "role": "Researcher",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Claudia Martinez-Calderon",
+          "role": "Researcher",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Sivakandan Mani",
+          "role": "Researcher",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Priyanka Ghosh",
+          "role": "Researcher",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Sneha Yadav",
+          "role": "Researcher",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Yuka Yamamoto",
+          "role": "Engineer",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Yoshiyuki Hamaguti",
+          "role": "Engineer",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Takumi Adachi",
+          "role": "Engineer",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Takuya Sori",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Shouki Iriyama",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Takahiko Kosegaki",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Yuhei Takeshita",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Yudai Inaba",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Kento Oya",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Hideto Naito",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Hiroshi Nomura",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Gemma Mizoguchi",
+          "role": "Master student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Li Wei Chen",
+          "role": "Research student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Jie Liu",
+          "role": "Research student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         },
+         {
+          "name": "Shi Xun Fan",
+          "role": "Research student",
+          "url": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Space exploration & heliospheric research (faculty)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISEE",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind",
+       "url": "https://transeha.isee.nagoya-u.ac.jp/en/organization/optn",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yoshizumi Miyoshi",
+          "role": "Professor (Ionospheric and Magnetospheric Research)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf"
+         },
+         {
+          "name": "Masafumi Hirahara",
+          "role": "Professor (Ionospheric and Magnetospheric Research)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf"
+         },
+         {
+          "name": "Kazumasa Iwai",
+          "role": "Associate Professor (Heliospheric Research)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf"
+         },
+         {
+          "name": "Ken-ichi Fujiki",
+          "role": "Assistant Professor (Heliospheric Research)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sendai",
+   "city": "Sendai",
+   "coordinates": [
+    140.84,
+    38.25
+   ],
+   "institutions": [
+    {
+     "name": "Tohoku University — Planetary Plasma and Atmospheric Research Center (PPARC)",
+     "type": "university",
+     "research": "Planetary magnetospheres & radio emissions (IPRT/AMATERAS, Iitate/Zao), aurora & upper atmosphere optics, Mercury exosphere (T60 Haleakalā), plasma waves (Arase PWE, Mio PWI), Hisaki EUV.",
+     "url": "https://pparc.gp.tohoku.ac.jp/",
+     "coverage": "full",
+     "structure": "Center thuộc Graduate School of Science; liên kết Solar-terrestrial Plasma Physics Laboratory (STPP) và Planetary Atmosphere Physics Laboratory (PAT).",
+     "structureUrl": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en",
+     "scopeNote": "Research members theo trang PPARC Members 2026 (bỏ khách mời ngoài trường).",
+     "units": [
+      {
+       "name": "PPARC research members",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Graduate School of Science",
+       "topics": "Planetary space physics, Magnetospheric physics, Ionosphere, thermosphere & aurora, Solar physics",
+       "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fuminori Tsuchiya",
+          "role": "Professor, Director",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Yasumasa Kasaba",
+          "role": "Professor",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Hiroaki Misawa",
+          "role": "Associate Professor, Director of Iitate & Zao Observatories",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Takeshi Sakanoi",
+          "role": "Associate Professor",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Masato Kagitani",
+          "role": "Associate Professor, Director of Haleakalā Observatory",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Atsushi Kumamoto",
+          "role": "Associate Professor (STPP/PPARC)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Naoki Terada",
+          "role": "Professor (PAT/PPARC)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Hiromu Nakagawa",
+          "role": "Associate Professor (PAT/PPARC)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Takeshi Kuroda",
+          "role": "Associate Professor (PAT/PPARC)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Shohei Aoki",
+          "role": "Associate Professor (cross appointment, UTokyo)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Atsushi Yamazaki",
+          "role": "Guest Associate Professor (ISAS/JAXA)",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Brieuc Collet",
+          "role": "Researcher",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         },
+         {
+          "name": "Shoichi Okano",
+          "role": "Emeritus Professor",
+          "url": "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "koganei",
+   "city": "Koganei (Tokyo)",
+   "coordinates": [
+    139.49,
+    35.71
+   ],
+   "institutions": [
+    {
+     "name": "NICT — Space Environment Laboratory",
+     "type": "institute",
+     "research": "Space weather forecasting 24/7 (ISES RWC, ICAO space weather center), ionosphere observation (SEALION, DRAWING-TEC), solar storm propagation (SUSANOO), radiation belt forecast, AI flare forecast.",
+     "url": "https://rri.nict.go.jp/en/labo/spe.html",
+     "coverage": "leaders",
+     "structure": "Space Environment Laboratory, Applied Electromagnetic Research Institute, NICT.",
+     "structureUrl": "https://swc.nict.go.jp/en/",
+     "scopeNote": "Các nhà nghiên cứu nêu trong NICT News và báo cáo URSI.",
+     "units": [
+      {
+       "name": "Space Environment Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NICT",
+       "topics": "Space plasma & space weather, Ionosphere, thermosphere & aurora, Solar physics, Heliosphere & solar wind",
+       "url": "https://rri.nict.go.jp/en/labo/spe.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Takuya Tsugawa",
+          "role": "Director",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Mamoru Ishii",
+          "role": "Researcher",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Daikou Shiota",
+          "role": "Researcher (solar storm prediction)",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Kaori Sakaguchi",
+          "role": "Researcher (radiation belt forecast)",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Yûki Kubo",
+          "role": "Researcher (space weather forecast)",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Naoto Nishizuka",
+          "role": "Researcher (AI forecasting)",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Chihiro Tao",
+          "role": "Researcher",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Kornyanat Hozumi",
+          "role": "Researcher",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Yumi Bamba",
+          "role": "Researcher",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         },
+         {
+          "name": "Kaisei Enoki",
+          "role": "Researcher (spacecraft charging)",
+          "url": "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sagamihara",
+   "city": "Sagamihara (ISAS)",
+   "coordinates": [
+    139.39,
+    35.56
+   ],
+   "institutions": [
+    {
+     "name": "JAXA — Institute of Space and Astronautical Science (ISAS), Department of Solar System Sciences",
+     "type": "institute",
+     "research": "Space plasma physics, solar physics (SOLAR-C), magnetospheric & ionospheric physics, planetary atmospheres; particle analyzers (Arase, BepiColombo Mio), sounding rockets.",
+     "url": "https://www.isas.jaxa.jp/en/about/organization/solarsystem.html",
+     "coverage": "partial",
+     "structure": "Department of Solar System Sciences; giảng dạy qua SOKENDAI (Department of Space and Astronautical Science, 75 faculty).",
+     "structureUrl": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html",
+     "scopeNote": "Chỉ giảng viên SOKENDAI ngành Solar system science có hướng space plasma/upper atmosphere (bỏ planetary geology, astrobiology).",
+     "units": [
+      {
+       "name": "Solar system science — space plasma & upper atmosphere",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Solar System Sciences",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Takeshi Takashima",
+          "role": "Professor (high-energy particle detectors)",
+          "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+         },
+         {
+          "name": "Takehiko Satoh",
+          "role": "Professor (planetary atmospheres)",
+          "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+         },
+         {
+          "name": "Kazushi Asamura",
+          "role": "Associate Professor (particle analyzers, planetary magnetospheres)",
+          "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+         },
+         {
+          "name": "Takumi Abe",
+          "role": "Associate Professor (ionospheric plasma, sounding rockets)",
+          "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+         },
+         {
+          "name": "Go Murakami",
+          "role": "Associate Professor",
+          "url": "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "uji",
+   "city": "Uji (Kyoto)",
+   "coordinates": [
+    135.8,
+    34.91
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Research Institute for Sustainable Humanosphere (RISH)",
+     "type": "university",
+     "research": "Space plasma physics & simulation (wave-particle interactions, chorus), ring current & substorms, plasma wave instruments (GEOTAIL, Arase, BepiColombo), MU radar & ionosphere, space radio engineering.",
+     "url": "https://www.rish.kyoto-u.ac.jp/",
+     "coverage": "leaders",
+     "structure": "Viện tại Uji Campus; các nhóm Space Radio Engineering, Atmospheric/Ionospheric radar.",
+     "structureUrl": "https://www.s-ee.t.kyoto-u.ac.jp/en/information/laboratory/spaceradio",
+     "scopeNote": "Giáo sư nêu trên trang lab, hồ sơ Kyoto University và ban tổ chức MU radar symposium.",
+     "units": [
+      {
+       "name": "Space plasma & space radio",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RISH",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora",
+       "url": "https://www.s-ee.t.kyoto-u.ac.jp/en/information/laboratory/spaceradio",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yusuke Ebihara",
+          "role": "Professor (ring current, magnetic storms, aurora)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         },
+         {
+          "name": "Hiroshi Yamakawa",
+          "role": "Professor (space radio engineering)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         },
+         {
+          "name": "Hirotsugu Kojima",
+          "role": "Associate Professor (plasma wave instruments)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         },
+         {
+          "name": "Mamoru Yamamoto",
+          "role": "Professor (MU radar, ionosphere)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         },
+         {
+          "name": "Tatsuhiro Yokoyama",
+          "role": "Researcher (ionosphere)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         },
+         {
+          "name": "Yoshiharu Omura",
+          "role": "Project Professor / Emeritus Professor (space plasma simulation)",
+          "url": "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kyoto",
+   "city": "Kyoto",
+   "coordinates": [
+    135.78,
+    35.03
+   ],
+   "institutions": [
+    {
+     "name": "Kyoto University — Graduate School of Science (solar & geospace physics)",
+     "type": "university",
+     "research": "Solar physics (Kwasan & Hida Observatories), solar–astrophysical plasma, ionosphere/thermosphere (geophysics).",
+     "url": "https://www.kwasan.kyoto-u.ac.jp/",
+     "coverage": "leaders",
+     "structure": "Kwasan and Hida Observatories và Department of Geophysics, Graduate School of Science.",
+     "structureUrl": "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html",
+     "scopeNote": "Chỉ người nêu trong danh sách PSTEP.",
+     "units": [
+      {
+       "name": "Solar & geospace physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Graduate School of Science",
+       "topics": "Solar physics, Ionosphere, thermosphere & aurora",
+       "url": "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kiyoshi Ichimoto",
+          "role": "Solar physics (PSTEP A02 PI)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html"
+         },
+         {
+          "name": "Kazunari Shibata",
+          "role": "Solar and astrophysical plasma",
+          "url": "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html"
+         },
+         {
+          "name": "Akinori Saito",
+          "role": "Researcher (ionosphere/upper atmosphere)",
+          "url": "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    6.0,
+    -6.0
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "JPN",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://stdb2.isee.nagoya-u.ac.jp/members_e.html"
+}

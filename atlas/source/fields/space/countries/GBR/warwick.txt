@@ -1,0 +1,52 @@
+@inst University of Warwick — Centre for Fusion, Space and Astrophysics (CFSA)
+city: coventry
+type: university
+url: https://warwick.ac.uk/fac/sci/physics/research/cfsa/
+research: Plasma physics cho fusion, space physics, solar physics (MHD waves, coronal seismology) và astrophysics; space weather extremes, turbulence.
+coverage: full
+structure: Centre trong Department of Physics; danh sách gồm cả nhà nghiên cứu fusion plasma.
+structureUrl: https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/
+scope: Danh sách thành viên CFSA (10/2026) theo trang People; trang không tách space/fusion.
+
+#unit CFSA members
+parent: Department of Physics
+topics: Space plasma & space weather, Solar physics, Magnetospheric physics
+url: https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/
+src: https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/
+p: Tony Arber | Faculty
+p: Keith Bennett | Faculty
+p: Anne-Marie Broomhall | Faculty
+p: Sandra Chapman | Faculty
+p: Richard Dendy | Faculty
+p: Ravindra Desai | Faculty
+p: Dirk Gericke | Faculty
+p: Thomas Goffrey | Faculty
+p: Bogdan Hnat | Faculty
+p: Dmitrii Kolotkov | Faculty
+p: Ben McMillan | Faculty
+p: Valery Nakariakov | Faculty
+p: Erwin Verwichte | Faculty
+p: Sergey Belov | Research Fellow
+p: Martin Cafolla | Research Fellow
+p: Ben Gosling | Research Fellow
+p: Amir Hasanzadeh | Research Fellow
+p: Konstantinos Karampelas | Research Fellow
+p: Rebecca Meadowcroft | Research Fellow
+p: Stuart Morris | Research Fellow
+p: Curtis Saxton | Research Fellow
+p: Anhad Bagga | Research student
+p: Kristina Brocklebank | Research student
+p: Harvey Fraser | Research student
+p: Patrick Fuller | Research student
+p: Conan Liptrott | Research student
+p: Ethan Luxton | Research student
+p: Noah Mair | Research student
+p: Helen Norman | Research student
+p: Thomas Parmenter | Research student
+p: Ardra Ramachandran | Research student
+p: Marit Riedel | Research student
+p: Ajin Selvachandran | Research student
+p: Keziah Shaji | Research student
+p: Yihui Tong | Research student
+p: Yu Zhong | Research student
+

@@ -1,0 +1,9 @@
+@country AUS
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.science.org.au/files/userfiles/support/national-committees/heliosphere-final-wg-report.pdf
+@city newcastle_au | Newcastle | 151.7, -32.89 | 6, -4
+@city sydney | Sydney | 151.19, -33.89 | 6, 6
+@city adelaide | Adelaide | 138.6, -34.92
+@city melbourne | Melbourne | 145.05, -37.72

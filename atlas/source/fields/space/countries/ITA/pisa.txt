@@ -1,0 +1,17 @@
+@inst University of Pisa — Plasma Physics (Dipartimento di Fisica)
+city: pisa
+type: university
+url: https://www.df.unipi.it/en/people/califano-francesco
+research: Lý thuyết và mô phỏng (Vlasov, hybrid) plasma không va chạm: turbulence, magnetic reconnection, tương tác solar wind–magnetosphere; co-I BepiColombo PWI; Dual Master với Sorbonne.
+coverage: leaders
+structure: Nhóm Plasma Physics, Department of Physics.
+structureUrl: https://www.df.unipi.it/en/?p=1569
+scope: Chỉ trưởng nhóm có hồ sơ chính thức.
+
+#unit Plasma Physics
+parent: Dipartimento di Fisica
+topics: Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind
+url: https://www.df.unipi.it/en/people/califano-francesco
+src: https://www.df.unipi.it/en/people/califano-francesco
+p: Francesco Califano | Professore Ordinario
+

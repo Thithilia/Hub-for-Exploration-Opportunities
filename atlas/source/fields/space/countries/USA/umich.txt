@@ -1,0 +1,21 @@
+@inst University of Michigan — Climate and Space Sciences and Engineering (CLaSP)
+city: ann_arbor
+type: university
+url: https://clasp.engin.umich.edu/
+research: Space physics & heliophysics: magnetosphere modelling (SWMF), ionosphere–thermosphere (GITM), Parker Solar Probe SWEAP, planetary magnetospheres, Space Physics Research Laboratory (SPRL).
+coverage: leaders
+structure: Department CLaSP, College of Engineering; Space Physics Research Laboratory; U-M Space Institute.
+structureUrl: https://clasp.engin.umich.edu/research-area/space-planetary-sciences
+scope: Chỉ giáo sư space physics nêu trên các trang chính thức tìm được; directory đầy đủ chưa trích.
+
+#unit Space Sciences
+parent: CLaSP
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Heliosphere & solar wind, Planetary space physics
+url: https://clasp.engin.umich.edu/
+src: https://mipse.eecs.umich.edu/members.php
+p: Michael Liemohn | Professor
+p: Mark Moldwin | Arthur F. Thurnau Professor
+p: Aaron Ridley | Professor
+p: Xianzhe Jia | Professor
+p: Justin C. Kasper | Professor
+

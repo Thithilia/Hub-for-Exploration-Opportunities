@@ -1,0 +1,17 @@
+@inst National Cheng Kung University — Han-Min Hsia Space Science & Technology Center
+city: tainan
+type: university
+url: https://www.ncku.edu.tw/
+research: Upper atmosphere & transient luminous events (ISUAL), space instrumentation, Interdisciplinary Program of Space Science and Engineering.
+coverage: leaders
+structure: Center thuộc Department of Physics, NCKU.
+structureUrl: https://www.phys.sinica.edu.tw/~tywufund/camp/2023/download/cv_BingChihChen.pdf
+scope: Chỉ giám đốc trung tâm.
+
+#unit Han-Min Hsia Space Science & Technology Center
+parent: Department of Physics
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.phys.sinica.edu.tw/~tywufund/camp/2023/download/cv_BingChihChen.pdf
+src: https://www.phys.sinica.edu.tw/~tywufund/camp/2023/download/cv_BingChihChen.pdf
+p: Alfred Bing-Chih Chen | Professor, Director
+

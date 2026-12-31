@@ -1,0 +1,26 @@
+@inst PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center
+city: davos
+type: institute
+url: https://www.pmodwrc.ch/
+research: Solar physics (Solar Orbiter EUI/SPICE, coronal outflows), total solar irradiance radiometers (DARA/PROBA-3, CLARA), solar influence on climate.
+coverage: partial
+structure: Thuộc Swiss Research Institute for High Altitude Climate and Medicine (SFI); Solar Physics Group và WRC Solar Radiometry Section.
+structureUrl: https://www.pmodwrc.ch/en/institute/employees/
+scope: Chỉ Solar Physics Group, Solar Radiometry Section và space project; bỏ nhóm khí hậu/ozone.
+
+#unit Solar Physics & Solar Radiometry
+parent: PMOD/WRC
+topics: Solar physics
+url: https://www.pmodwrc.ch/en/institute/employees/
+src: https://www.pmodwrc.ch/en/institute/employees/
+p: Louise Harra | Director PMOD/WRC, Head of Solar Physics Group, affiliated Professor ETH Zurich
+p: Werner Schmutz | Senior Scientist, PI DARA/PROBA-3, former Director
+p: Wolfgang Finsterle | Head of WRC-SRS Section
+p: Margit Haberreiter | Project Manager/Scientist Space, Instrument Scientist
+p: Jean-Philippe Montillet | Instrument Scientist Total Solar Irradiance
+p: Krzysztof Barczynski | Postdoc, Solar Physics Group
+p: Yingjie Zhu | Postdoc, Solar Physics Group
+p: Valeria Büchel | Co-Head of Technical Department, Space Project Manager
+p: Andri Morandi | Space Project Manager
+p: Florian Reinhard | Space Project Manager
+

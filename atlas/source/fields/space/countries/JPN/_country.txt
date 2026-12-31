@@ -1,0 +1,11 @@
+@country JPN
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://stdb2.isee.nagoya-u.ac.jp/members_e.html
+@city nagoya | Nagoya | 136.97, 35.15
+@city sendai | Sendai | 140.84, 38.25
+@city koganei | Koganei (Tokyo) | 139.49, 35.71
+@city sagamihara | Sagamihara (ISAS) | 139.39, 35.56
+@city uji | Uji (Kyoto) | 135.8, 34.91
+@city kyoto | Kyoto | 135.78, 35.03 | 6, -6

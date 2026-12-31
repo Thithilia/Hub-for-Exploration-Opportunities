@@ -1,9 +1,9 @@
 # Space-Verse Atlas — Automated Audit Report
 
-Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-30.
+Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-31.
 
 - Hard errors: **0**
-- Programme institution name variants: **1**
+- Programme institution name variants: **0**
 - Intra-institution subset near-duplicates (review): **23**
 - Single-word names (review): **43**
 
@@ -13,21 +13,21 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `astro` | `eu` | 43 | 450 | 6 | 0 | 13691 | 13662 | 3796 | 2218 | 38.3% | 5.2% |
 | `astro` | `na` | 3 | 419 | 0 | 0 | 10232 | 10224 | 2926 | 2211 | 16.0% | 14.7% |
-| `astro` | `apac` | 13 | 133 | 0 | 0 | 4868 | 4866 | 1668 | 1594 | 54.7% | 0.9% |
+| `astro` | `apac` | 13 | 134 | 0 | 0 | 4923 | 4921 | 1672 | 1602 | 55.2% | 0.9% |
 | `astro` | `latam` | 2 | 6 | 0 | 0 | 288 | 288 | 123 | 0 | 56.3% | 0.0% |
 | `astro` | `mena_af` | 2 | 2 | 0 | 0 | 48 | 48 | 42 | 3 | 100.0% | 0.0% |
-| `astro` | `world` | 63 | 1010 | 6 | 0 | 28831 | 28781 | 8521 | 6009 | 33.5% | 7.7% |
+| `astro` | `world` | 63 | 1011 | 6 | 0 | 28880 | 28830 | 8524 | 6017 | 33.6% | 7.7% |
 | `earth` | `eu` | 24 | 107 | 0 | 0 | 7521 | 7518 | 2730 | 2448 | 56.0% | 7.1% |
 | `earth` | `na` | 3 | 358 | 0 | 0 | 8075 | 8073 | 3988 | 1527 | 5.7% | 20.0% |
-| `earth` | `apac` | 9 | 44 | 0 | 0 | 2327 | 2324 | 1439 | 606 | 74.6% | 0.6% |
+| `earth` | `apac` | 9 | 45 | 0 | 0 | 2419 | 2419 | 1490 | 606 | 74.9% | 0.6% |
 | `earth` | `latam` | 1 | 3 | 0 | 0 | 147 | 147 | 129 | 0 | 59.9% | 0.0% |
 | `earth` | `mena_af` | 1 | 1 | 0 | 0 | 32 | 32 | 32 | 0 | 100.0% | 0.0% |
-| `earth` | `world` | 38 | 513 | 0 | 0 | 18049 | 18039 | 8306 | 4577 | 36.3% | 11.9% |
+| `earth` | `world` | 38 | 514 | 0 | 0 | 18141 | 18134 | 8357 | 4577 | 36.6% | 11.8% |
 | `rs` | `eu` | 34 | 346 | 0 | 149 | 4726 | 4718 | 2265 | 644 | 69.9% | 3.7% |
 | `rs` | `na` | 3 | 264 | 0 | 0 | 3913 | 3913 | 1693 | 997 | 9.7% | 35.5% |
-| `rs` | `apac` | 11 | 38 | 0 | 0 | 916 | 916 | 615 | 177 | 56.6% | 1.1% |
+| `rs` | `apac` | 11 | 39 | 0 | 0 | 934 | 934 | 622 | 177 | 55.6% | 1.1% |
 | `rs` | `latam` | 3 | 5 | 0 | 0 | 77 | 77 | 62 | 12 | 77.9% | 0.0% |
-| `rs` | `world` | 51 | 653 | 0 | 149 | 9599 | 9591 | 4627 | 1827 | 44.3% | 16.3% |
+| `rs` | `world` | 51 | 654 | 0 | 149 | 9617 | 9609 | 4634 | 1827 | 44.2% | 16.3% |
 | `sat` | `eu` | 28 | 194 | 0 | 38 | 4048 | 4048 | 1213 | 370 | 45.1% | 2.6% |
 | `sat` | `na` | 3 | 227 | 0 | 0 | 3778 | 3778 | 1754 | 504 | 5.0% | 23.9% |
 | `sat` | `apac` | 7 | 32 | 0 | 0 | 809 | 809 | 672 | 54 | 45.6% | 3.6% |
@@ -39,16 +39,18 @@ Generated automatically by `tools/audit.cjs` during `node build.cjs` on 2026-12-
 | `particle` | `latam` | 1 | 9 | 0 | 0 | 248 | 248 | 97 | 6 | 99.2% | 0.0% |
 | `particle` | `mena_af` | 1 | 5 | 0 | 0 | 133 | 133 | 19 | 4 | 100.0% | 0.0% |
 | `particle` | `world` | 50 | 532 | 0 | 0 | 23024 | 22996 | 2697 | 897 | 19.7% | 1.6% |
+| `space` | `eu` | 25 | 66 | 3 | 0 | 927 | 926 | 122 | 202 | 1.0% | 2.2% |
+| `space` | `na` | 2 | 43 | 0 | 0 | 487 | 487 | 163 | 118 | 0.0% | 0.6% |
+| `space` | `apac` | 9 | 24 | 0 | 0 | 148 | 148 | 70 | 39 | 2.0% | 0.0% |
+| `space` | `latam` | 1 | 1 | 0 | 0 | 15 | 15 | 0 | 11 | 0.0% | 0.0% |
+| `space` | `mena_af` | 1 | 2 | 0 | 0 | 8 | 8 | 6 | 1 | 0.0% | 0.0% |
+| `space` | `world` | 38 | 136 | 3 | 0 | 1584 | 1583 | 360 | 371 | 0.8% | 1.5% |
 
 ## Master's Programmes Summary
 
-- Total entries: **432** (**430** active, **2** paused)
-- Scopes: `track`: 136, `programme`: 212, `physics`: 37, `phd`: 47
-- Unknown tuition: **176/432** · Unknown deadline: **156/432**
-
-### Programme Institution Variants
-
-- Софийски университет <> Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών
+- Total entries: **462** (**460** active, **2** paused)
+- Scopes: `track`: 144, `programme`: 224, `physics`: 38, `phd`: 56
+- Unknown tuition: **193/462** · Unknown deadline: **168/462**
 
 ### Intra-Institution Subset Near-Duplicates (Review)
 

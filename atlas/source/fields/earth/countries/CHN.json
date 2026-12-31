@@ -5056,6 +5056,583 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "shanghai",
+   "city": "Shanghai",
+   "coordinates": [
+    121.47,
+    31.23
+   ],
+   "institutions": [
+    {
+     "name": "Shanghai Jiao Tong University — School of Oceanography",
+     "type": "university",
+     "research": "Hải dương học vật lý và hóa học, địa chất biển, băng cực và quan trắc đại dương.",
+     "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+     "scopeNote": "Đã rà năm chuyên ngành của Khoa Hải dương học. Trong nhóm sinh học biển, giữ tám hồ sơ về chu trình sinh địa hóa, khí hậu và băng biển. Còn rà học viên và các đơn vị khác.",
+     "units": [
+      {
+       "name": "Hải dương học vật lý",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hải dương học vật lý.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Su Jilan",
+          "role": "Giáo sư (Professor, Academician of the Chinese Academy of Sciences)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/sujilan.html"
+         },
+         {
+          "name": "Zhou Meng",
+          "role": "Giáo sư (Chair Professor,Dean)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoumeng.html"
+         },
+         {
+          "name": "Zhou Lei",
+          "role": "Giáo sư (Distinguished Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoulei.html"
+         },
+         {
+          "name": "Zhang Zhaoru",
+          "role": "Giáo sư (Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhangzhaoru.html"
+         },
+         {
+          "name": "Gu Sifan",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/gusifan.html"
+         },
+         {
+          "name": "Hang Chaoxun",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/hangchaoxun.html"
+         },
+         {
+          "name": "Kang Dujuan",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/kangdujuan.html"
+         },
+         {
+          "name": "Li Dawei",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/lidawei.html"
+         },
+         {
+          "name": "Liao Enhui",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/liaoenhui.html"
+         },
+         {
+          "name": "Lin Peigen",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/linpeigen.html"
+         },
+         {
+          "name": "Qu Lixin",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/qulixin.html"
+         },
+         {
+          "name": "Wang Xianwei",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wangxianwei.html"
+         },
+         {
+          "name": "Wu Xiaodong",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wuxiaodong.html"
+         },
+         {
+          "name": "Zhong Yisen",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhongyisen.html"
+         },
+         {
+          "name": "Zhou Yuntao",
+          "role": "Giáo sư (Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhouyuntao.html"
+         },
+         {
+          "name": "Wang Chuning",
+          "role": "Trợ lý giáo sư (Assistant Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3128.html"
+         },
+         {
+          "name": "Zhu Yiwu",
+          "role": "Kỹ sư cao cấp (Senior Engineer)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhuyiwu.html"
+         },
+         {
+          "name": "Ran Ranjiangshang",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3175.html"
+         },
+         {
+          "name": "Huang Jie",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3162.html"
+         },
+         {
+          "name": "Wang Hualing",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/3188.html"
+         },
+         {
+          "name": "Zhu Fengfeng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/zhufengfeng.html"
+         },
+         {
+          "name": "Zhang Lin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/zhanglin.html"
+         },
+         {
+          "name": "Wang Yanxin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/wangyanxin.html"
+         },
+         {
+          "name": "Li Shuangzhao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/lishuangzhao.html"
+         },
+         {
+          "name": "Dong Huizi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/donghuizi.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Huang Daji",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/huangdaji.html"
+         },
+         {
+          "name": "Wu Qiaoyan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wuqiaoyan.html"
+         },
+         {
+          "name": "Xie Xiaohui",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/xiexiaohui.html"
+         },
+         {
+          "name": "Zhou Feng",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoufeng.html"
+         },
+         {
+          "name": "Zhu Xiaohua",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhuxiaohua.html"
+         },
+         {
+          "name": "Lian Tao",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/liantao.html"
+         },
+         {
+          "name": "Tang Xueyuan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/tangxueyuan.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Địa chất biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Địa chất biển.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zhou Dai",
+          "role": "Giáo sư (Distinguished Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhoudai.html"
+         },
+         {
+          "name": "Cui Xingqian",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/cuixingqian.html"
+         },
+         {
+          "name": "Weymer A. Bradley",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/266.html"
+         },
+         {
+          "name": "Chen Jie",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3156.html"
+         },
+         {
+          "name": "Chen Xinming",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/chenxinming.html"
+         },
+         {
+          "name": "Zhao Xiangyu",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhaoxiangyu.html"
+         },
+         {
+          "name": "Li Shun",
+          "role": "Phó giáo sư (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/lishun.html"
+         },
+         {
+          "name": "Ma Jian",
+          "role": "Trợ lý giáo sư (Tenure-track Assistant Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/majian_geo.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Jin Xianglong",
+          "role": "Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/jinxianglong.html"
+         },
+         {
+          "name": "Li Jiabiao",
+          "role": "Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/lijiabiao.html"
+         },
+         {
+          "name": "Ding Weiwei",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/dingweiwei.html"
+         },
+         {
+          "name": "Fang Yinxia",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/fangyinxia.html"
+         },
+         {
+          "name": "Han Xiqiu",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/hanxiqiu.html"
+         },
+         {
+          "name": "Li Xiaohu",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/lixiaohu.html"
+         },
+         {
+          "name": "Ruan Aiguo",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/ruanaiguo.html"
+         },
+         {
+          "name": "Tao Chunhui",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/taochunhui.html"
+         },
+         {
+          "name": "Tang Yong",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/tangyong.html"
+         },
+         {
+          "name": "Wu Ziyin",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wuziyin.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Hóa học biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Hóa học biển.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xu Jianzhong",
+          "role": "Giáo sư (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/xujianzhong.html"
+         },
+         {
+          "name": "Zhang Ruifeng",
+          "role": "Giáo sư (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhangruifeng.html"
+         },
+         {
+          "name": "Zhu Zhuoyi",
+          "role": "Giáo sư (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhuzhuoyi.html"
+         },
+         {
+          "name": "Chen Sang",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/chensang.html"
+         },
+         {
+          "name": "Ma Yuxin",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/mayuxin.html"
+         },
+         {
+          "name": "Xie Ruifang",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/xieruifang.html"
+         },
+         {
+          "name": "Zhang Xiaowen",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhangxiaowen.html"
+         },
+         {
+          "name": "Gao Yonghui",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/gaoyonghui.html"
+         },
+         {
+          "name": "Ouyang Zhangxian",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/ouyangzhangxuan.html"
+         },
+         {
+          "name": "Hu Huanting",
+          "role": "Phó giáo sư (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/huhuanting.html"
+         },
+         {
+          "name": "He Yipeng",
+          "role": "Chưa rõ chức danh",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3178.html"
+         },
+         {
+          "name": "Ai Xuyuan",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3177.html"
+         },
+         {
+          "name": "Guan Wenkai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/guanwenkai.html"
+         },
+         {
+          "name": "Fang Futao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/fangfutao.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Chen Jianfang",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/chenjianfang.html"
+         },
+         {
+          "name": "Jin Haiyan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/jinhaiyan.html"
+         },
+         {
+          "name": "Cai Minghong",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/caiminghong.html"
+         },
+         {
+          "name": "Jiang Su",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/jiangsu.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Công nghệ quan trắc biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Công nghệ quan trắc biển.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Weng Yang",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3173.html"
+         },
+         {
+          "name": "Lian Lian",
+          "role": "Giáo sư (Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/lianlian.html"
+         },
+         {
+          "name": "Zeng Zheng",
+          "role": "Giáo sư (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zengzheng.html"
+         },
+         {
+          "name": "Yao Baoheng",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/yaobaoheng.html"
+         },
+         {
+          "name": "Wei Zhaoyu",
+          "role": "Phó giáo sư (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/weizhaoyu.html"
+         },
+         {
+          "name": "Yu Caoyang",
+          "role": "Phó giáo sư (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/yucaoyang.html"
+         },
+         {
+          "name": "Cao Junjun",
+          "role": "Phó giáo sư (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/caojunjun.html"
+         },
+         {
+          "name": "Zhang Ziyang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/3106.html"
+         },
+         {
+          "name": "Zhou Hexiong",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/zhouhexiong.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Pan Delu",
+          "role": "Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/pandelu.html"
+         },
+         {
+          "name": "Bai Yan",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/baiyan.html"
+         },
+         {
+          "name": "Chen Jianyu",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/chenjianyu.html"
+         },
+         {
+          "name": "He Xianqiang",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/hexianqiang.html"
+         },
+         {
+          "name": "Mao Zhihua",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/maozhihua.html"
+         },
+         {
+          "name": "Yang Jingsong",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/yangjinsong.html"
+         },
+         {
+          "name": "Zhang Huaguo",
+          "role": "Giáo sư kiêm nhiệm (Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhanghuaguo.html"
+         }
+        ],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Sinh địa hóa và sinh học biển",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Chu trình carbon và nitơ, cổ khí hậu, băng biển và sinh địa hóa đại dương.",
+       "url": "https://soo.sjtu.edu.cn/en/teacher-list.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Smith Orson Walker",
+          "role": "Giáo sư (Chair Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/234.html"
+         },
+         {
+          "name": "Wang Fengping",
+          "role": "Giáo sư xuất sắc (Distinguished Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/wangfengping.html"
+         },
+         {
+          "name": "Pan Donald",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/244.html"
+         },
+         {
+          "name": "Dong Liang",
+          "role": "Phó giáo sư nghiên cứu (Associate Research Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/dongliang.html"
+         },
+         {
+          "name": "Feng Yuanyuan",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/fengyuanyuan.html"
+         },
+         {
+          "name": "Zhu Zhu",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/zhuzhu.html"
+         },
+         {
+          "name": "Li Shengjie",
+          "role": "Phó giáo sư (Tenure-track Associate Professor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list/3160.html"
+         },
+         {
+          "name": "Cao Ruobing",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctor)",
+          "url": "https://soo.sjtu.edu.cn/en/teacher-list2/3189.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://soo.sjtu.edu.cn/en/teacher-list.html",
+         "https://soo.sjtu.edu.cn/en/teacher-list2.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},

@@ -1,0 +1,691 @@
+{
+ "cities": [
+  {
+   "id": "kiruna",
+   "city": "Kiruna",
+   "coordinates": [
+    20.22,
+    67.86
+   ],
+   "institutions": [
+    {
+     "name": "Swedish Institute of Space Physics (IRF) — Kiruna",
+     "type": "institute",
+     "research": "Solar system physics và space technology (ion/ENA instruments cho Mars Express, JUICE, Venus), solar-terrestrial và atmospheric research (EISCAT, meteor, aurora), Kiruna Atmospheric and Geophysical Observatory.",
+     "url": "https://www.irf.se/en/",
+     "coverage": "full",
+     "structure": "Cơ quan nhà nước Thụy Điển, trụ sở ở Kiruna, có văn phòng ở Uppsala, Umeå và Lund; 3 research programmes và observatory.",
+     "structureUrl": "https://irf.se/en/about-irf/organisation/",
+     "scopeNote": "Danh sách người theo trang Contact chính thức của IRF (chia theo programme), không gồm bộ phận hành chính.",
+     "units": [
+      {
+       "name": "Solar System Physics and Space Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRF",
+       "topics": "Planetary space physics, Magnetospheric physics, Heliosphere & solar wind",
+       "url": "https://www.irf.se/en/kontakt/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emma Alamaa",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Vesa Alatalo",
+          "role": "Technician",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Stas Barabash",
+          "role": "Deputy Director General, Professor, Head of Programme",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Adrian Duly",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Andreas Edström",
+          "role": "Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Yoshifumi Futaana",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Mats Holmström",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Leif Kalla",
+          "role": "Programmer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Stefan Karlsson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Máté Kerényi",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Robert Labudda",
+          "role": "Software Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jidapa Lakronwat",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Thomas Maynadié",
+          "role": "PhD Student, Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Ross McGarrie",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Arjun Monga",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Hans Nilsson",
+          "role": "Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Magnus Oja",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jonas Olsen",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Rikard Ottemark",
+          "role": "Research engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Yikyeong Park",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Angèle Pontoni",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jonas Rabia",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Umberto Rollero",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Joakim Rotmalm",
+          "role": "Research engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Manabu Shimoyama",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Daniel Stålnacke",
+          "role": "Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Gabriella Stenberg Wieser",
+          "role": "Associated Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "David Upton",
+          "role": "Research engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Xiao-Dong Wang",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Maximilian Wecker",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Martin Wieser",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Hayley Williamson",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irf.se/en/kontakt/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Solar Terrestrial and Atmospheric Research",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRF",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.irf.se/en/kontakt/",
+       "note": "Một số người làm ở IRF Lund (Lund Space Weather Center) hoặc Umeå.",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hampus Andersson",
+          "role": "Software Developer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jhassmin Aricoche del Campo",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Lindis Bjoland",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Peter Dalin",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Per Danielsson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Tsz-Hin Heung",
+          "role": "Software Developer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Richard Johansson",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Daniel Kastinen",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Johan Kero",
+          "role": "Scientist, Head of Programme",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Sheila Kirkwood",
+          "role": "Professor Emerita",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Vanina Lanabere",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Thomas Leyser",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Dániel Martini",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Samson Moges",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Sota Nanjo",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Peje Nilsson",
+          "role": "Programmer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Lisa Rüther",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Fredrik Rutqvist",
+          "role": "Programmer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Tima Sergienko",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Maria Tahtouh",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Tomoe Taki",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Peter Voelger",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Magnus Wik",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Peter Wintoft",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Masatoshi Yamauchi",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irf.se/en/kontakt/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Kiruna Atmospheric and Geophysical Observatory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRF",
+       "topics": "Ionosphere, thermosphere & aurora",
+       "url": "https://www.irf.se/en/kontakt/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Urban Brändström",
+          "role": "Scientist, Head of Observatory",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Kyle Mayer",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Daria Mikhaylova",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Sota Nanjo",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Uwe Raffalski",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Martin Rönnfalk",
+          "role": "Electronics Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irf.se/en/kontakt/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "uppsala",
+   "city": "Uppsala",
+   "coordinates": [
+    17.64,
+    59.86
+   ],
+   "institutions": [
+    {
+     "name": "Swedish Institute of Space Physics (IRF) — Uppsala",
+     "type": "institute",
+     "research": "Space plasma physics: magnetic reconnection và turbulence (MMS, Cluster), Langmuir probes cho Cassini, Rosetta, JUICE, Solar Orbiter (RPW), Swarm.",
+     "url": "https://www.irf.se/en/",
+     "coverage": "full",
+     "structure": "Space Plasma Physics Research Programme của IRF đặt tại Uppsala (Ångström Laboratory), hợp tác với Uppsala University.",
+     "structureUrl": "https://irf.se/en/about-irf/organisation/",
+     "scopeNote": "Danh sách người theo trang Contact chính thức của IRF.",
+     "units": [
+      {
+       "name": "Space Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRF",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Planetary space physics",
+       "url": "https://www.irf.se/en/kontakt/",
+       "note": "Vài người đặt ở Kiruna.",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Andrews",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Martin Berglund",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jan Bergman",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Stephan Buchert",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Vicki Cripps",
+          "role": "Quality Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Andrew Dimmock",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Niklas Edberg",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Stefan Eriksson",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Anders Eriksson",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jesper Fredriksson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Harriet George",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Reine Gill",
+          "role": "System programmer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Daniel Graham",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Niklas Hällback",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Mrunali Jathar",
+          "role": "System Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Erik Johansson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jan Karlsson",
+          "role": "Programmer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Yuri Khotyaintsev",
+          "role": "Professor, Head of Programme",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Konstantin Kim",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Apostolos Kolokotronis",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jinghuan Li",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Björn Mårtensson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Michiko Morooka",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jesus Nieto Rojo",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Thomas Nilsson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Cecilia Norgren",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Dan Ohlsson",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Moa Persson",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Walter Puccio",
+          "role": "Research Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Farid Shiva",
+          "role": "Engineer",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Atlas Silverhult",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Satbir Singh Sohal",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Inaki Vidal",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Erik Vigren",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jan-Erik Wahlund",
+          "role": "Associate Professor",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Alice Wallner",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Mengmeng Wang",
+          "role": "Post Doc",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Jack White",
+          "role": "PhD Student",
+          "url": "https://www.irf.se/en/kontakt/"
+         },
+         {
+          "name": "Emiliya Yordanova",
+          "role": "Scientist",
+          "url": "https://www.irf.se/en/kontakt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irf.se/en/kontakt/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stockholm",
+   "city": "Stockholm",
+   "coordinates": [
+    18.07,
+    59.35
+   ],
+   "institutions": [
+    {
+     "name": "KTH Royal Institute of Technology — Space and Plasma Physics",
+     "type": "university",
+     "research": "Ionospheres và magnetospheres của Trái Đất và các hành tinh, solar wind, môi trường quanh sao chổi và vệ tinh hành tinh; phần cứng cho MMS, JUICE, tên lửa đo đạc.",
+     "url": "https://www.kth.se/ee/spp",
+     "coverage": "leaders",
+     "structure": "Division of Space and Plasma Physics, nay thuộc Department of Electromagnetics and Plasma Physics (School of EECS); danh bạ chung lẫn với nhóm fusion nên chỉ ghi lãnh đạo.",
+     "structureUrl": "https://www.kth.se/ee/spp/about/contact-1.740984",
+     "scopeNote": "Chỉ trưởng / phó division theo trang Contact và giảng viên nêu trong tin của division.",
+     "units": [
+      {
+       "name": "Space and Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KTH",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.kth.se/ee/spp",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anita Kullen",
+          "role": "Associate Professor, Head of Division",
+          "url": "https://www.kth.se/ee/spp/about/contact-1.740984"
+         },
+         {
+          "name": "Tomas Karlsson",
+          "role": "Professor, Deputy Head of Division",
+          "url": "https://www.kth.se/ee/spp/about/contact-1.740984"
+         },
+         {
+          "name": "Lorenz Roth",
+          "role": "Associate Professor",
+          "url": "https://www.kth.se/ee/spp/about/contact-1.740984"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kth.se/ee/spp/about/contact-1.740984"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SWE",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.irf.se/en/kontakt/"
+}

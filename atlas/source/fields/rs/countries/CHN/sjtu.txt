@@ -1,0 +1,58 @@
+@city shanghai | Shanghai | 121.47, 31.23
+
+@inst Shanghai Jiao Tong University — School of Oceanography
+city: shanghai
+type: university
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+research: Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.
+coverage: partial
+structureUrl: https://soo.sjtu.edu.cn/en/teacher-list.html
+scope: Đã rà năm chuyên ngành của Khoa Hải dương học, giữ người có hướng nghiên cứu hoặc công trình dùng viễn thám vệ tinh và radar. Còn rà các đơn vị khác và học viên.
+
+#unit Hóa học biển
+kind: Nhóm nghiên cứu
+topics: Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+p: Ouyang Zhangxian | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/ouyangzhangxuan.html
+
+#unit Hải dương học vật lý
+kind: Nhóm nghiên cứu
+topics: Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+x: Tang Xueyuan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/tangxueyuan.html
+p: Zhou Meng | Giáo sư (Chair Professor,Dean) | https://soo.sjtu.edu.cn/en/teacher-list/zhoumeng.html
+p: Wang Xianwei | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wangxianwei.html
+p: Zhang Zhaoru | Giáo sư (Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhangzhaoru.html
+p: Zhou Lei | Giáo sư (Distinguished Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhoulei.html
+x: Huang Daji | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/huangdaji.html
+x: Wu Qiaoyan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wuqiaoyan.html
+p: Zhong Yisen | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhongyisen.html
+
+#unit Công nghệ quan trắc biển
+kind: Nhóm nghiên cứu
+topics: Viễn thám đại dương và băng cực, màu nước biển, đo cao và ảnh vệ tinh.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+x: Mao Zhihua | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/maozhihua.html
+x: Pan Delu | Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering) | https://soo.sjtu.edu.cn/en/teacher-list/pandelu.html
+x: He Xianqiang | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/hexianqiang.html
+x: Zhang Huaguo | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhanghuaguo.html
+x: Bai Yan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/baiyan.html
+x: Yang Jingsong | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/yangjinsong.html
+x: Chen Jianyu | Giáo sư nghiên cứu kiêm nhiệm (Dual-employed Faculty) | https://soo.sjtu.edu.cn/teacher-list/chenjianyu.html
+
+#unit Địa chất biển
+kind: Nhóm nghiên cứu
+topics: Đánh giá nhiệt độ mặt biển từ dữ liệu vệ tinh.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html
+x: Han Xiqiu | Giáo sư nghiên cứu kiêm nhiệm (Dual-employed Faculty) | https://soo.sjtu.edu.cn/en/teacher-list/hanxiqiu.html
+
+#unit Sinh địa hóa và sinh học biển
+kind: Nhóm nghiên cứu
+topics: Ảnh vệ tinh và màu đại dương tại vùng băng biển.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html
+p: Smith Orson Walker | Giáo sư (Chair Professor) | https://soo.sjtu.edu.cn/en/teacher-list/234.html

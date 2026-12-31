@@ -1,6 +1,6 @@
 # Chương trình thạc sĩ — nguồn và ghi chú kiểm tra
 
-Ngày kiểm tra: 2026-12-28. Bảng gốc: https://docs.google.com/spreadsheets/d/1IvVbYRczKdnWeK148c09PrGkFySbrCLSjklhb7mMeZU/edit?gid=1001
+Ngày kiểm tra: 2026-12-30. Bảng gốc: https://docs.google.com/spreadsheets/d/1IvVbYRczKdnWeK148c09PrGkFySbrCLSjklhb7mMeZU/edit?gid=1001
 
 Phạm vi: chương trình thạc sĩ ở châu Âu có vật lý thiên văn / thiên văn học / vũ trụ học là toàn bộ chương trình hoặc một chuyên ngành có tên; ở Pháp và Đức có thêm chương trình vật lý tổng quát có môn học hoặc thực tập thiên văn (trang chính thức). Mục "Bổ sung" do tìm trên trang chính thức của trường, cần người kiểm tra lại.
 
@@ -223,7 +223,7 @@ University of Twente — Faculty of Geo-Information Science and Earth Observatio
 - Nguồn: [1](https://msc-waves.eu/), [2](https://msc-waves.eu/fees-and-funding), [3](https://msc-waves.eu/admissions/how-to-apply), [4](https://msc-waves.eu/component/content/article/admissions?catid=8), [5](https://msc-waves.eu/eu-funding), [6](https://utwente.dreamapply.com/courses/course/23-msc-waves-water-vulnerability-engineering-spatial-sciences)
 - Ghi chú kiểm tra: Home: 'Two years, three European universities... Earth observation, hydrological modelling, machine learning, nature-based engineering, and water governance'; 'Award: Double MSc Degree, 120 ECTS; Duration: Two years, four semesters'; tracks: Spatial Water Sciences ('Satellite hydrology, geostatistics and machine learning', Y1 Padova, Y2 Twente), Water Vulnerability Engineering (Y1 Ljubljana, Y2 Padova), Spatial Water Governance and Policy (Y1 Ljubljana, Y2 Twente). Admissions page key dates: 'Application portal opens 13 October 2026; Application deadline 15 January 2027 (23:59 CET); ... Programme start 1 October 2027'; 'WAVES is taught entirely in English'. Fees page: EU/EEA €3,000/yr, non-EU €12,000/yr; self-funded totals ~€30,000 / ~€48,000 (24 months); 18 EM scholarships 2027 intake, €1,400/month, full 24 months, cover tuition/participation, insurance, fieldwork; open to any nationality. EU-funding page: coordinator University of Twente Faculty ITC; full partners Padova, Ljubljana. DreamApply: 'Awards MSc (2 Master's Degrees, 1 from each university)', 'Study language English', 'Tuition fee €6,000 per programme' (= EU rate ×2). Sheet RS/EO content: satellite hydrology, Earth observation, 'Measure water from orbit'.
 
-## Bổ sung (413)
+## Bổ sung (443)
 
 ### [Master's Degree Programme in Physics - Astrophysics](https://masters.au.dk/physics) — chuyên ngành Astrophysics
 
@@ -4478,6 +4478,281 @@ University of Cyprus (Nicosia, CYP).
 - Học phí: Khoảng 5.125 € (theo trang tổng hợp; cần kiểm tra trên trang trường)
 - Hạn nộp: Chưa rõ
 - Nguồn: [1](https://www.mastersportal.com/studies/489868/physics.html), [2](https://www.studyingreece.gr/masters/view/master-degree/4500/MSc-in-Physics--)
+
+### [Master in Physics – Space Physics (UiT The Arctic University of Norway)](https://en.uit.no/go/target/270600/) — chuyên ngành Space Physics
+
+UiT The Arctic University of Norway — Department of Physics and Technology (Tromsø, NOR).
+
+- Bằng: MSc · 2 năm (120 ECTS) · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu; Na Uy thu học phí với sinh viên ngoài EU/EEA)
+- Hạn nộp: Ngoài EU/EEA: 15/11; EU/EEA + Thuỵ Sĩ: 01/03; Bắc Âu: 15/04 hoặc 01/11
+- Nguồn: [1](https://en.uit.no/go/target/270600/), [2](https://sa.uit.no/go/target/270600), [3](https://uit.no/go/target/270597)
+
+### [Master in Physics – Space Physics and Technology (University of Oslo)](https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/why-choose) — chuyên ngành Space Physics and Technology
+
+University of Oslo, Department of Physics (Oslo, NOR).
+
+- Bằng: MSc · 2 năm (120 ECTS) · Chưa rõ (trang chuyên ngành không nêu)
+- Học phí: Chưa rõ (trang chuyên ngành không nêu)
+- Hạn nộp: Chưa rõ (trang chuyên ngành không nêu)
+- Nguồn: [1](https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/why-choose), [2](https://uio.no/english/studies/programmes/physics-master/programme-options/space/index.html), [3](https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/admission/index.html)
+
+### [Space Sciences and Earth from Space (NAWI Graz)](https://nawigraz.at/en/teaching/earth-space-and-environmental-sciences/space-sciences)
+
+University of Graz & TU Graz (NAWI Graz) (Graz, AUT).
+
+- Bằng: Dipl.-Ing. · 4 học kỳ (120 ECTS) · Tiếng Đức (trang Uni Graz); TU Graz cho biết nhiều môn dạy bằng tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://nawigraz.at/en/teaching/earth-space-and-environmental-sciences/space-sciences), [2](https://uni-graz.at/en/study/master-programmes/space-sciences-and-earth-from-space), [3](https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/space-sciences-and-earth-from-space)
+
+### [Master's Programme Physics – Space Physics and Aeronomy (NAWI Graz)](https://www.uni-graz.at/en/studies/master-programmes/physics/) — chuyên ngành Space Physics and Aeronomy
+
+University of Graz & TU Graz (NAWI Graz) (Graz, AUT).
+
+- Bằng: MSc · 4 học kỳ (120 ECTS) · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://www.uni-graz.at/en/studies/master-programmes/physics/), [2](https://static.uni-graz.at/fileadmin/_files/_faculty_sites/_nawi/Pruefungsprotokolle/Master_Physics_Vertiefung_Space_Physics_and_Aeronomy__066682_23W.pdf)
+
+### [Space Science and Engineering: Space Science MSc (UCL)](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-science-msc) — chuyên ngành Space Science
+
+UCL Mullard Space Science Laboratory (London, GBR).
+
+- Bằng: MSc · 1 năm (180 credits) · Tiếng Anh
+- Học phí: 2026/27: £16,800 (UK) / £46,700 (overseas)
+- Hạn nộp: Khoá 2026: người cần visa nộp 20/10/2025 – 26/06/2026 (đã đóng); khoá 2027 chưa công bố
+- Nguồn: [1](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-science-msc), [2](https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/space-science-and-engineering-space-science-msc-2026), [3](https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/space-science-and-engineering-space-science-msc-2026)
+
+### [Climate and Space Sciences and Engineering PhD (University of Michigan)](https://clasp.engin.umich.edu/academics/phd-program/) — PhD vào thẳng
+
+University of Michigan, CLaSP (Ann Arbor, USA).
+
+- Bằng: PhD · Chưa rõ (trang chương trình không nêu) · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://clasp.engin.umich.edu/academics/phd-program/), [2](https://clasp.engin.umich.edu/wp-content/uploads/sites/6/2024/12/2024-25-CLaSP-Graduate-Student-Handbook.pdf)
+
+### [Space Physics Ph.D. (University of Alaska Fairbanks)](https://www.uaf.edu/academics/programs/doctorate/space-physics.php) — PhD vào thẳng
+
+University of Alaska Fairbanks, Department of Physics & Geophysical Institute (Fairbanks, USA).
+
+- Bằng: PhD · 4–6 năm · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://www.uaf.edu/academics/programs/doctorate/space-physics.php), [2](https://www.uaf.edu/physics/graduate-programs/)
+
+### [PhD in Astronomy – space physics (Boston University)](https://www.bu.edu/astronomy/graduate/phd-astronomy) — PhD vào thẳng
+
+Boston University, Department of Astronomy & Center for Space Physics (Boston, USA).
+
+- Bằng: PhD · Chưa rõ (trang chương trình không nêu) · Tiếng Anh
+- Học phí: Chưa rõ; nghiên cứu sinh được hỗ trợ bằng University/Teaching/Research Fellowships
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://www.bu.edu/astronomy/graduate/phd-astronomy), [2](https://www.bu.edu/astronomy/graduate/admissions), [3](https://www.bu.edu/astronomy/academics/graduate/phd-in-astronomy), [4](https://bu.edu/csp/)
+
+### [Graduate programmes at ISEE – space-earth physics group (Nagoya University)](https://www.isee.nagoya-u.ac.jp/en/students.html) — chuyên ngành Space-earth physics group (ISEE)
+
+Nagoya University, ISEE (Nagoya, JPN).
+
+- Bằng: Master + Doctoral · Master 2 năm + Doctoral 3 năm (theo hệ Nhật) · Tiếng Nhật / tiếng Anh (G30)
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Phải thi tuyển của từng graduate school; lịch chi tiết xem trang tuyển sinh
+- Nguồn: [1](https://www.isee.nagoya-u.ac.jp/en/students.html), [2](https://www.isee.nagoya-u.ac.jp/en/wp-content/uploads/sites/2/2025/10/course-tree_en2.pdf), [3](https://www.isee.nagoya-u.ac.jp/CR/en/admission/)
+
+### [Master of Science Program in Physics (International Program) – Mahidol University](https://physics.sc.mahidol.ac.th/downloads/grad/2tqf_msc66.pdf) — chương trình vật lý tổng quát
+
+Mahidol University, Department of Physics (Salaya, THA).
+
+- Bằng: MSc / PhD · Chưa rõ (tài liệu chương trình không tóm tắt) · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Học bổng: [2026 Mahidol Postgraduate Scholarships (sinh viên quốc tế)](https://graduate.mahidol.ac.th/download/main/scholarships/pdf/MUGR_Scholarship2026.pdf) — chưa rõ
+- Nguồn: [1](https://physics.sc.mahidol.ac.th/downloads/grad/2tqf_msc66.pdf), [2](https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf)
+
+### [IMPRS for Solar System Science (Solar System School)](https://www.mps.mpg.de/solar-system-school) — PhD vào thẳng
+
+Max Planck Institute for Solar System Research & University of Göttingen (Göttingen, DEU); TU Braunschweig (Braunschweig, DEU, partner).
+
+- Bằng: PhD (Dr. rer. nat.) · 3 năm · Tiếng Anh
+- Học phí: Không thu học phí; nghiên cứu sinh được MPS tài trợ (xem trang Funding)
+- Hạn nộp: Theo đợt tuyển (call) – hiện duyệt hồ sơ quanh năm theo dự án mở; xem trang For applicants
+- Nguồn: [1](https://www.mps.mpg.de/solar-system-school), [2](https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4074/), [3](https://www.mps.mpg.de/8581525/IMPRS-2025.pdf), [4](https://mps.mpg.de/phd/applynow?c=6554838)
+
+### [Máster Universitario en Ciencia y Tecnología desde el Espacio (Universidad de Alcalá)](https://posgrado.uah.es/en/oferta/Science-and-Technology-from-Space)
+
+Universidad de Alcalá, Space Research Group (Alcalá de Henares, ESP).
+
+- Bằng: Máster (MSc) · 1 năm (60 ECTS) · Tiếng Tây Ban Nha
+- Học phí: Ngoài EU khoảng 9 165 € (theo Mastermania – cần kiểm tra trang UAH)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://posgrado.uah.es/en/oferta/Science-and-Technology-from-Space), [2](https://www.uah.es/shared/es/estudios/.galleries/Archivos-estudios/MU/Unico/AM039_3_1_1_E_CienciaTecnologia-Espacio-23-24.pdf), [3](https://posgrado.uah.es/export/shared/es/estudios/.galleries/Archivos-estudios/MU/Unico/AM039_1_18_1_E_TripticoCCyTecEspacial_act2022Completo.pdf), [4](https://mastermania.com/master-en-ciencia-y-tecnologia-desde-el-espacio-madrid-65141_q08.html)
+
+### [MSc Space Science, Technologies and Applications (University of the Peloponnese & National Observatory of Athens)](https://www.noa.gr/en/?p=6153)
+
+National Observatory of Athens / University of the Peloponnese (Athens, GRC).
+
+- Bằng: MSc · 4 học kỳ (120 ECTS); bán thời gian 8 học kỳ · Tiếng Anh
+- Học phí: 2 600 € (tổng); có học bổng
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://www.noa.gr/en/?p=6153), [2](https://masters.minedu.gov.gr/Masters/viewMaster/en/1462)
+
+### [MSc Earth and Space Physics and Engineering (DTU)](https://www.dtu.dk/english/education/graduate/msc-programmes/Earth-and-Space-Physics-and-Engineering)
+
+DTU Space (Kongens Lyngby, DNK).
+
+- Bằng: MSc Eng · 2 năm (120 ECTS) · Tiếng Anh
+- Học phí: EU/EEA miễn phí; ngoài EU/EEA 7 500 €/học kỳ (15 000 €/năm); phí hồ sơ 100 €
+- Hạn nộp: Khoá mùa thu: ngoài EU 15/01, EU/EEA 01/03; khoá mùa xuân: ngoài EU 15/09, EU/EEA 15/10
+- Học bổng: [DTU tuition fee waivers (ngoài EU/EEA)](https://dtu.dk/english/education/graduate/admission-and-deadlines/application_procedure/apply/important-dates-and-deadlines-autumn) — chưa rõ
+- Nguồn: [1](https://www.dtu.dk/english/education/graduate/msc-programmes/Earth-and-Space-Physics-and-Engineering), [2](https://studyindenmark.dk/portal/3/10/6845), [3](https://dtu.dk/english/education/graduate/admission-and-deadlines/application_procedure/apply/important-dates-and-deadlines-autumn)
+
+### [PhD Physics – astrophysics orientation (P. J. Šafárik University, Košice)](https://www.upjs.sk/prirodovedecka-fakulta/en/doctoral-studies-admission/) — PhD vào thẳng
+
+P. J. Šafárik University, Faculty of Science (Košice, SVK).
+
+- Bằng: PhD · 4 năm (toàn thời gian) · Tiếng Slovakia / tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://www.upjs.sk/prirodovedecka-fakulta/en/doctoral-studies-admission/), [2](https://www.phdportal.com/studies/490336/physics.html)
+
+### [Doctoral study in Physics – solar & heliospheric physics (University of Zagreb / Hvar Observatory)](https://www.pmf.unizg.hr/phy/en/teaching/doctoral) — PhD vào thẳng
+
+University of Zagreb (Faculty of Science; Hvar Observatory, Faculty of Geodesy) (Zagreb, HRV).
+
+- Bằng: PhD · Chưa rõ (vị trí Hvar: 6 năm có lương) · Tiếng Croatia / tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Theo public call hằng năm
+- Nguồn: [1](https://www.pmf.unizg.hr/phy/en/teaching/doctoral), [2](https://oh.geof.unizg.hr/index.php/en/component/content/article/281-phd-position)
+
+### [MSc Aerospace Engineering and Communications – ASEC (Sofia University)](https://asec.phys.uni-sofia.bg)
+
+Sofia University, Faculty of Physics (Sofia, BGR).
+
+- Bằng: MSc · 3 học kỳ (1,5 năm) · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Thi đầu vào (chi tiết xem trang Sofia University)
+- Nguồn: [1](https://asec.phys.uni-sofia.bg), [2](https://phys.uni-sofia.bg/?p=6373), [3](https://www.uni-sofia.bg/index.php/eng/content/view/full/224644)
+
+### [Master Radiophysics & Electronics – Space Radiophysics (Karazin Kharkiv National University)](https://start.karazin.ua/i/school/radiophysics) — chuyên ngành Space radiophysics
+
+V. N. Karazin Kharkiv National University (Kharkiv, UKR).
+
+- Bằng: Master · 1,5 năm · Tiếng Ukraina
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://start.karazin.ua/i/school/radiophysics), [2](https://old.karazin.ua/en/departments/radiophysics), [3](https://karazin.ua/en/news/naukovi-obrii-karazinskoho-radiofizychna-observatoriia-pid/)
+
+### [Базовая кафедра физики космоса ИКИ РАН (HSE Faculty of Physics)](https://physics.hse.ru/iki) — chuyên ngành Space plasma physics / Solar physics
+
+HSE University & IKI RAN (Moscow, RUS).
+
+- Bằng: Bachelor/Master · Chưa rõ (trang chương trình không nêu) · Tiếng Nga
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Chưa rõ (trang chương trình không nêu)
+- Nguồn: [1](https://physics.hse.ru/iki), [2](https://benran.ru/upload/2024/ИКИ_РАН.PDF)
+
+### [M.Sc. Space Sciences and Technologies (Akdeniz University)](https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175)
+
+Akdeniz University (Antalya, TUR).
+
+- Bằng: MSc · Chưa rõ (trang chương trình không nêu) · Chưa rõ
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Tuyển 2 lần/năm qua cổng obs.akdeniz.edu.tr
+- Nguồn: [1](https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175), [2](https://cse.akdeniz.edu.tr/tr/duyuru/graduate_student_application-2707)
+
+### [MSc / PhD Physics – Space and Plasma Physics (University of Alberta)](https://www.ualberta.ca/en/graduate-programs/master-of-science-physics) — chuyên ngành Space and Plasma Physics
+
+University of Alberta, Department of Physics (Edmonton, CAN).
+
+- Bằng: MSc / PhD · MSc 2 năm; PhD thường 4 năm sau MSc · Tiếng Anh
+- Học phí: Học viên được tài trợ (TA/RA, học bổng) trong thời gian chuẩn
+- Hạn nộp: 06/12 (để được xét TA) hoặc hạn cuối 31/03
+- Nguồn: [1](https://www.ualberta.ca/en/graduate-programs/master-of-science-physics), [2](https://ualberta.ca/physics/graduate-studies/information-for-prospective-students-and-applicants/how-to-apply), [3](https://www.ualberta.ca/en/physics/graduate-studies/information-for-prospective-students-and-applicants/programs.html)
+
+### [Pós-Graduação em Geofísica Espacial – Mestrado e Doutorado (INPE)](https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges)
+
+INPE (São José dos Campos, BRA).
+
+- Bằng: Mestrado / Doutorado · Chưa rõ (trang chương trình không nêu) · Tiếng Bồ Đào Nha (có trang tiếng Anh)
+- Học phí: Không thu học phí (cơ quan công lập); học bổng CAPES/CNPq xét riêng
+- Hạn nộp: Đợt 1: đăng ký 01/08 – 31/10; edital 2027 đã có
+- Nguồn: [1](https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges), [2](https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/inscricoes), [3](https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/repositorio-de-arquivos/resultado-final-mestrado-01-2027.pdf)
+
+### [Space Physics – Master & PhD (Peking University, School of Earth and Space Sciences)](https://sess2.pku.edu.cn/english/graduate/doctoralprograms/15dqykjkxxy269731.htm)
+
+Peking University, School of Earth and Space Sciences (Beijing, CHN).
+
+- Bằng: Master / PhD · Chưa rõ (trang chương trình không nêu) · Tiếng Anh
+- Học phí: Có học bổng Chinese Government Scholarship / Beijing Government Scholarship
+- Hạn nộp: Hồ sơ PhD quốc tế 2026: 31/05/2026; khoá 2027 xem thông báo ISD
+- Học bổng: [Chinese Government Scholarship (CSC)](https://isd.pku.edu.cn/en/detail.php?id=819) — chưa rõ
+- Nguồn: [1](https://sess2.pku.edu.cn/english/graduate/doctoralprograms/15dqykjkxxy269731.htm), [2](https://isd.pku.edu.cn/en/detail.php?id=822), [3](https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/2026/bs/zsml_bs_lxs_en_00012.pdf)
+
+### [Graduate School – Department of Astronomy and Space Science (Kyung Hee University)](https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf)
+
+Kyung Hee University, Global Campus (Yongin, KOR).
+
+- Bằng: MS / PhD · Chưa rõ (trang chương trình không nêu) · Tiếng Hàn / tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Tuyển quốc tế 2 kỳ/năm qua uwayapply (lịch Fall 2026 đã công bố)
+- Học bổng: [Global Korea Scholarship (GKS)](https://www.studyinkorea.go.kr/) — chưa rõ
+- Nguồn: [1](https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf), [2](https://law.khu.ac.kr/data/file/07_01_03/2746507471_cpIKoyTe_97d8fd9c59e519928d1b4c4f1f78a7e78572c34a.pdf)
+
+### [PRL Junior Research Fellowship (PhD) – Space and Atmospheric Sciences / Solar Physics](https://www.prl.res.in/) — PhD vào thẳng
+
+Physical Research Laboratory (Ahmedabad, IND).
+
+- Bằng: PhD (JRF) · Chưa rõ (trang chương trình không nêu) · Tiếng Anh
+- Học phí: Học bổng JRF khoảng ₹37 000/tháng
+- Hạn nộp: Thông báo hằng năm (đợt 2026 công bố tháng 5/2026)
+- Nguồn: [1](https://www.myscheme.gov.in/hi/schemes/prljrf), [2](https://inphd.com/?p=8292), [3](https://www.isro.gov.in/Fellowships.html)
+
+### [PhD (Physics) – Centre for Space Physics (University of Newcastle)](https://www.newcastle.edu.au/research/centre/csp) — PhD vào thẳng
+
+University of Newcastle, Centre for Space Physics (Newcastle, AUS).
+
+- Bằng: PhD · 3,5–4 năm · Tiếng Anh
+- Học phí: Quốc tế khoảng 48 890 AUD/năm nếu tự túc (theo Hotcourses); học bổng dự án có miễn học phí
+- Hạn nộp: Theo từng học bổng dự án
+- Nguồn: [1](https://www.newcastle.edu.au/research/centre/csp), [2](https://mailman.sydney.edu.au/pipermail/asa/Week-of-Mon-20250303/007215.html), [3](https://www.hotcoursesabroad.com/study/course/australia/phd-doctor-of-philosophy-physics/58291466/program.html)
+
+### [PhD Physics – Space Physics Research Group (University of Otago)](https://www.otago.ac.nz/physics/postgraduate/postgraduate-degrees/phd) — PhD vào thẳng
+
+University of Otago, Department of Physics (Dunedin, NZL).
+
+- Bằng: PhD · 3 năm · Tiếng Anh
+- Học phí: Học bổng University of Otago Doctoral Scholarship (stipend + miễn học phí; quốc tế có điều kiện riêng)
+- Hạn nộp: Đợt chung 2026: 31/01/2026; nhận hồ sơ quanh năm
+- Học bổng: [University of Otago Doctoral Scholarship](https://otago.ac.nz/physics/study/scholarships-and-prizes) — chưa rõ
+- Nguồn: [1](https://www.otago.ac.nz/physics/postgraduate/postgraduate-degrees/phd), [2](https://blogs.otago.ac.nz/physicsnews/?p=886), [3](https://www.otago.ac.nz/postgraduate-study/research-opportunities/the-effect-of-solar-tsunamis-on-new-zealands-energy-grid)
+
+### [NASSP – National Astrophysics and Space Science Programme (Honours & MSc)](https://science.uct.ac.za/nassp)
+
+University of Cape Town (NASSP coordinating node) (Cape Town, ZAF, coordinator); North-West University (Potchefstroom, ZAF, partner); University of KwaZulu-Natal (Durban, ZAF, partner).
+
+- Bằng: Honours / MSc · Honours 1 năm; MSc 2 năm · Tiếng Anh
+- Học phí: Bursary toàn phần cho công dân/thường trú Nam Phi
+- Hạn nộp: Honours: khoảng cuối tháng 8 – giữa tháng 9; MSc: khoảng 30/06 (theo các đợt trước)
+- Nguồn: [1](https://science.uct.ac.za/nassp), [2](https://nassp.ukzn.ac.za/programmes/), [3](https://www.saao.ac.za/opportunities/bursaries-scholarships-study-programmes/)
+
+### [Geophysics & Space Physics – MS / PhD (UCLA EPSS)](https://grad.ucla.edu/programs/physical-sciences/earth-planetary-and-space-sciences-department/geophysics-space-physics)
+
+UCLA, Earth, Planetary, and Space Sciences (Los Angeles, USA).
+
+- Bằng: MS / PhD · MS 2 năm; PhD khoảng 5 năm · Tiếng Anh
+- Học phí: Chưa rõ (trang chương trình không nêu)
+- Hạn nộp: Khoá Fall 2027: 01/01/2027 (không cần GRE)
+- Nguồn: [1](https://grad.ucla.edu/programs/physical-sciences/earth-planetary-and-space-sciences-department/geophysics-space-physics), [2](https://old.epss.ucla.edu/graduate/admissions/), [3](https://www.space.ucla.edu/esp-prospective-students)
+
+### [Physics MS / PhD – space physics at the Space Science Center (UNH)](https://www.unh.edu/program/doctor-philosophy/physics)
+
+University of New Hampshire (Durham, NH, USA).
+
+- Bằng: MS / PhD · MS 1–2 năm; PhD tuỳ · Tiếng Anh
+- Học phí: Học viên PhD thường được nhận teaching assistantship; phí hồ sơ 65 USD
+- Hạn nộp: Tạm dừng tuyển Fall 2026; nhận hồ sơ cho Fall 2027
+- Nguồn: [1](https://www.unh.edu/program/doctor-philosophy/physics), [2](https://www.unh.edu/ceps/physics-astronomy/graduate-program-information), [3](https://ceps.unh.edu/physics-astronomy/graduate/graduate-program-faqs)
 
 ## Không đưa lên bản đồ (187)
 

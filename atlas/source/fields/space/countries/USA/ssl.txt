@@ -1,0 +1,38 @@
+@inst UC Berkeley — Space Sciences Laboratory (SSL)
+city: berkeley
+type: university
+url: https://www.ssl.berkeley.edu/
+research: Heliophysics và geospace: Parker Solar Probe FIELDS, THEMIS, MAVEN, ICON, Wind, STEREO; magnetic reconnection, solar flares (X-ray), aurora imaging; vận hành nhiệm vụ (MOS).
+coverage: partial
+structure: Organized Research Unit; mảng Sun–Heliophysics và Earth–Geospace (cùng astrophysics, planetary).
+structureUrl: https://www.ssl.berkeley.edu/full-directory
+scope: Chỉ những nhà khoa học space physics/heliophysics thấy trong SSL Full Directory qua kết quả tìm kiếm; directory gộp cả astrophysics nên chưa lọc đầy đủ.
+
+#unit Heliophysics & Geospace
+parent: SSL
+topics: Heliosphere & solar wind, Solar physics, Magnetospheric physics, Space plasma & space weather
+url: https://www.ssl.berkeley.edu/full-directory
+src: https://www.ssl.berkeley.edu/full-directory
+p: Stuart Bale | Professor of Physics
+p: Phyllis Whittlesey | Associate Director of Solar and Heliophysics
+p: Christopher Chaston | Research Physicist
+p: David Mitchell | Research Physicist
+p: Marit Oieroset | Research Physicist
+p: Stephen Mende | Research Physicist
+p: Andreas Keiling | Research Physicist
+p: Hugh Hudson | Research Physicist
+p: Mitsuo Oka | Associate Research Physicist
+p: Benjamin Lynch | Associate Research Physicist
+p: Arthur Hull | Assistant Research Physicist
+p: Milo Buitrago-Casas | Assistant Research Physicist
+p: John Bonnell | Project Physicist
+p: Trevor Bowen | Research Scientist
+p: Samuel Walton | Research Scientist
+p: David Anderson | Research Scientist
+p: Christina Lee | Associate Researcher
+p: Thomas Immel | Researcher (ICON PI)
+p: Abigail Azari | Post-Doctoral Scholar
+p: Krushna Chandra Barik | Postdoctoral Scholar
+p: Kyung-Eun Choi | Postdoctoral Researcher
+p: Wenwen Wei | Postdoctoral Researcher
+

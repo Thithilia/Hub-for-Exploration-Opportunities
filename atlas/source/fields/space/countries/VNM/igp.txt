@@ -1,0 +1,22 @@
+@inst Viện Vật lý Địa cầu — Vietnam Academy of Science and Technology (VAST)
+city: hanoi
+type: institute
+url: https://igp-vast.vn/
+research: Ionosphere xích đạo (equatorial ionization anomaly), TEC từ mạng GPS liên tục, ionospheric scintillation, foF2 (Phủ Thụy), magnetic storms; hợp tác với LPP (Pháp).
+coverage: partial
+structure: Nhóm nghiên cứu tầng điện ly, Institute of Geophysics, VAST.
+structureUrl: https://vjs.ac.vn/index.php/jse/article/download/8714/pdf/36563
+scope: Các tác giả Institute of Geophysics trong các bài báo về TEC/ionosphere (2014–2016).
+
+#unit Ionosphere research
+parent: Institute of Geophysics
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://hal.sorbonne-universite.fr/hal-01484667v1/document
+src: https://hal.sorbonne-universite.fr/hal-01484667v1/document
+p: Lê Huy Minh | Researcher (group lead)
+p: Trần Thị Lan | Researcher
+p: Nguyễn Chiến Thắng | Researcher
+p: Lê Trường Thanh | Researcher
+p: Nguyễn Hà Thành | Researcher
+p: Phạm Thị Thu Hồng | Researcher
+

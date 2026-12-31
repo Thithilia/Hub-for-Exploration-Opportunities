@@ -1,0 +1,19 @@
+@inst Università della Calabria — Space plasma physics
+city: rende
+type: university
+url: https://www.unical.it/
+research: Turbulence trong solar wind và magnetosphere, mô phỏng kinetic/Vlasov, anomalous transport, energetic particles, space weather.
+coverage: leaders
+structure: Dipartimento di Fisica; hợp tác với CNR-ISTP.
+structureUrl: https://agenda.enea.it/event/1078/contributions/3733/attachments/1067/2996/SERVIDIO_CIP.pdf
+scope: Chỉ giáo sư nêu ở nguồn chính thức (trang giảng viên Unical, hội thảo ENEA, seminar UniTN).
+
+#unit Space plasma physics
+parent: Dipartimento di Fisica
+topics: Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics
+url: https://www.unical.it/
+src: https://unical.it/storage/teachers/gAAAAABkFES6u94V8-ZjtazJHW6nnDE4SixpmzXCzatyw58BCVvYvt-vFrOlRgz_Tk0KkUTowIBZvQ_1I8TRYeXHC288Tp2dzQ==?lang=en
+p: Gaetano Zimbardo | Full Professor of Space Physics
+p: Vincenzo Carbone | Professor
+p: Sergio Servidio | Professor
+

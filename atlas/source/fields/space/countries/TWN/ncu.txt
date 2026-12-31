@@ -1,0 +1,19 @@
+@inst National Central University — Department of Space Science and Engineering
+city: taoyuan
+type: university
+url: https://www.ss.ncu.edu.tw/
+research: Upper atmosphere, ionosphere (FORMOSAT, Compact Ionospheric Probe), magnetosphere, heliophysics, planetary science, space plasma, CubeSats.
+coverage: leaders
+structure: Department thành lập 1990 (Ph.D. Space Science đầu tiên ở Đài Loan); hợp nhất 2020.
+structureUrl: https://www.ss.ncu.edu.tw/p/412-1020-2091.php?Lang=en
+scope: Trang Personnel tiếng Anh báo 404; chỉ giáo sư nêu ở nguồn khác của trường.
+
+#unit Space Science faculty
+parent: NCU
+topics: Ionosphere, thermosphere & aurora, Planetary space physics, Space plasma & space weather
+url: https://www.ss.ncu.edu.tw/
+src: https://www.ss.ncu.edu.tw/Personnel/Jointly-appointed/index.html
+p: Wing-Huen Ip | Professor, Academician of Academia Sinica
+p: Loren Chang | Distinguished Professor
+p: Chi-Kuang Chao | Professor (space payload & ionospheric physics)
+

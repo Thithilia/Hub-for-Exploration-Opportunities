@@ -1,0 +1,19 @@
+@inst Kyoto University — Graduate School of Science (solar & geospace physics)
+city: kyoto
+type: university
+url: https://www.kwasan.kyoto-u.ac.jp/
+research: Solar physics (Kwasan & Hida Observatories), solar–astrophysical plasma, ionosphere/thermosphere (geophysics).
+coverage: leaders
+structure: Kwasan and Hida Observatories và Department of Geophysics, Graduate School of Science.
+structureUrl: https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html
+scope: Chỉ người nêu trong danh sách PSTEP.
+
+#unit Solar & geospace physics
+parent: Graduate School of Science
+topics: Solar physics, Ionosphere, thermosphere & aurora
+url: https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html
+src: https://www.isee.nagoya-u.ac.jp/pstep/organization_en-3-2@lang=en.html
+p: Kiyoshi Ichimoto | Solar physics (PSTEP A02 PI)
+p: Kazunari Shibata | Solar and astrophysical plasma
+p: Akinori Saito | Researcher (ionosphere/upper atmosphere)
+

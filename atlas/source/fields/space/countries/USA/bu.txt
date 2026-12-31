@@ -1,0 +1,100 @@
+@inst Boston University — Center for Space Physics (CSP)
+city: boston
+type: university
+url: https://www.bu.edu/csp/
+research: Heliospheric physics (heliosphere–interstellar medium), magnetospheric physics & radiation belts, numerical space plasma physics, upper atmosphere & ionosphere (all-sky imagers), planetary & cometary atmospheres, instrumentation (CubeSats).
+coverage: full
+structure: Trung tâm liên khoa (Astronomy, ECE, Mechanical Engineering); Director Joshua Semeter.
+structureUrl: https://www.bu.edu/csp/profiles
+scope: Profile directory của CSP (bỏ nhân viên tài chính/hành chính); thành viên liên kết bên ngoài giữ nguyên ghi chú.
+
+#unit CSP members
+parent: Boston University
+topics: Magnetospheric physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Space plasma & space weather, Planetary space physics
+url: https://www.bu.edu/csp/profiles
+src: https://www.bu.edu/csp/profiles
+p: Omakshi Agiwal | Research Scientist
+p: Ashley Antony Gomez | Graduate Student
+p: Emil Atz | Research Scientist
+p: Jesse Batson | Research Assistant
+p: Jeffrey Baumgardner | Senior Research Scientist
+p: Dolon Bhattacharyya | Member (trang không ghi chức danh)
+p: Thomas Bifano | Professor of Mechanical Engineering
+p: Luisa Capannolo | Research Scientist
+p: Rui Chen | Research Scientist
+p: John Clarke | Professor Emeritus of Astronomy
+p: Drew Coffin | Postdoctoral Associate
+p: Cadin Connor | Graduate Student
+p: Alexandra Cramer | Graduate Student
+p: Nancy Crooker | Research Professor Emerita of Astronomy
+p: Alec Daly | Postdoctoral Associate
+p: Katherine Davidson | Postdoctoral Associate
+p: Joaquín Díaz Peña | Graduate Student
+p: Yakov Dimant | Senior Research Scientist
+p: Chuanfei Dong | Assistant Professor, Astronomy
+p: Senbei Du | Research Scientist
+p: Samuel Evans | Research Fellow
+p: Marianna Felici | Senior Research Scientist
+p: Ted Fritz | Professor Emeritus of Astronomy
+p: Longzhi Gan | Research Scientist
+p: Jiawei Gao | Postdoctoral Associate
+p: Candace Gray | Research Scientist
+p: Alex Green | Postdoctoral Associate
+p: Nicholas Gross | Senior Research Scientist
+p: Kerry Hensley | Member (trang không ghi chức danh)
+p: Michael Hirsch | Research Scientist
+p: Sheng Huang | Graduate Student
+p: Ziyu Huang | Postdoctoral Associate
+p: W. Clem Karl | Chair and Professor, Electrical and Computer Engineering
+p: Hoyoung Kim | Postdoctoral Associate
+p: Myeong Joon Kim | Research Scientist
+p: Ronald Knepper | Professor of Electrical and Computer Engineering
+p: Marc Kornbleuth | Research Scientist
+p: Meghan Lemay | Graduate Student
+p: Wen Li | Associate Professor of Astronomy
+p: Xinmin Li | Postdoctoral Associate
+p: William Longley | Member (trang không ghi chức danh)
+p: Qianli Ma | Senior Research Scientist
+p: Carlos Martinis | Research Assistant Professor of Astronomy
+p: Majd Mayyasi | Senior Research Scientist
+p: Michael Mendillo | Professor of Astronomy
+p: Adam Michael | Member (trang không ghi chức danh)
+p: Jesse Miller | Research Scientist
+p: Luke Moore | Research Assistant Professor of Astronomy
+p: Ray Nagem | Associate Professor of Mechanical Engineering
+p: Van Naldoza | Graduate Student
+p: Clara Narvaez | Research Fellow
+p: Toshi Nishimura | Associate Professor of Astronomy
+p: Niloufar Nowrouzi | Postdoctoral Associate
+p: Connor O'Brien | Graduate Student
+p: Merav Opher | Professor of Astronomy
+p: Meers Oppenheim | Professor of Astronomy
+p: Catriana Paw U | Graduate Student
+p: Phillip Phipps | Member (trang không ghi chức danh)
+p: Erick Powell | Graduate Student
+p: Murong Qin | Research Scientist
+p: Ramiz Qudsi | Research Scientist
+p: Matthew Rutala | Graduate Student
+p: William Saunders | Graduate Student
+p: Carl Schmidt | Research Assistant Professor of Astronomy
+p: Joshua Semeter | Professor of Electrical and Computer Engineering; Director of CSP
+p: Simin Shekarpaz | Postdoctoral Associate
+p: Xiaochen Shen | Research Scientist
+p: George Siscoe | Research Professor Emeritus of Astronomy
+p: Nithin Sivadas | Member (trang không ghi chức danh)
+p: Steven Smith | Senior Research Scientist
+p: Yudai Suzuki | Postdoctoral Fellow
+p: Judit Szente | Research Scientist
+p: Patrick Tamburo | Graduate Student
+p: Bartholomeus Van Der Holst | Senior Research Scientist
+p: Marissa Vogt | Senior Research Scientist
+p: Brian Walsh | Associate Professor of Mechanical Engineering
+p: Liang Wang | Senior Research Scientist
+p: Paul Withers | Professor of Astronomy; Chair of Astronomy
+p: Joei Wroten | Research Fellow
+p: Quanzhi Ye | Visiting Researcher
+p: Waqar Younas | Research Scientist
+p: Chi Zhang | Research Scientist
+p: Wei Zhang | Graduate Student
+p: Hongyang Zhou | Research Scientist
+

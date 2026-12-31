@@ -1,0 +1,13 @@
+@country CAN
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf
+@city calgary | Calgary | -114.13, 51.08
+@city edmonton | Edmonton | -113.53, 53.52
+@city saskatoon | Saskatoon | -106.63, 52.13
+@city fredericton | Fredericton | -66.64, 45.95
+@city toronto | Toronto | -79.5, 43.77
+@city london_on | London, ON | -81.27, 43.01 | -6, 6
+@city ottawa | Ottawa | -75.7, 45.4
+@city athabasca | Athabasca | -113.28, 54.72

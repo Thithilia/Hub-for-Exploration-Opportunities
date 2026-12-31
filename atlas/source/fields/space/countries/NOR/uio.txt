@@ -1,0 +1,18 @@
+@inst University of Oslo — Plasma and Space Physics
+city: oslo
+type: university
+url: https://www.mn.uio.no/fysikk/english/research/groups/plasma/
+research: Ionospheric plasma instabilities và turbulence ở vùng cực, space weather, sounding rockets (ICI series), Swarm, GNSS scintillation; host 4DSpace Strategic Research Initiative.
+coverage: full
+structure: Section for Plasma and Space Physics, Department of Physics.
+structureUrl: https://www.mn.uio.no/fysikk/english/research/groups/plasma/
+scope: Danh sách thành viên theo trang nhóm; trang không ghi chức danh.
+
+#unit Plasma and Space Physics (4DSpace)
+parent: Department of Physics
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.mn.uio.no/fysikk/english/research/groups/plasma/
+src: https://www.mn.uio.no/fysikk/english/research/groups/plasma/
+note: Wojciech J. Miloch là người liên hệ của nhóm.
+pp: Chưa rõ chức danh (nguồn không phân loại) | Wojciech J. Miloch; Lasse Clausen; Jøran Idar Moen; Yaqi Jin; Daria Kotova; Espen Trondsen; Jonas Birkeland Carlsen; Gaute Arnesson Holen; Eloi Paul Etienne Martaille Richard; Rinku Mishra; Anders Johan Eklund; Sayan Adhikari; Jan Kenneth Bekkeng; Per Høeg; Hans Laszlo Pecseli; Johan Emilian Moan; Arne Pedersen; Jan Anstein Holtet; Arne Dahlback; Nicholas Ssessanga
+

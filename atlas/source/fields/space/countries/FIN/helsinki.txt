@@ -1,0 +1,62 @@
+@inst University of Helsinki — Space Physics Research
+city: helsinki
+type: university
+url: https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics/space-physics
+research: Sun–Earth physics và space weather: coronal và heliospheric modelling (EUHFORIA), CMEs, radiation belts, global hybrid-Vlasov simulation Vlasiator; dữ liệu từ ESA/NASA spacecraft.
+coverage: full
+structure: Nhóm thuộc Department of Physics (Kumpula); host Finnish Centre of Excellence in Research of Sustainable Space; chung giáo sư với FMI.
+structureUrl: https://blogs.helsinki.fi/spacephysics/personnel/
+scope: Danh sách theo trang Personnel chính thức của nhóm (không gồm cựu thành viên).
+
+#unit Space Physics Research Group
+parent: University of Helsinki
+topics: Magnetospheric physics, Heliosphere & solar wind, Solar physics, Space plasma & space weather
+url: https://blogs.helsinki.fi/spacephysics/personnel/
+src: https://blogs.helsinki.fi/spacephysics/personnel/
+p: Minna Palmroth | Professor in computational space physics (joint with FMI)
+p: Emilia Kilpua | Professor
+p: Adnane Osmane | Associate Professor
+p: Lucile Turc | Associate Professor
+p: Hannu Koskinen | Emeritus
+p: Matti Ala-Lahti | Academy Research Fellow
+p: Eleanna Asvestari | Academy Research Fellow
+p: Stephan Heinemann | Academy Research Fellow
+p: Ranadeep Sarkar | Academy Research Fellow
+p: Urs Ganse | University researcher
+p: Simon Good | University researcher
+p: Sanni Hoilijoki | University researcher
+p: Patrick Kilian | University researcher
+p: Jens Pomoell | University researcher
+p: Daniel Price | University researcher
+p: Markku Alho | Post-doc
+p: Farhad Daei | Post-doc
+p: Souhail Dahani | Post-doc
+p: Liam Edwards | Post-doc
+p: George Greenyer | Post-doc
+p: Milla Kalliokoski | Post-doc
+p: Jonah Klowss | Post-doc
+p: Luke Majury | Post-doc
+p: Joshua Pettit | Post-doc
+p: Dovile Rasinskaite | Post-doc
+p: Mattia Sangalli | Post-doc
+p: Jonas Suni | Post-doc
+p: Andreas Wagner | Post-doc
+p: Abiyot Workayehu | Post-doc
+p: Ivan Zaitsev | Post-doc
+p: Dani Adham | PhD student
+p: Ezgi Gulay | PhD student
+p: Veeti Haaja | PhD student
+p: Emil Hotti | PhD student
+p: Anjana Ramiya Jegadeeshbabu | PhD student
+p: Venla Koikkalainen | PhD student
+p: Leo Kotipalo | PhD student
+p: Veera Lipsanen | PhD student
+p: Mirja Ojuva | PhD student
+p: Christopher O’Sullivan | PhD student
+p: Lauri Pänkäläinen | PhD student
+p: Julia Ruohotie | PhD student
+p: Kasper Siilin | PhD student
+p: Juska Soljento | PhD student
+p: Saara Takala | PhD student
+p: Tao Shi | PhD student
+

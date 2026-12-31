@@ -4008,6 +4008,333 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Shanghai Jiao Tong University — Tsung-Dao Lee Institute (TDLI)",
+     "type": "university",
+     "research": "Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.",
+     "url": "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member",
+     "scopeNote": "Danh bạ bộ phận thiên văn và vật lý thiên văn của TDLI. Đã gộp ba tên lặp ở phần lãnh đạo. Còn rà các nhóm ngoài viện và nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Nghiên cứu và thiết bị",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.",
+       "url": "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dong Lai",
+          "role": "Giáo sư (T. D. Lee Chair Professor, Division Head)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41258/dong-lai"
+         },
+         {
+          "name": "Jie Zhang",
+          "role": "Giáo sư (T. D. Lee Chair Professor, Director)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41215/jie-zhang"
+         },
+         {
+          "name": "Yipeng Jing",
+          "role": "Giáo sư (T. D. Lee Chair Professor, Division Head)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41225/yipeng-jing"
+         },
+         {
+          "name": "Liejia Qian",
+          "role": "Nghiên cứu viên xuất sắc (Distinguished Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41270/liejia-qian"
+         },
+         {
+          "name": "Pengjie Zhang",
+          "role": "Nghiên cứu viên xuất sắc (Distinguished Fellow, Deputy Division Head)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41259/pengjie-zhang"
+         },
+         {
+          "name": "Xiaohu Yang",
+          "role": "Nghiên cứu viên xuất sắc (Distinguished Fellow, Deputy Director)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41272/xiaohu-yang"
+         },
+         {
+          "name": "Zhengming Sheng",
+          "role": "Nghiên cứu viên xuất sắc (Distinguished Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41269/zhengming-sheng"
+         },
+         {
+          "name": "Fabo Feng",
+          "role": "Nghiên cứu viên thường trực (Tenured Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41220/fabo-feng"
+         },
+         {
+          "name": "Ying Zu",
+          "role": "Nghiên cứu viên thường trực (Tenured Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40984/ying-zu"
+         },
+         {
+          "name": "Yosuke Mizuno",
+          "role": "Nghiên cứu viên thường trực (Tenured Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41219/yosuke-mizuno"
+         },
+         {
+          "name": "Darius Modirrousta-Galian",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/42602/darius-modirrousta-galian"
+         },
+         {
+          "name": "Hao Zhou",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41271/hao-zhou"
+         },
+         {
+          "name": "Jieshuang Wang",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41275/jieshuang-wang"
+         },
+         {
+          "name": "Longqing Yi",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40681/longqing-yi"
+         },
+         {
+          "name": "Masahiro Ogihara",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41206/masahiro-ogihara"
+         },
+         {
+          "name": "Mengtao Tang",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43985/mengtao-tang"
+         },
+         {
+          "name": "Xianyu Tan",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40675/xianyu-tan"
+         },
+         {
+          "name": "Yipeng Wu",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40981/yipeng-wu"
+         },
+         {
+          "name": "Zhen Pan",
+          "role": "Nghiên cứu viên theo diện xét biên chế (Tenure-track Fellow)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40678/zhen-pan"
+         },
+         {
+          "name": "Haijiao Jiang",
+          "role": "Nghiên cứu viên (Associate Scientist of JUST)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44367/haijiao-jiang"
+         },
+         {
+          "name": "Kai Yang",
+          "role": "Nghiên cứu viên (Assistant Scientist of JUST)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/45623/kai-yang"
+         },
+         {
+          "name": "Pengfei Zhu",
+          "role": "Nghiên cứu viên (Associate Scientist of Experimental Platform for Laboratory Astrophysics)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40966/pengfei-zhu"
+         },
+         {
+          "name": "Qinghui Sun",
+          "role": "Nghiên cứu viên (Associate Scientist of JUST)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40941/qinghui-sun"
+         },
+         {
+          "name": "Xianzhong Zheng",
+          "role": "Nghiên cứu viên (Senior Scientist of JUST)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40950/xianzhong-zheng"
+         },
+         {
+          "name": "Xiaojun Huang",
+          "role": "Nghiên cứu viên (Scientist of Experimental Platform for Laboratory Astrophysics)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40962/xiaojun-huang"
+         },
+         {
+          "name": "Xulei Ge",
+          "role": "Nghiên cứu viên (Assistant Scientist of Experimental Platform for Laboratory Astrophysics)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40969/xulei-ge"
+         },
+         {
+          "name": "Yizhou Gu",
+          "role": "Nghiên cứu viên (Assistant Scientist of Jiaotong University Spectroscopic Telescope JUST)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40960/yizhou-gu"
+         },
+         {
+          "name": "Peng Yuan",
+          "role": "Kỹ sư (Engineer of Experimental Platform for Laboratory Astrophysics)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40959/peng-yuan"
+         },
+         {
+          "name": "Umut Mahmut",
+          "role": "Kỹ sư (Assistant Engineer)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/42439/umut-mahmut"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Nghiên cứu sau tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Vật lý thiên văn, vũ trụ học, sao và thiên hà, quang phổ và vật lý thiên văn thực nghiệm.",
+       "url": "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cong Zhou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/45941/cong-zhou"
+         },
+         {
+          "name": "Guangwei Wang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/45621/guangwei-wang"
+         },
+         {
+          "name": "Guangzhou Guo",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43064/guangzhou-guo"
+         },
+         {
+          "name": "Hong-Yi Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40973/hong-yi-zhang"
+         },
+         {
+          "name": "Jinglong Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43048/jinglong-liu"
+         },
+         {
+          "name": "Jun Yan Lau",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/42240/jun-yan-lau"
+         },
+         {
+          "name": "Kangrou Guo",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41158/kangrou-guo"
+         },
+         {
+          "name": "Meng Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44529/meng-zhang"
+         },
+         {
+          "name": "Panfei Geng",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40956/panfei-geng"
+         },
+         {
+          "name": "Qingcang Shui",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/45974/qingcang-shui"
+         },
+         {
+          "name": "Rishabh Singh Teja",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44117/rishabh-singh-teja"
+         },
+         {
+          "name": "Run Wen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43060/run-wen"
+         },
+         {
+          "name": "Sandeep Kumar Mondal",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43056/sandeep-kumar-mondal"
+         },
+         {
+          "name": "Sergio Hernández Cadena",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40979/sergio-hernández-cadena"
+         },
+         {
+          "name": "Shiming Gu",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/46167/shiming-gu"
+         },
+         {
+          "name": "Shuo Huang",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/45609/shuo-huang"
+         },
+         {
+          "name": "Tamami Okamoto",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43052/tamami-okamoto"
+         },
+         {
+          "name": "Thomas Baycroft",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44377/thomas-baycroft"
+         },
+         {
+          "name": "Xiaotian Xu",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44502/xiaotian-xu"
+         },
+         {
+          "name": "Xiaowei Duan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41309/xiaowei-duan"
+         },
+         {
+          "name": "Xiaozhou Zou",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44597/xiaozhou-zou"
+         },
+         {
+          "name": "Yanhong Lai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/40952/yanhong-lai"
+         },
+         {
+          "name": "Yehui Hou",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/43828/yehui-hou"
+         },
+         {
+          "name": "Yingzhong Xu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/44121/yingzhong-xu"
+         },
+         {
+          "name": "Yiwei Bao",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/20591/yiwei-bao"
+         },
+         {
+          "name": "Zhiqiang Miao",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41019/zhiqiang-miao"
+         },
+         {
+          "name": "Zhuowen Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (T.D.Lee Postdoctoral Scholar)",
+          "url": "https://tdli.sjtu.edu.cn/en/people/41279/zhuowen-zhang"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tdli.sjtu.edu.cn/en/research/astronomy-and-astrophysics-division/member"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },

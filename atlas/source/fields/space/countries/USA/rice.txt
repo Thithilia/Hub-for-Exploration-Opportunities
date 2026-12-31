@@ -1,0 +1,19 @@
+@inst Rice University — Space Plasma Physics (Department of Physics and Astronomy)
+city: houston
+type: university
+url: https://physics.rice.edu/
+research: Magnetospheric physics & space weather, radiation belt electron dynamics theory, solar physics; Rice Space Institute.
+coverage: leaders
+structure: Department of Physics and Astronomy; Rice Space Institute.
+structureUrl: https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics
+scope: Người nêu trong tin chính thức Rice và hồ sơ UCAR.
+
+#unit Space plasma & solar physics
+parent: Department of Physics and Astronomy
+topics: Magnetospheric physics, Solar physics, Space plasma & space weather
+url: https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics
+src: https://news.rice.edu/news/2024/rice-experts-available-discuss-space-exploration-and-related-topics
+p: David Alexander | Professor, Director Rice Space Institute (solar physics)
+p: Patricia Reiff | Professor (magnetospheric physics, space weather)
+p: Anthony Chan | Professor (radiation belt theory)
+

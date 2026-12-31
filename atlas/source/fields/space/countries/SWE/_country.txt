@@ -1,0 +1,8 @@
+@country SWE
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.irf.se/en/kontakt/
+@city kiruna | Kiruna | 20.22, 67.86
+@city uppsala | Uppsala | 17.64, 59.86
+@city stockholm | Stockholm | 18.07, 59.35

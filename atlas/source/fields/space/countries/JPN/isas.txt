@@ -1,0 +1,21 @@
+@inst JAXA — Institute of Space and Astronautical Science (ISAS), Department of Solar System Sciences
+city: sagamihara
+type: institute
+url: https://www.isas.jaxa.jp/en/about/organization/solarsystem.html
+research: Space plasma physics, solar physics (SOLAR-C), magnetospheric & ionospheric physics, planetary atmospheres; particle analyzers (Arase, BepiColombo Mio), sounding rockets.
+coverage: partial
+structure: Department of Solar System Sciences; giảng dạy qua SOKENDAI (Department of Space and Astronautical Science, 75 faculty).
+structureUrl: https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html
+scope: Chỉ giảng viên SOKENDAI ngành Solar system science có hướng space plasma/upper atmosphere (bỏ planetary geology, astrobiology).
+
+#unit Solar system science — space plasma & upper atmosphere
+parent: Department of Solar System Sciences
+topics: Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html
+src: https://www.isas.jaxa.jp/sokendai/e/about/staff/solar_system.html
+p: Takeshi Takashima | Professor (high-energy particle detectors)
+p: Takehiko Satoh | Professor (planetary atmospheres)
+p: Kazushi Asamura | Associate Professor (particle analyzers, planetary magnetospheres)
+p: Takumi Abe | Associate Professor (ionospheric plasma, sounding rockets)
+p: Go Murakami | Associate Professor
+

@@ -1,0 +1,509 @@
+{
+ "cities": [
+  {
+   "id": "calgary",
+   "city": "Calgary",
+   "coordinates": [
+    -114.13,
+    51.08
+   ],
+   "institutions": [
+    {
+     "name": "University of Calgary — Space Physics / Auroral Imaging Group (AIG)",
+     "type": "university",
+     "research": "Auroral imaging (THEMIS ASI, TREx, RISR-C), riometers, STEVE, spacecraft electrodynamics instruments (Swarm EFI), geospace dynamics.",
+     "url": "https://ucalgary.ca/aurora",
+     "coverage": "leaders",
+     "structure": "Department of Physics and Astronomy, Faculty of Science; AIG 16–25 người.",
+     "structureUrl": "https://cumming.ucalgary.ca/news/summer-job-launched-award-winning-career-space-physics",
+     "scopeNote": "Chỉ lãnh đạo nhóm nêu trong tin tức chính thức của UCalgary.",
+     "units": [
+      {
+       "name": "Auroral Imaging Group / Space Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://ucalgary.ca/aurora",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eric Donovan",
+          "role": "Professor, Director of the Auroral Imaging Group",
+          "url": "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+         },
+         {
+          "name": "Emma Spanswick",
+          "role": "Co-director AIG, Canada Research Chair in Geospace Dynamics and Space Plasma Physics",
+          "url": "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+         },
+         {
+          "name": "David Knudsen",
+          "role": "Professor, Head of Department of Physics and Astronomy (spacecraft instruments, auroral electrodynamics)",
+          "url": "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+         },
+         {
+          "name": "Darren Chaddock",
+          "role": "Senior Software Architect (AIG)",
+          "url": "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+         },
+         {
+          "name": "Susan Skone",
+          "role": "Professor, Geomatics Engineering (GDC-G partner)",
+          "url": "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "edmonton",
+   "city": "Edmonton",
+   "coordinates": [
+    -113.53,
+    53.52
+   ],
+   "institutions": [
+    {
+     "name": "University of Alberta — Space and Plasma Physics",
+     "type": "university",
+     "research": "Solar–terrestrial coupling, ULF waves và Van Allen radiation belts (CARISMA magnetometers), wave-particle interactions, kinetic plasma simulation, ML cho space physics.",
+     "url": "https://ualberta.ca/physics/research/space-physics",
+     "coverage": "full",
+     "structure": "Department of Physics; nhóm Space and Plasma Physics.",
+     "structureUrl": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf",
+     "scopeNote": "Danh sách theo brochure Space and Plasma Physics 2026 (gồm cả theoretical plasma).",
+     "units": [
+      {
+       "name": "Space and Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Planetary space physics",
+       "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Mann",
+          "role": "Professor (Experimental & Theoretical Space Physics)",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Abigail Azari",
+          "role": "Assistant Professor (Space Physics, Planetary Science, Machine Learning)",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Yangyang Shen",
+          "role": "Assistant Professor (Space Plasma Physics & Space Weather)",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Richard Sydora",
+          "role": "Professor (reconnection, particle acceleration, kinetic simulation)",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Wojciech Rozmus",
+          "role": "Professor (Theoretical & Computational Plasma Physics)",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Darcy Cordell",
+          "role": "Adjunct Professor",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         },
+         {
+          "name": "Andy Kale",
+          "role": "Faculty Service Officer",
+          "url": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "saskatoon",
+   "city": "Saskatoon",
+   "coordinates": [
+    -106.63,
+    52.13
+   ],
+   "institutions": [
+    {
+     "name": "University of Saskatchewan — Institute of Space and Atmospheric Studies (ISAS)",
+     "type": "university",
+     "research": "SuperDARN Canada (HF radar), ionosphere–magnetosphere electrodynamics, plasma measurements từ vệ tinh và mặt đất, space weather & aurora; ngoài ra atmospheric remote sensing (OSIRIS).",
+     "url": "https://artsandscience.usask.ca/physics/research/groups/isas.php",
+     "coverage": "partial",
+     "structure": "Viện STP & atmospheric science lớn nhất Canada, Department of Physics and Engineering Physics; ~40 người.",
+     "structureUrl": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php",
+     "scopeNote": "Chỉ các giáo sư ISAS làm space physics (bỏ nhóm atmospheric).",
+     "units": [
+      {
+       "name": "Space physics (SuperDARN & ionosphere)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Engineering Physics",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kathryn McWilliams",
+          "role": "Professor (SuperDARN)",
+          "url": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php"
+         },
+         {
+          "name": "Glenn Hussey",
+          "role": "Professor (near-Earth space environment)",
+          "url": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php"
+         },
+         {
+          "name": "Sasha Koustov",
+          "role": "Professor (ionospheric electrodynamics)",
+          "url": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php"
+         },
+         {
+          "name": "Daniel Billett",
+          "role": "Assistant Professor",
+          "url": "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "fredericton",
+   "city": "Fredericton",
+   "coordinates": [
+    -66.64,
+    45.95
+   ],
+   "institutions": [
+    {
+     "name": "University of New Brunswick — Radio and Space Physics Laboratory (RSPL)",
+     "type": "university",
+     "research": "Canadian High Arctic Ionospheric Network (CHAIN: GNSS scintillation receivers, ionosondes), polar ionosphere & solar wind–magnetosphere–ionosphere coupling, E-CHAIM empirical ionosphere model, GNSS geodesy.",
+     "url": "https://www.unb.ca/faculty-staff/directory/science-fr-physics/jayachandran-pt.html",
+     "coverage": "partial",
+     "structure": "Radio and Space Physics Laboratory trong Department of Physics.",
+     "structureUrl": "https://cpaess.ucar.edu/print/pdf/node/26987",
+     "scopeNote": "Thành viên RSPL theo danh sách tác giả poster 2026 (CPAESS) và trang UNB.",
+     "units": [
+      {
+       "name": "Radio and Space Physics Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://www.unb.ca/faculty-staff/directory/science-fr-physics/jayachandran-pt.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "P. T. Jayachandran",
+          "role": "Professor, CHAIN Principal Investigator",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "Chris Watson",
+          "role": "Research Scientist",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "Richard B. Langley",
+          "role": "Researcher (GNSS)",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "Karim Meziane",
+          "role": "Researcher",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "Anton Kashcheyev",
+          "role": "Researcher",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "Alexander Koloskov",
+          "role": "Researcher",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         },
+         {
+          "name": "David Themens",
+          "role": "Adjunct Professor (University of Birmingham)",
+          "url": "https://cpaess.ucar.edu/print/pdf/node/26987"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cpaess.ucar.edu/print/pdf/node/26987"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toronto",
+   "city": "Toronto",
+   "coordinates": [
+    -79.5,
+    43.77
+   ],
+   "institutions": [
+    {
+     "name": "York University — Centre for Research in Earth and Space Science (CRESS)",
+     "type": "university",
+     "research": "Upper-atmosphere airglow & aurora, space instrumentation (WINDII on UARS, Spatial Heterodyne Spectroscopy CubeSat), upper atmosphere modeling, planetary science.",
+     "url": "https://lassonde.yorku.ca/cress/",
+     "coverage": "leaders",
+     "structure": "CRESS thuộc Lassonde School of Engineering (Department of Earth and Space Science and Engineering).",
+     "structureUrl": "https://lassonde.yorku.ca/cress/?p=13",
+     "scopeNote": "Người có trang chính thức liên quan đến upper atmosphere.",
+     "units": [
+      {
+       "name": "Upper atmosphere & space instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Lassonde School of Engineering",
+       "topics": "Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://lassonde.yorku.ca/users/gordon",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gordon Shepherd",
+          "role": "Distinguished Research Professor Emeritus (airglow, aurora, WINDII PI)",
+          "url": "https://lassonde.yorku.ca/users/gordon"
+         },
+         {
+          "name": "John Moores",
+          "role": "Associate Professor, Associate Dean Research & Graduate Studies (planetary atmospheres)",
+          "url": "https://lassonde.yorku.ca/users/gordon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lassonde.yorku.ca/users/gordon"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "london_on",
+   "city": "London, ON",
+   "coordinates": [
+    -81.27,
+    43.01
+   ],
+   "institutions": [
+    {
+     "name": "Western University — Western Meteor Physics Group",
+     "type": "university",
+     "research": "Meteoroids in the upper atmosphere: Canadian Meteor Orbit Radar (CMOR), CAMO optical system, infrasound, all-sky cameras; meteoroid environment models for NASA.",
+     "url": "https://aquarid.physics.uwo.ca/",
+     "coverage": "leaders",
+     "structure": "Department of Physics and Astronomy; Institute for Earth and Space Exploration.",
+     "structureUrl": "https://physics.uwo.ca/research/",
+     "scopeNote": "Giảng viên có trang chính thức.",
+     "units": [
+      {
+       "name": "Western Meteor Physics Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy",
+       "topics": "Planetary space physics, Ionosphere, thermosphere & aurora",
+       "url": "https://aquarid.physics.uwo.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter G. Brown",
+          "role": "Professor, Canada Research Chair Tier 1",
+          "url": "https://expertise.uwo.ca/313-peter-g-brown"
+         },
+         {
+          "name": "Denis Vida",
+          "role": "Professor (Global Meteor Network)",
+          "url": "https://expertise.uwo.ca/313-peter-g-brown"
+         },
+         {
+          "name": "Margaret Campbell-Brown",
+          "role": "Researcher",
+          "url": "https://expertise.uwo.ca/313-peter-g-brown"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://expertise.uwo.ca/313-peter-g-brown"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -6.0,
+    6.0
+   ]
+  },
+  {
+   "id": "ottawa",
+   "city": "Ottawa",
+   "coordinates": [
+    -75.7,
+    45.4
+   ],
+   "institutions": [
+    {
+     "name": "Natural Resources Canada — Geomagnetic Laboratory / Canadian Space Weather Forecast Centre",
+     "type": "institute",
+     "research": "Canadian magnetometer network, geomagnetic storm forecasts, geomagnetically induced currents in power grids & pipelines, HF/GNSS space weather impacts.",
+     "url": "https://spaceweather.gc.ca/forecast-prevision/abt-en.php",
+     "coverage": "leaders",
+     "structure": "Geomagnetic Laboratory (Ottawa) – Geomagnetic Monitoring Service và Canadian Space Weather Forecast Centre.",
+     "structureUrl": "https://geomag.nrcan.gc.ca/lab/default-en.php",
+     "scopeNote": "Tác giả Space Weather Bulletin (Geological Survey of Canada Open File 8011, năm 2015 – có thể đã cũ).",
+     "units": [
+      {
+       "name": "Canadian Space Weather Forecast Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Geomagnetic Laboratory",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://spaceweather.gc.ca/forecast-prevision/abt-en.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robyn A. D. Fiori",
+          "role": "Researcher",
+          "url": "https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf"
+         },
+         {
+          "name": "Ljubomir Nikolic",
+          "role": "Researcher",
+          "url": "https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf"
+         },
+         {
+          "name": "Larisa Trichtchenko",
+          "role": "Researcher",
+          "url": "https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf"
+         },
+         {
+          "name": "Donald Danskin",
+          "role": "Researcher",
+          "url": "https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "athabasca",
+   "city": "Athabasca",
+   "coordinates": [
+    -113.28,
+    54.72
+   ],
+   "institutions": [
+    {
+     "name": "Athabasca University — Geophysical Observatory (AUGO / AUGO II)",
+     "type": "university",
+     "research": "Subauroral observatory: proton aurora imaging, magnetometers (AUTUMN network), substorm current systems, space weather impacts on ground systems; collaboration with Nagoya ISEE.",
+     "url": "https://augo.athabascau.ca/",
+     "coverage": "leaders",
+     "structure": "Faculty of Science and Technology; hai trạm AUGO (campus) và AUGO II.",
+     "structureUrl": "https://www.athabascau.ca/news/research-and-innovation/science-and-environment/space-weather-researchers-look-through-a-human-impact-lens.html",
+     "scopeNote": "Người nêu trong tin chính thức Athabasca.",
+     "units": [
+      {
+       "name": "AUGO",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Science and Technology",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://augo.athabascau.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Connors",
+          "role": "Professor, founder & director AUGO II",
+          "url": "https://augo.athabascau.ca/"
+         },
+         {
+          "name": "Darcy Cordell",
+          "role": "Researcher",
+          "url": "https://augo.athabascau.ca/"
+         },
+         {
+          "name": "Ian Schofield",
+          "role": "Researcher",
+          "url": "https://augo.athabascau.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://augo.athabascau.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CAN",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf"
+}

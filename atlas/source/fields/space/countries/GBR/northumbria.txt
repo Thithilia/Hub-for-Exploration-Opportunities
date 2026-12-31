@@ -1,0 +1,29 @@
+@inst Northumbria University — Solar and Space Physics
+city: newcastle
+type: university
+url: https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/
+research: Solar physics (waves, reconnection, flares), solar wind turbulence, magnetosphere và radiation belts, space weather (SWIMMR).
+coverage: partial
+structure: Nhóm thuộc Department of Mathematics, Physics and Electrical Engineering.
+structureUrl: https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/
+scope: Người nêu trên các trang chính thức của nhóm (fellows, hội đồng, liên hệ).
+
+#unit Solar and Space Physics
+parent: Department of Mathematics, Physics and Electrical Engineering
+topics: Solar physics, Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind
+url: https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/
+src: https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics
+p: James McLaughlin | Professor, Group lead
+p: Jonathan Rae | Professor
+p: Clare Watt | Professor
+p: Shaun Bloomfield | Lecturer
+p: Patrick Antolin | Lecturer
+p: Charlotte Goetz | Lecturer
+p: Robert Wicks | Lecturer
+p: Richard Morton | Future Leader Fellow
+p: Luca Franci | Royal Society University Research Fellow
+p: Julia Stawarz | Royal Society University Research Fellow
+p: Andy Smith | NERC Independent Research Fellow
+p: John Coxon | STFC Ernest Rutherford Fellow
+p: Stephanie Yardley | STFC Ernest Rutherford Fellow
+

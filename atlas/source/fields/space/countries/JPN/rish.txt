@@ -1,0 +1,22 @@
+@inst Kyoto University — Research Institute for Sustainable Humanosphere (RISH)
+city: uji
+type: university
+url: https://www.rish.kyoto-u.ac.jp/
+research: Space plasma physics & simulation (wave-particle interactions, chorus), ring current & substorms, plasma wave instruments (GEOTAIL, Arase, BepiColombo), MU radar & ionosphere, space radio engineering.
+coverage: leaders
+structure: Viện tại Uji Campus; các nhóm Space Radio Engineering, Atmospheric/Ionospheric radar.
+structureUrl: https://www.s-ee.t.kyoto-u.ac.jp/en/information/laboratory/spaceradio
+scope: Giáo sư nêu trên trang lab, hồ sơ Kyoto University và ban tổ chức MU radar symposium.
+
+#unit Space plasma & space radio
+parent: RISH
+topics: Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora
+url: https://www.s-ee.t.kyoto-u.ac.jp/en/information/laboratory/spaceradio
+src: https://kdb.iimc.kyoto-u.ac.jp/profile_private/en.0b3d0251fa10513e.html
+p: Yusuke Ebihara | Professor (ring current, magnetic storms, aurora)
+p: Hiroshi Yamakawa | Professor (space radio engineering)
+p: Hirotsugu Kojima | Associate Professor (plasma wave instruments)
+p: Mamoru Yamamoto | Professor (MU radar, ionosphere)
+p: Tatsuhiro Yokoyama | Researcher (ionosphere)
+p: Yoshiharu Omura | Project Professor / Emeritus Professor (space plasma simulation)
+

@@ -1,0 +1,29 @@
+@inst Tohoku University — Planetary Plasma and Atmospheric Research Center (PPARC)
+city: sendai
+type: university
+url: https://pparc.gp.tohoku.ac.jp/
+research: Planetary magnetospheres & radio emissions (IPRT/AMATERAS, Iitate/Zao), aurora & upper atmosphere optics, Mercury exosphere (T60 Haleakalā), plasma waves (Arase PWE, Mio PWI), Hisaki EUV.
+coverage: full
+structure: Center thuộc Graduate School of Science; liên kết Solar-terrestrial Plasma Physics Laboratory (STPP) và Planetary Atmosphere Physics Laboratory (PAT).
+structureUrl: https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en
+scope: Research members theo trang PPARC Members 2026 (bỏ khách mời ngoài trường).
+
+#unit PPARC research members
+parent: Graduate School of Science
+topics: Planetary space physics, Magnetospheric physics, Ionosphere, thermosphere & aurora, Solar physics
+url: https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en
+src: https://pparc.gp.tohoku.ac.jp/about-us/member/?lang=en
+p: Fuminori Tsuchiya | Professor, Director
+p: Yasumasa Kasaba | Professor
+p: Hiroaki Misawa | Associate Professor, Director of Iitate & Zao Observatories
+p: Takeshi Sakanoi | Associate Professor
+p: Masato Kagitani | Associate Professor, Director of Haleakalā Observatory
+p: Atsushi Kumamoto | Associate Professor (STPP/PPARC)
+p: Naoki Terada | Professor (PAT/PPARC)
+p: Hiromu Nakagawa | Associate Professor (PAT/PPARC)
+p: Takeshi Kuroda | Associate Professor (PAT/PPARC)
+p: Shohei Aoki | Associate Professor (cross appointment, UTokyo)
+p: Atsushi Yamazaki | Guest Associate Professor (ISAS/JAXA)
+p: Brieuc Collet | Researcher
+p: Shoichi Okano | Emeritus Professor
+

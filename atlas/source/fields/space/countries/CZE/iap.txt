@@ -1,0 +1,48 @@
+@inst Institute of Atmospheric Physics CAS — Department of Space Physics
+city: prague
+type: institute
+url: https://okf.ufa.cas.cz/en
+research: Waves, instabilities, wave-particle interactions trong space plasma; ionosphere & magnetosphere của Trái Đất và hành tinh; solar wind turbulence; thiết bị Solar Orbiter RPW/TDS, JUICE RPWI/LFR, TARANIS IME-HF.
+coverage: full
+structure: Department of Space Physics, Ústav fyziky atmosféry AV ČR.
+structureUrl: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+scope: Danh sách 32 người theo trang Staff; chức danh trưởng/phó bộ môn lấy từ trang lưu trữ chính thức (webarchiv.lib.cas.cz) của ufa.cas.cz.
+
+#unit Department of Space Physics
+parent: IAP CAS
+topics: Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+src: https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/
+p: Ondřej Santolík | Head of the Department
+p: Jan Souček | Deputy Head of the Department
+p: Radka Balková | Staff (trang không ghi chức danh)
+p: Kateřina Barotová | Staff (trang không ghi chức danh)
+p: Praveen Kumar Basuvaraj | Staff (trang không ghi chức danh)
+p: Adam Boudouma | Staff (trang không ghi chức danh)
+p: Tomáš Formánek | Staff (trang không ghi chức danh)
+p: Benjamin Grison | Staff (trang không ghi chức danh)
+p: Mychajlo Hajoš | Staff (trang không ghi chức danh)
+p: Miroslav Hanzelka | Staff (trang không ghi chức danh)
+p: Petr Hellinger | Staff (trang không ghi chức danh)
+p: David Herčík | Staff (trang không ghi chức danh)
+p: Pavel Houfek | Staff (trang không ghi chức danh)
+p: Samia Ijaz | Staff (trang không ghi chức danh)
+p: Masafumi Imai | Staff (trang không ghi chức danh)
+p: Jiří Jánský | Staff (trang không ghi chức danh)
+p: Michaela Jírová (Arnoštová) | Staff (trang không ghi chức danh)
+p: Petr Kašpar | Staff (trang không ghi chức danh)
+p: Vavřinec Kavan | Staff (trang không ghi chức danh)
+p: Andrea Kolínská | Staff (trang không ghi chức danh)
+p: Ivana Kolmašová | Staff (trang không ghi chức danh)
+p: Radek Lán | Staff (trang không ghi chức danh)
+p: Ján Mičko | Staff (trang không ghi chức danh)
+p: Shunsuke Miyashita | Staff (trang không ghi chức danh)
+p: David Píša | Staff (trang không ghi chức danh)
+p: Martin Popek | Staff (trang không ghi chức danh)
+p: Kateřina Rosická | Staff (trang không ghi chức danh)
+p: Štěpán Štverák | Staff (trang không ghi chức danh)
+p: Koki Tachi | Staff (trang không ghi chức danh)
+p: Ulrich Taubenschuss | Staff (trang không ghi chức danh)
+p: Luděk Uhlíř | Staff (trang không ghi chức danh)
+p: Jaroslav Vojta | Staff (trang không ghi chức danh)
+

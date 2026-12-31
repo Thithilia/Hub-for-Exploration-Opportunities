@@ -1,0 +1,91 @@
+@inst Swedish Institute of Space Physics (IRF) — Kiruna
+city: kiruna
+type: institute
+url: https://www.irf.se/en/
+research: Solar system physics và space technology (ion/ENA instruments cho Mars Express, JUICE, Venus), solar-terrestrial và atmospheric research (EISCAT, meteor, aurora), Kiruna Atmospheric and Geophysical Observatory.
+coverage: full
+structure: Cơ quan nhà nước Thụy Điển, trụ sở ở Kiruna, có văn phòng ở Uppsala, Umeå và Lund; 3 research programmes và observatory.
+structureUrl: https://irf.se/en/about-irf/organisation/
+scope: Danh sách người theo trang Contact chính thức của IRF (chia theo programme), không gồm bộ phận hành chính.
+
+#unit Solar System Physics and Space Technology
+parent: IRF
+topics: Planetary space physics, Magnetospheric physics, Heliosphere & solar wind
+url: https://www.irf.se/en/kontakt/
+src: https://www.irf.se/en/kontakt/
+p: Emma Alamaa | PhD Student
+p: Vesa Alatalo | Technician
+p: Stas Barabash | Deputy Director General, Professor, Head of Programme
+p: Adrian Duly | Research Engineer
+p: Andreas Edström | Engineer
+p: Yoshifumi Futaana | Associate Professor
+p: Mats Holmström | Associate Professor
+p: Leif Kalla | Programmer
+p: Stefan Karlsson | Research Engineer
+p: Máté Kerényi | Research Engineer
+p: Robert Labudda | Software Engineer
+p: Jidapa Lakronwat | PhD Student
+p: Thomas Maynadié | PhD Student, Research Engineer
+p: Ross McGarrie | Research Engineer
+p: Arjun Monga | Research Engineer
+p: Hans Nilsson | Professor
+p: Magnus Oja | Research Engineer
+p: Jonas Olsen | Research Engineer
+p: Rikard Ottemark | Research engineer
+p: Yikyeong Park | PhD Student
+p: Angèle Pontoni | Scientist
+p: Jonas Rabia | Post Doc
+p: Umberto Rollero | PhD Student
+p: Joakim Rotmalm | Research engineer
+p: Manabu Shimoyama | Scientist
+p: Daniel Stålnacke | Engineer
+p: Gabriella Stenberg Wieser | Associated Professor
+p: David Upton | Research engineer
+p: Xiao-Dong Wang | Scientist
+p: Maximilian Wecker | Research Engineer
+p: Martin Wieser | Scientist
+p: Hayley Williamson | Scientist
+
+#unit Solar Terrestrial and Atmospheric Research
+parent: IRF
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.irf.se/en/kontakt/
+src: https://www.irf.se/en/kontakt/
+note: Một số người làm ở IRF Lund (Lund Space Weather Center) hoặc Umeå.
+p: Hampus Andersson | Software Developer
+p: Jhassmin Aricoche del Campo | PhD Student
+p: Lindis Bjoland | Scientist
+p: Peter Dalin | Scientist
+p: Per Danielsson | Research Engineer
+p: Tsz-Hin Heung | Software Developer
+p: Richard Johansson | PhD Student
+p: Daniel Kastinen | Scientist
+p: Johan Kero | Scientist, Head of Programme
+p: Sheila Kirkwood | Professor Emerita
+p: Vanina Lanabere | Scientist
+p: Thomas Leyser | Associate Professor
+p: Dániel Martini | Scientist
+p: Samson Moges | Post Doc
+p: Sota Nanjo | Post Doc
+p: Peje Nilsson | Programmer
+p: Lisa Rüther | PhD Student
+p: Fredrik Rutqvist | Programmer
+p: Tima Sergienko | Scientist
+p: Maria Tahtouh | Post Doc
+p: Tomoe Taki | Post Doc
+p: Peter Voelger | Scientist
+p: Magnus Wik | Scientist
+p: Peter Wintoft | Scientist
+p: Masatoshi Yamauchi | Scientist
+
+#unit Kiruna Atmospheric and Geophysical Observatory
+parent: IRF
+topics: Ionosphere, thermosphere & aurora
+url: https://www.irf.se/en/kontakt/
+src: https://www.irf.se/en/kontakt/
+p: Urban Brändström | Scientist, Head of Observatory
+p: Kyle Mayer | Research Engineer
+p: Daria Mikhaylova | Research Engineer
+p: Sota Nanjo | Post Doc
+p: Uwe Raffalski | Associate Professor
+p: Martin Rönnfalk | Electronics Engineer

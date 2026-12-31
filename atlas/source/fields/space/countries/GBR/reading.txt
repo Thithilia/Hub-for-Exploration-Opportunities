@@ -1,0 +1,23 @@
+@inst University of Reading — Space and Atmospheric Electricity (SPATE)
+city: reading
+type: university
+url: https://research.reading.ac.uk/met-spate/our-team/
+research: Solar wind và space weather forecasting, solar-terrestrial physics, ionosphere, atmospheric electricity, space climate dài hạn.
+coverage: partial
+structure: Nhóm thuộc Department of Meteorology.
+structureUrl: https://research.reading.ac.uk/met-spate/our-team/
+scope: Người nêu trên trang Our team.
+
+#unit SPATE
+parent: Department of Meteorology
+topics: Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://research.reading.ac.uk/met-spate/our-team/
+src: https://research.reading.ac.uk/met-spate/our-team/
+p: Mike Lockwood | Professor
+p: Chris Scott | Professor
+p: Mathew Owens | Professor of Space Physics
+p: Keri Nicoll | Researcher
+p: James O'Donoghue | STFC Ernest Rutherford Fellow
+p: Luke Barnard | UKRI Future Leaders Fellow
+p: Matthew Lang | Postdoctoral researcher
+

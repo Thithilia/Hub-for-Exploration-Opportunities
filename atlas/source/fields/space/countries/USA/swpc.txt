@@ -1,0 +1,18 @@
+@inst NOAA Space Weather Prediction Center (SWPC)
+city: boulder
+type: agency
+url: https://www.swpc.noaa.gov/
+research: Nation’s official civilian space weather forecasts, alerts and warnings; Space Weather Prediction Testbed; SWFO-L1 operations.
+coverage: leaders
+structure: Một trong các National Centers for Environmental Prediction của NOAA National Weather Service.
+structureUrl: https://www.weather.gov/organization/wallace_clinton
+scope: Lãnh đạo theo trang NWS/SWPC.
+
+#unit Office of the Director
+parent: NWS
+topics: Space plasma & space weather, Solar physics
+url: https://www.weather.gov/organization/wallace_clinton
+src: https://www.weather.gov/media/notification/pdf_2026/scn26-66_Display_Product_NOAA_SOLAR-1_and_NASA_IMAP_In-Situ_Instruments_T2O.pdf
+p: Clinton Wallace | Director (từ 03/2019)
+p: Brent Gordon | Deputy Director
+

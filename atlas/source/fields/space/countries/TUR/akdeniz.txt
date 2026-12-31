@@ -1,0 +1,19 @@
+@inst Akdeniz University — Department of Space Sciences and Technologies
+city: antalya
+type: university
+url: https://uzaybilimleri.akdeniz.edu.tr/en/
+research: Solar physics (sunspot groups, flare productivity, solar cycle), space weather và ionospheric critical frequencies; cùng mảng remote sensing.
+coverage: leaders
+structure: Department thuộc Faculty of Science; chương trình B.Sc., M.Sc., Ph.D.
+structureUrl: https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175
+scope: Chỉ ban lãnh đạo khoa theo trang Administration.
+
+#unit Department administration
+parent: Faculty of Science
+topics: Solar physics, Ionosphere, thermosphere & aurora
+url: https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175
+src: https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175
+p: Namık Kemal Sönmez | Prof., Head of Department
+p: Ali Kılçık | Prof., Vice Head of Department (solar physics)
+p: Burçin Dönmez | Asst. Prof., Vice Head of Department
+

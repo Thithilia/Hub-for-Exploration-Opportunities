@@ -1,0 +1,20 @@
+@inst Natural Resources Canada — Geomagnetic Laboratory / Canadian Space Weather Forecast Centre
+city: ottawa
+type: agency
+url: https://spaceweather.gc.ca/forecast-prevision/abt-en.php
+research: Canadian magnetometer network, geomagnetic storm forecasts, geomagnetically induced currents in power grids & pipelines, HF/GNSS space weather impacts.
+coverage: leaders
+structure: Geomagnetic Laboratory (Ottawa) – Geomagnetic Monitoring Service và Canadian Space Weather Forecast Centre.
+structureUrl: https://geomag.nrcan.gc.ca/lab/default-en.php
+scope: Tác giả Space Weather Bulletin (Geological Survey of Canada Open File 8011, năm 2015 – có thể đã cũ).
+
+#unit Canadian Space Weather Forecast Centre
+parent: Geomagnetic Laboratory
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://spaceweather.gc.ca/forecast-prevision/abt-en.php
+src: https://publications.gc.ca/collections/collection_2026/rncan-nrcan/m183-2/M183-2-8011-eng.pdf
+p: Robyn A. D. Fiori | Researcher
+p: Ljubomir Nikolic | Researcher
+p: Larisa Trichtchenko | Researcher
+p: Donald Danskin | Researcher
+

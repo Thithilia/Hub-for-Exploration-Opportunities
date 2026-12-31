@@ -1,0 +1,20 @@
+@inst U.S. Naval Research Laboratory — Space Science Division
+city: washington_dc
+type: institute
+url: https://www.nrl.navy.mil/ssd/
+research: Solar & heliospheric physics (SoloHI, WISPR on Parker Solar Probe, LASCO heritage, Wang–Sheeley–Arge model), geospace science & technology, upper atmosphere.
+coverage: leaders
+structure: Space Science Division (~120 nhân sự): Geospace Science & Technology, Solar & Heliospheric Physics, High-Energy Space Environment.
+structureUrl: https://diversity.usnlx.com/naval-research-laboratory-dc/superintendent-space-science-division/70AF906D66B44D3CB6A2303CB25C3E0D/job
+scope: Người nêu trong tin chính thức NRL và tài liệu HPAC 2024; trang NRL không có danh sách nhân sự.
+
+#unit Space Science Division
+parent: NRL
+topics: Solar physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora
+url: https://www.nrl.navy.mil/ssd/
+src: https://science.nasa.gov/wp-content/uploads/2024/03/hpac-member-biographies-2024.pdf
+p: Chris Englert | Superintendent, Space Science Division (theo HPAC 2024)
+p: Yi-Ming Wang | Senior Solar Physicist (Hale Prize 2026)
+p: Russell Howard | Head, Solar and Heliospheric Physics Flight Projects Section (2019)
+p: Mark Linton | WISPR (Parker Solar Probe)
+

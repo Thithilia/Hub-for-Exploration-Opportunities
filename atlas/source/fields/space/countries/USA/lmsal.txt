@@ -1,0 +1,21 @@
+@inst Lockheed Martin Solar and Astrophysics Laboratory (LMSAL)
+city: palo_alto
+type: industry
+url: https://www.lmsal.com/
+research: Solar instruments & missions: SDO/AIA, IRIS, Hinode, MUSE, EUVST; solar corona, chromosphere and flare research.
+coverage: leaders
+structure: Phòng thuộc Space Sciences & Instrumentation directorate, Lockheed Martin Advanced Technology Center.
+structureUrl: https://aas.org/jobregister/ad/9a33df91
+scope: Lãnh đạo và nhà khoa học có hồ sơ UCAR/NASA.
+
+#unit LMSAL
+parent: Lockheed Martin ATC
+topics: Solar physics
+url: https://www.lmsal.com/
+src: https://heliophysics.ucar.edu/jack-eddy-host/bart-de-pontieu
+p: Alison Nordt | Director, Space Sciences & Instrumentation (ATC)
+p: Bart De Pontieu | Principal Physicist (IRIS)
+p: Georgios Chintzoglou | Senior Research Scientist
+p: Sanjiv Tiwari | Scientist
+p: Navdeep Panesar | Scientist
+

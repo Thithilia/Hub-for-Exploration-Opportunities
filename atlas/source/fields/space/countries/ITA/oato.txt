@@ -1,0 +1,18 @@
+@inst INAF — Osservatorio Astrofisico di Torino (solar wind & corona)
+city: turin
+type: institute
+url: https://www.oato.inaf.it/
+research: Solar corona và solar wind (Solar Orbiter Metis), CMEs, space weather (SWELTO).
+coverage: leaders
+structure: Osservatorio INAF tại Pino Torinese.
+structureUrl: https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf
+scope: Chỉ điều phối viên nêu trong tài liệu INAF.
+
+#unit Solar wind & corona
+parent: INAF-OATo
+topics: Solar physics, Heliosphere & solar wind
+url: https://www.oato.inaf.it/
+src: https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf
+p: Daniele Telloni | Coordinator, solar wind (Helios-3)
+p: Alessandro Bemporad | Lead, SWELTO
+

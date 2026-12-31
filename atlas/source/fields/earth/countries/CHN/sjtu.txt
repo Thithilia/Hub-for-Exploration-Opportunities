@@ -1,0 +1,132 @@
+@city shanghai | Shanghai | 121.47, 31.23
+
+@inst Shanghai Jiao Tong University — School of Oceanography
+city: shanghai
+type: university
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+research: Hải dương học vật lý và hóa học, địa chất biển, băng cực và quan trắc đại dương.
+coverage: partial
+structureUrl: https://soo.sjtu.edu.cn/en/teacher-list.html
+scope: Đã rà năm chuyên ngành của Khoa Hải dương học. Trong nhóm sinh học biển, giữ tám hồ sơ về chu trình sinh địa hóa, khí hậu và băng biển. Còn rà học viên và các đơn vị khác.
+
+#unit Hải dương học vật lý
+kind: Nhóm nghiên cứu
+topics: Hải dương học vật lý.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+p: Su Jilan | Giáo sư (Professor, Academician of the Chinese Academy of Sciences) | https://soo.sjtu.edu.cn/en/teacher-list/sujilan.html
+p: Zhou Meng | Giáo sư (Chair Professor,Dean) | https://soo.sjtu.edu.cn/en/teacher-list/zhoumeng.html
+p: Zhou Lei | Giáo sư (Distinguished Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhoulei.html
+p: Zhang Zhaoru | Giáo sư (Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhangzhaoru.html
+p: Gu Sifan | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/gusifan.html
+p: Hang Chaoxun | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/hangchaoxun.html
+p: Kang Dujuan | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/kangdujuan.html
+p: Li Dawei | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/lidawei.html
+p: Liao Enhui | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/liaoenhui.html
+p: Lin Peigen | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/linpeigen.html
+p: Qu Lixin | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/qulixin.html
+p: Wang Xianwei | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wangxianwei.html
+p: Wu Xiaodong | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wuxiaodong.html
+p: Zhong Yisen | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhongyisen.html
+p: Zhou Yuntao | Giáo sư (Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhouyuntao.html
+p: Wang Chuning | Trợ lý giáo sư (Assistant Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3128.html
+p: Zhu Yiwu | Kỹ sư cao cấp (Senior Engineer) | https://soo.sjtu.edu.cn/en/teacher-list/zhuyiwu.html
+x: Huang Daji | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/huangdaji.html
+x: Wu Qiaoyan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wuqiaoyan.html
+x: Xie Xiaohui | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/xiexiaohui.html
+x: Zhou Feng | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhoufeng.html
+x: Zhu Xiaohua | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhuxiaohua.html
+x: Lian Tao | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/liantao.html
+x: Tang Xueyuan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/tangxueyuan.html
+p: Ran Ranjiangshang | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3175.html
+p: Huang Jie | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3162.html
+p: Wang Hualing | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://soo.sjtu.edu.cn/en/teacher-list2/3188.html
+p: Zhu Fengfeng | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/zhufengfeng.html
+p: Zhang Lin | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/zhanglin.html
+p: Wang Yanxin | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/wangyanxin.html
+p: Li Shuangzhao | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/lishuangzhao.html
+p: Dong Huizi | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/donghuizi.html
+
+#unit Địa chất biển
+kind: Nhóm nghiên cứu
+topics: Địa chất biển.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+x: Jin Xianglong | Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering) | https://soo.sjtu.edu.cn/en/teacher-list/jinxianglong.html
+x: Li Jiabiao | Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering) | https://soo.sjtu.edu.cn/en/teacher-list/lijiabiao.html
+p: Zhou Dai | Giáo sư (Distinguished Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhoudai.html
+p: Cui Xingqian | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/cuixingqian.html
+p: Weymer A. Bradley | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/266.html
+p: Chen Jie | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3156.html
+p: Chen Xinming | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/chenxinming.html
+p: Zhao Xiangyu | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhaoxiangyu.html
+p: Li Shun | Phó giáo sư (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/lishun.html
+p: Ma Jian | Trợ lý giáo sư (Tenure-track Assistant Professor) | https://soo.sjtu.edu.cn/en/teacher-list/majian_geo.html
+x: Ding Weiwei | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/dingweiwei.html
+x: Fang Yinxia | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/fangyinxia.html
+x: Han Xiqiu | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/hanxiqiu.html
+x: Li Xiaohu | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/lixiaohu.html
+x: Ruan Aiguo | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/ruanaiguo.html
+x: Tao Chunhui | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/taochunhui.html
+x: Tang Yong | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/tangyong.html
+x: Wu Ziyin | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wuziyin.html
+
+#unit Hóa học biển
+kind: Nhóm nghiên cứu
+topics: Hóa học biển.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+p: Xu Jianzhong | Giáo sư (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/xujianzhong.html
+p: Zhang Ruifeng | Giáo sư (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhangruifeng.html
+p: Zhu Zhuoyi | Giáo sư (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhuzhuoyi.html
+p: Chen Sang | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/chensang.html
+p: Ma Yuxin | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/mayuxin.html
+p: Xie Ruifang | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/xieruifang.html
+p: Zhang Xiaowen | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhangxiaowen.html
+p: Gao Yonghui | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/gaoyonghui.html
+p: Ouyang Zhangxian | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/ouyangzhangxuan.html
+p: Hu Huanting | Phó giáo sư (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/huhuanting.html
+x: Chen Jianfang | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/chenjianfang.html
+x: Jin Haiyan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/jinhaiyan.html
+x: Cai Minghong | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/caiminghong.html
+x: Jiang Su | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/jiangsu.html
+p: He Yipeng | Chưa rõ chức danh | https://soo.sjtu.edu.cn/en/teacher-list/3178.html
+p: Ai Xuyuan | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3177.html
+p: Guan Wenkai | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/guanwenkai.html
+p: Fang Futao | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/fangfutao.html
+
+#unit Công nghệ quan trắc biển
+kind: Nhóm nghiên cứu
+topics: Công nghệ quan trắc biển.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+p: Weng Yang | Trợ lý giáo sư (Assistant Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3173.html
+x: Pan Delu | Giáo sư kiêm nhiệm (Professor, Academician of the Chinese Academy of Engineering) | https://soo.sjtu.edu.cn/en/teacher-list/pandelu.html
+p: Lian Lian | Giáo sư (Professor) | https://soo.sjtu.edu.cn/en/teacher-list/lianlian.html
+p: Zeng Zheng | Giáo sư (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zengzheng.html
+p: Yao Baoheng | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/yaobaoheng.html
+p: Wei Zhaoyu | Phó giáo sư (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/weizhaoyu.html
+p: Yu Caoyang | Phó giáo sư (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/yucaoyang.html
+p: Cao Junjun | Phó giáo sư (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/caojunjun.html
+x: Bai Yan | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/baiyan.html
+x: Chen Jianyu | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/chenjianyu.html
+x: He Xianqiang | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/hexianqiang.html
+x: Mao Zhihua | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/maozhihua.html
+x: Yang Jingsong | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/yangjinsong.html
+x: Zhang Huaguo | Giáo sư kiêm nhiệm (Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhanghuaguo.html
+p: Zhang Ziyang | Nghiên cứu sau tiến sĩ | https://soo.sjtu.edu.cn/en/teacher-list2/3106.html
+p: Zhou Hexiong | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/zhouhexiong.html
+
+#unit Sinh địa hóa và sinh học biển
+kind: Nhóm nghiên cứu
+topics: Chu trình carbon và nitơ, cổ khí hậu, băng biển và sinh địa hóa đại dương.
+url: https://soo.sjtu.edu.cn/en/teacher-list.html
+src: https://soo.sjtu.edu.cn/en/teacher-list.html ; https://soo.sjtu.edu.cn/en/teacher-list2.html
+p: Smith Orson Walker | Giáo sư (Chair Professor) | https://soo.sjtu.edu.cn/en/teacher-list/234.html
+p: Wang Fengping | Giáo sư xuất sắc (Distinguished Professor) | https://soo.sjtu.edu.cn/en/teacher-list/wangfengping.html
+p: Pan Donald | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/244.html
+p: Dong Liang | Phó giáo sư nghiên cứu (Associate Research Professor) | https://soo.sjtu.edu.cn/en/teacher-list/dongliang.html
+p: Feng Yuanyuan | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/fengyuanyuan.html
+p: Zhu Zhu | Phó giáo sư (Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/zhuzhu.html
+p: Li Shengjie | Phó giáo sư (Tenure-track Associate Professor) | https://soo.sjtu.edu.cn/en/teacher-list/3160.html
+p: Cao Ruobing | Nghiên cứu sau tiến sĩ (Postdoctor) | https://soo.sjtu.edu.cn/en/teacher-list2/3189.html

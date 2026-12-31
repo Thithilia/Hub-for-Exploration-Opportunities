@@ -11,7 +11,7 @@ research: Thiên văn vô tuyến (ALMA), sao AGB, tiến hóa sao, thiên hà d
 coverage: full
 structure: Trung tâm Vật lý thiên văn và Khám phá vũ trụ (CASE / tiền thân là Phòng Vật lý Thiên văn DAP), trực thuộc Trung tâm Vũ trụ Việt Nam (VNSC), Viện Hàn lâm Khoa học và Công nghệ Việt Nam (VAST), Hà Nội.
 structureUrl: https://dap.vnsc.org.vn/#members
-scope: Đủ 10 thành viên hiện tại trên trang chính thức Phòng Vật lý Thiên văn (dap.vnsc.org.vn/#members, kèm liên kết hồ sơ cá nhân của từng thành viên; bỏ mục Former Members).
+scope: Gồm 9 thành viên hiện tại (nhà nghiên cứu và NCS) trên trang chính thức Phòng Vật lý Thiên văn (dap.vnsc.org.vn/#members, kèm liên kết hồ sơ cá nhân của từng thành viên; bỏ sinh viên thực tập và mục Former Members).
 networks: vas
 
 #unit Phòng Vật lý Thiên văn (DAP)
@@ -24,11 +24,10 @@ p: Pierre Darriulat | Giáo sư danh dự; cố vấn khoa học | https://sites
 p: Phạm Thị Tuyết Nhung | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/pham-tuyet-nhung/home
 p: Phạm Tuấn Anh | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/phamtuananh/home
 p: Đỗ Thị Hoài | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/do-thi-hoai/home
-p: Nguyễn Thị Phương | Nghiên cứu viên (Tiến sĩ; liên kết SAGI) | https://sites.google.com/view/nt-phuong/home
+p: Nguyễn Thị Phương | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/nt-phuong/home
 p: Trần Thị Thái | Nghiên cứu viên (Tiến sĩ) | https://sites.google.com/view/tranthithai/home
 p: Nguyễn Thị Bích Ngọc | Nghiên cứu viên | https://sites.google.com/view/nb-ngoc/home
 p: Mai Nhật Tân | NCS | https://sites.google.com/view/mainhattan/home
-p: Nguyễn Tất Thắng | Sinh viên thực tập (Intern Student; liên kết SAGI) | https://sites.google.com/view/nguyen-tat-thang/home
 
 @inst VNSC — Đài Thiên văn Nha Trang (Nha Trang Observatory)
 city: nhatrang
@@ -80,7 +79,7 @@ research: Phân cực bụi vũ trụ, từ trường trong vùng tạo sao, thi
 coverage: partial
 structure: Nhóm Vật lý Thiên văn Simons (SAGI) đặt tại Viện Nghiên cứu Liên ngành Khoa học và Giáo dục (IFIRSE / ICISE), Quy Nhơn.
 structureUrl: https://ifirse.icise.vn/sagi-group.html
-scope: Gồm thành viên cơ sở tại chỗ xác minh qua trang sagi-group.html và danh sách hội viên VAS (2026). Các điều phối viên quốc tế/hải ngoại (Nguyễn Trọng Hiền — JPL/NASA, Hoàng Chí Thiêm — KASI, Nguyễn Lương Quang — AUP/CEA) và thành viên từ VNSC (Nguyễn Thị Phương, Nguyễn Tất Thắng) được ghi mục x: để tránh đếm trùng quốc gia/viện.
+scope: Gồm thành viên cơ sở tại chỗ xác minh qua trang sagi-group.html và danh sách hội viên VAS (2026). Các điều phối viên quốc tế/hải ngoại (Nguyễn Trọng Hiền — JPL/NASA, Hoàng Chí Thiêm — KASI, Nguyễn Lương Quang — AUP/CEA) và thành viên từ VNSC (Nguyễn Thị Phương) được ghi mục x: để tránh đếm trùng quốc gia/viện.
 networks: vas
 
 #unit SAGI — Simons Astrophysics Group at ICISE
@@ -94,7 +93,6 @@ x: Nguyễn Trọng Hiền | Điều phối viên ngoài viện (JPL · Caltech 
 x: Hoàng Chí Thiêm | Điều phối viên ngoài viện (KASI · UST, Hàn Quốc) | https://coma.kasi.re.kr/TAG/~thiemhoang/index.html
 x: Nguyễn Lương Quang | Điều phối viên ngoài viện (AUP · CEA Paris-Saclay, Pháp) | https://hoithienvan.vn/hoat-dong/chuong-trinh-hoi-nghi-thuong-nien-hoi-thien-van-vu-tru-viet-nam.html
 x: Nguyễn Thị Phương | Thành viên liên kết (VNSC) | https://hoithienvan.vn/hoi-vien/thong-ke.html
-x: Nguyễn Tất Thắng | Thành viên liên kết (VNSC) | https://hoithienvan.vn/hoi-vien/thong-ke.html
 
 @inst VNU-HCM International University (HCMIU) — Bộ môn Vật lý & Ngành Kỹ thuật Không gian
 city: hcmc

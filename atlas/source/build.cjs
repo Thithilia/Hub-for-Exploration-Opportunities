@@ -51,8 +51,8 @@ function labelPoint(f, proj){
 }
 
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
-// Unified loader: all 5 fields live under fields/<field>/countries/<ISO3>.json (produced by tools/merge_country.py / .cjs).
-const FIELD_ORDER = ['astro', 'earth', 'rs', 'sat', 'particle'];
+// Unified loader: all 6 fields live under fields/<field>/countries/<ISO3>.json (produced by tools/merge_country.py / .cjs).
+const FIELD_ORDER = ['astro', 'earth', 'rs', 'sat', 'particle', 'space'];
 const fieldNames = fs.existsSync('fields') ? fs.readdirSync('fields').filter(f => fs.existsSync(`fields/${f}/countries`)) : [];
 const orderedFields = [...FIELD_ORDER.filter(f => fieldNames.includes(f)), ...fieldNames.filter(f => !FIELD_ORDER.includes(f)).sort()];
 const FIELDS = {};
@@ -254,13 +254,14 @@ for(const [code,pc] of Object.entries(progData.countries)) if(!pc.cities.every(c
 auditAtlas({ FIELDS, progData, countryReg, regions: REGIONS, reportPath: 'coverage/AUDIT-REPORT.md' });
 
 // Build compact SUMMARY object for instant initial map & stats rendering (lazy-load full data from data/).
-const nameKey = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/,?\s*\b(jr|sr|ii|iii|iv)\b\.?$/i,'').replace(/[^a-z0-9\u0370-\u03ff\u0400-\u04ff]+/g,' ').trim();
+const nameKey = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase().replace(/,?\s*\b(jr|sr|ii|iii|iv)\b\.?$/i,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const PROG_TAGS = {
  astro:['astrophysics','astronomy','cosmology','astroparticle','planetary','space-science'],
  sat:['satellite-technology'],
  rs:['remote-sensing'],
  earth:['earth-sciences','climate','geology','oceanography','meteorology','hydrology','geophysics'],
- particle:['particle-physics','hep-ex','hep-th','nuclear','accelerator']
+ particle:['particle-physics','hep-ex','hep-th','nuclear','accelerator'],
+ space:['space-physics','solar','helio','magneto','iono','plasma','planetary-space']
 };
 const progInField = (p, fld) => Array.isArray(p.atlasFields)
  ? p.atlasFields.includes(fld)

@@ -1,0 +1,25 @@
+@inst University of Colorado Boulder — LASP & SWx TREC
+city: boulder
+type: university
+url: https://lasp.colorado.edu/
+research: Solar irradiance (SORCE, TSIS, SDO/EVE), planetary magnetospheres (Juno), radiation belts, ionosphere–thermosphere (GOLD), space weather research (SWx TREC).
+coverage: leaders
+structure: Laboratory for Atmospheric and Space Physics (LASP) và Space Weather Technology, Research and Education Center (SWx TREC).
+structureUrl: https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future
+scope: Chỉ các nhà khoa học CU Boulder tham gia Decadal Survey Heliophysics 2024–2033 và PI các nhiệm vụ LASP.
+
+#unit Heliophysics scientists
+parent: LASP / SWx TREC
+topics: Solar physics, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://lasp.colorado.edu/2023/02/27/heliophysics-pilot/
+src: https://www.colorado.edu/research/report/2022-23/solar-space-scientists-guide-heliophysics-future
+p: Frances Bagenal | Senior Research Scientist
+p: Thomas Berger | Director SWx TREC theo báo cáo 2022–23 (nay ở NCAR HAO)
+p: Hazel Bain | Research Scientist
+p: Lauren Blum | Scientist
+p: Katelynn Greer | Scientist
+p: Adam Kowalski | Scientist
+p: David Malaspina | Scientist
+p: Thomas N. Woods | Associate Director of LASP (EVE PI)
+p: Francis G. Eparvier | EVE Project Scientist
+

@@ -1,12 +1,13 @@
 'use strict';
 
 /**
- * Canonical 35-tag bilingual Topic Taxonomy aligned with community standards:
+ * Canonical 41-tag bilingual Topic Taxonomy aligned with community standards:
  * - astro    (7): arXiv astro-ph + IAU divisions
  * - earth    (7): EGU / AGU scientific sections
  * - rs       (8): IEEE GRSS / ISPRS / ESA EO
  * - sat      (7): NASA TX / ECSS engineering domains
  * - particle (6): arXiv HEP + PDG
+ * - space    (6): solar, heliosphere, magnetosphere, ionosphere, plasma & planetary space physics
  *
  * Matching notes:
  * - Raw text is checked with case-sensitive `rawRe` (e.g. /\bAI\b/) BEFORE
@@ -257,6 +258,44 @@ const TOPIC_TAXONOMY = {
       re: /\b(detector\w*|dau do|may do|instrument\w*|thiet bi|accelerator\w*|may gia toc|beam physics|vat ly chum|beam dynamics|magnet\w*|nam cham|superconduct\w*|sieu dan|cryogen\w*|srf\b|wakefield|plasma accelerat\w*|cyclotron|synchrotron|linac|storage ring|muon collider|silicon|pixel|strip|calorimet\w*|nhiet luong ke|scintillat\w*|cherenkov|rich\b|tpc\b|time projection|liquid argon|gem\b|micromegas|rpc\b|mpgd|sipm|pmt\b|photodetector|readout|microelectronics|electronics|dien tu|trigger|kich hoat|daq\b|data acquisition|radiation[- ]hard|comput\w*|tinh toan|simulation|mo phong|monte carlo|geant4|pythia|madgraph|root\b|grid\b|wlcg|machine learning|hoc may|deep learning|artificial intelligence|quantum comput\w*|software|phan mem|reconstruction|tai tao|calibration|medical physics|hadron therapy|medical application)\b/,
     },
   ],
+  space: [
+    {
+      id: 'solar',
+      vi: 'Vật lý Mặt Trời',
+      en: 'Solar Physics',
+      re: /\b(solar phys\w*|vat ly mat troi|sun\b|mat troi|corona\b|coronal|nhat hoa|chromospher\w*|photospher\w*|solar flare|bung no mat troi|sunspot|vet den|helioseism\w*|solar dynamo|solar cycle|chu ky mat troi|magnetic reconnection|solar magnetic|solar active region|solar atmosphere|solar storm|solar erupt\w*|prominence|filament|dkist|sdo\b|soho\b|hinode|iris\b|solar orbiter|parker solar|gregor|est\b|sonnenphys\w*|physique solaire)\b/,
+    },
+    {
+      id: 'helio',
+      vi: 'Nhật quyển & gió Mặt Trời',
+      en: 'Heliosphere & Solar Wind',
+      re: /\b(heliospher\w*|nhat quyen|solar wind|gio mat troi|heliophys\w*|interplanetary|lien hanh tinh|coronal mass ejection|\bcme\b|icme\b|solar energetic particle|\bsep\b|heliopause|termination shock|voyager|stereo\b|wind\b.*spacecraft|ace\b|parker solar|solar orbiter|cosmic ray.*solar|galactic cosmic ray|heliospheric|turbulence.*solar wind|shocks?.*solar)\b/,
+    },
+    {
+      id: 'magneto',
+      vi: 'Vật lý từ quyển',
+      en: 'Magnetospheric Physics',
+      re: /\b(magnetospher\w*|tu quyen|radiation belt|vanh dai buc xa|van allen|ring current|magnetotail|magnetopause|bow shock|plasmaspher\w*|geomagnet\w*|dia tu|substorm|geomagnetic storm|bao tu|bao dia tu|cluster\b|themis\b|mms\b|magnetospheric|earth.?s magnetic field|tu truong trai dat|birkeland|alfven|field[- ]aligned current|magnetosheath|cusp)\b/,
+    },
+    {
+      id: 'iono',
+      vi: 'Tầng điện ly, nhiệt quyển & cực quang',
+      en: 'Ionosphere, Thermosphere & Aurora',
+      re: /\b(ionospher\w*|tang dien ly|thermospher\w*|nhiet quyen|aurora\w*|cuc quang|aeronom\w*|mesospher\w*|upper atmospher\w*|tang khi quyen tren|ionosonde|eiscat|superdarn|incoherent scatter|airglow|gnss scintillation|scintillation|ionospheric|equatorial electrojet|ionosphere[- ]thermosphere|mit coupling|swam\b|swarm\b|icon\b|gold\b|timed\b|polar cap)\b/,
+    },
+    {
+      id: 'plasma',
+      vi: 'Plasma vũ trụ & thời tiết không gian',
+      en: 'Space Plasma & Space Weather',
+      re: /\b(space plasma|plasma vu tru|plasma khong gian|space weather|thoi tiet khong gian|astrophysical plasma|plasma astrophys\w*|magnetohydrodynamic\w*|\bmhd\b|kinetic plasma|collisionless|wave[- ]particle|particle acceleration|magnetic reconnection|turbulence|space climate|khi hau khong gian|gic\b|geomagnetically induced|space radiation|forecast\w*.*space weather|radiation environment|spacecraft charging|solar[- ]terrestrial|sun[- ]earth|nhat[- ]dia|plasma physics|vat ly plasma)\b/,
+    },
+    {
+      id: 'planetary_space',
+      vi: 'Vật lý không gian hành tinh',
+      en: 'Planetary Space Physics',
+      re: /\b(planetary space|khong gian hanh tinh|planetary magnetospher\w*|planetary ionospher\w*|planetary plasma|planetary atmospher\w*|jupiter|jovian|saturn|kronian|mars|martian|venus|venusian|mercury|mercurian|titan|europa|enceladus|ganymede|comet\w*|sao choi|exospher\w*|escape.*atmospher|atmospheric escape|bepicolombo|juice\b|juno\b|cassini|maven\b|mars express|venus express|rosetta|solar system plasma|planetary aurora|moon.*plasma|lunar.*plasma|outer planet|inner planet|exoplanet.*space weather|space weather.*planet)\b/,
+    },
+  ],
 };
 
 const TOPIC_KEYWORDS = {
@@ -300,6 +339,13 @@ const TOPIC_KEYWORDS = {
   qcd_heavy_ion_nuclear: 'qcd hadron alice heavy ion qgp rhic star eic jlab lattice nuclear physics ion nang vat ly hat nhan',
   theory_pheno_strings: 'theory phenomenology qft string holography quantum gravity amplitude eft smeft standard model ly thuyet hien tuong luan day',
   detectors_accelerators_comp: 'detector accelerator beam magnet superconducting cryogenics tpc sipm daq trigger computing simulation machine learning may gia toc dau do tinh toan',
+  // space
+  solar: 'solar sun corona coronal chromosphere photosphere flare sunspot helioseismology dynamo reconnection vat ly mat troi nhat hoa',
+  helio: 'heliosphere heliophysics solar wind cme icme sep interplanetary heliopause voyager stereo parker solar orbiter nhat quyen gio mat troi',
+  magneto: 'magnetosphere magnetospheric radiation belt van allen ring current magnetotail geomagnetism substorm storm mms themis cluster tu quyen vanh dai buc xa dia tu',
+  iono: 'ionosphere ionospheric thermosphere aurora aeronomy mesosphere upper atmosphere eiscat superdarn ionosonde scintillation tang dien ly nhiet quyen cuc quang',
+  plasma: 'space plasma space weather mhd kinetic reconnection wave particle turbulence gic solar terrestrial plasma vu tru thoi tiet khong gian',
+  planetary_space: 'planetary space physics magnetosphere ionosphere jupiter saturn mars venus mercury comet exosphere bepicolombo juice juno cassini maven khong gian hanh tinh',
 };
 
 function getFieldTopics(field) {

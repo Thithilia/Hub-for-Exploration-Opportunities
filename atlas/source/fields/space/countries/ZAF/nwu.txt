@@ -1,0 +1,21 @@
+@inst North-West University — Centre for Space Research (heliospheric physics)
+city: potchefstroom
+type: university
+url: https://natural-sciences.nwu.ac.za/centre-space-research/staff
+research: Cosmic-ray transport & modulation in the heliosphere, solar energetic particles, turbulence & diffusion theory; neutron monitors; NITHECS node.
+coverage: partial
+structure: Centre for Space Research (campus Potchefstroom và Mahikeng), School of Physical and Chemical Sciences.
+structureUrl: https://natural-sciences.nwu.ac.za/centre-space-research/staff
+scope: Chỉ giảng viên có chuyên môn space physics / heliophysics trên trang Academic Staff.
+
+#unit Space (heliospheric) physics
+parent: Centre for Space Research
+topics: Heliosphere & solar wind, Solar physics
+url: https://natural-sciences.nwu.ac.za/centre-space-research/staff
+src: https://natural-sciences.nwu.ac.za/centre-space-research/staff
+p: Du Toit Strauss | Professor, Head of Node NITHECS (heliophysics)
+p: Eugene Engelbrecht | Professor, Sub-Programme Leader Space Science
+p: Ruhann Steyn | Senior Lecturer (solar and heliospheric physics)
+p: Katlego Moloto | Senior Lecturer (space physics)
+p: Dzivhuluwani Ndiitwani | Senior Lecturer (space physics, Mahikeng)
+

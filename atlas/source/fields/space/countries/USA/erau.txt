@@ -1,0 +1,29 @@
+@inst Embry-Riddle Aeronautical University — Center for Space and Atmospheric Research (CSAR)
+city: daytona_beach
+type: university
+url: https://erau.edu/research-and-innovation/groups/sail
+research: Sounding-rocket & CubeSat plasma probes (SAIL), solar wind–magnetosphere–ionosphere coupling theory & simulation (LASMIR), gravity waves and upper-atmosphere dynamics; B.S. và PhD Space Physics / Engineering Physics.
+coverage: leaders
+structure: CSAR trong Physical Sciences Department; các lab SAIL và LASMIR.
+structureUrl: https://erau.edu/research-and-innovation/groups/sail
+scope: Giám đốc lab và người có tên trên trang lab (trang nhân sự SAIL sites.erau.edu lỗi chứng chỉ TLS, không mở).
+
+#unit Space and Atmospheric Instrumentation Lab (SAIL)
+parent: CSAR
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://erau.edu/research-and-innovation/groups/sail
+src: https://daytonabeach.erau.edu/about/labs/space-and-atmospheric-instrumentation-laboratory
+p: Aroh Barjatya | Professor, Director SAIL
+p: Byonghoon Seo | Assistant Professor
+p: Jeremy Riousset | Assistant Professor
+p: Robert Clayton | Research Scientist
+
+#unit Lab for Solar-Magnetosphere-Ionosphere Research (LASMIR)
+parent: CSAR
+topics: Magnetospheric physics, Space plasma & space weather, Ionosphere, thermosphere & aurora
+url: https://daytonabeach.erau.edu/about/labs/lasmir
+src: https://daytonabeach.erau.edu/about/labs/lasmir
+p: Katariina Nykyri | Lab Director
+p: Anatoly Streltsov | Lab Director
+p: Wenjun Dong | Researcher (CSAR)
+

@@ -1,0 +1,7 @@
+@country BEL
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.kuleuven.be/wieiswie/en/unit/regional/50000434
+@city leuven | Leuven | 4.7, 50.86
+@city uccle | Uccle (Brussels) | 4.36, 50.8

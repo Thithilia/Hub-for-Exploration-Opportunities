@@ -1,0 +1,19 @@
+@inst Dartmouth College — Plasma and Space Physics
+city: hanover_nh
+type: university
+url: https://physics.dartmouth.edu/node/971
+research: Auroral ionosphere sounding rockets (Lynch Rocket Lab), auroral radio emissions & balloon campaigns, magnetic reconnection & global magnetosphere simulations.
+coverage: leaders
+structure: Department of Physics and Astronomy và Thayer School of Engineering.
+structureUrl: https://physics.dartmouth.edu/node/971
+scope: Chỉ người có tên trong kết quả tìm kiếm (trang Dartmouth có kiểm tra Cloudflare, không vào).
+
+#unit Plasma and Space Physics
+parent: Department of Physics and Astronomy
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather, Magnetospheric physics
+url: https://physics.dartmouth.edu/node/971
+src: https://physics.dartmouth.edu/node/971
+p: Kristina Lynch | Professor of Physics and Astronomy
+p: James LaBelle | Professor (Lois L. Rodgers Professor)
+p: Barrett Rogers | Faculty (reconnection, magnetosphere simulation)
+

@@ -1,0 +1,27 @@
+@inst Finnish Meteorological Institute (FMI) — Space Research and Observation Technologies
+city: helsinki
+type: institute
+url: https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies
+research: Space weather research và dịch vụ (aurora forecasts, magnetometer network), planetary research và space technology (thiết bị cho tàu thăm dò hành tinh), electric sail propulsion.
+coverage: leaders
+structure: Đơn vị thuộc Space and Earth Observation Centre của FMI; các nhóm Planetary research and space technology, Space weather research.
+structureUrl: https://space.fmi.fi/?p=230
+scope: Chỉ trưởng đơn vị / trưởng nhóm theo trang Organization của FMI-SPACE, cộng một số người nêu trên trang nhóm.
+
+#unit Space Research and Observation Technologies
+parent: FMI
+topics: Space plasma & space weather, Planetary space physics, Ionosphere, thermosphere & aurora
+url: https://space.fmi.fi/?p=230
+src: https://space.fmi.fi/?p=230
+p: Ari-Matti Harri | Head of Unit
+p: Maria Genzer | Head of Planetary research and space technology group
+p: Tiera Laitinen | Head of Space weather research group
+
+#unit Planetary Space Weather team
+parent: FMI — Space weather research
+topics: Planetary space physics, Space plasma & space weather
+url: https://planets.fmi.fi/team.html
+src: https://planets.fmi.fi/team.html
+p: Samuel Grant | Post-doctoral researcher
+p: Pekka Janhunen | Research manager (advising collaborator)
+

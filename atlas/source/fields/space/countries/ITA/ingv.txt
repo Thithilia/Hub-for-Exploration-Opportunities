@@ -1,0 +1,22 @@
+@inst INGV — Upper Atmosphere Physics (Sezione Roma2)
+city: rome
+type: institute
+url: https://www.ingv.it/en/Research/research-topics/environment-research/upper-atmosphere
+research: Ionosphere morphology & dynamics, GNSS scintillations, travelling ionospheric disturbances, space weather (eSWua platform), ionospheric observatories ở Bắc Cực/Nam Cực, lithosphere–ionosphere coupling.
+coverage: partial
+structure: Unit “Upper Atmosphere and Radiopropagation”, INGV Sezione Roma2.
+structureUrl: https://www.earth-prints.org/entities/publication/48f60314-dec4-4342-8d35-15f721fcf9e6
+scope: Trưởng đơn vị và các tác giả INGV Roma2 của một bài Space Weather 2024.
+
+#unit Upper Atmosphere and Radiopropagation
+parent: INGV Roma2
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.ingv.it/en/Research/research-topics/environment-research/upper-atmosphere
+src: https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx
+p: Claudio Cesaroni | Head of the Upper Atmosphere and Radiopropagation unit
+p: Michael Pezzopane | Researcher, IAGA Division II coordinator
+p: Luca Spogli | Researcher
+p: Marco Pietrella | Researcher
+p: Carlo Marcocci | Researcher
+p: Emanuele Pica | Researcher
+
