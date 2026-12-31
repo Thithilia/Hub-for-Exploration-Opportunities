@@ -12,14 +12,16 @@
   </script>
   <link rel="stylesheet" href="../assets/base.css?v=20261217-unified-type">
   <link rel="stylesheet" href="../assets/layout.css?v=20261217-ref-two-col">
-  <link rel="stylesheet" href="../assets/header.css?v=20261217-nav-serif-navy">
+  <link rel="stylesheet" href="../assets/header.css?v=20261231-language">
   <link rel="stylesheet" href="../assets/footer.css?v=20261217-footer-font">
   <link rel="stylesheet" href="../assets/home.css?v=20261218-heosphere-footer">
   <link rel="stylesheet" href="../assets/resources.css?v=20261217-unified-type">
   <link rel="stylesheet" href="../assets/fonts/typography.css?v=20261217-source-serif-inter">
   <link rel="stylesheet" href="../assets/site-rules.css?v=seo-1">
-  <title>Space Science Learning and Research | HEO</title>
-  <meta name="description" content="Explore learning resources, study pathways and research opportunities in astronomy, space science, remote sensing and Earth science.">
+  <link rel="preload" as="image" href="../image/cartwheel-galaxy-webb-mobile.webp" media="(max-width: 700px)" fetchpriority="high">
+  <link rel="preload" as="image" href="../image/cartwheel-galaxy-webb-web.webp" media="(min-width: 701px)" fetchpriority="high">
+  <title>Space Science and Technology: Study Path | HEO</title>
+  <meta name="description" content="Explore learning paths, self-study materials, training programs and six research directions in Space Science and Technology with HEO.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/">
   <link rel="alternate" hreflang="vi" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/">
@@ -28,8 +30,8 @@
   <link rel="alternate" hreflang="x-default" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hub for Exploration Opportunities">
-  <meta property="og:title" content="Space Science Learning and Research | HEO">
-  <meta property="og:description" content="Explore learning resources, study pathways and research opportunities in astronomy, space science, remote sensing and Earth science.">
+  <meta property="og:title" content="Space Science and Technology: Study Path | HEO">
+  <meta property="og:description" content="Explore learning paths, self-study materials, training programs and six research directions in Space Science and Technology with HEO.">
   <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/">
   <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
   <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
@@ -57,51 +59,87 @@
       <div class="container home-lead-hero__grid">
         <div class="home-lead-hero__copy">
           <h1 id="home-lead-title" class="home-lead-hero__title">The starting point<br>is reasoning.</h1>
-          <p class="home-lead-hero__lede">An open hub for academic pathways, study resources, and research opportunities in space science and technology.</p>
-          <a class="home-lead-hero__cue" href="./about.html">About us</a>
+          <p class="home-lead-hero__lede">An open portal for degree programmes, self-study resources and research areas in space science and technology.</p>
+          <a class="home-lead-hero__cue" href="./about.html">About Us</a>
         </div>
       </div>
     </section>
 
-    <section id="home-programs" class="home-programs-hero" aria-labelledby="home-programs-title">
+    <section id="home-programs" class="home-programs-hero home-programs-hero--cartwheel" aria-labelledby="home-programs-title">
       <div class="container home-programs-hero__grid">
         <div class="home-programs-hero__copy">
-          <h2 id="home-programs-title" class="home-programs-hero__title">Our Programs</h2>
-          <p class="home-programs-hero__lede">High school students and parents can start with Bachelor’s pathways, while undergraduates can explore Master’s and PhD programs alongside internships and scholarships in space science and technology.</p>
+          <h2 id="home-programs-title" class="home-programs-hero__title">Explore degree programmes</h2>
+          <p class="home-programs-hero__lede">Explore study and career pathways in space science and technology</p>
           <div class="home-programs-hero__actions">
-            <a class="home-program-pill" href="../vi/opportunities/graduate-programs.html">
-              <span class="home-program-pill__label">Graduate Program</span>
+            <a class="home-program-pill" href="./opportunities/bachelor-programs.html">
+              <span class="home-program-pill__label">Bachelor’s Programmes</span>
             </a>
-            <a class="home-program-pill" href="../vi/opportunities/bachelor-programs.html">
-              <span class="home-program-pill__label">Undergraduate Program</span>
+            <a class="home-program-pill" href="./opportunities/graduate-programs.html">
+              <span class="home-program-pill__label">Master’s and PhD Programmes</span>
             </a>
-          </div>
-          <div class="home-programs-hero__sublinks">
-            <a href="../vi/opportunities/internships.html">Internships</a>
-            <a href="../vi/opportunities/scholarships.html">Scholarships</a>
-            <a href="../vi/resources.html">Study Resources</a>
-            <a href="../atlas/index.html?lang=en">Space-Verse Atlas</a>
           </div>
         </div>
 
-        <div class="home-programs-hero__media" aria-hidden="true"><!-- Empty circular media slot awaiting user-selected photo --></div>
       </div>
+      <p class="home-programs-hero__credit"><a href="https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/">Image credit: NASA, ESA, CSA, STScI, Webb ERO Production Team</a></p>
     </section>
 
     <section class="home-band home-band--light home-research home-research--aero" aria-labelledby="home-research-title">
+      <div class="home-research__meteors" aria-hidden="true">
+        <span class="home-research__meteor" style="--meteor-left: 4%; --meteor-top: 8%; --meteor-length: 170px; --meteor-width: 3px; --meteor-duration: 4.8s; --meteor-delay: -0.9s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 14%; --meteor-top: 18%; --meteor-length: 210px; --meteor-width: 4px; --meteor-duration: 5.2s; --meteor-delay: -2.2s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 24%; --meteor-top: 9%; --meteor-length: 155px; --meteor-width: 2px; --meteor-duration: 4.4s; --meteor-delay: -1.5s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 34%; --meteor-top: 24%; --meteor-length: 190px; --meteor-width: 3px; --meteor-duration: 5.7s; --meteor-delay: -3.1s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 44%; --meteor-top: 12%; --meteor-length: 175px; --meteor-width: 3px; --meteor-duration: 4.6s; --meteor-delay: -2.8s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 53%; --meteor-top: 30%; --meteor-length: 220px; --meteor-width: 4px; --meteor-duration: 5.9s; --meteor-delay: -1.1s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 62%; --meteor-top: 14%; --meteor-length: 165px; --meteor-width: 2px; --meteor-duration: 4.3s; --meteor-delay: -3.7s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 72%; --meteor-top: 26%; --meteor-length: 205px; --meteor-width: 3px; --meteor-duration: 5.1s; --meteor-delay: -4.4s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 81%; --meteor-top: 11%; --meteor-length: 150px; --meteor-width: 2px; --meteor-duration: 4.1s; --meteor-delay: -2.6s;"></span>
+        <span class="home-research__meteor" style="--meteor-left: 88%; --meteor-top: 34%; --meteor-length: 185px; --meteor-width: 3px; --meteor-duration: 5.4s; --meteor-delay: -0.4s;"></span>
+      </div>
       <div class="container home-research__grid">
         <div class="home-research__label-wrap">
-          <h2 id="home-research-title" class="home-research__heading">Our<br>Research</h2>
-          <p class="home-research__label">Explore research across space and the Universe.</p>
+          <h2 id="home-research-title" class="home-research__heading">Research<br>Areas</h2>
+          <p class="home-research__label">Explore research in space science and astronomy.</p>
         </div>
 
         <div class="home-research__stack">
-          <a class="home-circle-item" href="../vi/fields/astrophysics-and-cosmology.html"><span class="home-circle-item__visual"><img src="../image/crabglass-web.webp" alt="Crab Nebula, astrophysics and cosmology" loading="lazy" width="1376" height="768" srcset="../image/crabglass-360.webp 360w, ../image/crabglass-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Astrophysics and cosmology</span></a>
-          <a class="home-circle-item home-circle-item--earth" href="../vi/fields/earth-sciences.html"><span class="home-circle-item__visual"><img src="../image/earth-web.webp" alt="Earth science" loading="lazy" width="769" height="769" srcset="../image/earth-360.webp 360w, ../image/earth-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Earth science</span></a>
-          <a class="home-circle-item" href="../vi/fields/remote-sensing.html"><span class="home-circle-item__visual"><img src="../image/remote-web.webp" alt="Remote sensing" loading="lazy" width="1168" height="652" srcset="../image/remote-360.webp 360w, ../image/remote-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Remote sensing</span></a>
-          <a class="home-circle-item" href="../vi/fields/satellite-technology.html"><span class="home-circle-item__visual"><img src="../image/sate-web.webp" alt="Satellite technology" loading="lazy" width="1024" height="1024" srcset="../image/sate-360.webp 360w, ../image/sate-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Satellite technology</span></a>
-          <a class="home-circle-item" href="../vi/fields/space-physics.html"><span class="home-circle-item__visual"><img src="../image/spacephy-web.webp" alt="Space physics" loading="lazy" width="1068" height="767" srcset="../image/spacephy-360.webp 360w, ../image/spacephy-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Space physics</span></a>
-          <a class="home-circle-item home-circle-item--particle" href="../vi/fields/particle-physics.html"><span class="home-circle-item__visual"><img src="../image/ALICE-web.webp" alt="ALICE detector, particle physics" loading="lazy" width="941" height="628" srcset="../image/ALICE-360.webp 360w, ../image/ALICE-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" /></span><span class="home-circle-item__title">Particle physics</span></a>
+          <a class="home-circle-item" href="../en/fields/astrophysics-and-cosmology.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/crabglass-web.webp" alt="Crab images for astrophysics and cosmology" loading="lazy" width="1376" height="768" srcset="../image/crabglass-360.webp 360w, ../image/crabglass-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Astrophysics and Cosmology</span>
+          </a>
+          <a class="home-circle-item home-circle-item--earth" href="../en/fields/earth-sciences.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/earth-web.webp" alt="Earth — Earth Science" loading="lazy" width="769" height="769" srcset="../image/earth-360.webp 360w, ../image/earth-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Earth Sciences</span>
+          </a>
+          <a class="home-circle-item" href="../en/fields/remote-sensing.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/remote-web.webp" alt="Remote Sensing" loading="lazy" width="1168" height="652" srcset="../image/remote-360.webp 360w, ../image/remote-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Remote Sensing</span>
+          </a>
+          <a class="home-circle-item" href="../en/fields/satellite-technology.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/sate-web.webp" alt="Illustration of satellite technology" loading="lazy" width="1024" height="1024" srcset="../image/sate-360.webp 360w, ../image/sate-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Satellite Technology</span>
+          </a>
+          <a class="home-circle-item" href="../en/fields/space-physics.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/spacephy-web.webp" alt="Space physics illustration" loading="lazy" width="1068" height="767" srcset="../image/spacephy-360.webp 360w, ../image/spacephy-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Space Physics</span>
+          </a>
+          <a class="home-circle-item home-circle-item--particle" href="../en/fields/particle-physics.html">
+            <span class="home-circle-item__visual">
+              <img src="../image/ALICE-web.webp" alt="ALICE — Particle physics" loading="lazy" width="941" height="628" srcset="../image/ALICE-360.webp 360w, ../image/ALICE-640.webp 640w" sizes="(max-width: 700px) 40vw, 320px" />
+            </span>
+            <span class="home-circle-item__title">Particle Physics</span>
+          </a>
         </div>
       </div>
     </section>
@@ -109,12 +147,12 @@
     <section class="home-band home-band--light home-heosphere" aria-labelledby="home-heosphere-title">
       <div class="container home-heosphere__grid">
         <figure class="home-heosphere__media">
-          <img src="../image/heosphere-map.webp" alt="Map of astronomy research in Europe on Heosphere" loading="lazy" width="1024" height="722" />
+          <img src="../image/heosphere-map.webp" alt="Map of astronomy research in Europe on the Heosphere" loading="lazy" width="1024" height="722" />
         </figure>
         <div class="home-heosphere__copy">
           <h2 id="home-heosphere-title" class="home-heosphere__title">Heosphere Project</h2>
-          <p class="home-heosphere__subtitle">Map of Space Science and Technology</p>
-          <p class="home-heosphere__desc">Explore an overview of research fields through an interactive map of research institutes and universities around the world.</p>
+          <p class="home-heosphere__subtitle">Space Science and Technology Map</p>
+          <p class="home-heosphere__desc">Explore research fields on an interactive map of research institutes and universities around the world.</p>
           <div class="home-heosphere__actions">
             <a class="home-heosphere__btn home-heosphere__btn--primary" href="../atlas/index.html?lang=en">Explore the map →</a>
           </div>
@@ -124,6 +162,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="../assets/site-shell.js?v=20261226-footer-resources" defer></script>
+  <script src="../assets/site-shell.js?v=20261231-language" defer></script>
 </body>
 </html>

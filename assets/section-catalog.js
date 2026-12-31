@@ -1,55 +1,102 @@
 (function () {
+  const body = document.body;
+  const locale = body.dataset.locale;
+  if (!["en", "vi"].includes(locale)) return;
+
+  const english = {
+    "Lĩnh vực nghiên cứu": "Research fields",
+    "Chọn lĩnh vực": "Select field",
+    "Chưa có lĩnh vực nào trong danh mục này.": "There are no fields in this category yet.",
+    "Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu.": "Choose a field to explore its context, research topics, prerequisites, methods, data and introductory resources.",
+    "Vật lý thiên văn": "Astrophysics",
+    "Vật lý thiên văn và vũ trụ học": "Astrophysics and Cosmology",
+    "Từ quan sát đa bước sóng đến cấu trúc, lịch sử và tương lai của vũ trụ.": "From multi-wavelength observations to the structure, history and future of the universe.",
+    "Công nghệ vệ tinh": "Satellite Technology",
+    "Thiết kế, vận hành và khai thác hệ thống vệ tinh cho khoa học và ứng dụng không gian.": "Design, operate and use satellite systems for space science and applications.",
+    "Viễn thám": "Remote Sensing",
+    "Thu nhận, xử lý và phân tích thông tin từ xa bằng cảm biến quang học, radar, lidar và các hệ thống quan sát khác.": "Receive, process and analyze information remotely using optical sensors, radar, lidar and other observation systems.",
+    "Khoa học Trái Đất": "Earth Sciences",
+    "Nghiên cứu các hệ thống đất, nước, khí quyển, băng quyển, sinh quyển và những biến đổi của Trái Đất.": "Research systems of land, water, atmosphere, cryosphere, biosphere and changes of the Earth.",
+    "Vật lý không gian": "Space Physics",
+    "Môi trường plasma, gió Mặt Trời, từ quyển, tầng điện ly và thời tiết không gian.": "Plasma environment, solar wind, magnetosphere, ionosphere and space weather.",
+    "Vật lý hạt": "Particle Physics",
+    "Các hạt cơ bản, tương tác nền tảng, máy gia tốc, detector và vật lý năng lượng cao.": "Elementary particles, fundamental interactions, accelerators, detectors and high energy physics.",
+    "Cơ hội": "Opportunities",
+    "Các nhóm cơ hội": "Opportunity groups",
+    "Chọn nhóm cơ hội": "Select opportunity group",
+    "Chưa có nhóm cơ hội nào trong danh mục này.": "There are no opportunity groups in this category yet.",
+    "Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức.": "Select an opportunity group in the category to see guidance, points to prepare, and things to keep in mind when following the official source.",
+    "Chương trình Cử nhân": "Bachelor’s Programmes",
+    "Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ.": "Bachelor's degree programs in Vietnam and university study abroad pathways for students interested in space science and technology.",
+    "Chương trình học thạc sĩ / tiến sĩ": "Master’s and PhD Programmes",
+    "Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian.": "Postgraduate study tracks involve space science, physics, remote sensing and space technology.",
+    "Cơ hội internship": "Internships",
+    "Thực tập, dự án hè và nghiên cứu ngắn hạn để làm quen với môi trường nghiên cứu.": "Internships, summer projects and short-term research to familiarize yourself with the research environment.",
+    "Các chương trình học bổng": "Scholarships",
+    "Nguồn hỗ trợ học phí, sinh hoạt phí, nghiên cứu và trao đổi học thuật.": "Sources of support for tuition, living expenses, research and academic exchange.",
+    "Trường hè/Hội thảo/Hội nghị": "Summer Schools, Workshops and Conferences",
+    "Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian.": "Summer schools, seminars and conferences on space science and space technology.",
+    "Các cuộc thi": "Competitions",
+    "Thiên văn, Vật lý, Khoa học Trái đất, Khoa học và công nghệ không gian và Toán.": "Astronomy, Physics, Earth Science, Space Science and Technology and Math.",
+    "Lĩnh vực trước": "Front field",
+    "Lĩnh vực tiếp theo": "Next field",
+    "Mục lục bài viết": "Contents",
+    "Xem thêm": "Explore more",
+    "Mục lục": "Contents"
+  };
+  const translate = (text) => locale === "en" ? english[text] ?? text : text;
+
   const sections = {
     research: {
       pages: (page) => page === "research.html" || page.startsWith("fields/"),
       sidebarId: "research-sidebar",
       overviewId: "research-overview",
-      heading: "Lĩnh vực nghiên cứu",
-      ariaLabel: "Lĩnh vực nghiên cứu",
-      mobilePrompt: "Chọn lĩnh vực",
-      emptyText: "Chưa có lĩnh vực nào trong danh mục này.",
-      overviewText: "Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu.",
+      heading: translate("Lĩnh vực nghiên cứu"),
+      ariaLabel: translate("Lĩnh vực nghiên cứu"),
+      mobilePrompt: translate("Chọn lĩnh vực"),
+      emptyText: translate("Chưa có lĩnh vực nào trong danh mục này."),
+      overviewText: translate("Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu."),
       items: [
         {
           href: "fields/astrophysics-and-cosmology.html",
-          kicker: "Vật lý thiên văn",
-          title: "Vật lý thiên văn và vũ trụ học",
-          summary: "Từ quan sát đa bước sóng đến cấu trúc, lịch sử và tương lai của vũ trụ.",
+          kicker: translate("Vật lý thiên văn"),
+          title: translate("Vật lý thiên văn và vũ trụ học"),
+          summary: translate("Từ quan sát đa bước sóng đến cấu trúc, lịch sử và tương lai của vũ trụ."),
           image: "image/crabglass-640.webp"
         },
         {
           href: "fields/satellite-technology.html",
-          kicker: "Công nghệ vệ tinh",
-          title: "Công nghệ vệ tinh",
-          summary: "Thiết kế, vận hành và khai thác hệ thống vệ tinh cho khoa học và ứng dụng không gian.",
+          kicker: translate("Công nghệ vệ tinh"),
+          title: translate("Công nghệ vệ tinh"),
+          summary: translate("Thiết kế, vận hành và khai thác hệ thống vệ tinh cho khoa học và ứng dụng không gian."),
           image: "image/sate-640.webp"
         },
         {
           href: "fields/remote-sensing.html",
-          kicker: "Viễn thám",
-          title: "Viễn thám",
-          summary: "Thu nhận, xử lý và phân tích thông tin từ xa bằng cảm biến quang học, radar, lidar và các hệ thống quan sát khác.",
+          kicker: translate("Viễn thám"),
+          title: translate("Viễn thám"),
+          summary: translate("Thu nhận, xử lý và phân tích thông tin từ xa bằng cảm biến quang học, radar, lidar và các hệ thống quan sát khác."),
           image: "image/remote-640.webp"
         },
         {
           href: "fields/earth-sciences.html",
-          kicker: "Khoa học Trái Đất",
-          title: "Khoa học Trái Đất",
-          summary: "Nghiên cứu các hệ thống đất, nước, khí quyển, băng quyển, sinh quyển và những biến đổi của Trái Đất.",
+          kicker: translate("Khoa học Trái Đất"),
+          title: translate("Khoa học Trái Đất"),
+          summary: translate("Nghiên cứu các hệ thống đất, nước, khí quyển, băng quyển, sinh quyển và những biến đổi của Trái Đất."),
           image: "image/earth-640.webp"
         },
         {
           href: "fields/space-physics.html",
-          kicker: "Vật lý không gian",
-          title: "Vật lý không gian",
-          summary: "Môi trường plasma, gió Mặt Trời, từ quyển, tầng điện ly và thời tiết không gian.",
+          kicker: translate("Vật lý không gian"),
+          title: translate("Vật lý không gian"),
+          summary: translate("Môi trường plasma, gió Mặt Trời, từ quyển, tầng điện ly và thời tiết không gian."),
           image: "image/spacephy-640.webp"
         },
         {
           href: "fields/particle-physics.html",
-          kicker: "Vật lý hạt",
-          title: "Vật lý hạt",
-          summary: "Các hạt cơ bản, tương tác nền tảng, máy gia tốc, detector và vật lý năng lượng cao.",
+          kicker: translate("Vật lý hạt"),
+          title: translate("Vật lý hạt"),
+          summary: translate("Các hạt cơ bản, tương tác nền tảng, máy gia tốc, detector và vật lý năng lượng cao."),
           image: "image/ALICE-640.webp"
         }
       ]
@@ -58,52 +105,50 @@
       pages: (page) => page === "opportunities.html" || page.startsWith("opportunities/"),
       sidebarId: "opportunity-sidebar",
       overviewId: "opportunity-overview",
-      heading: "Cơ hội",
-      ariaLabel: "Các nhóm cơ hội",
-      mobilePrompt: "Chọn nhóm cơ hội",
-      emptyText: "Chưa có nhóm cơ hội nào trong danh mục này.",
-      overviewText: "Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức.",
+      heading: translate("Cơ hội"),
+      ariaLabel: translate("Các nhóm cơ hội"),
+      mobilePrompt: translate("Chọn nhóm cơ hội"),
+      emptyText: translate("Chưa có nhóm cơ hội nào trong danh mục này."),
+      overviewText: translate("Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức."),
       items: [
         {
           href: "opportunities/bachelor-programs.html",
-          title: "Chương trình Cử nhân",
-          summary: "Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ."
+          title: translate("Chương trình Cử nhân"),
+          summary: translate("Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ.")
         },
         {
           href: "opportunities/graduate-programs.html",
-          title: "Chương trình học thạc sĩ / tiến sĩ",
-          summary: "Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian."
+          title: translate("Chương trình học thạc sĩ / tiến sĩ"),
+          summary: translate("Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian.")
         },
         {
           href: "opportunities/internships.html",
-          title: "Cơ hội internship",
-          summary: "Thực tập, dự án hè và nghiên cứu ngắn hạn để làm quen với môi trường nghiên cứu."
+          title: translate("Cơ hội internship"),
+          summary: translate("Thực tập, dự án hè và nghiên cứu ngắn hạn để làm quen với môi trường nghiên cứu.")
         },
         {
           href: "opportunities/scholarships.html",
-          title: "Các chương trình học bổng",
-          summary: "Nguồn hỗ trợ học phí, sinh hoạt phí, nghiên cứu và trao đổi học thuật."
+          title: translate("Các chương trình học bổng"),
+          summary: translate("Nguồn hỗ trợ học phí, sinh hoạt phí, nghiên cứu và trao đổi học thuật.")
         },
         {
           href: "opportunities/summer-schools-workshops-conferences.html",
-          title: "Trường hè/Hội thảo/Hội nghị",
-          summary: "Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian."
+          title: translate("Trường hè/Hội thảo/Hội nghị"),
+          summary: translate("Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian.")
         },
         {
           href: "opportunities/competitions.html",
-          title: "Các cuộc thi",
-          summary: "Thiên văn, Vật lý, Khoa học Trái đất, Khoa học và công nghệ không gian và Toán."
+          title: translate("Các cuộc thi"),
+          summary: translate("Thiên văn, Vật lý, Khoa học Trái đất, Khoa học và công nghệ không gian và Toán.")
         }
       ]
     }
   };
 
-  const body = document.body;
-  const locale = body.dataset.locale;
   const page = body.dataset.page || "";
   const root = body.dataset.root || "../";
 
-  if (locale !== "vi") return;
+
 
   const section = Object.values(sections).find((candidate) => candidate.pages(page));
   if (!section) return;
@@ -124,7 +169,7 @@
     const links = section.items.map((item) => {
       const activeClass = item.href === currentHref ? " is-active" : "";
       const currentAttr = item.href === currentHref ? ' aria-current="page"' : "";
-      return `<a class="resource-link${activeClass}" href="${root}vi/${item.href}"${currentAttr}><span>${item.title}</span><span aria-hidden="true">›</span></a>`;
+      return `<a class="resource-link${activeClass}" href="${root}${locale}/${item.href}"${currentAttr}><span>${item.title}</span><span aria-hidden="true">›</span></a>`;
     }).join("");
 
     sidebarTarget.innerHTML = `
@@ -169,7 +214,7 @@
     if (!overviewTarget) return;
 
     const cards = section.items.map((item) => {
-      return `<a class="resource-overview-link" href="${root}vi/${item.href}"><span>${item.title}</span><span>${item.summary}</span></a>`;
+      return `<a class="resource-overview-link" href="${root}${locale}/${item.href}"><span>${item.title}</span><span>${item.summary}</span></a>`;
     }).join("");
 
     overviewTarget.innerHTML = `
@@ -208,12 +253,12 @@
     sectionEl.setAttribute("aria-labelledby", "field-more-heading");
     sectionEl.innerHTML = `
       <div class="field-more__inner">
-        <h2 id="field-more-heading" class="field-more__heading">Xem thêm</h2>
-        <button type="button" class="field-more__nav field-more__nav--prev" aria-label="Lĩnh vực trước">←</button>
+        <h2 id="field-more-heading" class="field-more__heading">${translate("Xem thêm")}</h2>
+        <button type="button" class="field-more__nav field-more__nav--prev" aria-label="${translate("Lĩnh vực trước")}">←</button>
         <div class="field-more__viewport">
           <div class="field-more__track">${cardsHtml}</div>
         </div>
-        <button type="button" class="field-more__nav field-more__nav--next" aria-label="Lĩnh vực tiếp theo">→</button>
+        <button type="button" class="field-more__nav field-more__nav--next" aria-label="${translate("Lĩnh vực tiếp theo")}">→</button>
       </div>
     `;
     main.appendChild(sectionEl);
@@ -333,13 +378,13 @@
       <div class="resource-sidebar">
         <details class="resource-sidebar__disclosure"${compactNavigation.matches ? "" : " open"}>
           <summary class="resource-sidebar__heading">
-            <h2>Mục lục</h2>
+            <h2>${translate("Mục lục")}</h2>
             <span class="resource-sidebar__mobile-label">
-              <span class="resource-sidebar__prompt">Mục lục bài viết</span>
+              <span class="resource-sidebar__prompt">${translate("Mục lục bài viết")}</span>
               <span class="resource-sidebar__current">${items[0].title}</span>
             </span>
           </summary>
-          <nav class="resource-list" aria-label="Mục lục bài viết">
+          <nav class="resource-list" aria-label="${translate("Mục lục bài viết")}">
             <div class="resource-list__group">${linksHtml}</div>
           </nav>
         </details>

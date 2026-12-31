@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261231-language">
+  <title>Remote sensing | Hub for Exploration Opportunities</title>
+  <meta name="description" content="Learn about remote sensing, Earth observation data, image analysis methods and satellite applications in environmental monitoring.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/fields/remote-sensing.html">
+  <link rel="alternate" hreflang="vi" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/fields/remote-sensing.html">
+  <link rel="alternate" hreflang="en" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/fields/remote-sensing.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Remote sensing | Hub for Exploration Opportunities">
+  <meta property="og:description" content="Learn about remote sensing, Earth observation data, image analysis methods and satellite applications in environmental monitoring.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/fields/remote-sensing.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="section-ui" data-locale="en" data-page="fields/remote-sensing.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <main class="site-main field-page field-page--quanta">
+    <header class="resource-intro page-intro field-article-head">
+      <p class="field-article-head__kicker">Research</p>
+      <h1 class="section-title">Remote Sensing</h1>
+      <p class="field-article-head__deck">Learn about remote sensing, Earth observation data, image analysis methods and satellite applications in environmental monitoring.</p>
+    </header>
+
+    <figure class="field-hero-banner">
+      <div class="field-hero-banner__frame">
+        <img src="../../image/field-banner-remote-sensing.webp" alt="Copernicus Sentinel-2 satellite image of the Namib desert" width="1920" height="1564" fetchpriority="high" />
+      </div>
+      <figcaption class="field-hero-banner__credit">Namib Desert (Copernicus Sentinel-2) · Credit: ESA</figcaption>
+    </figure>
+
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="research-sidebar"></aside>
+        <div class="field-page__inner">
+          <section class="field-copy field-copy--lead field-copy--intro">
+            <h2 id="remote-intro-title">General introduction</h2>
+            <p>Remote sensing is the science and technology of collecting, calibrating, processing and analyzing quantitative information about an object, surface or phenomenon on Earth as well as other celestial bodies remotely without direct physical contact. Based on the measurement of electromagnetic radiation reflected, scattered or emitted from objects — spanning the ultraviolet, visible, infrared and microwave regions — remote sensing allows humanity to observe the entire planet as a tightly interconnected and constantly changing physical system.</p>
+
+            <p>The history of remote sensing began in the mid-nineteenth century when the first photographs of the Earth were taken from hot air balloons, then developed strongly with aerial photogrammetry in the first half of the twentieth century. However, the real turning point came when the space age opened and the Landsat program (NASA/USGS) launched the Landsat-1 satellite in 1972, establishing the longest continuous Earth observation data series in history. Building on that foundation, large-scale programs such as NASA's Earth Observing System (EOS) and Europe's Copernicus Sentinel system have popularized high-resolution open data, transforming remote sensing from a qualitative mapping tool to a global quantitative measurement science.</p>
+
+            <p>Technically, a remote sensing system is defined by its power source and four core resolutions. According to the power source, sensors are divided into passive remote sensing (measuring reflected sunlight or self-emitted heat such as optical imaging, thermal infrared) and active remote sensing (self-emitting electromagnetic waves and receiving reflected signals such as SAR synthetic aperture radar, altimeter radar and cloud-penetrating LiDAR or 3D terrain rendering). The capacity of every sensor is evaluated through four closely related standards: spatial resolution (image element size from less than 1 m to over 100 m), spectral resolution (panchromatic, multispectral or hyperspectral with hundreds of continuous channels), time resolution (return cycle to capture the same location from a few tens of minutes with geostationary satellites to several weeks with polar orbit satellites) and radiation resolution (number of quantized bits reflects the sensitivity of energy discrimination). amount, usually 8–16 bits).</p>
+
+            <p>Entering the 21st century, modern remote sensing is associated with scientific programming, cloud computing and artificial intelligence. Every day, constellations of Earth observation satellites, unmanned aerial vehicles (UAVs/drones), and aviation sensors collect hundreds of terabytes of multi-source data. To exploit this huge amount of data according to the spatial-geographic data cubes model, researchers not only need a radiation transmission physics platform but also must be proficient in Python, C++, Google Earth Engine, digital image processing and geo-spatial deep learning (GeoAI) to automatically remove noise, sensor fusion and reconstruct decades-long fluctuation chains.</p>
+
+            <p>In general, remote sensing has become one of the strategic knowledge infrastructures that is heavily invested in by both national space agencies as well as international alliances and the private sector. From monitoring commitments to reduce greenhouse gas emissions, managing water - forest - agricultural resources, monitoring extreme climate change to supporting rapid response after storms, floods and earthquakes, remote sensing is directly connecting space science with sustainable development and human security globally.</p>
+          </section>
+
+          <figure class="field-inline-figure">
+            <img src="../../image/rs-breakout-1-atmospheric-windows.webp" alt="Chart of electromagnetic wave resistance of the Earth&#x27;s atmosphere according to wavelengths from gamma rays to radio waves" width="1600" height="757" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">The Earth's atmosphere's electromagnetic wave shielding depends on wavelength, explaining why ground-based remote sensing and satellites focus on exploiting "atmospheric windows" in the visible range - near infrared, thermal infrared and cloud-penetrating microwave/radar regions.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Atmospheric_electromagnetic_opacity.svg" target="_blank" rel="noopener noreferrer">NASA / Mysid — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+
+          <section class="field-copy field-copy--lead" aria-labelledby="remote-methods-title">
+            <h2 id="remote-methods-title">Research methods</h2>
+            <p>We can divide remote sensing according to the spheres of the Earth system — from continents, oceans, atmosphere, cryosphere to urban infrastructure. To quantitatively observe such complex systems, researchers use and develop many independent approaches regarding physical mechanisms, error sources, and verification procedures. In reality, no single type of sensor fully addresses all weather conditions, coverage, or physical depth; So research teams regularly coordinate multiple sensors and piece together evidence. The main methods in remote sensing include:</p>
+
+            <p><strong>Passive optical, hyperspectral and thermal remote sensing:</strong> A method of measuring solar radiation reflected from the surface in the visible, near infrared and short-wave infrared (0.4–2.5 µm) and spontaneous thermal radiation of objects in the thermal infrared range (3–14 µm). Multispectral sensors provide discrete spectral bands optimal for vegetation, water and land use monitoring, while hyperspectral sensors capture hundreds of continuous narrow channels that directly identify the absorption fingerprints of minerals, plant pigments and trace greenhouse gases. For the thermal band, this method allows inference of land-sea surface temperature (LST/SST), energy balance and evapotranspiration rate, but is subject to limitations when encountering cloud cover or darkness for the reflectance band.</p>
+
+            <p><strong>Active microwave SAR, radar altimetry and LiDAR remote sensing:</strong> A method of spontaneously generating pulses of electromagnetic energy (microwaves in the X, C, L, P bands or optical laser pulses) and analyzing the amplitude, phase, polarization as well as the travel-return time of the backscattered signal. Thanks to its long wavelength, synthetic aperture radar (SAR) operates through clouds and around the clock; Interferometric radar (InSAR) measures crustal deformation at the millimeter level, and polarimetric radar (PolSAR) interprets forest canopy structure and soil moisture. Meanwhile, satellite altimeter radar accurately determines sea level and ice terrain, while LiDAR provides dense 3D point clouds to reconstruct digital topography under tree canopy and quantify forest biomass.</p>
+
+            <p><strong>Radiative transfer modeling and physical inversion:</strong> A method that uses physical radiation transfer equations to simulate the interaction between electromagnetic waves with the atmosphere, clouds, foliage, water surface or soil layer before deducing the internal parameters of the object from the signal measured at the sensor. Due to atmospheric scattering noise, beam angle-view geometry (BRDF) effects, and spectral overlap between multiple components within the same pixel, this process behaves as an ill-defined paradoxical problem. Solving the inverse problem requires a combination of atmospheric correction, look-up tables (LUTs), Bayesian optimal estimation, and strong physical constraints to obtain a product whose uncertainty is clearly quantified.</p>
+
+            <p><strong>Signal processing, multi-source fusion and geospatial machine learning (geospatial signal processing, data fusion and GeoAI):</strong> A method that applies spatial statistics, digital image processing and artificial intelligence to explore decades-long satellite image time series on a global scale. The focus includes speckle filtering for SAR images, accurate geometric registration, and multi-resolution data fusion and assimilation between optical, radar, gravity and ground observation data. Recently, deep learning networks (CNN, Vision Transformer) and geospatial foundation models (Geospatial Foundation Models) that self-learn features from billions of unlabeled pixels help accelerate land cover classification, detect sophisticated fluctuations, and early forecast natural disasters far beyond the threshold of classical spectral indices.</p>
+
+            <p><strong>Sensor instrumentation, calibration and ground-truth validation:</strong> Is the technical and experimental branch that ensures absolute measurement reliability for the entire remote sensing data chain from sensor design to orbital operation. Before launch, technical teams designed the optical system, radar antenna array, deep-cooled infrared sensor and calibrated the spectral response - radiation in the laboratory; After entering orbit, the satellite continues to be periodically cross-calibrated via stable proving grounds (such as the Libyan desert) and internal lights. In parallel, field measurement campaigns using handheld spectrometers, flux towers, ocean buoys or UAVs provide essential ground truth data to check errors and maintain inter-satellite generation consistency.</p>
+          </section>
+
+          <figure class="field-inline-figure">
+            <img src="../../image/rs-breakout-2-blue-marble-modis.webp" alt="Blue Marble global complex map assembled from MODIS multispectral images on NASA&#x27;s Terra satellite" width="1600" height="800" loading="lazy" />
+            <figcaption class="field-inline-figure__meta">
+              <span class="field-inline-figure__caption">The global composite map "Blue Marble" is assembled from the multispectral observation series of the MODIS sensor on the Terra satellite (NASA), synchronously recording continental surfaces, vegetation, ocean water color, polar ice and cloud systems.</span>
+              <span class="field-inline-figure__rule" aria-hidden="true"></span>
+              <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Blue_Marble_2002.png" target="_blank" rel="noopener noreferrer">NASA Goddard Space Flight Center / Reto Stöckli &amp; Robert Simmon — Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+
+          <section class="field-copy field-copy--lead" aria-labelledby="remote-categories-title">
+            <h2 id="remote-categories-title">Fields of remote sensing</h2>
+            <p>Remote sensing can be divided according to many different criteria depending on the observed object, wavelength range or application problem. There is no single classification for the entire phylum because Earth's physical spheres — land, water, atmosphere, ice, and human systems — constantly exchange energy and matter with each other. Readers can refer to more complete international specialized keyword and classification systems at:</p>
+            <ul>
+              <li><a href="https://www.earthdata.nasa.gov/learn/find-data/idn/gcmd-keywords">NASA Earthdata / Global Change Master Directory (GCMD Science Keywords)</a></li>
+              <li><a href="https://www.grss-ieee.org/">IEEE Geoscience and Remote Sensing Society (GRSS)</a></li>
+              <li><a href="https://www.isprs.org/">International Society for Photogrammetry and Remote Sensing (ISPRS)</a></li>
+            </ul>
+            <p>Within the framework of this summary article, to help readers easily visualize the scope of impact of remote sensing on the entire planet, research directions are grouped into five main areas:</p>
+
+            <h3 class="remote-subfield-title">1. Remote Sensing of Continents, Biosphere &amp; Agriculture - Forestry</h3>
+            <p>This branch of research focuses on monitoring the physiological state, spatial structure and changes over time of continental surfaces, land cover, land use, forest ecosystems, grasslands, wetlands as well as agricultural production areas globally. Instead of simply creating static classification maps, modern continental remote sensing aims to directly quantify surface biophysical and chemical parameters such as leaf area index (LAI), chlorophyll content, canopy moisture, aboveground biomass (AGB), forest carbon stocks, soil fertility and net primary productivity (NPP) at scales from individual fields of a few meters to entire continents.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-1-landsat-lena-delta.webp" alt="Landsat 7 multispectral false color image of the Lena River Delta with its vegetation, wetlands and canal system" width="1400" height="1050" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Landsat 7 (ETM+) satellite multispectral false color image captures the vast Lena River Delta, combining shortwave infrared, near infrared and visible channels to sharply separate vegetation, wetlands, glacial melt areas and canal networks.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg" target="_blank" rel="noopener noreferrer">NASA / USGS Landsat 7 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>The physical basis of the field exploits the characteristic reflectance spectrum of vegetation, bare soil and flooded surfaces from the visible to the near infrared (NIR) and short-wave infrared (SWIR). Green plants strongly absorb red and blue light for photosynthesis but strongly reflect NIR radiation due to the porous structure of leaf tissue, creating a red edge that is extremely sensitive to plant stress and nitrogen content; while SWIR bands directly reflect leaf water content and soil mineral composition. Combining multispectral and hyperspectral image sequences (EnMAP, PRISMA) with cloud-penetrating synthetic aperture radar (SAR) in the C/L band and space LiDAR data (like NASA's GEDI mission), researchers measure tree canopy height, three-dimensional canopy structure, and instantly detect deforestation, forest fires, or drought under dense year-round cloud cover in the tropics.</p>
+            <p>In practice and applied research, long-term open data from Landsat, MODIS and the Copernicus Sentinel-2 satellite pair (10 m spatial resolution, 5-day acquisition cycle) have become the foundational infrastructure for precision agriculture, food yield forecasting, pest monitoring and carbon emission inventory under international climate agreements (such as the REDD+ mechanism). The combination of decades-long optical – SAR time series, ultra-high resolution UAV sensors and geo-spatial deep learning models allows accurate reconstruction of the history of deforestation, ecological recovery, land degradation and desertification with independently verifiable reliability, directly supporting biodiversity conservation and sustainable food security.</p>
+
+            <h3 class="remote-subfield-title">2. Remote Sensing of Oceans, Coastal Zones &amp; Continental Hydrology</h3>
+            <p>Water covers more than 70% of the Earth's surface and plays a central role in global climate regulation, the biogeochemical carbon cycle as well as the livelihoods of billions of people living in coastal areas and major river basins. This branch of research uses satellites to synchronously observe both the open ocean, dynamic coastal ecosystems (mangroves, coral reefs, estuaries, tidal flats) and continental freshwater resources including rivers, natural lakes, hydroelectric reservoirs, surface soil moisture and deep underground aquifers. By recording radiation from the water surface and gravity field at a global scale, remote sensing completely overcomes the space, frequency and cost limitations of traditional buoy networks or ground hydrological stations.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-2-ocean-phytoplankton.webp" alt="MODIS satellite image of a phytoplankton bloom off the South Atlantic Ocean near the Falkland Islands" width="1400" height="1117" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">High-radiation-sensitive real-color images taken by the MODIS sensor (NASA) of the South Atlantic Ocean around the Falkland Islands, showing swirling bands of phytoplankton blooms that reflect ocean current dynamics and surface nutrient distribution.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Bloom_in_the_South_Atlantic_Ocean_(MODIS_2024-11-05).jpg" target="_blank" rel="noopener noreferrer">NASA GSFC / MODIS Rapid Response Team — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>In terms of ocean physics, the water color spectrum (ocean color) measured by multispectral - hyperspectral sensors with very high radiation sensitivity (MODIS, VIIRS, Sentinel-3 OLCI, PACE) helps separate the weak reflection signal of water from atmospheric scattered light to quantify chlorophyll-a concentration (estimated phytoplankton biomass), colored dissolved organic matter (CDOM) and suspended sediment content along the shore. Passive thermal and microwave infrared provide maps of sea surface temperature (SST) and sea surface salinity (SSS), while satellite altimetry radar (altimetry such as Jason, Sentinel-6, SWOT) measures sea level rise, wave height, geocurrents, reservoir levels and global river discharge with centimeter-level accuracy. In addition, the pair of gravity measuring satellites GRACE and GRACE-FO allow to infer fluctuations in continental water reserves and groundwater depletion through microscopic changes in the Earth's gravitational field.</p>
+            <p>In the context of rapid climate change, this branch of research is a core tool to monitor toxic algal blooms, shoreline erosion, oil spills, sea level rise, saltwater intrusion in deltas, El Niño – La Niña (ENSO) cycles as well as coral reef health in the face of heat-induced bleaching. Ocean and hydrological remote sensing data are continuously assimilated into marine circulation models, storm forecasts and basin flood-drought models, supporting transboundary water resource management and protecting communities in vulnerable low-lying coastal plains around the world (such as the Mekong Delta, the Nile River or the coastal areas of the Bay of Bengal).</p>
+
+            <h3 class="remote-subfield-title">3. Remote Sensing of Atmosphere, Climate &amp; Air Quality</h3>
+            <p>The Earth's atmosphere is a complex dynamic fluid system where greenhouse gases, trace pollutants, water vapor, aerosols and clouds continuously interact with both solar radiation and thermal infrared radiation from the surface. The branch of atmospheric remote sensing aims to continuously measure the horizontal distribution and vertical profile of temperature, humidity, wind field, pressure, chemical composition and microphysical properties of clouds and aerosols across the planet. This source of satellite data covering both oceans and deserts with no ground stations is the backbone for both daily numerical weather forecasting (NWP) and quantitative monitoring of climate change trends over decades.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-3-atrain-constellation.webp" alt="Diagram of NASA&#x27;s A-Train atmospheric observation satellite formation flying synchronously in polar orbit" width="1400" height="946" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">NASA's A-Train line of atmospheric observation satellites (including Aura, CloudSat, CALIPSO, Aqua, GCOM-W1 and OCO-2), synchronously coordinates passive sensors, spectroscopy, cloud radar and LiDAR on the same atmospheric column just seconds to minutes apart.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:A-Train_w-Time2013_Web.jpg" target="_blank" rel="noopener noreferrer">NASA / JPL-Caltech — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>Unlike surface remote sensing, which considers the atmosphere as a noise layer that needs to be corrected and removed, this branch of research directly exploits the characteristic molecular absorption, scattering and emission lines of the atmosphere from the ultraviolet (UV), visible, near infrared/thermal ranges to millimeter microwaves. High-resolution spectrometers such as TROPOMI (Sentinel-5P), OMI, GOME-2 and IASI accurately measure ozone (O₃), nitrogen dioxide (NO₂), sulfur dioxide (SO₂), carbon monoxide (CO) and methane (CH₄) content; while specialized missions such as OCO-2/3, GOSAT or MethaneSAT map the sources of carbon dioxide (CO₂) emissions and detect methane leaks at the scale of each industrial park or gas field. In addition, cloud radar and space LiDAR (CloudSat, CALIPSO, EarthCARE) slice the vertical structure of clouds and dust, while new generation geostationary satellites (GOES-R, Himawari-8/9, MTG) scan the planetary disk every 10 minutes to closely track tropical storms, volcanic ash and extreme thunderstorms.</p>
+            <p>To maximize accuracy, space agencies often connect multiple types of sensors in polar-orbiting satellite formations (like NASA's A-Train constellation), allowing for near-instant overlap of trace gas spectroscopy, thermal radiation, and active LiDAR data. All satellite products are then cross-validated with the international standard ground measurement station network (AERONET, TCCON) and assimilated directly into the global air quality and climate model, serving to assess progress in implementing the Paris Agreement, warn of urban PM2.5 fine dust pollution and monitor the recovery process of the hole in the Antarctic ozone layer, while also supporting early warning systems for cross-border dust epidemics and prolonged heat waves.</p>
+
+            <h3 class="remote-subfield-title">4. Cryospheric Remote Sensing &amp; Solid Geophysics</h3>
+            <p>The cryosphere — which includes the two continental ice sheets of Greenland and Antarctica, alpine glaciers, sea ice, seasonal snow cover and permafrost — and the solid Earth's crust are the profound imprints of planetary dynamics and long-term climate change. Because most polar ice and high mountain regions are extremely remote, inhospitable, and often engulfed in polar darkness or dense snowstorms, satellite remote sensing plays an almost unique role in continuously monitoring ice melt rates, mass fluctuations, and tectonic shifts at millimeter precision globally.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-4-laquila-insar.webp" alt="DInSAR differential radar interferometry image from TerraSAR-X satellite shows ground subsidence after the 2009 L&#x27;Aquila earthquake" width="1154" height="1202" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Differential radar interferometry (DInSAR) images recorded by the TerraSAR-X satellite after the L'Aquila earthquake (Italy, 2009); Each rainbow period represents a displacement of 16 mm in the radar field of view, revealing ground subsidence of up to 20 cm along the fault zone.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Laquila_differential_interferogram_by_TerraSAR-X.jpg" target="_blank" rel="noopener noreferrer">DLR (German Aerospace Center) / CC BY 3.0 — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>In the cryosphere, altimeter radar and orbiting laser LiDAR (CryoSat-2, ICESat-2) finely measure ice sheet surface elevation lowering and floating ice thickness; The pair of GRACE-FO gravity satellites directly quantifies ice loss in the hundreds of billions of tons per year; and passive microwave sensors and cloud-penetrating SAR (Sentinel-1, RADARSAT) monitor the area, age, drift movement, and melt boundaries of sea ice regardless of polar night or bad weather. For solid geophysics, differential synthetic aperture radar (DInSAR) and InSAR time series (PS-InSAR, SBAS) techniques compare microwave phase shifts between multiple shots to plot interference patterns that reflect millimeter- to centimeter-scale surface deformation — from earthquake faults, the rise and fall of magma reservoirs under active volcanoes, the subsidence of urban foundations due to overexploitation of groundwater, to the slow movement of steep slopes. risk of landslides.</p>
+            <p>In addition to measuring mechanical deformation of the Earth's crust, multispectral - hyperspectral remote sensing in the short-wave infrared SWIR and thermal infrared bands (ASTER, EnMAP, PRISMA) supports mapping the structure of fault zones, mineral composition changes due to hydrothermal and sustainable geological exploration with minimal environmental intrusion. The interdisciplinary combination of global InSAR data, high-precision satellite navigation networks (GNSS) and geomechanical physical models helps scientists decipher the mechanism of tectonic stress accumulation, quantify the actual contribution of melting ice to global sea level rise, and operate a geohazard early warning system to protect communities in subduction zones, volcanic zones and major subsidence plains worldwide.</p>
+
+            <h3 class="remote-subfield-title">5. Remote Sensing of Urban, Infrastructure &amp; Natural Disaster Response</h3>
+            <p>More than half of the world's population now lives in urban areas, making rapid urbanization, local microclimate change, pressure on transport and energy infrastructure and extreme natural disaster risks central governance challenges of the 21st century. The urban and human remote sensing branch exploits high spatial resolution satellite images (from a few meters to less than 30 cm), night light data, thermal sensors and radar to continuously monitor the process of expanding construction land, population density distribution, changes in key infrastructure as well as the community's resilience to storms, floods, earthquakes, forest fires and prolonged droughts.</p>
+            <figure class="field-inline-figure field-inline-figure--column">
+              <img src="../../image/rs-subfield-5-city-lights.webp" alt="Global night light map captured by the DMSP satellite system shows urban corridors and human infrastructure" width="1400" height="700" loading="lazy" />
+              <figcaption class="field-inline-figure__meta">
+                <span class="field-inline-figure__caption">Global nighttime artificial light map from the DMSP satellite program (NASA/NOAA), visually delineating urban networks, transportation corridors, electrification levels and the distribution of socio-economic activities between continents.</span>
+                <span class="field-inline-figure__rule" aria-hidden="true"></span>
+                <span class="field-inline-figure__credit"><a href="https://commons.wikimedia.org/wiki/File:Earth_lights_lrg.jpg" target="_blank" rel="noopener noreferrer">NASA GSFC / NOAA NGDC — Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <p>A variety of physical and socio-economic characteristics can be objectively quantified from the orbit. Thermal infrared images (Landsat, ECOSTRESS, Sentinel-3) accurately determine the intensity and spatial distribution of the urban heat island effect (urban heat island, UHI), supporting the planning of green areas, water surfaces and ventilation corridors to reduce heat stress for residents. The nighttime artificial light data series (DMSP-OLS, VIIRS Day/Night Band) provides a reliable indirect indicator of the level of electrification, regional economic growth, infrastructure development inequality and widespread power outages immediately after major storms. At the same time, multi-time SAR images, ultra-sharp optical images and LiDAR allow building three-dimensional (3D) building height models, detecting subsidence of road surfaces, bridges, dykes or quickly assessing the extent of structural damage even when the sky is covered with storm clouds.</p>
+            <p>In emergency response, international cooperation mechanisms such as the International Charter Space and Major Disasters or the Copernicus Emergency Management Service instantly coordinate multiple constellations of commercial and government satellites to provide maps of flood zones, wildfire boundaries, earthquake damage and isolated transportation routes within just a few hours after the event. Thanks to the integration of high-frequency remote sensing data with geographic information systems (GIS) and automatic image segmentation AI models, planning agencies and rescue forces can switch from passive response to proactive monitoring, improve relief efficiency and minimize damage to people and property for communities and urban management agencies.</p>
+          </section>
+
+          <div class="field-reference-group">
+            <section class="field-copy field-copy--lead" aria-labelledby="remote-journals-title">
+              <h2 id="remote-journals-title">Scientific journals</h2>
+              <ul>
+                <li><a href="https://www.sciencedirect.com/journal/remote-sensing-of-environment">Remote Sensing of Environment</a></li>
+                <li><a href="https://www.sciencedirect.com/journal/isprs-journal-of-photogrammetry-and-remote-sensing">ISPRS Journal of Photogrammetry and Remote Sensing</a></li>
+                <li><a href="https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/">IEEE Transactions on Geoscience and Remote Sensing (TGRS)</a></li>
+                <li><a href="https://www.grss-ieee.org/publications/journal-of-selected-topics-in-applied-earth-observations-and-remote-sensing/">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)</a></li>
+                <li><a href="https://www.tandfonline.com/journal/tres20/">International Journal of Remote Sensing</a></li>
+                <li><a href="https://www.mdpi.com/journal/remotesensing">Remote Sensing</a></li>
+                <li>…</li>
+              </ul>
+
+              <p>You can search and access scientific articles on remote sensing at the following systems:</p>
+              <ul>
+                <li><a href="https://ieeexplore.ieee.org/">IEEE Xplore</a></li>
+                <li><a href="https://isprs-archives.copernicus.org/">ISPRS Archives</a></li>
+                <li><a href="https://eartharxiv.org/">EarthArXiv (preprint)</a></li>
+              </ul>
+            </section>
+
+            <section class="field-websites" aria-labelledby="remote-websites-title">
+              <h2 id="remote-websites-title">Recommended resources</h2>
+              <div class="field-websites__list">
+                <a class="field-website" href="https://www.earthdata.nasa.gov/">NASA Earthdata</a>
+                <a class="field-website" href="https://dataspace.copernicus.eu/">Copernicus Data Space</a>
+                <a class="field-website" href="https://earthexplorer.usgs.gov/">USGS EarthExplorer</a>
+                <a class="field-website" href="https://earth.esa.int/eogateway">ESA Earth Online</a>
+                <a class="field-website" href="https://geoawesome.com/">Geoawesome</a>
+                <a class="field-website" href="https://github.com/sacridini/Awesome-Geospatial">Awesome Geospatial</a>
+                <a class="field-website" href="https://eo-college.org/">EO College</a>
+              </div>
+            </section>
+          </div>
+
+        </div>
+        <aside class="field-article-rail" aria-label="Heosphere Project">
+          <h2 class="field-article-rail__title">Heosphere Project</h2>
+          <p class="field-article-rail__desc">Map of remote sensing agencies and researchers</p>
+          <a class="field-article-rail__media" href="../../atlas/index.html?field=rs">
+            <img src="../../image/heosphere-map.webp" alt="Heosphere project map" width="1024" height="722" loading="lazy" />
+          </a>
+          <a class="field-article-rail__cta" href="../../atlas/index.html?field=rs">Explore now</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261231-language" defer></script>
+  <script src="../../assets/section-catalog.js?v=20261229-bilingual" defer></script>
+</body>
+</html>

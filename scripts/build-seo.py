@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://thithilia.github.io/Hub-for-Exploration-Opportunities/"
 BRAND = "Hub for Exploration Opportunities"
 OLD_BASE = "https://thithilia.github.io/Space-Verse/"
-DRAFT_PREFIXES = ("vi/fields/astrophysics/", "vi/fields/earth-sciences/")
+DRAFT_PREFIXES = tuple(f"{lang}/fields/{field}/" for lang in ("vi", "en") for field in ("astrophysics", "earth-sciences"))
 LANGS = ("vi", "en", "fr")
 
 HOME = {
@@ -193,7 +193,7 @@ def main():
                 f'  <meta name="robots" content="{"noindex, follow" if path in drafts else "index, follow"}">',
                 f'  <link rel="canonical" href="{e(canonical)}">']
         # Only pair pages that actually have translated counterparts.
-        if lang in LANGS and stem in {"index", "about", "contact", "projects", "resources", "licensing", "research", "opportunities"} and rel != "index.html":
+        if lang in LANGS and rel != "index.html":
             peers = []
             for code in LANGS:
                 peer = ROOT / code / (stem + ".html")

@@ -1,6 +1,5 @@
 (function () {
   const pagesByLocale = {
-    en: new Set(["index.html", "about.html", "projects.html", "contact.html", "research.html", "opportunities.html", "resources.html", "licensing.html"]),
     fr: new Set(["index.html", "about.html", "projects.html", "contact.html", "research.html", "opportunities.html", "resources.html", "licensing.html"]),
     vi: new Set([
       "index.html",
@@ -23,8 +22,22 @@
       "fields/astrophysics/microlensing.html",
       "fields/satellite-technology.html",
       "fields/remote-sensing.html",
-      "fields/remote-sensing.html",
       "fields/earth-sciences.html",
+      "fields/earth-sciences/wildfire-permafrost.html",
+      "fields/earth-sciences/water-cycle-monitoring.html",
+      "fields/earth-sciences/vegetation-productivity-fluorescence.html",
+      "fields/earth-sciences/thermokarst-lakes.html",
+      "fields/earth-sciences/sea-level-coastal-change.html",
+      "fields/earth-sciences/permafrost-monitoring.html",
+      "fields/earth-sciences/mountain-permafrost.html",
+      "fields/earth-sciences/methane-super-emitters.html",
+      "fields/earth-sciences/drought-ecosystem-stress.html",
+      "fields/earth-sciences/drained-lake-basins.html",
+      "fields/earth-sciences/disaster-monitoring.html",
+      "fields/earth-sciences/cryosphere-monitoring.html",
+      "fields/earth-sciences/climate-monitoring.html",
+      "fields/earth-sciences/carbon-monitoring.html",
+      "fields/earth-sciences/arctic-coastal-erosion.html",
       "fields/space-physics.html",
       "fields/particle-physics.html",
       "resources/skills.html",
@@ -56,6 +69,8 @@
       "resources/software-particle-physics.html"
     ])
   };
+
+  pagesByLocale.en = new Set([...pagesByLocale.vi, "projects.html", "contact.html"]);
 
   const localeConfig = {
     vi: {
@@ -137,52 +152,65 @@
       ],
       footer: {
         title: "Hub for Exploration Opportunities",
-        summary: "Open learning resources for Vietnamese students exploring space science, astrophysics, Earth observation, and satellite technology.",
+        summary: "Open resources for Vietnamese students interested in space science and technology.",
         quickTitle: "Explore",
         contactTitle: "Contact",
         quickLinks: [
-          { label: "About", href: "about.html" },
-          { label: "Research", href: "research.html" },
-          { label: "Opportunities", href: "opportunities.html" },
+          { label: "About Us", href: "about.html" },
+          { label: "Research", href: "fields/astrophysics-and-cosmology.html" },
           { label: "Resources", href: "resources.html" }
         ],
         contactLines: [
           "Email: contact.space-verse@gmail.com",
           "GitHub: github.com/Thithilia/Hub-for-Exploration-Opportunities"
         ],
-        copyright: "Hub for Exploration Opportunities. Shared openly for the student community."
+        copyright: "Hub for Exploration Opportunities. Content is updated for the Vietnamese academic community."
       },
       nav: [
-        { type: "link", label: "Home", href: "index.html" },
-        { type: "link", label: "About", href: "about.html" },
+        {
+          type: "submenu",
+          label: "About",
+          items: [
+            { label: "About Us", href: "about.html" },
+            { label: "Disclaimer", href: "disclaimer.html" }
+          ]
+        },
+        { type: "link", label: "News", href: "news.html" },
         {
           type: "submenu",
           label: "Research",
-          href: "research.html",
+          href: "fields/astrophysics-and-cosmology.html",
           items: [
-            { label: "Astrophysics and cosmology · Vietnamese", href: "fields/astrophysics-and-cosmology.html", locale: "vi" },
-            { label: "Satellite technology · Vietnamese", href: "fields/satellite-technology.html", locale: "vi" },
-            { label: "Remote sensing · Vietnamese", href: "fields/remote-sensing.html", locale: "vi" },
-            { label: "Earth science · Vietnamese", href: "fields/earth-sciences.html", locale: "vi" },
-            { label: "Space physics · Vietnamese", href: "fields/space-physics.html", locale: "vi" },
-            { label: "Particle physics · Vietnamese", href: "fields/particle-physics.html", locale: "vi" }
+            { label: "Astrophysics and Cosmology", href: "fields/astrophysics-and-cosmology.html" },
+            { label: "Satellite Technology", href: "fields/satellite-technology.html" },
+            { label: "Remote Sensing", href: "fields/remote-sensing.html" },
+            { label: "Earth Sciences", href: "fields/earth-sciences.html" },
+            { label: "Space Physics", href: "fields/space-physics.html" },
+            { label: "Particle Physics", href: "fields/particle-physics.html" }
           ]
         },
         {
           type: "submenu",
           label: "Opportunities",
-          href: "opportunities.html",
+          href: "opportunities/graduate-programs.html",
           items: [
-            { label: "Bachelor’s programmes · Vietnamese", href: "opportunities/bachelor-programs.html", locale: "vi" },
-            { label: "Graduate programmes · Vietnamese", href: "opportunities/graduate-programs.html", locale: "vi" },
-            { label: "Internships · Vietnamese", href: "opportunities/internships.html", locale: "vi" },
-            { label: "Scholarships · Vietnamese", href: "opportunities/scholarships.html", locale: "vi" },
-            { label: "Summer schools and conferences · Vietnamese", href: "opportunities/summer-schools-workshops-conferences.html", locale: "vi" },
-            { label: "Competitions · Vietnamese", href: "opportunities/competitions.html", locale: "vi" }
+            { label: "Bachelor’s Programmes", href: "opportunities/bachelor-programs.html" },
+            { label: "Master’s and PhD Programmes", href: "opportunities/graduate-programs.html" },
+            { label: "Internships", href: "opportunities/internships.html" },
+            { label: "Scholarships", href: "opportunities/scholarships.html" },
+            { label: "Summer Schools, Workshops and Conferences", href: "opportunities/summer-schools-workshops-conferences.html" },
+            { label: "Competitions", href: "opportunities/competitions.html" }
           ]
         },
-        { type: "link", label: "Resources", href: "resources.html" },
-        { type: "link", label: "Contact", href: "contact.html" }
+        {
+          type: "submenu",
+          label: "Resources",
+          href: "resources.html",
+          items: [
+            { label: "Self-study Resources", href: "resources.html" },
+            { label: "Software Guides", href: "resources/software-general.html" }
+          ]
+        }
       ]
     },
     fr: {
@@ -293,12 +321,14 @@
     if (!headerRoot) return;
     const renderFlag = (item) => `<img class="lang-flag" src="${root}assets/flags/${item.flag}" alt="" width="24" height="16">`;
     const menu = renderNav(config.nav);
+    const languageNames = { vi: "Tiếng Việt", en: "English", fr: "Français" };
+    const languageLabel = { vi: "Đổi ngôn ngữ", en: "Switch language", fr: "Changer de langue" }[locale];
     const langMenu = Object.keys(localeConfig).map((key) => {
       const targetPage = resolveLocaleTarget(key);
       const href = localeHref(key, targetPage);
       const current = key === locale ? ' aria-current="page"' : "";
       const fallbackLabel = targetPage === page ? "" : (key === "vi" ? "Trang chủ" : key === "fr" ? "Accueil" : "Home");
-      return `<li><a href="${href}" data-locale="${key}"${current}><span class="lang-menu__identity">${renderFlag(localeConfig[key])}<span class="lang-label">${localeConfig[key].code}</span></span><span>${fallbackLabel}</span></a></li>`;
+      return `<li><a href="${href}" data-locale="${key}" lang="${key}" aria-label="${languageNames[key]}${fallbackLabel ? " · " + fallbackLabel : ""}"${current}><span class="lang-menu__identity">${renderFlag(localeConfig[key])}<span class="lang-label">${localeConfig[key].code}</span></span><span>${fallbackLabel}</span></a></li>`;
     }).join("");
 
     headerRoot.innerHTML = `
@@ -318,11 +348,11 @@
         <div class="site-menu-panel">
           <nav class="main-nav" aria-label="Main navigation">${menu}</nav>
           <div class="lang-switcher">
-            <button class="lang-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+            <button class="lang-trigger" type="button" aria-label="${languageLabel}: ${languageNames[locale]}" aria-controls="language-options" aria-expanded="false">
               ${renderFlag(config)}
               <span>${config.code}</span>
             </button>
-            <ul class="lang-menu" aria-label="Language menu">${langMenu}</ul>
+            <ul id="language-options" class="lang-menu" aria-label="${languageLabel}">${langMenu}</ul>
           </div>
         </div>
       </header>
@@ -375,30 +405,30 @@
         aboutHeading: "About HEO",
         aboutItems: [
           { label: "About Us", href: localeHref("en", "about.html") },
-          { label: "Disclaimer", href: localeHref("vi", "disclaimer.html") }
+          { label: "Disclaimer", href: localeHref("en", "disclaimer.html") }
         ],
         researchHeading: "Research",
         researchItems: [
-          { label: "Astrophysics and cosmology", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
-          { label: "Satellite technology", href: localeHref("vi", "fields/satellite-technology.html") },
-          { label: "Remote sensing", href: localeHref("vi", "fields/remote-sensing.html") },
-          { label: "Earth science", href: localeHref("vi", "fields/earth-sciences.html") },
-          { label: "Space physics", href: localeHref("vi", "fields/space-physics.html") },
-          { label: "Particle physics", href: localeHref("vi", "fields/particle-physics.html") }
+          { label: "Astrophysics and Cosmology", href: localeHref("en", "fields/astrophysics-and-cosmology.html") },
+          { label: "Satellite Technology", href: localeHref("en", "fields/satellite-technology.html") },
+          { label: "Remote Sensing", href: localeHref("en", "fields/remote-sensing.html") },
+          { label: "Earth Sciences", href: localeHref("en", "fields/earth-sciences.html") },
+          { label: "Space Physics", href: localeHref("en", "fields/space-physics.html") },
+          { label: "Particle Physics", href: localeHref("en", "fields/particle-physics.html") }
         ],
         opportunitiesHeading: "Opportunities",
         opportunitiesItems: [
-          { label: "Bachelor’s Programs", href: localeHref("vi", "opportunities/bachelor-programs.html") },
-          { label: "Graduate Programs", href: localeHref("vi", "opportunities/graduate-programs.html") },
-          { label: "Internships", href: localeHref("vi", "opportunities/internships.html") },
-          { label: "Scholarships", href: localeHref("vi", "opportunities/scholarships.html") },
-          { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
-          { label: "Competitions", href: localeHref("vi", "opportunities/competitions.html") }
+          { label: "Bachelor’s Programmes", href: localeHref("en", "opportunities/bachelor-programs.html") },
+          { label: "Master’s and PhD Programmes", href: localeHref("en", "opportunities/graduate-programs.html") },
+          { label: "Internships", href: localeHref("en", "opportunities/internships.html") },
+          { label: "Scholarships", href: localeHref("en", "opportunities/scholarships.html") },
+          { label: "Summer Schools, Workshops and Conferences", href: localeHref("en", "opportunities/summer-schools-workshops-conferences.html") },
+          { label: "Competitions", href: localeHref("en", "opportunities/competitions.html") }
         ],
         resourcesHeading: "Resources",
         resourcesItems: [
-          { label: "Study Resources", href: localeHref("vi", "resources.html") },
-          { label: "Guide to Software", href: localeHref("vi", "resources/software-general.html") }
+          { label: "Self-study Resources", href: localeHref("en", "resources.html") },
+          { label: "Software Guides", href: localeHref("en", "resources/software-general.html") }
         ]
       },
       fr: {
@@ -524,6 +554,28 @@
     const menuToggle = header.querySelector(".menu-toggle");
     const submenuParents = Array.from(header.querySelectorAll(".nav-item.has-submenu"));
 
+    function closeLanguages() {
+      langMenu.classList.remove("is-open");
+      langTrigger.setAttribute("aria-expanded", "false");
+    }
+
+    langMenu.addEventListener("click", function (event) {
+      const link = event.target.closest("a[data-locale]");
+      if (!link) return;
+      try {
+        localStorage.setItem("site_lang", link.dataset.locale);
+      } catch {
+        // Navigation still works when browser storage is disabled.
+      }
+    });
+
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && langMenu.classList.contains("is-open")) {
+        closeLanguages();
+        langTrigger.focus();
+      }
+    });
+
     langTrigger.addEventListener("click", function () {
       const isOpen = langMenu.classList.toggle("is-open");
       langTrigger.setAttribute("aria-expanded", String(isOpen));
@@ -531,8 +583,7 @@
 
     document.addEventListener("click", function (event) {
       if (!langMenu.contains(event.target) && !langTrigger.contains(event.target)) {
-        langMenu.classList.remove("is-open");
-        langTrigger.setAttribute("aria-expanded", "false");
+        closeLanguages();
       }
     });
 

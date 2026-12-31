@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261231-language">
+  <title>Scientific programming | Self-study resources</title>
+  <meta name="description" content="Overview of scientific programming: choose between Python, C/C++, Fortran, R, Julia, Rust with computational tools, textbooks and open resources.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/scientific-programming.html">
+  <link rel="alternate" hreflang="vi" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/scientific-programming.html">
+  <link rel="alternate" hreflang="en" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/scientific-programming.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Scientific programming | Self-study resources">
+  <meta property="og:description" content="Overview of scientific programming: choose between Python, C/C++, Fortran, R, Julia, Rust with computational tools, textbooks and open resources.">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/scientific-programming.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="en" data-page="resources/scientific-programming.html" data-root="../../">
+  <div id="site-header"></div>
+
+  <section class="resource-top-band" aria-hidden="true"></section>
+
+  <nav class="resource-breadcrumb-row" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../en/">Home</a>
+      <span>/</span>
+      <a href="../../en/resources.html">Resources</a>
+      <span>/</span>
+      <span data-resource-current>scientific-programming</span>
+    </div>
+  </nav>
+
+  <main class="site-main">
+    <div class="container page-section resource-layout">
+      <div class="page-grid">
+        <aside id="resource-sidebar"></aside>
+        <section class="content-stack">
+          <article class="resource-detail rich-text">
+            <h1>Scientific programming</h1>
+
+            <h2>Overview of languages and tools</h2>
+            <p>There is no single optimal language for all research problems. The choice often depends on the running speed, library ecosystem and source code available to the research team:</p>
+            <ul>
+              <li><strong>Python:</strong> Easiest to learn and read, great for beginners or when you need to quickly try out an idea and graph it. Python is widely popular in data analysis, astronomy, remote sensing and machine learning thanks to the availability of many libraries (NumPy, SciPy, pandas, Matplotlib, Astropy, xarray, PyTorch). The weakness is that the running speed is slower if you have to repeat millions of calculations yourself, so the heavy parts are often processed underground by faster libraries.</li>
+              <li><strong>C and C++:</strong> Runs very fast and allows close control of memory and computer hardware. Often used for large physical and space simulations, satellite control software and particle physics data analysis tools such as ROOT or Geant4. In return, the syntax is more complex, takes longer to write, and is much harder to find errors than Python, so few people choose it as their first language if they don't really need speed.</li>
+              <li><strong>Fortran:</strong> One of the oldest languages, created specifically for arithmetic calculations with huge tables of data and matrices. Although old, Fortran still runs very fast and is widely used in climate and weather models, stellar evolution simulations and calculations on supercomputers, largely because decades of reliable scientific source code have been written in this language.</li>
+              <li><strong>R:</strong> Designed specifically for statistics, working with data tables and drawing charts for scientific reporting. Very convenient when the problem revolves around testing, regression, time series analysis or climate - environmental data thanks to the large available tool package store (CRAN). However, R is less suitable for writing general software or running heavy physics simulations.</li>
+              <li><strong>Julia:</strong> The new language aims to combine two advantages: it is easy to read like Python but runs as fast as C and Fortran. The goal is to help researchers write programs straight from testing to actual execution without having to switch to a second language. Julia is strong in solving differential equations and arithmetic, but the community and number of libraries are still smaller than Python.</li>
+              <li><strong>Rust:</strong> The new language has the same speed as C/C++ but is designed to prevent many memory errors and program crashes even before running. Increasingly used to build high-speed data processing engines and embedded software that require high reliability. However, it often takes more time for new users to get used to it than with Python or Julia.</li>
+              <li><strong>Shared tools:</strong> Version management with Git/GitHub, cluster computing environments (HPC with Slurm), and parallel programming (OpenMP, MPI, GPU/CUDA) are needed almost regardless of the language you use.</li>
+            </ul>
+
+            <h2>Get familiar with the Linux operating system</h2>
+            <p>Most laboratory servers, supercomputers and many specialized software in astronomy, particle physics, remote sensing or climate all run on <strong>Linux</strong> (The most popular for newbies is Ubuntu, there are also Debian, Fedora). Familiarity with Linux helps install scientific libraries more smoothly, run stably when processing large data and work directly with remote servers.</p>
+            <ul>
+              <li><strong>How to get started without reinstalling your device:</strong> If you are using Windows, you can install it <strong>WSL (Windows Subsystem for Linux)</strong> to run Ubuntu right inside Windows, or install it in parallel (dual-boot) when you get used to it. macOS users have the Terminal application available with command typing very close to Linux.</li>
+              <li><strong>Basic operations that should be mastered early:</strong> Move between directories and manipulate files using the command line (Terminal), install software and manage the Python/C++ environment, connect to the research team's server via <strong>SSH</strong>, and write short shell scripts to automatically run multiple calculations repeatedly. You can get started right away with the lock <em>MIT Missing Semester</em> and <em>Software Carpentry</em> in the resources section below.</li>
+            </ul>
+
+            <h2>Recommended curriculum</h2>
+            <p>Below are some selected books with short comments on writing style, difficulty level and suitable audience:</p>
+            <ul>
+              <li><strong>Wes McKinney, <em>"Python for Data Analysis: Data Wrangling with pandas, NumPy &amp; Jupyter"</em>:</strong> Written by the author of the pandas library, focusing directly on data table manipulation, arithmetic arrays, and visualization in Python.</li>
+              <li><strong>Jake VanderPlas, <em>"Python Data Science Handbook"</em>:</strong> Clear presentation of NumPy, pandas, Matplotlib and introduction to scikit-learn; suitable for physics and astronomy students starting to work with bulk data.</li>
+              <li><strong>William H. Press et al., <em>"Numerical Recipes: The Art of Scientific Computing"</em>:</strong> Popular reference books on numerical solution algorithms (interpolation, numerical integration, differential equation solving, FFT, optimization), with brief explanations of the advantages and disadvantages of each method.</li>
+              <li><strong>Bjarne Stroustrup, <em>"A Tour of C++"</em>:</strong> A concise overview of modern C++ written by the language's author; Suitable for people who already know basic programming and need to quickly grasp C++ to read or write high-performance scientific code.</li>
+              <li><strong>Thomas Stocker, <em>"Introduction to Climate Modelling"</em>:</strong> Introductory book for undergraduate students <em>Earth Sciences</em> on how to convert climate physics equations into numerical models.</li>
+            </ul>
+
+            <h2>Open Lectures &amp; Online Resources</h2>
+            <p>Programming is one of the skills with the most free and accessible self-study materials on the internet. Beginners can start with popular websites that allow you to look up and test code right in the browser, then move on to scientific computing courses and language-specific documentation:</p>
+            <ul>
+              <li><strong><a href="https://www.w3schools.com/">W3Schools</a>:</strong> The website is very familiar to newbies, with short lessons, easy to look up syntax and test runs directly in the browser for Python, C, C++, R, SQL and many other languages.</li>
+              <li><strong><a href="https://www.freecodecamp.org/">freeCodeCamp</a>:</strong> A free programming learning platform through hands-on exercises and small projects, with pathways in Python, data analysis, and machine learning.</li>
+              <li><strong><a href="https://cs50.harvard.edu/python/">Harvard CS50's Introduction to Programming with Python (CS50P)</a>:</strong> Harvard University's free introductory programming course with easy-to-follow lectures and a clear exercise system.</li>
+              <li><strong><a href="https://docs.python.org/3/tutorial/">Python Official Tutorial</a>:</strong> Official Python documentation, suitable for looking up standard syntax once you are familiar with the basics.</li>
+              <li><strong><a href="https://missing.csail.mit.edu/">MIT — The Missing Semester of Your CS Education</a>:</strong> Short lecture series on Unix shell, Git, editors, debugging, and automation — very useful for any student doing computational research.</li>
+              <li><strong><a href="https://software-carpentry.org/lessons/">Software Carpentry Lessons</a>:</strong> Free set of hands-on lessons for researchers on Unix shell, Git, Python, and R.</li>
+              <li><strong><a href="https://www.cl.cam.ac.uk/teaching/2425/SciComp/">Scientific Computing — University of Cambridge</a>:</strong> Scientific computing course on numerical methods, optimization and research data analysis.</li>
+              <li><strong><a href="https://prappleizer.github.io/">Python for Astronomers</a>:</strong> Practical material for astronomy and physics students (from basic syntax to NumPy, Matplotlib and FITS/Atropy data processing).</li>
+              <li><strong><a href="https://www.learncpp.com/">Learn C++</a>:</strong> A complete and free modern C++ tutorial for self-learners.</li>
+              <li><strong><a href="https://fortran-lang.org/learn/">Fortran-lang — Learn</a>:</strong> Introductory materials and practice of modern Fortran standards.</li>
+              <li><strong><a href="https://r4ds.hadley.nz/">R for Data Science</a>:</strong> Free online books for data analysis and visualization with R.</li>
+              <li><strong><a href="https://julialang.org/learning/">Julia Learning</a></strong> and <strong><a href="https://doc.rust-lang.org/book/">The Rust Programming Language</a>:</strong> Free official learning materials for Julia and Rust.</li>
+              <li><strong><a href="https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/">Machine Learning — Oxford (Nando de Freitas)</a>:</strong> The series of introductory machine learning lectures focuses on the mathematical foundations of models.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../assets/site-shell.js?v=20261231-language" defer></script>
+  <script src="../../assets/resource-catalog.js?v=20261229-bilingual" defer></script>
+</body>
+</html>

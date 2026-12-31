@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 const pages = [
   { path: "/vi/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 6]] },
-  { path: "/en/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 4]] },
+  { path: "/en/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 6]] },
   { path: "/fr/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 4]] },
   { path: "/vi/about.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
   { path: "/vi/disclaimer.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
@@ -133,7 +133,9 @@ test.describe("site smoke checks", () => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/vi/index.html", { waitUntil: "domcontentloaded" });
     await page.locator(".menu-toggle").click();
-    await expect(page.locator(".lang-switcher")).toBeHidden();
+    await expect(page.locator(".lang-switcher")).toBeVisible();
+    await page.locator(".lang-trigger").click();
+    await expect(page.locator(".lang-menu")).toBeVisible();
 
     const flags = page.locator(".lang-trigger .lang-flag, .lang-menu .lang-flag");
     await expect(flags).toHaveCount(4);
@@ -151,8 +153,8 @@ test.describe("site smoke checks", () => {
       {
         path: "/en/index.html",
         lang: "en",
-        heading: "Explore research across space and the Universe.",
-        field: "Astrophysics and cosmology",
+        heading: "Explore research in space science and astronomy.",
+        field: "Astrophysics and Cosmology",
       },
       {
         path: "/fr/index.html",

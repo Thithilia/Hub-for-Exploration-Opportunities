@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://heo-analytics.heo-thithilia.workers.dev https://*.supabase.co">
+  <link rel="stylesheet" href="../../../assets/style.css?v=20261231-language">
+  <title>Monitoring drought and ecosystem stress from satellite data | Hub for Exploration Opportunities</title>
+  <meta name="description" content="This branch uses satellite observations to ask when water shortages begin to enter trees, soil and ecosystems, not just &quot;it rains less than usual&quot;....">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/fields/earth-sciences/drought-ecosystem-stress.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hub for Exploration Opportunities">
+  <meta property="og:title" content="Monitoring drought and ecosystem stress from satellite data | Hub for Exploration Opportunities">
+  <meta property="og:description" content="This branch uses satellite observations to ask when water shortages begin to enter trees, soil and ecosystems, not just &quot;it rains less than usual&quot;....">
+  <meta property="og:url" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/fields/earth-sciences/drought-ecosystem-stress.html">
+  <meta property="og:image" content="https://thithilia.github.io/Hub-for-Exploration-Opportunities/assets/og-cover.jpg">
+  <meta property="og:image:alt" content="HEO — Hub for Exploration Opportunities">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-locale="en" data-page="fields/earth-sciences/drought-ecosystem-stress.html" data-root="../../../">
+  <div id="site-header"></div>
+
+  <section class="field-hero" style="--field-hero-image: url('../../../image/remote.png');" aria-labelledby="field-title">
+    <div class="container field-hero__inner">
+      <h1 id="field-title">Monitoring drought and ecosystem stress from satellite data</h1>
+    </div>
+  </section>
+
+  <main class="site-main field-page">
+    <div class="container field-page__inner">
+      <nav class="field-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../en/">Home</a>
+        <span>/</span>
+        <a href="../../../en/fields/astrophysics-and-cosmology.html">Research</a>
+        <span>/</span>
+        <a href="../../../en/fields/earth-sciences.html">Earth Sciences</a>
+        <span>/</span>
+        <span>Monitoring drought and ecosystem stress from satellite data</span>
+      </nav>
+
+      <section class="field-copy field-copy--lead">
+        <h2>Overview</h2>
+        <p>This branch uses satellite observations to ask when water shortages begin to enter trees, soils and ecosystems, not just "it rains less than usual". So it lies at the intersection of climate, hydrology, ecology and risk management: an area may have been deprived of rain, but the trees are not immediately stressed; On the contrary, there are also places where vegetation warms up, closes stomata or reduces photosynthesis before traditional drought indicators clearly respond.</p>
+        <p>In practice, people doing this direction must separate at least three classes of questions. The first layer is meteorological and water supply signals such as rain, heat, evaporation demand or soil moisture. The second layer is biological responses such as leaf heating, reduced transpiration, reduced absorption of photosynthetic radiation or changes in greenness. The third layer is the broader consequences: fires are more likely to flare up, productivity is reduced, surface water is depleted, habitat changes state or an ecosystem is pushed past a threshold that is difficult to recover.</p>
+        <p>This is a great direction if you like the way satellite data becomes an “early warning” for ecological processes. It is also a good place to learn the discipline of interpretation: not all plant stress is caused by drought, and not all drought indicators immediately tell what is happening to the plants, soil or ecosystem in place.</p>
+      </section>
+
+      <section class="field-columns" aria-label="Main research branches">
+        <article class="field-copy">
+          <h3>Typical topics</h3>
+          <ul>
+            <li>Distinguish between meteorological drought, wet soil drought, agricultural drought and ecological drought instead of combining them all into a single index.</li>
+            <li>Monitor early plant responses through foliage temperature, evaporative stress, fluorescence, greenness anomaly and phenology.</li>
+            <li>Combine lack of water with the risk of fire, decline in biological productivity, forest stress, local tree death or land cover change.</li>
+            <li>Monitor flash droughts, which are droughts that accelerate rapidly when lack of rain combines with heat and high evaporation demand.</li>
+            <li>Use long time series to ask whether an ecosystem is just fluctuating seasonally or has passed the threshold of vulnerability.</li>
+          </ul>
+        </article>
+        <article class="field-copy">
+          <h3>The foundation should be prepared</h3>
+          <ul>
+            <li>Introductory concepts of surface water balance, evaporation, soil moisture and the relationship between climate and plant physiology.</li>
+            <li>Read vegetation indices such as NDVI/EVI, understand when they reflect greenness more slowly than actual physiological stress.</li>
+            <li>Understand that foliage temperature, fluorescence or soil moisture are different slices of the same process, no one layer is enough to completely replace another.</li>
+            <li>Verify thinking with field data or measurement networks, because stress signals from satellites always depend on land cover type, soil background and atmospheric conditions.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="field-columns" aria-label="Methods and data infrastructure">
+        <article class="field-copy">
+          <h3>Methods, data and tools</h3>
+          <ul>
+            <li>Vegetation indices from MODIS, VIIRS or Sentinel help monitor anomalies in greenness, FAPAR and growing season at a large scale.</li>
+            <li>Infrared heat from ECOSTRESS and similar sources is useful for detecting when plants are heating up due to lack of water, so stress can appear before leaf color changes are apparent.</li>
+            <li>Soil moisture from SMAP and long-term soil moisture products are a very important bridge between meteorological signals and ecosystem responses.</li>
+            <li>Powerful workflows often integrate rainfall, soil moisture, heat stress, vegetation indices and drought management data, rather than interpreting individual maps.</li>
+            <li>If you go deeper, you will encounter the problems of anomaly detection, time-series decomposition, threshold analysis and coupling with flux towers or ground measurements.</li>
+          </ul>
+        </article>
+        <article class="field-copy">
+          <h3>Tasks and data systems you should know</h3>
+          <ul>
+            <li>NASA SMAP is the core mission for soil moisture and freeze/thaw behavior, useful for connecting water deficits to the water and carbon cycle and drought forecasting.</li>
+            <li>ECOSTRESS measures detailed surface temperatures and creates products such as the Evaporative Stress Index to monitor plant water stress.</li>
+            <li>The USGS and VegDRI community demonstrate a long-standing practice: combining satellite, climate, and biogeophysical data to monitor drought-related plant stress.</li>
+            <li>The Copernicus European Drought Observatory is a well-executed example of how to combine rain, wet soil and FAPAR anomaly into a composite indicator with “watch”, “warning” and “alert” layers.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="field-columns" aria-label="How this field is practiced">
+        <article class="field-copy">
+          <h3>Teams, infrastructure, and hands-on examples</h3>
+          <ul>
+            <li>Drought.gov is a great gateway to see how the American community is talking about ecological drought as an ecosystem problem, not just a lack of rain or runoff.</li>
+            <li>CALMIT at the University of Nebraska shows a clear pattern of practice: using remote sensing to connect evapotranspiration, soil moisture, vegetation health and early warning of drought.</li>
+            <li>The groups associated with ECOSTRESS show that plant heat stress could become an operational product for fire management, agriculture or ecosystem monitoring.</li>
+            <li>When reading the page of a lab or program, you should clearly distinguish what is the general infrastructure of the field such as drought index, flux, soil moisture or heat stress; What are the local strengths such as grasslands, forests, crops or flash drought?</li>
+          </ul>
+        </article>
+        <article class="field-copy">
+          <h3>Suggested introductory route</h3>
+          <ul>
+            <li>Start by distinguishing four layers: lack of rain, lack of soil moisture, plant stress, and ecological or economic impacts.</li>
+            <li>Read an overview resource on ecological drought and then a resource on vegetation drought stress to see why meteorological indices are not sufficient for all ecosystem questions.</li>
+            <li>Build your own little workflow: choose a drought area, watch the sequence of rain or wet soil, then check how the vegetation index or subsequent heat stress responds.</li>
+            <li>Then expand to more difficult questions such as flash drought, local forest death, fire warnings, or connecting ecosystem stress to carbon and water resources.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="field-copy">
+        <h2>Intersection point with other branches</h2>
+        <p>Ecosystem drought and stress sit squarely between climate monitoring, water-cycle science, vegetation productivity, carbon monitoring and disaster monitoring. Water shortage is primarily a matter of climate and hydrology, but signs of “ecosystems under pressure” are often revealed through leaf temperature, greenness, fluorescence, burning or biological productivity. So this is a very good branch to learn how to connect physical variables to biological responses while still keeping the limits of interpretation clear.</p>
+        <ul class="field-link-list">
+          <li><a href="../../../en/fields/earth-sciences/climate-monitoring.html">Contact with long-term climate monitoring and multi-decade anomaly monitoring</a></li>
+          <li><a href="../../../en/fields/earth-sciences/water-cycle-monitoring.html">Contact the branch that monitors rain, soil moisture, surface water and the water cycle</a></li>
+          <li><a href="../../../en/fields/earth-sciences/vegetation-productivity-fluorescence.html">Dive into photosynthesis, vegetation productivity and fluorescence when you want to read physiological responses in more detail</a></li>
+          <li><a href="../../../en/fields/earth-sciences/carbon-monitoring.html">Contact the carbon monitoring branch when water stress begins to enter the soil-atmosphere carbon exchange</a></li>
+          <li><a href="../../../en/fields/earth-sciences/disaster-monitoring.html">Contact the drought, fire and extended risk monitoring branch for warning or response purposes</a></li>
+          <li><a href="../../../en/fields/earth-sciences/wildfire-permafrost.html">Expand to the forest fire branch - permafrost if you want to see water shortage and disturbance connected to landscape changes in cold regions</a></li>
+        </ul>
+      </section>
+
+      <section class="field-copy">
+        <h2>Trusted starting source</h2>
+        <ul class="field-link-list">
+          <li><a href="https://www.drought.gov/what-is-drought/ecological-drought">Drought.gov: Ecological Drought</a></li>
+          <li><a href="https://www.usgs.gov/special-topics/monitoring-vegetation-drought-stress">USGS: Monitoring Vegetation Drought Stress</a></li>
+          <li><a href="https://ecostress.jpl.nasa.gov/">NASA ECOSTRESS</a></li>
+          <li><a href="https://ecostress.jpl.nasa.gov/apps">NASA ECOSTRESS: Applications</a></li>
+          <li><a href="https://science.nasa.gov/mission/smap/">NASA Science: SMAP</a></li>
+          <li><a href="https://drought.emergency.copernicus.eu/data/factsheets/factsheet_combinedDroughtIndicator_v4.pdf">Copernicus EDO: Combined Drought Indicator factsheet</a></li>
+          <li><a href="https://calmit.unl.edu/research/drought/">CALMIT: Drought research</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/">NASA Earth Observatory: Measuring Vegetation (NDVI &amp; EVI)</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../../assets/site-shell.js?v=20261231-language" defer></script>
+</body>
+</html>

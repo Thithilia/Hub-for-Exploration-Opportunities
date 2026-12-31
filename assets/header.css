@@ -182,7 +182,6 @@
 }
 
 .lang-switcher {
-  display: none !important;
   position: relative;
   justify-self: start;
 }
@@ -226,6 +225,18 @@
   box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
 }
 
+@media (max-width: 1199px) {
+  .site-menu-panel {
+    max-height: calc(100dvh - var(--header-height) - 24px);
+    overflow-y: auto;
+  }
+
+  .lang-menu {
+    position: static;
+    margin-top: 8px;
+  }
+}
+
 .lang-menu.is-open {
   display: grid;
   gap: 4px;
@@ -238,6 +249,13 @@
   gap: 12px;
   padding: 8px 10px;
   color: #111111;
+}
+
+.lang-menu a:hover,
+.lang-menu a:focus-visible,
+.lang-menu a[aria-current="page"] {
+  background: #eef4ff;
+  color: #0b2442;
 }
 
 .lang-flag {
