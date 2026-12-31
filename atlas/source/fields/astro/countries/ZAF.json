@@ -182,6 +182,334 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "University of Cape Town (UCT) — Department of Astronomy",
+     "type": "university",
+     "research": "Radio astronomy (MeerKAT, SKA), extragalactic multi-wavelength astronomy, fast transients and gravitational-wave counterparts (MeerLICHT, SALT), data-intensive astronomy (IDIA) and stellar astrophysics.",
+     "url": "https://science.uct.ac.za/department-astronomy",
+     "coverage": "partial",
+     "structure": "Department of Astronomy, Faculty of Science, University of Cape Town (UCT), Cape Town.",
+     "structureUrl": "https://science.uct.ac.za/department-astronomy/staff/academic-staff",
+     "scopeNote": "Đủ 12 giảng viên/danh dự cơ hữu trên trang Academic Staff và 30 nghiên cứu sinh tiến sĩ trên trang Current Postgraduate Students (12/2026); 14 giảng viên danh dự/thỉnh giảng/kiêm nhiệm ghi mục x:. Trang Postdoctoral Fellows trả HTTP 503 khi kiểm tra và chưa nhập học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Department of Astronomy — Academic Staff",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Science, University of Cape Town",
+       "topics": "Radio astronomy (MeerKAT, SKA), extragalactic astronomy, fast transients, gravitational-wave counterparts, data-intensive astronomy (IDIA), stellar and galactic astrophysics.",
+       "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sarah Blyth",
+          "role": "Phó giáo sư; trưởng khoa",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Roger Deane",
+          "role": "Giáo sư; giám đốc IDIA",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Paul Groot",
+          "role": "Giáo sư (SALT SARChI Chair)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "D.J. Pisano",
+          "role": "Giáo sư (SARAO-SARChI Chair)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Patrick A. Woudt",
+          "role": "Giáo sư; quyền giám đốc IDIA",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Lucia Marchetti",
+          "role": "Giảng viên cao cấp (Senior Lecturer; giám đốc VisLab)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Itumeleng Monageng",
+          "role": "Giảng viên cao cấp (đồng bổ nhiệm SAAO)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Jacinta Delhaize",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Saalih Allie",
+          "role": "Giáo sư danh dự (Senior Scholar)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Renee Kraan-Korteweg",
+          "role": "Giáo sư danh dự (Senior Research Scholar)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Russ Taylor",
+          "role": "Giáo sư danh dự (Senior Research Scholar)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Claude Carignan",
+          "role": "Danh dự",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         }
+        ],
+        "external": [
+         {
+          "name": "Moses Mogotsi",
+          "role": "Giảng viên thỉnh giảng (đồng bổ nhiệm SAAO)",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Erwin de Blok",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "David Buckley",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Peter Dunsby",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Rob Fender",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Bradley Frank",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Marisa Geyer",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Julia Healy",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Shazrene Mohamed",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Sara Motta",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Isabella Prandoni",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Rosalind Skelton",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Mattia Vaccari",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         },
+         {
+          "name": "Patricia Whitelock",
+          "role": "Giáo sư / cộng tác viên danh dự ngoài viện",
+          "url": "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+         }
+        ],
+        "sources": [
+         "https://science.uct.ac.za/department-astronomy/staff/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Department of Astronomy — PhD Students",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Faculty of Science, University of Cape Town",
+       "topics": "Radio astronomy, extragalactic astrophysics, stellar astrophysics, transient astronomy.",
+       "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students",
+       "researchers": {
+        "people": [
+         {
+          "name": "Henco Arlow",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Gideon De Beer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Mikhail de Villiers",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Daniel Egbo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Kelebogile Gasealahwe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Anja Genade",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Kira Hanmer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Lennart Heino",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Munira Hoosain",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Petro Janse van Rensburg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Refilwe Kgoadi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Chad Leukes",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Nazir Makda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Tumelo Mangena",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Nidhi Mehandiratta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Moses Mlangeni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Mandlenkosi Mnisi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Orapeleng Mogawana",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Malebo Moloko",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Venu Prayag",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Notahiana Ranaivoharimina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Tombo Ravivoarinoro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Martin Shanobe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Yara Simango",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Kyle Solomons",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Leyya Stocknestroom",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Shoki Thobejane",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Christian Van der Merwe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "Anke Van Dyk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         },
+         {
+          "name": "JC Viljoen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }

@@ -1,0 +1,19 @@
+@inst Universidade Federal do Rio de Janeiro (UFRJ) — Observatório do Valongo
+city: rio
+type: university
+url: https://ov.ufrj.br/institucional/docentes/
+research: Extragalactic astrophysics, galaxy evolution and clusters, stellar astrophysics, exoplanets and astrochemistry, astrometry and Solar System dynamics.
+coverage: partial
+structure: Observatório do Valongo (OV), Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro.
+structureUrl: https://ov.ufrj.br/institucional/docentes/
+scope: Đủ 15 giảng viên cơ hữu (Professor Associado/Adjunto) và 2 nghiên cứu sau tiến sĩ trên trang chính thức ov.ufrj.br/institucional/docentes/ (12/2026); bỏ giảng viên thỉnh giảng tạm thời (Substitutos) và đã nghỉ hưu (Aposentados). Còn rà nghiên cứu sinh.
+
+#unit Observatório do Valongo — Docentes e Pós-Doutores
+parent: Universidade Federal do Rio de Janeiro
+topics: Extragalactic astronomy, galaxy evolution, observational cosmology, stellar astrophysics, exoplanets, astrochemistry, astrometry and planetary dynamics.
+url: https://ov.ufrj.br/institucional/docentes/
+src: https://ov.ufrj.br/institucional/docentes/
+p: Helio Jaques Rocha-Pinto | Phó giáo sư; giám đốc OV | https://ov.ufrj.br/institucional/docentes/
+pp: PGS | Gustavo F. Porto de Mello; Marcelo Assafin; Marco Grossi; Paulo A. A. Lopes; Silvia Lorenz Martins; Wagner Marcolino
+pp: Giáo sư (Professor Adjunto) | Adrián Rodriguez Colucci; Bruno Eduardo Morgado; Carlos Roberto Rabaça; Denise Rocha Gonçalves; Diana Paula Andrade; Karín Menéndez-Delmestre; Luan Ghezzi; Thiago Signorini Gonçalves
+pp: PD | Gustavo Dopcke; Arianna Cortesi

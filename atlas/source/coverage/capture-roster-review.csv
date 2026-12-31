@@ -441,7 +441,7 @@ rs,https://openalex.org/I55712492,CN,Zhejiang University of Technology,far,26,26
 sat,https://openalex.org/I2802340896,CN,Purple Mountain Observatory,far,27,26,http://english.pmo.cas.cn/,pending,0,,
 sat,https://openalex.org/I4210144662,CN,Xi'an Institute of Optics and Precision Mechanics,far,26,26,https://opt.cas.cn,pending,0,,
 sat,https://openalex.org/I5681781,AU,The University of Adelaide,far,27,26,https://www.adelaide.edu.au,pending,0,,
-astro,https://openalex.org/I197251160,IL,Hebrew University of Jerusalem,far,34,25,http://new.huji.ac.il/en,pending,0,,
+astro,https://openalex.org/I197251160,IL,Hebrew University of Jerusalem,far,34,25,http://new.huji.ac.il/en,partial,21,https://phys.huji.ac.il/astrophysics-and-relativity,"Đủ 21 giảng viên, nghiên cứu viên cao cấp và giáo sư danh dự nhóm Astrophysics & Relativity (Racah Institute). Còn rà sau tiến sĩ và nghiên cứu sinh."
 earth,https://openalex.org/I1319328641,GB,British Antarctic Survey,near,27,25,https://www.bas.ac.uk/,pending,0,,
 earth,https://openalex.org/I135598925,JP,Kyushu University,far,27,25,http://www.kyushu-u.ac.jp/english/,pending,0,,
 earth,https://openalex.org/I173899330,CN,Henan University,far,26,25,https://www.henu.edu.cn,pending,0,,
@@ -460,7 +460,7 @@ rs,https://openalex.org/I4472751,CN,Anhui Normal University,far,25,25,https://ah
 rs,https://openalex.org/I78978612,CN,Yangzhou University,far,26,25,https://yzu.edu.cn,pending,0,,
 sat,https://openalex.org/I4210141103,RU,Scientific and Production Association. S.A. Lavochkin,far,25,25,https://www.laspace.ru/ru/,pending,0,,
 sat,https://openalex.org/I78675632,CN,Beijing Information Science & Technology University,near,25,25,https://www.bistu.edu.cn/,pending,0,,
-astro,https://openalex.org/I130442723,BR,Universidade Federal do Rio Grande do Sul,far,28,24,https://www.ufrgs.br/,pending,0,,
+astro,https://openalex.org/I130442723,BR,Universidade Federal do Rio Grande do Sul,far,28,24,https://www.ufrgs.br/,partial,13,https://www.if.ufrgs.br/if/docentes/?staff-category=deastro ; https://www.if.ufrgs.br/if/docentes-colaboradores/,Đủ 12 giảng viên cơ hữu Departamento de Astronomia và 1 giáo sư cộng tác còn hiệu lực đến 2028 (Thaisa Storchi Bergmann). Còn rà sau tiến sĩ và nghiên cứu sinh.
 earth,https://openalex.org/I119003972,IT,Roma Tre University,near,24,24,https://www.uniroma3.it,pending,0,,
 earth,https://openalex.org/I154986956,GB,European Centre for Medium-Range Weather Forecasts,near,27,24,http://www.ecmwf.int/,pending,0,,
 earth,https://openalex.org/I198448160,BE,Royal Belgian Institute for Space Aeronomy,near,25,24,https://aeronomie.be,pending,0,,
@@ -503,7 +503,7 @@ sat,https://openalex.org/I24185976,CN,Sichuan University,far,24,23,https://scu.e
 sat,https://openalex.org/I4210110446,CN,Changchun Observatory,far,23,23,http://www.cho.cas.cn/,pending,0,,
 sat,https://openalex.org/I4210123185,CN,Zhejiang Lab,far,24,23,https://www.zhejianglab.com/,pending,0,,
 astro,https://openalex.org/I130474213,CL,Pontificia Universidad Católica de Valparaíso,far,26,22,https://pucv.cl/,partial,38,https://fis.ucv.cl/astro/,Rà hai nhóm và danh bạ sau tiến sĩ của viện. Còn rà nghiên cứu sinh và học viên vật lý thiên văn ngoài nhóm Vũ trụ học và Hấp dẫn.
-astro,https://openalex.org/I157614274,ZA,University of Cape Town,near,41,22,https://uct.ac.za,pending,0,,
+astro,https://openalex.org/I157614274,ZA,University of Cape Town,near,41,22,https://uct.ac.za,partial,42,https://science.uct.ac.za/department-astronomy/staff/academic-staff ; https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students,Đủ 12 giảng viên/danh dự cơ hữu và 30 nghiên cứu sinh tiến sĩ (cùng 14 cộng tác viên/thỉnh giảng ngoài viện ở mục x:). Trang sau tiến sĩ trả HTTP 503 khi rà và còn rà học viên thạc sĩ.
 earth,https://openalex.org/I151727225,CN,Harbin Engineering University,far,23,22,http://www.hrbeu.edu.cn,pending,0,,
 earth,https://openalex.org/I182534213,PT,Universidade do Porto,far,23,22,https://www.up.pt,pending,0,,
 earth,https://openalex.org/I184681353,CN,Anhui University of Science and Technology,far,23,22,https://www.aust.edu.cn,pending,0,,
@@ -571,7 +571,7 @@ sat,https://openalex.org/I4210111434,KR,Korea Institute of Machinery & Materials
 sat,https://openalex.org/I4387154144,ID,National Research and Innovation Agency,far,23,21,https://www.brin.go.id,pending,0,,
 sat,https://openalex.org/I4391767639,CN,State Key Laboratory of Robotics and Systems,far,22,21,http://robot.hit.edu.cn,pending,0,,
 sat,https://openalex.org/I45084792,IT,University of Florence,far,22,21,https://www.unifi.it,pending,0,,
-astro,https://openalex.org/I122140584,BR,Universidade Federal do Rio de Janeiro,far,21,20,https://ufrj.br,pending,0,,
+astro,https://openalex.org/I122140584,BR,Universidade Federal do Rio de Janeiro,far,21,20,https://ufrj.br,partial,17,https://ov.ufrj.br/institucional/docentes/,Đủ 15 giảng viên cơ hữu và 2 sau tiến sĩ tại Observatório do Valongo (loại giảng viên thỉnh giảng tạm thời và đã nghỉ hưu). Còn rà nghiên cứu sinh.
 astro,https://openalex.org/I1292875679,AU,Commonwealth Scientific and Industrial Research Organisation,near,40,20,https://www.csiro.au,pending,0,,
 astro,https://openalex.org/I9224756,CN,Northeastern University,far,23,20,https://www.neu.edu.cn,pending,0,,
 earth,https://openalex.org/I121748325,ES,Universidad Complutense de Madrid,far,24,20,https://www.ucm.es,pending,0,,

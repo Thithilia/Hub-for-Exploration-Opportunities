@@ -338,7 +338,7 @@ lgProgFullastro:['Chương trình thạc sĩ thiên văn riêng',"Dedicated astr
 lgProgPartastro:['Chuyên ngành thiên văn hoặc chương trình vật lý có môn thiên văn','Astronomy track, or physics programme with astronomy courses'],lgProgPartsat:['Chuyên ngành công nghệ vệ tinh','Satellite technology track'],lgProgPartrs:['Chuyên ngành viễn thám','Remote sensing track'],lgProgPartearth:['Chuyên ngành khoa học Trái Đất','Earth science track'],lgProgPartparticle:['Chuyên ngành vật lý hạt hoặc chương trình vật lý có môn hạt','Particle physics track, or physics programme with particle courses'],lgProgPartspace:['Chuyên ngành vật lý không gian hoặc chương trình vật lý liên quan','Space physics track, or physics programme with space physics courses'],
 footProgA:['Danh sách chương trình thạc sĩ:',"Master's programme list:"],footProgLink:['bảng của HEO','HEO sheet'],footProgB:[', bổ sung từ trang chính thức của từng trường; học phí, hạn nộp và học bổng thay đổi hằng năm, hãy kiểm tra lại trên trang chương trình.',", extended from each university's official pages; tuition, deadlines and scholarships change every year, so check the programme page."],pPaused:['Tạm ngừng tuyển sinh','Admissions paused'],pTrack:['Chuyên ngành: ','Track: '],pPhysics:['Chương trình vật lý tổng quát có môn chuyên ngành','General physics programme with subfield courses'],pPhd:['PhD vào thẳng từ cử nhân',"Direct-entry PhD from Bachelor's"],pFunding:['Tài trợ / học phí','Funding / tuition'],pGre:['GRE','GRE'],pEnglish:['Tiếng Anh','English'],pCoord:[' (điều phối)',' (coordinator)'],pTuition:['Học phí','Tuition'],pDeadline:['Hạn nộp','Deadline'],pDeadlineNote:[' · Mốc của đợt gần nhất tìm được, hãy kiểm tra đợt mới trên trang chương trình.',' · Latest intake found; check the programme page for the new round.'],pSchol:['Học bổng','Scholarships'],pSites:['Các trường trong chương trình liên kết','Universities in the joint programme'],pSheet:['Từ bảng HEO','From the HEO sheet'],pAdded:['Bổ sung, cần kiểm tra lại','Added, needs re-checking'],pChecked:['Kiểm tra ngày ','Checked on '],pPage:['Trang chương trình','Programme page'],pSource:['Nguồn ','Source '],toRes:['Xem nhà nghiên cứu tại ','See researchers in '],toProgA:['Xem ','See '],toProgB:[' chương trình thạc sĩ tại '," master's programmes in "],
 h1:['Bản đồ nghiên cứu thiên văn châu Âu','Map of astronomy research in Europe'],
-stats:['Thống kê','Statistics'],stC:['quốc gia','countries'],stI:['cơ quan','institutions'],stP:['nhà nghiên cứu (từ postdoc)','researchers (postdoc+)'],stS:['có thể hướng dẫn','can supervise'],
+stats:['Thống kê','Statistics'],stC:['quốc gia','countries'],stI:['cơ quan','institutions'],stP:['nhà nghiên cứu','researchers'],stS:['có thể hướng dẫn','can supervise'],
 mapCard:['Bản đồ châu Âu tương tác','Interactive map of Europe'],zoomOut:['Thu nhỏ','Zoom out'],reset:['Xem toàn bộ bản đồ','Show the whole map'],zoomIn:['Phóng to','Zoom in'],hasData:['Đã có dữ liệu','Has data'],todo:['Chưa làm','Not yet covered'],mapSvg:['Các quốc gia và vùng lãnh thổ trên thế giới','Countries and territories of the world'],
 lgFull:['Full','Full'],lgPartial:['Partial','Partial'],cityList:['Danh sách thành phố','List of cities'],footer:['Dữ liệu lấy từ trang chính thức của từng cơ quan; nguồn ghi ở từng nhóm.','Data taken from each institution\'s official pages; sources are given for every group.'],
 langAria:['Đổi ngôn ngữ / Switch language','Switch language / Đổi ngôn ngữ'],themeAria:['Đổi giao diện sáng / tối','Switch light / dark theme'],light:['Sáng','Light'],dark:['Tối','Dark'],
@@ -957,11 +957,11 @@ function searchPass(q,toks,scopedOnly){
   }
   if(!hasMatch)continue;
   const sc=matchScore(normQ(label),q,toks,cm.norm);
-  if(sc>=0)push(sc+12+(inRegion(cm.code)?2:0),{kind:'country',mode:targetMode,field:targetField,code:cm.code,title:label,sub:scopedOnly?cm.code:cm.code+' · '+t(FIELD_LABEL[targetField])+(targetMode==='prog'?' · '+t('sProg'):'')});
+  if(sc>=0)push(sc+12+(inRegion(cm.code)?2:0),{kind:'country',mode:targetMode,field:targetField,code:cm.code,title:label,_baseSub:cm.code,_fields:[targetField],_progTag:targetMode==='prog',sub:scopedOnly?cm.code:cm.code+' · '+t(FIELD_LABEL[targetField])+(targetMode==='prog'?' · '+t('sProg'):'')});
  }
+ const cLabel=code=>countryMeta[code]?(LANG==='en'?countryMeta[code].en:countryMeta[code].vi):code;
  if(sIdx){
   const {raw,cNorm,yNorm,yByKey,iNorm,iTopicsNorm,iHay,pNorm,mNorm}=sIdx;
-  const cLabel=code=>countryMeta[code]?(LANG==='en'?countryMeta[code].en:countryMeta[code].vi):code;
   const includeRes=!scopedOnly||mode==='res';
   const includeProg=!scopedOnly||mode==='prog';
   if(includeRes){
@@ -970,18 +970,20 @@ function searchPass(q,toks,scopedOnly){
     if(scopedOnly&&fld!==FIELD)continue;
     const hay=yNorm[k]+' '+cNorm[ci];
     const sc=matchScore(yNorm[k],q,toks,hay);
-    if(sc>=0)push(sc+9+(fld===FIELD?3:0),{kind:'city',mode:'res',field:fld,code,cityId:cid,title:D(name),sub:scopedOnly?cLabel(code):cLabel(code)+' · '+t(FIELD_LABEL[fld])});
+    if(sc>=0)push(sc+9+(fld===FIELD?3:0),{kind:'city',mode:'res',field:fld,code,cityId:cid,title:D(name),_baseSub:cLabel(code),_fields:[fld],sub:scopedOnly?cLabel(code):cLabel(code)+' · '+t(FIELD_LABEL[fld])});
    }
    for(let k=0;k<raw.i.length;k++){
     const [fi,ci,cid,name,tBlob]=raw.i[k],code=raw.c[ci],fld=raw.f[fi];
     if(scopedOnly&&fld!==FIELD)continue;
     const sc=matchScore(iNorm[k],q,toks,iHay[k]);
-    const loc=D(yByKey[fi+'|'+ci+'|'+cid]||cid)+', '+cLabel(code)+(scopedOnly?'':' · '+t(FIELD_LABEL[fld]));
+    const baseLoc=D(yByKey[fi+'|'+ci+'|'+cid]||cid)+', '+cLabel(code);
+    const loc=baseLoc+(scopedOnly?'':' · '+t(FIELD_LABEL[fld]));
     if(sc>=0){
-     push(sc+6+(fld===FIELD?3:0),{kind:'inst',mode:'res',field:fld,code,cityId:cid,instName:name,title:D(name),sub:loc});
+     push(sc+6+(fld===FIELD?3:0),{kind:'inst',mode:'res',field:fld,code,cityId:cid,instName:name,title:D(name),_baseSub:baseLoc,_fields:[fld],sub:loc});
     }else if(iTopicsNorm[k]&&toks.every(tk=>iTopicsNorm[k].includes(tk))){
      const snip=tBlob.length>90?tBlob.slice(0,90)+'…':tBlob;
-     push(46+(fld===FIELD?3:0),{kind:'inst',badge:'sTopic',mode:'res',field:fld,code,cityId:cid,instName:name,title:D(name),sub:snip+' · '+loc});
+     const tBase=snip+' · '+baseLoc;
+     push(46+(fld===FIELD?3:0),{kind:'inst',badge:'sTopic',mode:'res',field:fld,code,cityId:cid,instName:name,title:D(name),_baseSub:tBase,_fields:[fld],sub:tBase+(scopedOnly?'':' · '+t(FIELD_LABEL[fld]))});
     }
    }
    for(let k=0;k<raw.p.length;k++){
@@ -990,9 +992,9 @@ function searchPass(q,toks,scopedOnly){
     const [instIdx,name,,affiliation]=raw.p[k],[fi,ci,cid,instName]=raw.i[instIdx],code=raw.c[ci],fld=raw.f[fi];
     if(scopedOnly&&fld!==FIELD)continue;
     const sc=pn===q?100:pn.startsWith(q)?80:(' '+pn+' ').includes(' '+q+' ')?65:pn.includes(q)?50:38;
-    const parts=[D(instName),cLabel(code)];
-    if(!scopedOnly)parts.push(t(FIELD_LABEL[fld]));
-    push(sc+(fld===FIELD?3:0),{kind:'person',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,sub:parts.join(' · ')});
+    const base=[D(instName),cLabel(code)].join(' · ');
+    const parts=scopedOnly?[base]:[base,t(FIELD_LABEL[fld])];
+    push(sc+(fld===FIELD?3:0)+(affiliation?0:1),{kind:'person',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,_baseSub:base,_fields:[fld],sub:parts.join(' · ')});
    }
    if(q.length>=3){
     const selCode=selected?.dataset.code||'';
@@ -1012,7 +1014,8 @@ function searchPass(q,toks,scopedOnly){
        const instIdx=rec[0],[fi,ci,cid,instName]=raw.i[instIdx],fld=raw.f[fi];
        if(fld!==tp.fld)continue;
        const code=raw.c[ci],name=rec[1],affiliation=rec[3];
-       const item={kind:'person',badge:'sPerson',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,sub:[D(instName),cLabel(code),tpLabel].join(' · ')};
+       const base=[D(instName),cLabel(code)].join(' · ');
+       const item={kind:'person',badge:'sPerson',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,_baseSub:base,_fields:[fld],_topics:[tpLabel],_topicSub:true,sub:[base,tpLabel].join(' · ')};
        const isCore=!affiliation;
        if(selCode&&code===selCode){
         if(bCountry.length<20)bCountry.push({obj:item,core:isCore});
@@ -1049,7 +1052,8 @@ function searchPass(q,toks,scopedOnly){
         const hay=pNorm[k]+' '+iHay[instIdx];
         if(!restToks.every(tk=>hay.includes(tk)))continue;
         const code=raw.c[ci],name=rec[1],affiliation=rec[3];
-        push(88+(fld===FIELD?3:0),{kind:'person',badge:'sPerson',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,sub:[D(instName),cLabel(code),tpLabel].join(' · ')});
+        const base=[D(instName),cLabel(code)].join(' · ');
+        push(88+(fld===FIELD?3:0),{kind:'person',badge:'sPerson',mode:'res',field:fld,code,cityId:cid,instName,personName:name,title:name,affiliation,_baseSub:base,_fields:[fld],_topics:[tpLabel],_topicSub:true,sub:[base,tpLabel].join(' · ')});
         if(++added>=24)break;
        }
       }
@@ -1064,25 +1068,75 @@ function searchPass(q,toks,scopedOnly){
     const cityName=yByKey[fi+'|'+ci+'|'+cid]||cid;
     const cityN=normQ(cityName);
     const scCity=matchScore(cityN,q,toks,cityN+' '+cNorm[ci]);
-    if(scCity>=0)push(scCity+9+(fld===FIELD?3:0),{kind:'city',mode:'prog',field:fld,code,cityId:cid,title:D(cityName),sub:scopedOnly?cLabel(code):cLabel(code)+' · '+t(FIELD_LABEL[fld])+' · '+t('sProg')});
+    if(scCity>=0)push(scCity+9+(fld===FIELD?3:0),{kind:'city',mode:'prog',field:fld,code,cityId:cid,title:D(cityName),_baseSub:cLabel(code),_fields:[fld],_progTag:true,sub:scopedOnly?cLabel(code):cLabel(code)+' · '+t(FIELD_LABEL[fld])+' · '+t('sProg')});
     const sc=matchScore(normQ(name),q,toks,mNorm[k]+' '+cNorm[ci]);
-    if(sc>=0)push(sc+5+(fld===FIELD?3:0),{kind:'prog',mode:'prog',field:fld,code,cityId:cid,progId,title:name,sub:(inst?inst+' · ':'')+cLabel(code)+(scopedOnly?'':' · '+t(FIELD_LABEL[fld]))});
+    if(sc>=0)push(sc+5+(fld===FIELD?3:0),{kind:'prog',mode:'prog',field:fld,code,cityId:cid,progId,title:name,_fields:[fld],_countries:[code],_insts:inst?[inst]:[],sub:(inst?inst+' · ':'')+cLabel(code)+(scopedOnly?'':' · '+t(FIELD_LABEL[fld]))});
    }
   }
  }
  res.sort((a,b)=>b.sc-a.sc||a.obj.title.localeCompare(b.obj.title,LANG));
- const seen=new Set(),out=[];
- for(const {obj} of res){
+ const seenMap=new Map(),out=[];
+ let minOutSc=-Infinity;
+ for(const {sc,obj} of res){
+  if(out.length>=24&&sc<minOutSc-5)break;
   const key=obj.kind==='topic'
    ? 'topic|'+obj.field+'|'+obj.topicId
-   : (obj.kind==='city'
-    ? 'city|'+obj.code+'|'+obj.cityId
-    : (obj.kind==='country'
-     ? 'country|'+obj.code
-     : [obj.kind,obj.mode||'',obj.field||'',obj.code,obj.cityId||'',obj.instName||'',obj.progId||'',obj.title].join('|')));
-  if(seen.has(key))continue;
-  seen.add(key);out.push(obj);
-  if(out.length>=24)break;
+   : (obj.kind==='country'
+    ? 'country|'+obj.code
+    : (obj.kind==='city'
+     ? 'city|'+obj.mode+'|'+obj.code+'|'+obj.cityId
+     : (obj.kind==='inst'
+      ? 'inst|'+obj.code+'|'+obj.cityId+'|'+normQ(obj.instName)
+      : (obj.kind==='person'
+       ? 'person|'+obj.code+'|'+obj.cityId+'|'+normQ(obj.personName||obj.title)
+       : 'prog|'+obj.progId))));
+  const prev=seenMap.get(key);
+  if(prev){
+   if(obj._fields)for(const f of obj._fields)if(!prev._fields.includes(f))prev._fields.push(f);
+   if(obj._topics){
+    if(!prev._topics)prev._topics=[];
+    for(const tp of obj._topics)if(!prev._topics.includes(tp))prev._topics.push(tp);
+   }
+   if(obj._countries){
+    if(!prev._countries)prev._countries=[];
+    for(const c of obj._countries)if(!prev._countries.includes(c))prev._countries.push(c);
+   }
+   if(obj._insts){
+    if(!prev._insts)prev._insts=[];
+    for(const ins of obj._insts)if(!prev._insts.includes(ins))prev._insts.push(ins);
+   }
+   continue;
+  }
+  if(out.length>=24)continue;
+  seenMap.set(key,obj);
+  out.push(obj);
+  minOutSc=sc;
+ }
+ for(const obj of out){
+  if(obj.kind==='topic')continue;
+  const fTxt=(!scopedOnly&&obj._fields?.length)?obj._fields.map(f=>t(FIELD_LABEL[f])).join(', '):'';
+  if(obj.kind==='prog'){
+   const cs=obj._countries||[];
+   const cTxt=cs.length>4?cs.slice(0,3).map(cLabel).join(', ')+' +'+(cs.length-3):cs.map(cLabel).join(', ');
+   const parts=[];
+   if(obj._insts?.length===1)parts.push(obj._insts[0]);
+   if(cTxt)parts.push(cTxt);
+   if(fTxt)parts.push(fTxt);
+   obj.sub=parts.join(' · ');
+  }else if(obj.kind==='person'&&obj._topicSub){
+   const parts=[obj._baseSub];
+   if(obj._topics?.length)parts.push(obj._topics.join(', '));
+   if(!scopedOnly&&obj._fields?.length>1){
+    const extras=obj._fields.filter(f=>f!==obj.field).map(f=>t(FIELD_LABEL[f]));
+    if(extras.length)parts.push(extras.join(', '));
+   }
+   obj.sub=parts.join(' · ');
+  }else{
+   const parts=[obj._baseSub];
+   if(fTxt)parts.push(fTxt);
+   if(obj._progTag&&!scopedOnly)parts.push(t('sProg'));
+   obj.sub=parts.join(' · ');
+  }
  }
  return out;
 }

@@ -1,6 +1,151 @@
 {
  "cities": [
   {
+   "id": "jerusalem",
+   "city": "Jerusalem",
+   "coordinates": [
+    35.2,
+    31.77
+   ],
+   "institutions": [
+    {
+     "name": "Hebrew University of Jerusalem — Racah Institute of Physics (Astrophysics & Relativity)",
+     "type": "university",
+     "research": "High-energy & relativistic astrophysics, gamma-ray bursts, tidal disruption events, supernovae, compact objects, planetary science, galaxy formation, cosmology and general relativity.",
+     "url": "https://phys.huji.ac.il/astrophysics-and-relativity",
+     "coverage": "partial",
+     "structure": "Nhóm Astrophysics and Relativity, Racah Institute of Physics, Hebrew University of Jerusalem.",
+     "structureUrl": "https://phys.huji.ac.il/astrophysics-and-relativity",
+     "scopeNote": "Đủ 21 giảng viên, nghiên cứu viên cao cấp và giáo sư danh dự trên trang chính thức Astrophysics and Relativity (phys.huji.ac.il/astrophysics-and-relativity, 12/2026). Còn rà sau tiến sĩ và nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Astrophysics and Relativity Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Racah Institute of Physics",
+       "topics": "High-energy astrophysics, relativistic astrophysics, black holes, neutron stars, supernovae, planetary science, galaxy formation, intergalactic medium, cosmology.",
+       "url": "https://phys.huji.ac.il/astrophysics-and-relativity",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yehuda Hoffman",
+          "role": "Giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/hoffman_yehuda"
+         },
+         {
+          "name": "Reem Sari",
+          "role": "Giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/sari_reem"
+         },
+         {
+          "name": "Nir Shaviv",
+          "role": "Giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/shaviv_nir"
+         },
+         {
+          "name": "Yuval Birnboim",
+          "role": "Phó giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/birnboim_yuval"
+         },
+         {
+          "name": "Ami Glasner",
+          "role": "Phó giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/glasner_ami"
+         },
+         {
+          "name": "Assaf Horesh",
+          "role": "Phó giáo sư",
+          "url": "https://phys.huji.ac.il/contacts/horesh_assaf"
+         },
+         {
+          "name": "Shmuel Balberg",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/contacts/balberg_shmuel"
+         },
+         {
+          "name": "Orly Gnat",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/contacts/gnat_orly"
+         },
+         {
+          "name": "Nicholas Stone",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/people/nicholas-chamberlain-stone"
+         },
+         {
+          "name": "Nir Mandelker",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/people/nir-mandelker"
+         },
+         {
+          "name": "Sivan Ginzburg",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/people/sivan-ginzburg"
+         },
+         {
+          "name": "Elad Zinger",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://phys.huji.ac.il/people/elad-zinger"
+         },
+         {
+          "name": "Elad Steinberg",
+          "role": "Giảng viên biên chế (Faculty)",
+          "url": "https://phys.huji.ac.il/people/elad-steinberg"
+         },
+         {
+          "name": "Shimon Asida",
+          "role": "Nghiên cứu viên cao cấp (Senior Researcher)",
+          "url": "https://phys.huji.ac.il/contacts/asida_shimon"
+         },
+         {
+          "name": "Tsvi Piran",
+          "role": "Giáo sư danh dự (Schwartzman Chair)",
+          "url": "https://phys.huji.ac.il/contacts/piran_tsvi"
+         },
+         {
+          "name": "Zalman Barkat",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/ZalmanBarkat"
+         },
+         {
+          "name": "Itamar Lichtenstadt",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/ItamarLichtenstadt"
+         },
+         {
+          "name": "Eli Livne",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/EliLivne"
+         },
+         {
+          "name": "Josef Stein",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/JosefStein"
+         },
+         {
+          "name": "Yitzhak Tuchman",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/YitzhakTuchman"
+         },
+         {
+          "name": "Amri Wandel",
+          "role": "Danh dự",
+          "url": "https://phys.huji.ac.il/AmriWandel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://phys.huji.ac.il/astrophysics-and-relativity"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "telaviv",
    "city": "Tel Aviv",
    "coordinates": [

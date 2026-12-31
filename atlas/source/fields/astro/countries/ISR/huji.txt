@@ -1,0 +1,38 @@
+@city jerusalem | Jerusalem | 35.20, 31.77
+
+@inst Hebrew University of Jerusalem — Racah Institute of Physics (Astrophysics & Relativity)
+city: jerusalem
+type: university
+url: https://phys.huji.ac.il/astrophysics-and-relativity
+research: High-energy & relativistic astrophysics, gamma-ray bursts, tidal disruption events, supernovae, compact objects, planetary science, galaxy formation, cosmology and general relativity.
+coverage: partial
+structure: Nhóm Astrophysics and Relativity, Racah Institute of Physics, Hebrew University of Jerusalem.
+structureUrl: https://phys.huji.ac.il/astrophysics-and-relativity
+scope: Đủ 21 giảng viên, nghiên cứu viên cao cấp và giáo sư danh dự trên trang chính thức Astrophysics and Relativity (phys.huji.ac.il/astrophysics-and-relativity, 12/2026). Còn rà sau tiến sĩ và nghiên cứu sinh.
+
+#unit Astrophysics and Relativity Group
+parent: Racah Institute of Physics
+topics: High-energy astrophysics, relativistic astrophysics, black holes, neutron stars, supernovae, planetary science, galaxy formation, intergalactic medium, cosmology.
+url: https://phys.huji.ac.il/astrophysics-and-relativity
+src: https://phys.huji.ac.il/astrophysics-and-relativity
+p: Yehuda Hoffman | GS | https://phys.huji.ac.il/contacts/hoffman_yehuda
+p: Reem Sari | GS | https://phys.huji.ac.il/contacts/sari_reem
+p: Nir Shaviv | GS | https://phys.huji.ac.il/contacts/shaviv_nir
+p: Yuval Birnboim | PGS | https://phys.huji.ac.il/contacts/birnboim_yuval
+p: Ami Glasner | PGS | https://phys.huji.ac.il/contacts/glasner_ami
+p: Assaf Horesh | PGS | https://phys.huji.ac.il/contacts/horesh_assaf
+p: Shmuel Balberg | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/contacts/balberg_shmuel
+p: Orly Gnat | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/contacts/gnat_orly
+p: Nicholas Stone | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/people/nicholas-chamberlain-stone
+p: Nir Mandelker | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/people/nir-mandelker
+p: Sivan Ginzburg | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/people/sivan-ginzburg
+p: Elad Zinger | Giảng viên cao cấp (Senior Lecturer) | https://phys.huji.ac.il/people/elad-zinger
+p: Elad Steinberg | Giảng viên biên chế (Faculty) | https://phys.huji.ac.il/people/elad-steinberg
+p: Shimon Asida | Nghiên cứu viên cao cấp (Senior Researcher) | https://phys.huji.ac.il/contacts/asida_shimon
+p: Tsvi Piran | Giáo sư danh dự (Schwartzman Chair) | https://phys.huji.ac.il/contacts/piran_tsvi
+p: Zalman Barkat | EM | https://phys.huji.ac.il/ZalmanBarkat
+p: Itamar Lichtenstadt | EM | https://phys.huji.ac.il/ItamarLichtenstadt
+p: Eli Livne | EM | https://phys.huji.ac.il/EliLivne
+p: Josef Stein | EM | https://phys.huji.ac.il/JosefStein
+p: Yitzhak Tuchman | EM | https://phys.huji.ac.il/YitzhakTuchman
+p: Amri Wandel | EM | https://phys.huji.ac.il/AmriWandel

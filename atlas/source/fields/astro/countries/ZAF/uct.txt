@@ -1,0 +1,36 @@
+@inst University of Cape Town (UCT) — Department of Astronomy
+city: capetown
+type: university
+url: https://science.uct.ac.za/department-astronomy
+research: Radio astronomy (MeerKAT, SKA), extragalactic multi-wavelength astronomy, fast transients and gravitational-wave counterparts (MeerLICHT, SALT), data-intensive astronomy (IDIA) and stellar astrophysics.
+coverage: partial
+structure: Department of Astronomy, Faculty of Science, University of Cape Town (UCT), Cape Town.
+structureUrl: https://science.uct.ac.za/department-astronomy/staff/academic-staff
+scope: Đủ 12 giảng viên/danh dự cơ hữu trên trang Academic Staff và 30 nghiên cứu sinh tiến sĩ trên trang Current Postgraduate Students (12/2026); 14 giảng viên danh dự/thỉnh giảng/kiêm nhiệm ghi mục x:. Trang Postdoctoral Fellows trả HTTP 503 khi kiểm tra và chưa nhập học viên thạc sĩ.
+
+#unit Department of Astronomy — Academic Staff
+parent: Faculty of Science, University of Cape Town
+topics: Radio astronomy (MeerKAT, SKA), extragalactic astronomy, fast transients, gravitational-wave counterparts, data-intensive astronomy (IDIA), stellar and galactic astrophysics.
+url: https://science.uct.ac.za/department-astronomy/staff/academic-staff
+src: https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Sarah Blyth | Phó giáo sư; trưởng khoa | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Roger Deane | Giáo sư; giám đốc IDIA | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Paul Groot | Giáo sư (SALT SARChI Chair) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: D.J. Pisano | Giáo sư (SARAO-SARChI Chair) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Patrick A. Woudt | Giáo sư; quyền giám đốc IDIA | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Lucia Marchetti | Giảng viên cao cấp (Senior Lecturer; giám đốc VisLab) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Itumeleng Monageng | Giảng viên cao cấp (đồng bổ nhiệm SAAO) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Jacinta Delhaize | Giảng viên (Lecturer) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Saalih Allie | Giáo sư danh dự (Senior Scholar) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Renee Kraan-Korteweg | Giáo sư danh dự (Senior Research Scholar) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Russ Taylor | Giáo sư danh dự (Senior Research Scholar) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+p: Claude Carignan | EM | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+x: Moses Mogotsi | Giảng viên thỉnh giảng (đồng bổ nhiệm SAAO) | https://science.uct.ac.za/department-astronomy/staff/academic-staff
+xx: Giáo sư / cộng tác viên danh dự ngoài viện | Erwin de Blok; David Buckley; Peter Dunsby; Rob Fender; Bradley Frank; Marisa Geyer; Julia Healy; Shazrene Mohamed; Sara Motta; Isabella Prandoni; Rosalind Skelton; Mattia Vaccari; Patricia Whitelock
+
+#unit Department of Astronomy — PhD Students
+parent: Faculty of Science, University of Cape Town
+topics: Radio astronomy, extragalactic astrophysics, stellar astrophysics, transient astronomy.
+url: https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students
+src: https://science.uct.ac.za/department-astronomy/students/current-postgraduate-students
+pp: NCS | Henco Arlow; Gideon De Beer; Mikhail de Villiers; Daniel Egbo; Kelebogile Gasealahwe; Anja Genade; Kira Hanmer; Lennart Heino; Munira Hoosain; Petro Janse van Rensburg; Refilwe Kgoadi; Chad Leukes; Nazir Makda; Tumelo Mangena; Nidhi Mehandiratta; Moses Mlangeni; Mandlenkosi Mnisi; Orapeleng Mogawana; Malebo Moloko; Venu Prayag; Notahiana Ranaivoharimina; Tombo Ravivoarinoro; Martin Shanobe; Yara Simango; Kyle Solomons; Leyya Stocknestroom; Shoki Thobejane; Christian Van der Merwe; Anke Van Dyk; JC Viljoen
