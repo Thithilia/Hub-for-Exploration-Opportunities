@@ -5,6 +5,7 @@
 
   const english = {
     "Lĩnh vực nghiên cứu": "Research fields",
+    "Nghiên cứu": "Research",
     "Chọn lĩnh vực": "Select field",
     "Chưa có lĩnh vực nào trong danh mục này.": "There are no fields in this category yet.",
     "Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu.": "Choose a field to explore its context, research topics, prerequisites, methods, data and introductory resources.",
@@ -38,6 +39,8 @@
     "Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian.": "Summer schools, seminars and conferences on space science and space technology.",
     "Các cuộc thi": "Competitions",
     "Thiên văn, Vật lý, Khoa học Trái đất, Khoa học và công nghệ không gian và Toán.": "Astronomy, Physics, Earth Science, Space Science and Technology and Math.",
+    "Cơ hội nghề nghiệp": "Career Opportunities",
+    "Các hướng đi nghề nghiệp thực tế cho người tốt nghiệp Cử nhân, Thạc sĩ và Tiến sĩ trong học thuật, viện nghiên cứu và công nghiệp.": "Realistic career pathways for Bachelor’s, Master’s and PhD graduates across academia, research labs and industry.",
     "Lĩnh vực trước": "Front field",
     "Lĩnh vực tiếp theo": "Next field",
     "Mục lục bài viết": "Contents",
@@ -53,7 +56,7 @@
       overviewId: "research-overview",
       heading: translate("Lĩnh vực nghiên cứu"),
       ariaLabel: translate("Lĩnh vực nghiên cứu"),
-      mobilePrompt: translate("Chọn lĩnh vực"),
+      mobilePrompt: translate("Nghiên cứu"),
       emptyText: translate("Chưa có lĩnh vực nào trong danh mục này."),
       overviewText: translate("Chọn một lĩnh vực trong danh mục để đi tới trang giới thiệu chi tiết, gồm bối cảnh, chủ đề nghiên cứu, nền tảng cần chuẩn bị, phương pháp, dữ liệu và nguồn bắt đầu."),
       items: [
@@ -107,7 +110,7 @@
       overviewId: "opportunity-overview",
       heading: translate("Cơ hội"),
       ariaLabel: translate("Các nhóm cơ hội"),
-      mobilePrompt: translate("Chọn nhóm cơ hội"),
+      mobilePrompt: translate("Cơ hội"),
       emptyText: translate("Chưa có nhóm cơ hội nào trong danh mục này."),
       overviewText: translate("Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức."),
       items: [
@@ -120,6 +123,11 @@
           href: "opportunities/graduate-programs.html",
           title: translate("Chương trình học thạc sĩ / tiến sĩ"),
           summary: translate("Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian.")
+        },
+        {
+          href: "opportunities/careers.html",
+          title: translate("Cơ hội nghề nghiệp"),
+          summary: translate("Các hướng đi nghề nghiệp thực tế cho người tốt nghiệp Cử nhân, Thạc sĩ và Tiến sĩ trong học thuật, viện nghiên cứu và công nghiệp.")
         },
         {
           href: "opportunities/internships.html",
@@ -342,45 +350,78 @@
     return slug || `section-${fallbackIndex + 1}`;
   }
 
-  function renderArticleToc(quantaMain) {
-    const headings = Array.from(quantaMain.querySelectorAll(".field-page__inner h2"));
+  function renderArticleToc(container, headingSelector = ".field-page__inner h2") {
+    const headings = Array.from(container.querySelectorAll(headingSelector));
     if (!headings.length) {
       renderSidebar();
       return;
     }
 
+    const groups = headings.map((heading) => {
+      const childSelector = (heading.dataset.tocChildren || "").trim();
+      const children = [];
+      if (childSelector) {
+        let sibling = heading.nextElementSibling;
+        while (sibling && !headings.includes(sibling)) {
+          if (sibling.matches(childSelector)) {
+            children.push(sibling);
+          }
+          sibling = sibling.nextElementSibling;
+        }
+      }
+      return { heading, children };
+    });
+
+    const allHeadings = groups.flatMap((group) => [group.heading, ...group.children]);
     const usedIds = new Set(
       Array.from(document.querySelectorAll("[id]"))
-        .filter((el) => !headings.includes(el))
+        .filter((el) => !allHeadings.includes(el))
         .map((el) => el.id)
     );
 
-    const items = headings.map((heading, index) => {
-      let id = heading.id.trim();
+    let itemIndex = 0;
+    function toTocNode(el) {
+      let id = el.id.trim();
+      const label = (el.dataset.tocLabel || el.textContent).trim();
       if (!id) {
-        const base = slugifyHeading(heading.textContent.trim(), index);
+        const base = slugifyHeading(label, itemIndex);
         id = base;
         let suffix = 2;
         while (usedIds.has(id)) {
           id = `${base}-${suffix++}`;
         }
-        heading.id = id;
+        el.id = id;
       }
       usedIds.add(id);
-      return { id, title: heading.textContent.trim(), el: heading };
+      itemIndex += 1;
+      return { id, title: label, el };
+    }
+
+    const tree = groups.map((group) => {
+      const parent = toTocNode(group.heading);
+      const children = group.children.map((child) => toTocNode(child));
+      return { ...parent, children };
     });
 
-    const linksHtml = items.map((item) => {
-      return `<a class="resource-link" href="#${item.id}" data-toc-target="${item.id}"><span>${item.title}</span></a>`;
+    const items = tree.flatMap((node) => [node, ...node.children]);
+
+    const linksHtml = tree.map((node) => {
+      const parentLink = `<a class="resource-link" href="#${node.id}" data-toc-target="${node.id}"><span>${node.title}</span></a>`;
+      if (!node.children.length) return parentLink;
+      const childLinks = node.children.map((child) => {
+        return `<a class="resource-link resource-link--sub" href="#${child.id}" data-toc-target="${child.id}"><span>${child.title}</span></a>`;
+      }).join("");
+      return `<div class="resource-toc-branch">${parentLink}<div class="resource-toc-sublist">${childLinks}</div></div>`;
     }).join("");
 
+    sidebarTarget.classList.add("article-toc-sidebar");
     sidebarTarget.innerHTML = `
       <div class="resource-sidebar">
         <details class="resource-sidebar__disclosure"${compactNavigation.matches ? "" : " open"}>
           <summary class="resource-sidebar__heading">
             <h2>${translate("Mục lục")}</h2>
             <span class="resource-sidebar__mobile-label">
-              <span class="resource-sidebar__prompt">${translate("Mục lục bài viết")}</span>
+              <span class="resource-sidebar__prompt">${translate("Mục lục")}</span>
               <span class="resource-sidebar__current">${items[0].title}</span>
             </span>
           </summary>
@@ -504,8 +545,13 @@
   }
 
   const quantaMain = section === sections.research ? document.querySelector("main.field-page--quanta") : null;
+  const opportunityDetail = section === sections.opportunities && page.startsWith("opportunities/")
+    ? document.querySelector(".resource-detail")
+    : null;
   if (quantaMain) {
-    renderArticleToc(quantaMain);
+    renderArticleToc(quantaMain, ".field-page__inner h2");
+  } else if (opportunityDetail) {
+    renderArticleToc(opportunityDetail, "h2");
   } else {
     renderSidebar();
   }

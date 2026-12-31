@@ -3,7 +3,6 @@ import { expect, test } from "@playwright/test";
 const pages = [
   { path: "/vi/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 6]] },
   { path: "/en/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 6]] },
-  { path: "/fr/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 4]] },
   { path: "/vi/about.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
   { path: "/vi/disclaimer.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
   {
@@ -56,10 +55,14 @@ const pages = [
     title: /Guide to Software — Phần mềm chung \| Tài nguyên$/,
     checks: [[".resource-sidebar", 1], ["#resource-sidebar .resource-link", 7], [".resource-detail", 1], [".resource-detail li", 10]]
   },
-  { path: "/vi/opportunities/bachelor-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 6], [".resource-detail", 1]] },
-  { path: "/vi/opportunities/graduate-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
-  { path: "/vi/opportunities/internships.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1]] },
-  { path: "/vi/opportunities/scholarships.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1], [".scholarship-table", 1], [".scholarship-table thead th", 4], [".scholarship-table tbody tr", 17]] }
+  { path: "/vi/opportunities/bachelor-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 9], ["#opportunity-sidebar .resource-link--sub", 4], [".resource-detail", 1]] },
+  { path: "/vi/opportunities/careers.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 8], [".resource-detail", 1], [".scholarship-table", 1]] },
+  { path: "/en/opportunities/careers.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 8], [".resource-detail", 1], [".scholarship-table", 1]] },
+  { path: "/vi/opportunities/graduate-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 8], ["#opportunity-sidebar .resource-link--sub", 4], [".resource-detail", 1]] },
+  { path: "/vi/opportunities/internships.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 2], [".resource-detail", 1]] },
+  { path: "/vi/opportunities/scholarships.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 3], [".resource-detail", 1], [".scholarship-table", 1], [".scholarship-table thead th", 4], [".scholarship-table tbody tr", 17]] },
+  { path: "/vi/opportunities/competitions.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 5], [".resource-detail", 1]] },
+  { path: "/vi/opportunities/summer-schools-workshops-conferences.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 4], [".resource-detail", 1]] }
 ];
 
 test.describe("site smoke checks", () => {
@@ -162,25 +165,19 @@ test.describe("site smoke checks", () => {
     await expect(page.locator(".lang-flag")).toHaveCount(0);
 
     const localeLinks = page.locator(".lang-menu a[data-locale]");
-    await expect(localeLinks).toHaveCount(3);
+    await expect(localeLinks).toHaveCount(2);
     await expect(page.locator('.lang-menu a[data-locale="vi"]')).toHaveCount(1);
     await expect(page.locator('.lang-menu a[data-locale="en"]')).toHaveCount(1);
-    await expect(page.locator('.lang-menu a[data-locale="fr"]')).toHaveCount(1);
+    await expect(page.locator('.lang-menu a[data-locale="fr"]')).toHaveCount(0);
   });
 
-  test("English and French home pages match the translated home experience", async ({ page }) => {
+  test("English home page matches the translated home experience", async ({ page }) => {
     const locales = [
       {
         path: "/en/index.html",
         lang: "en",
         heading: "Explore research in space science and astronomy.",
         field: "Astrophysics and Cosmology",
-      },
-      {
-        path: "/fr/index.html",
-        lang: "fr",
-        heading: "Explorez les domaines de recherche sur l’espace et l’Univers.",
-        field: "Astrophysique et cosmologie",
       }
     ];
 
@@ -329,14 +326,20 @@ test.describe("site smoke checks", () => {
     }).toBeLessThanOrEqual(40);
   });
 
-  test("opportunity sidebar links open the selected detail", async ({ page }) => {
+  test("opportunities redirect renders nested article TOC and jumps to sub-branches", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/vi/opportunities.html", { waitUntil: "domcontentloaded" });
 
-    await page.locator("#opportunity-sidebar .resource-link", { hasText: "Cơ hội internship" }).click();
+    await expect(page).toHaveURL(/\/vi\/opportunities\/graduate-programs\.html$/);
+    await expect(page.locator("#opportunity-sidebar.article-toc-sidebar")).toHaveCount(1);
+    await expect(page.locator("#opportunity-sidebar .resource-link")).toHaveCount(8);
+    await expect(page.locator("#opportunity-sidebar .resource-link--sub")).toHaveCount(4);
 
-    await expect(page).toHaveURL(/\/vi\/opportunities\/internships\.html$/);
-    await expect(page.locator("h1")).toContainText("Cơ hội internship");
-    await expect(page.locator("#opportunity-sidebar .resource-link.is-active")).toContainText("Cơ hội internship");
+    await page.locator("#opportunity-sidebar .resource-link--sub", { hasText: "Bắc Mỹ" }).click();
+
+    const active = page.locator("#opportunity-sidebar .resource-link.is-active");
+    await expect(active).toContainText("Bắc Mỹ");
+    await expect(active).toHaveAttribute("aria-current", "location");
   });
 
   test("scholarship catalogue keeps four columns and scrolls locally on mobile", async ({ page }) => {
@@ -366,7 +369,6 @@ test.describe("site smoke checks", () => {
     const keyPages = [
       "/vi/index.html",
       "/en/index.html",
-      "/fr/index.html",
       "/vi/about.html",
       "/vi/resources.html",
       "/vi/fields/astrophysics-and-cosmology.html",
@@ -383,7 +385,7 @@ test.describe("site smoke checks", () => {
       for (const href of hrefs) {
         const url = new URL(href);
         if (url.origin !== new URL(page.url()).origin) continue;
-        if (!["/vi/", "/en/", "/fr/", "/assets/"].some((prefix) => url.pathname.startsWith(prefix))) continue;
+        if (!["/vi/", "/en/", "/assets/"].some((prefix) => url.pathname.startsWith(prefix))) continue;
         internalPaths.add(`${url.pathname}${url.search}`);
       }
     }

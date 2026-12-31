@@ -1,5 +1,5 @@
 (function () {
-  const LOCALES = ["en","vi","fr"];
+  const LOCALES = ["en","vi"];
 
   function switchTo(to) {
     if (location.protocol === "file:") {

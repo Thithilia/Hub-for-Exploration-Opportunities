@@ -55,6 +55,8 @@
     "ROOT, Geant4, Pythia, MadGraph5, PDG và CERN Open Data.": "ROOT, Geant4, Pythia, MadGraph5, PDG and CERN Open Data.",
     "Tất cả lĩnh vực": "All fields",
     "Tất cả tài nguyên": "All resources",
+    "Phần mềm": "Software",
+    "Tài nguyên": "Resources",
     "Chọn danh mục": "Select a category",
     "Chọn chủ đề": "Select a topic",
     "Không có mục nào khớp bộ lọc hiện tại.": "No items match the current filter.",
@@ -191,7 +193,7 @@
           <summary class="resource-sidebar__heading">
             <h2>Guide to Software</h2>
             <span class="resource-sidebar__mobile-label">
-              <span class="resource-sidebar__prompt">${translate("Chọn danh mục")}</span>
+              <span class="resource-sidebar__prompt">${translate("Phần mềm")}</span>
               <span class="resource-sidebar__current">${currentItem ? currentItem.title : translate("Tất cả lĩnh vực")}</span>
             </span>
           </summary>
@@ -205,7 +207,7 @@
           <summary class="resource-sidebar__heading">
             <h2>Study Resources</h2>
             <span class="resource-sidebar__mobile-label">
-              <span class="resource-sidebar__prompt">${translate("Chọn chủ đề")}</span>
+              <span class="resource-sidebar__prompt">${translate("Tài nguyên")}</span>
               <span class="resource-sidebar__current">${currentItem ? currentItem.title : translate("Tất cả tài nguyên")}</span>
             </span>
           </summary>

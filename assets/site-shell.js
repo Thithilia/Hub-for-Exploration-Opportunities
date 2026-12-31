@@ -1,6 +1,5 @@
 (function () {
   const pagesByLocale = {
-    fr: new Set(["index.html", "about.html", "projects.html", "contact.html", "research.html", "opportunities.html", "resources.html", "licensing.html"]),
     vi: new Set([
       "index.html",
       "about.html",
@@ -11,6 +10,7 @@
       "opportunities.html",
       "opportunities/bachelor-programs.html",
       "opportunities/graduate-programs.html",
+      "opportunities/careers.html",
       "opportunities/internships.html",
       "opportunities/scholarships.html",
       "opportunities/summer-schools-workshops-conferences.html",
@@ -126,6 +126,7 @@
           items: [
             { label: "Chương trình Cử nhân", href: "opportunities/bachelor-programs.html" },
             { label: "Chương trình học thạc sĩ / tiến sĩ", href: "opportunities/graduate-programs.html" },
+            { label: "Cơ hội nghề nghiệp", href: "opportunities/careers.html" },
             { label: "Cơ hội internship", href: "opportunities/internships.html" },
             { label: "Các chương trình học bổng", href: "opportunities/scholarships.html" },
             { label: "Trường hè/Hội thảo/Hội nghị", href: "opportunities/summer-schools-workshops-conferences.html" },
@@ -196,6 +197,7 @@
           items: [
             { label: "Bachelor’s Programmes", href: "opportunities/bachelor-programs.html" },
             { label: "Master’s and PhD Programmes", href: "opportunities/graduate-programs.html" },
+            { label: "Career Opportunities", href: "opportunities/careers.html" },
             { label: "Internships", href: "opportunities/internships.html" },
             { label: "Scholarships", href: "opportunities/scholarships.html" },
             { label: "Summer Schools, Workshops and Conferences", href: "opportunities/summer-schools-workshops-conferences.html" },
@@ -211,63 +213,6 @@
             { label: "Software Guides", href: "resources/software-general.html" }
           ]
         }
-      ]
-    },
-    fr: {
-      code: "FR",
-      flag: "fr.svg",
-      topLinks: [
-        { label: "GitHub", href: "https://github.com/Thithilia/Hub-for-Exploration-Opportunities" },
-        { label: "Contact", href: "mailto:contact.space-verse@gmail.com" }
-      ],
-      footer: {
-        title: "Hub for Exploration Opportunities",
-        summary: "Une plateforme de ressources ouvertes pour les étudiantes et étudiants vietnamiens intéressés par les sciences et technologies spatiales.",
-        quickTitle: "Explorer",
-        contactTitle: "Contact",
-        quickLinks: [
-          { label: "À propos", href: "about.html" },
-          { label: "Recherche", href: "research.html" },
-          { label: "Opportunités", href: "opportunities.html" },
-          { label: "Ressources", href: "resources.html" }
-        ],
-        contactLines: [
-          "Email: contact.space-verse@gmail.com",
-          "GitHub: github.com/Thithilia/Hub-for-Exploration-Opportunities"
-        ],
-        copyright: "Hub for Exploration Opportunities. Ressources ouvertes pour la communauté étudiante."
-      },
-      nav: [
-        { type: "link", label: "Accueil", href: "index.html" },
-        { type: "link", label: "À propos", href: "about.html" },
-        {
-          type: "submenu",
-          label: "Recherche",
-          href: "research.html",
-          items: [
-            { label: "Astrophysique et cosmologie · en vietnamien", href: "fields/astrophysics-and-cosmology.html", locale: "vi" },
-            { label: "Technologies satellitaires · en vietnamien", href: "fields/satellite-technology.html", locale: "vi" },
-            { label: "Télédétection · en vietnamien", href: "fields/remote-sensing.html", locale: "vi" },
-            { label: "Sciences de la Terre · en vietnamien", href: "fields/earth-sciences.html", locale: "vi" },
-            { label: "Physique spatiale · en vietnamien", href: "fields/space-physics.html", locale: "vi" },
-            { label: "Physique des particules · en vietnamien", href: "fields/particle-physics.html", locale: "vi" }
-          ]
-        },
-        {
-          type: "submenu",
-          label: "Opportunités",
-          href: "opportunities.html",
-          items: [
-            { label: "Programmes de licence · en vietnamien", href: "opportunities/bachelor-programs.html", locale: "vi" },
-            { label: "Études supérieures · en vietnamien", href: "opportunities/graduate-programs.html", locale: "vi" },
-            { label: "Stages · en vietnamien", href: "opportunities/internships.html", locale: "vi" },
-            { label: "Bourses · en vietnamien", href: "opportunities/scholarships.html", locale: "vi" },
-            { label: "Écoles d’été et conférences · en vietnamien", href: "opportunities/summer-schools-workshops-conferences.html", locale: "vi" },
-            { label: "Concours · en vietnamien", href: "opportunities/competitions.html", locale: "vi" }
-          ]
-        },
-        { type: "link", label: "Ressources", href: "resources.html" },
-        { type: "link", label: "Contact", href: "contact.html" }
       ]
     }
   };
@@ -322,13 +267,13 @@
     const globeIcon = `<svg class="lang-trigger__globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/></svg>`;
     const chevronIcon = `<svg class="lang-trigger__chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>`;
     const menu = renderNav(config.nav);
-    const languageNames = { vi: "Tiếng Việt", en: "English", fr: "Français" };
-    const languageLabel = { vi: "Đổi ngôn ngữ", en: "Switch language", fr: "Changer de langue" }[locale];
+    const languageNames = { vi: "Tiếng Việt", en: "English" };
+    const languageLabel = { vi: "Đổi ngôn ngữ", en: "Switch language" }[locale];
     const langMenu = Object.keys(localeConfig).map((key) => {
       const targetPage = resolveLocaleTarget(key);
       const href = localeHref(key, targetPage);
       const current = key === locale ? ' aria-current="page"' : "";
-      const fallbackLabel = targetPage === page ? "" : (key === "vi" ? "Trang chủ" : key === "fr" ? "Accueil" : "Home");
+      const fallbackLabel = targetPage === page ? "" : (key === "vi" ? "Trang chủ" : "Home");
       return `<li><a href="${href}" data-locale="${key}" lang="${key}" aria-label="${languageNames[key]}${fallbackLabel ? " · " + fallbackLabel : ""}"${current}><span class="lang-menu__identity"><span class="lang-label">${localeConfig[key].code}</span><span class="lang-name">${languageNames[key]}</span></span>${fallbackLabel ? `<span class="lang-menu__fallback">${fallbackLabel}</span>` : ""}</a></li>`;
     }).join("");
 
@@ -390,6 +335,7 @@
         opportunitiesItems: [
           { label: "Chương trình Cử nhân", href: localeHref("vi", "opportunities/bachelor-programs.html") },
           { label: "Chương trình Thạc sĩ / Tiến sĩ", href: localeHref("vi", "opportunities/graduate-programs.html") },
+          { label: "Cơ hội nghề nghiệp", href: localeHref("vi", "opportunities/careers.html") },
           { label: "Cơ hội internship", href: localeHref("vi", "opportunities/internships.html") },
           { label: "Các chương trình học bổng", href: localeHref("vi", "opportunities/scholarships.html") },
           { label: "Trường hè / Hội thảo / Hội nghị", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
@@ -422,6 +368,7 @@
         opportunitiesItems: [
           { label: "Bachelor’s Programmes", href: localeHref("en", "opportunities/bachelor-programs.html") },
           { label: "Master’s and PhD Programmes", href: localeHref("en", "opportunities/graduate-programs.html") },
+          { label: "Career Opportunities", href: localeHref("en", "opportunities/careers.html") },
           { label: "Internships", href: localeHref("en", "opportunities/internships.html") },
           { label: "Scholarships", href: localeHref("en", "opportunities/scholarships.html") },
           { label: "Summer Schools, Workshops and Conferences", href: localeHref("en", "opportunities/summer-schools-workshops-conferences.html") },
@@ -431,38 +378,6 @@
         resourcesItems: [
           { label: "Self-study Resources", href: localeHref("en", "resources.html") },
           { label: "Software Guides", href: localeHref("en", "resources/software-general.html") }
-        ]
-      },
-      fr: {
-        mascotAlt: "HEO avec des lunettes de soleil",
-        contact: "Contact",
-        aboutHeading: "About HEO",
-        aboutItems: [
-          { label: "À propos", href: localeHref("fr", "about.html") },
-          { label: "Clause de non-responsabilité", href: localeHref("vi", "disclaimer.html") }
-        ],
-        researchHeading: "Recherche",
-        researchItems: [
-          { label: "Astrophysique et cosmologie", href: localeHref("vi", "fields/astrophysics-and-cosmology.html") },
-          { label: "Technologies satellitaires", href: localeHref("vi", "fields/satellite-technology.html") },
-          { label: "Télédétection", href: localeHref("vi", "fields/remote-sensing.html") },
-          { label: "Sciences de la Terre", href: localeHref("vi", "fields/earth-sciences.html") },
-          { label: "Physique spatiale", href: localeHref("vi", "fields/space-physics.html") },
-          { label: "Physique des particules", href: localeHref("vi", "fields/particle-physics.html") }
-        ],
-        opportunitiesHeading: "Opportunités",
-        opportunitiesItems: [
-          { label: "Programmes de licence", href: localeHref("vi", "opportunities/bachelor-programs.html") },
-          { label: "Études supérieures", href: localeHref("vi", "opportunities/graduate-programs.html") },
-          { label: "Stages", href: localeHref("vi", "opportunities/internships.html") },
-          { label: "Bourses", href: localeHref("vi", "opportunities/scholarships.html") },
-          { label: "Écoles d’été et conférences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
-          { label: "Concours", href: localeHref("vi", "opportunities/competitions.html") }
-        ],
-        resourcesHeading: "Ressources",
-        resourcesItems: [
-          { label: "Ressources d’étude", href: localeHref("vi", "resources.html") },
-          { label: "Guide des logiciels", href: localeHref("vi", "resources/software-general.html") }
         ]
       }
     }[locale] || {
@@ -486,6 +401,7 @@
       opportunitiesItems: [
         { label: "Bachelor’s Programs", href: localeHref("vi", "opportunities/bachelor-programs.html") },
         { label: "Graduate Programs", href: localeHref("vi", "opportunities/graduate-programs.html") },
+        { label: "Career Opportunities", href: localeHref("vi", "opportunities/careers.html") },
         { label: "Internships", href: localeHref("vi", "opportunities/internships.html") },
         { label: "Scholarships", href: localeHref("vi", "opportunities/scholarships.html") },
         { label: "Summer Schools & Conferences", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },

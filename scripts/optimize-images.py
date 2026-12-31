@@ -26,7 +26,7 @@ def webp(source, limit=1600):
 
 
 def main():
-    for lang in ("vi", "en", "fr"):
+    for lang in ("vi", "en"):
         for path in (ROOT / lang).rglob("*.html"):
             if "Not_included" in path.parts: continue
             content = path.read_bytes().decode("utf-8-sig")

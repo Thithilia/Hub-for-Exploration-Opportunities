@@ -11,12 +11,11 @@ BASE = "https://thithilia.github.io/Hub-for-Exploration-Opportunities/"
 BRAND = "Hub for Exploration Opportunities"
 OLD_BASE = "https://thithilia.github.io/Space-Verse/"
 DRAFT_PREFIXES = tuple(f"{lang}/fields/{field}/" for lang in ("vi", "en") for field in ("astrophysics", "earth-sciences"))
-LANGS = ("vi", "en", "fr")
+LANGS = ("vi", "en")
 
 HOME = {
     "vi": ("Khoa học và Công nghệ Vũ trụ: Lộ trình học | HEO", "Khám phá lộ trình học tập, tài liệu tự học, chương trình đào tạo và sáu hướng nghiên cứu trong Khoa học và Công nghệ Vũ trụ cùng HEO."),
     "en": ("Space Science Learning and Research | HEO", "Explore learning resources, study pathways and research opportunities in astronomy, space science, remote sensing and Earth science."),
-    "fr": ("Sciences spatiales : études et recherche | HEO", "Explorez les ressources pédagogiques, les parcours d’études et les domaines de recherche en astronomie et sciences spatiales avec HEO."),
 }
 VI_SECTIONS = {
     "about": "Tìm hiểu sứ mệnh của HEO, cộng đồng xây dựng dự án và định hướng chia sẻ kiến thức, tài liệu về khoa học và công nghệ vũ trụ.",
@@ -36,6 +35,7 @@ VI_SECTIONS = {
     "opportunities/scholarships": "Tìm hiểu các chương trình học bổng dành cho người học khoa học và công nghệ vũ trụ, cùng thông tin để chuẩn bị hồ sơ.",
     "opportunities/competitions": "Khám phá các cuộc thi liên quan đến khoa học, kỹ thuật và vũ trụ dành cho học sinh, sinh viên quan tâm đến lĩnh vực này.",
     "opportunities/summer-schools-workshops-conferences": "Tìm trường hè, hội thảo và hội nghị về thiên văn, khoa học và công nghệ vũ trụ để học tập và kết nối với cộng đồng nghiên cứu.",
+    "opportunities/careers": "Khám phá các hướng nghề nghiệp thực tế cho người tốt nghiệp Cử nhân, Thạc sĩ và Tiến sĩ trong vật lý, thiên văn, khoa học Trái Đất và công nghệ vũ trụ.",
 }
 RESOURCE_TOPICS = {
     "quantum-mechanics": "hàm sóng, phương trình Schrödinger và mô men động lượng",
@@ -61,7 +61,6 @@ RESOURCE_TOPICS = {
 }
 OTHER = {
     "en": {"about": "Learn about HEO, its community and its mission to share learning resources and research pathways in space science.", "contact": "Contact the HEO team to share feedback, report corrections or discuss learning resources and research opportunities.", "research": "Explore research areas in astronomy, satellite technology, remote sensing, Earth science, space physics and particle physics.", "opportunities": "Explore study programmes, internships, scholarships and other opportunities in space science and technology.", "resources": "Browse HEO learning resources for mathematics, physics, scientific computing and space science.", "projects": "Explore HEO projects and the community’s work on learning resources and space science.", "licensing": "Read the licensing terms for HEO editorial content and software and the scope of third-party rights."},
-    "fr": {"about": "Découvrez la mission de HEO et sa communauté de partage de ressources et de parcours en sciences spatiales.", "contact": "Contactez l’équipe HEO pour proposer une correction ou échanger sur les ressources et les possibilités de recherche.", "research": "Explorez les domaines de recherche en astronomie, technologie spatiale, télédétection et sciences de la Terre.", "opportunities": "Découvrez les formations, stages, bourses et autres possibilités en sciences et technologies spatiales.", "resources": "Consultez les ressources pédagogiques de HEO en mathématiques, physique et sciences spatiales.", "projects": "Découvrez les projets de HEO et les ressources pédagogiques de sa communauté.", "licensing": "Consultez les licences des contenus et logiciels de HEO ainsi que les droits des tiers."},
 }
 
 

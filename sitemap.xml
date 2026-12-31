@@ -40,10 +40,10 @@
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/news.html</loc>
   </url>
   <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/opportunities.html</loc>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/opportunities/bachelor-programs.html</loc>
   </url>
   <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/opportunities/bachelor-programs.html</loc>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/opportunities/careers.html</loc>
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/opportunities/competitions.html</loc>
@@ -62,9 +62,6 @@
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/projects.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/research.html</loc>
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources.html</loc>
@@ -127,31 +124,28 @@
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/skills.html</loc>
   </url>
   <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-astrophysics.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-earth-sciences.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-general.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-particle-physics.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-remote-sensing.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-satellite-technology.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/software-space-physics.html</loc>
+  </url>
+  <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/en/resources/thermostat.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/about.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/licensing.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/opportunities.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/projects.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/research.html</loc>
-  </url>
-  <url>
-    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/fr/resources.html</loc>
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/</loc>
@@ -188,6 +182,9 @@
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/opportunities/bachelor-programs.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/opportunities/careers.html</loc>
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/opportunities/competitions.html</loc>
@@ -263,6 +260,27 @@
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/skills.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-astrophysics.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-earth-sciences.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-general.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-particle-physics.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-remote-sensing.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-satellite-technology.html</loc>
+  </url>
+  <url>
+    <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/software-space-physics.html</loc>
   </url>
   <url>
     <loc>https://thithilia.github.io/Hub-for-Exploration-Opportunities/vi/resources/thermostat.html</loc>
