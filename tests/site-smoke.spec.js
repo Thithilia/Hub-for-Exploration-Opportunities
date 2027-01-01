@@ -54,7 +54,7 @@ const pages = [
   },
   {
     path: "/vi/resources/software-general.html",
-    title: /Guide to Software — Phần mềm chung \| Tài nguyên$/,
+    title: /Guide to Software — Phần mềm chung \| Tài liệu tự học$/,
     checks: [[".resource-sidebar", 1], ["#resource-sidebar .resource-link", 7], [".resource-detail", 1], [".resource-detail li", 10]]
   },
   { path: "/vi/opportunities/bachelor-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 9], ["#opportunity-sidebar .resource-link--sub", 4], [".resource-detail", 1]] },
