@@ -156,6 +156,8 @@ body[data-page="news.html"] .site-main {
 
 body[data-page="about.html"] .about-hero,
 body[data-page="disclaimer.html"] .about-hero,
+body[data-page="licensing.html"] .about-hero,
+body[data-page="heosphere.html"] .about-hero,
 body[data-page="news.html"] .about-hero {
   min-height: 0;
   padding-bottom: 28px;
@@ -183,6 +185,12 @@ body[data-page="news.html"] .about-hero {
   max-width: 100%;
   line-height: 1.2;
   white-space: nowrap;
+}
+
+.about-hero #licensing-title,
+.about-hero #heosphere-title {
+  max-width: 100%;
+  line-height: 1.2;
 }
 
 .about-hero p {

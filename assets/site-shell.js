@@ -5,6 +5,7 @@
       "about.html",
       "disclaimer.html",
       "licensing.html",
+      "heosphere.html",
       "news.html",
       "research.html",
       "opportunities.html",
@@ -102,7 +103,9 @@
           label: "Giới thiệu",
           items: [
             { label: "Về chúng tôi", href: "about.html" },
-            { label: "Tuyên bố miễn trừ trách nhiệm", href: "disclaimer.html" }
+            { label: "Tuyên bố miễn trừ trách nhiệm", href: "disclaimer.html" },
+            { label: "Bản quyền & giấy phép", href: "licensing.html" },
+            { label: "Dự án Heosphere", href: "heosphere.html" }
           ]
         },
         { type: "link", label: "Tin tức", href: "news.html" },
@@ -173,7 +176,9 @@
           label: "About",
           items: [
             { label: "About Us", href: "about.html" },
-            { label: "Disclaimer", href: "disclaimer.html" }
+            { label: "Disclaimer", href: "disclaimer.html" },
+            { label: "Copyright & Permissions", href: "licensing.html" },
+            { label: "Heosphere Project", href: "heosphere.html" }
           ]
         },
         { type: "link", label: "News", href: "news.html" },
@@ -320,7 +325,9 @@
         aboutHeading: "About HEO",
         aboutItems: [
           { label: "Về chúng tôi", href: localeHref("vi", "about.html") },
-          { label: "Tuyên bố miễn trừ trách nhiệm", href: localeHref("vi", "disclaimer.html") }
+          { label: "Tuyên bố miễn trừ trách nhiệm", href: localeHref("vi", "disclaimer.html") },
+          { label: "Bản quyền & giấy phép", href: localeHref("vi", "licensing.html") },
+          { label: "Dự án Heosphere", href: localeHref("vi", "heosphere.html") }
         ],
         researchHeading: "Nghiên cứu",
         researchItems: [
@@ -353,7 +360,9 @@
         aboutHeading: "About HEO",
         aboutItems: [
           { label: "About Us", href: localeHref("en", "about.html") },
-          { label: "Disclaimer", href: localeHref("en", "disclaimer.html") }
+          { label: "Disclaimer", href: localeHref("en", "disclaimer.html") },
+          { label: "Copyright & Permissions", href: localeHref("en", "licensing.html") },
+          { label: "Heosphere Project", href: localeHref("en", "heosphere.html") }
         ],
         researchHeading: "Research",
         researchItems: [
@@ -386,7 +395,9 @@
       aboutHeading: "About HEO",
       aboutItems: [
         { label: "About Us", href: localeHref("en", "about.html") },
-        { label: "Disclaimer", href: localeHref("vi", "disclaimer.html") }
+        { label: "Disclaimer", href: localeHref("vi", "disclaimer.html") },
+        { label: "Copyright & Permissions", href: localeHref("vi", "licensing.html") },
+        { label: "Heosphere Project", href: localeHref("vi", "heosphere.html") }
       ],
       researchHeading: "Research",
       researchItems: [

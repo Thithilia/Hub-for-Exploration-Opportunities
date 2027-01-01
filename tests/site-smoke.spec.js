@@ -5,6 +5,8 @@ const pages = [
   { path: "/en/index.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".home-circle-item", 6]] },
   { path: "/vi/about.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
   { path: "/vi/disclaimer.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/ },
+  { path: "/vi/heosphere.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".about-copy__section", 4], [".about-copy a[href*='atlas/index.html']", 7]] },
+  { path: "/en/heosphere.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".about-copy__section", 4], [".about-copy a[href*='atlas/index.html']", 7]] },
   {
     path: "/vi/fields/astrophysics-and-cosmology.html",
     title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/,
