@@ -1,0 +1,37 @@
+@inst INPE — Heliophysics, Planetary Science and Aeronomy (DIHPA) & EMBRACE Space Weather Program
+city: sjc
+type: institute
+url: https://www.gov.br/inpe/
+research: Ionosphere & aeronomy (equatorial ionosphere, airglow, gravity waves), South Atlantic Magnetic Anomaly, ICMEs & cosmic rays, Brazilian space weather monitoring (EMBRACE), China–Brazil Joint Laboratory for Space Weather.
+coverage: partial
+structure: Divisão de Heliofísica, Ciências Planetárias e Aeronomia (DIHPA), CGCE-INPE; chương trình EMBRACE; post-graduate program Geofísica Espacial.
+structureUrl: https://www2.inpe.br/climaespacial/portal/en/staff/
+scope: Đầy đủ cho đội EMBRACE; DIHPA chỉ vài nhà nghiên cứu có hồ sơ công khai.
+
+#unit EMBRACE Space Weather Program
+parent: INPE
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather, Heliosphere & solar wind
+url: https://www2.inpe.br/climaespacial/portal/en/staff/
+src: https://www2.inpe.br/climaespacial/portal/en/staff/
+p: Joaquim Eduardo Resende Costa | General Manager
+p: Cristiano Max Wrasse | Research Manager for Development and Innovation
+p: Marcelo Banik | Manager for Operations
+p: Clezio Marcos De Nardin | Scientist
+p: Diego Barros Silva | Scientist
+p: Fábio Becker Guedes | Scientist
+p: Jean Carlo Santos | Scientist
+p: Láysa Cristina Araujo Resende Chagas | Scientist
+p: Ligia Alves Da Silva | Scientist
+p: Lívia Alves | Scientist
+p: Prosper Kwamla Nyassor | Scientist
+p: Sony Su Chen | Scientist
+p: Luan Mateus Bocalan Vogás | Technologist
+
+#unit DIHPA researchers
+parent: INPE
+topics: Ionosphere, thermosphere & aurora, Heliosphere & solar wind
+url: https://www.gov.br/inpe/pt-br/eventos/sage-2025
+src: https://www.escavador.com/sobre/2379869/angela-machado-dos-santos
+p: Ângela Machado dos Santos Valentim | Researcher (ionospheric electric fields, since 2025)
+p: Marlos Rockenbach da Silva | Researcher (ICME, cosmic rays)
+

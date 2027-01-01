@@ -1,0 +1,26 @@
+@inst University of Otago — Space Physics Research Group
+city: dunedin
+type: university
+url: https://space.physics.otago.ac.nz/people/
+research: Radiation belt electron precipitation (AARDDVARK VLF network), space weather impacts on NZ power grid (GIC), atmospheric effects of energetic particles & ozone, plasma turbulence theory; WWLLN processing.
+coverage: full
+structure: Nhóm thuộc Department of Physics.
+structureUrl: https://space.physics.otago.ac.nz/people/
+scope: Toàn bộ Current Members (không tính học viên).
+
+#unit Space Physics Research Group
+parent: Department of Physics
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://space.physics.otago.ac.nz/people/
+src: https://space.physics.otago.ac.nz/people/
+p: Craig Rodger | Professor (Beverly Professor of Physics, Otago Distinguished Professor), group lead
+p: Annika Seppälä | Professor
+p: Jono Squire | Associate Professor
+p: Neil Thomson | Associate Professor (retired)
+p: Mikhail Kruglyakov | Research Fellow
+p: James Brundell | Part-time Research Fellow
+p: Daniel Mac Manus | Research Fellow
+p: Johnny Malone-Leigh | Postdoctoral Fellow
+p: Hannah Kessenich | Postdoctoral Fellow
+p: Lisa Evans | Assistant Research Fellow
+

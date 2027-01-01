@@ -1,0 +1,21 @@
+@inst Los Alamos National Laboratory — Space Science and Applications (ISR-1)
+city: los_alamos
+type: institute
+url: https://www.lanl.gov/engage/organizations/isr/isr-1
+research: Energetic particle & plasma instruments (LEO/MEO/GEO, Van Allen Probes heritage), magnetosphere & ring current modeling, substorms, solar wind–magnetosphere coupling.
+coverage: leaders
+structure: Group ISR-1 trong Intelligence and Space Research division.
+structureUrl: https://www.lanl.gov/engage/organizations/isr/isr-1
+scope: Nhà khoa học có trang LANL hoặc trong hội đồng CSES; trang danh sách nhân sự 404.
+
+#unit ISR-1 Space Science and Applications
+parent: Intelligence and Space Research Division
+topics: Magnetospheric physics, Heliosphere & solar wind, Space plasma & space weather
+url: https://www.lanl.gov/engage/organizations/isr/isr-1
+src: https://lanl.gov/projects/national-security-education-center/space-earth-center/advisory-board.php
+p: Vania Jordanova | Staff Scientist (space plasma physics, magnetosphere modeling)
+p: Michael Henderson | Space Scientist (substorms)
+p: Jane Burward-Hoy | Staff Scientist (energetic particles)
+p: John Steinberg | Staff Scientist (space plasma instrumentation)
+p: Russ Terry | Staff Scientist
+

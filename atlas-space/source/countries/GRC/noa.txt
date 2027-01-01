@@ -1,0 +1,20 @@
+@inst National Observatory of Athens — IAASARS (Solar-Terrestrial Environment – Space Physics)
+city: athens
+type: institute
+url: https://www.astro.noa.gr/
+research: Solar energetic particles (HESPERIA), particle acceleration, radiation belts, magnetosphere & geomagnetic field (Swarm), ionospheric physics, AI/ML cho dữ liệu ESA.
+coverage: leaders
+structure: IAASARS, viện lớn nhất của NOA; hướng Solar-Terrestrial Environment – Space Physics và Space Research and Technology Group.
+structureUrl: https://www.astro.noa.gr/wp-content/uploads/2023/06/IAASARS-strategic-vision-for-2024-2028.pdf
+scope: Các Research Director có trang cá nhân chính thức; chưa có danh sách nhóm đầy đủ.
+
+#unit Space Physics
+parent: IAASARS
+topics: Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.astro.noa.gr/
+src: https://www.astro.noa.gr/en/?p=4806
+p: Anastasios Anastasiadis | Research Director
+p: Olga E. Malandraki | Research Director
+p: Georgios Balasis | Research Director
+p: Omiros Giannakis | Research Scientist Director
+

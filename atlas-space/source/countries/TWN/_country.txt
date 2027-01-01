@@ -1,0 +1,7 @@
+@country TWN
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.ss.ncu.edu.tw/Personnel/Jointly-appointed/index.html
+@city taoyuan | Taoyuan (Zhongli) | 121.19, 24.97
+@city tainan | Tainan | 120.22, 22.99

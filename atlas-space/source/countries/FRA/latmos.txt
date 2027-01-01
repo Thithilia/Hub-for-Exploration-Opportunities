@@ -1,0 +1,17 @@
+@inst Laboratoire Atmosphères, Observations Spatiales (LATMOS)
+city: guyancourt
+type: institute
+url: https://latmos.ipsl.fr/
+research: Équipe HEPPI: physique de l’héliosphère, exosphères planétaires và plasmas du système solaire; thiết bị UV, magnetometer.
+coverage: leaders
+structure: UMR 8190 (CNRS, Sorbonne Université, UVSQ), thuộc IPSL; 5 équipes gồm HEPPI (Exosphère – héliosphère) và IMPEC (planétologie).
+structureUrl: https://www.ovsq.uvsq.fr/latmos-1
+scope: Chỉ lãnh đạo phòng thí nghiệm có chuyên môn plasmas theo báo cáo HCERES 2026; chưa có danh sách HEPPI.
+
+#unit HEPPI — Exosphère, héliosphère
+parent: LATMOS
+topics: Heliosphere & solar wind, Planetary space physics
+url: https://latmos.ipsl.fr/?p=7574
+src: https://www.hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/E2026-EV-0781944P-DER-ER-DER-PUR260024908-ST3-LATMOS-RF.pdf
+p: Ronan Modolo | Directeur adjoint du laboratoire
+

@@ -1,0 +1,60 @@
+{
+ "cities": [
+  {
+   "id": "sofia",
+   "city": "Sofia",
+   "coordinates": [
+    23.32,
+    42.7
+   ],
+   "institutions": [
+    {
+     "name": "Space Research and Technology Institute, Bulgarian Academy of Sciences (SRTI-BAS)",
+     "type": "institute",
+     "research": "Solar-terrestrial và space physics: solar wind, magnetosphere–ionosphere physics, space weather & space climate, radiation dosimeters Liulin (ISS).",
+     "url": "http://www.space.bas.bg",
+     "coverage": "leaders",
+     "structure": "Viện BAS với 16 research departments, gồm Solar-Terrestrial Physics và Space Physics.",
+     "structureUrl": "https://wbc-rti.archiv.zsi.at/object/organisation/10340.html",
+     "scopeNote": "Chỉ người nêu ở nguồn công khai (hội thảo Sozopol, tin BNR).",
+     "units": [
+      {
+       "name": "Solar-Terrestrial Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SRTI-BAS",
+       "topics": "Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora",
+       "url": "http://www.space.bas.bg",
+       "researchers": {
+        "people": [
+         {
+          "name": "Katya Georgieva",
+          "role": "Researcher, chair of workshop “Solar Influences on the Magnetosphere, Ionosphere and Atmosphere”",
+          "url": "https://www.spaceclimate.bas.bg/ws-sozopol/pdf/Proceedings2024.pdf"
+         },
+         {
+          "name": "Tsvetan Dachev",
+          "role": "Professor, head of Liulin team",
+          "url": "https://www.spaceclimate.bas.bg/ws-sozopol/pdf/Proceedings2024.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.spaceclimate.bas.bg/ws-sozopol/pdf/Proceedings2024.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BGR",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.spaceclimate.bas.bg/ws-sozopol/pdf/Proceedings2024.pdf"
+}

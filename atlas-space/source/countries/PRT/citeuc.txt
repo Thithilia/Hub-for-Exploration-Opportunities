@@ -1,0 +1,21 @@
+@inst University of Coimbra — CITEUC (Solar System Sciences)
+city: coimbra
+type: university
+url: https://pages.uc.pt/fctuc/citeuc/about/
+research: Solar physics, solar–terrestrial physics, space weather (GIC trong lưới điện Bồ Đào Nha, Coimbra Magnetic Observatory), Coimbra Space Summer School; tham gia mạng đào tạo SWATNet.
+coverage: leaders
+structure: Centre for Earth and Space Research (~40 người) tại Geophysical and Astronomical Observatory (OGAUC), FCTUC; nhóm Solar System Sciences.
+structureUrl: https://www.uc.pt/en/fctuc/research/centre-for-earth-and-space-research-of-the-university-of-coimbra-citeuc
+scope: Chỉ nhà nghiên cứu solar/space weather có hồ sơ trên trang CITEUC và nhóm MAGGIC.
+
+#unit Solar System Sciences — solar & space weather
+parent: CITEUC
+topics: Solar physics, Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://pages.uc.pt/fctuc/citeuc/about/solar-system-science/
+src: https://www.uc.pt/en/org/maggic/team
+p: João Fernandes | Researcher (solar physics), former CITEUC coordinator
+p: Fernando Pinheiro | Researcher (space weather, GIC)
+p: Maria Alexandra Pais | Researcher (geomagnetism)
+p: Anna Morozova | Researcher (solar-terrestrial physics)
+p: Teresa Barata | Researcher (space weather)
+

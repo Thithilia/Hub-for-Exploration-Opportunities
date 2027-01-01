@@ -1,0 +1,90 @@
+{
+ "cities": [
+  {
+   "id": "dublin",
+   "city": "Dublin",
+   "coordinates": [
+    -6.25,
+    53.34
+   ],
+   "institutions": [
+    {
+     "name": "Dublin Institute for Advanced Studies (DIAS) — Solar Physics and Space Weather",
+     "type": "institute",
+     "research": "Solar radio physics (I-LOFAR, Rosse Solar-Terrestrial Observatory tại Birr Castle, cùng TCD), solar flares, CMEs và space weather; phần mềm onboard cho Solar Orbiter (STIX).",
+     "url": "https://dias.ie/?p=17774",
+     "coverage": "full",
+     "structure": "Astronomy & Astrophysics Section, School of Cosmic Physics, DIAS; hợp tác với Trinity College Dublin.",
+     "structureUrl": "https://dias.ie/?p=17774",
+     "scopeNote": "Danh sách nhóm theo trang Solar Physics and Space Weather của DIAS.",
+     "units": [
+      {
+       "name": "Solar Physics and Space Weather",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Astronomy & Astrophysics Section",
+       "topics": "Solar physics, Heliosphere & solar wind",
+       "url": "https://dias.ie/?p=17774",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter Gallagher",
+          "role": "Senior Professor, Head of Astronomy & Astrophysics, Group Head",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Shane Maloney",
+          "role": "Senior Research Fellow",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Mohamed Nedal",
+          "role": "Research Fellow",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Paul Wright",
+          "role": "Research Fellow",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Luis Alberto Cañizares",
+          "role": "Research Student",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Catherine Cuddy",
+          "role": "Research Student",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Jeremy Rigney",
+          "role": "Research Student",
+          "url": "https://dias.ie/?p=17774"
+         },
+         {
+          "name": "Shilpi Bhunia",
+          "role": "Research Student",
+          "url": "https://dias.ie/?p=17774"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dias.ie/?p=17774"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IRL",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://dias.ie/?p=17774"
+}

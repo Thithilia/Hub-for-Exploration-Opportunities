@@ -1,0 +1,24 @@
+@inst Stanford University — Solar Observatories Group (HEPL)
+city: stanford
+type: university
+url: https://coffies.stanford.edu/people
+research: Solar magnetic field & helioseismology: Wilcox Solar Observatory, SOHO/MDI, SDO/HMI; COFFIES NASA DRIVE Science Center.
+coverage: leaders
+structure: Solar Observatories Group thuộc W. W. Hansen Experimental Physics Laboratory.
+structureUrl: https://coffies.stanford.edu/people/todd_hoeksema
+scope: Nhân sự Stanford có trong hồ sơ Stanford Profiles / COFFIES.
+
+#unit Solar Observatories Group
+parent: HEPL
+topics: Solar physics
+url: https://coffies.stanford.edu/people
+src: https://profiles.stanford.edu/188024
+p: J. Todd Hoeksema | Professor (Research) of Physics, group lead, COFFIES PI
+p: Junwei Zhao | Senior Research Scientist
+p: Aimee Norton | Senior Research Scientist
+p: Thomas Duvall | Senior Research Scientist
+p: Richard Bogart | Senior Research Scientist
+p: Yang Liu | Senior Research Scientist
+p: Shea Hess Webber | Researcher (COFFIES)
+p: Matthias Waidele | Postdoctoral Scholar
+

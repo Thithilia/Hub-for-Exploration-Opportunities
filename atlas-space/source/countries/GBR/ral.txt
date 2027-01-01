@@ -1,0 +1,19 @@
+@inst RAL Space (STFC Rutherford Appleton Laboratory)
+city: harwell
+type: institute
+url: https://www.ralspace.stfc.ac.uk/programmes/heliospheric-physics
+research: Heliospheric imaging (STEREO HI, PUNCH), solar physics và spectroscopy, space weather và ionospheric physics (EISCAT), RISER.
+coverage: leaders
+structure: Phòng thí nghiệm quốc gia thuộc STFC/UKRI tại Harwell; các programme Heliospheric Physics, Space weather and heliophysics.
+structureUrl: https://www.ralspace.stfc.ac.uk/programmes/space-weather-and-heliophysics
+scope: Chỉ trưởng programme / theme nêu trên trang chính thức.
+
+#unit Heliospheric Physics & Space weather
+parent: RAL Space
+topics: Heliosphere & solar wind, Solar physics, Ionosphere, thermosphere & aurora
+url: https://www.ralspace.stfc.ac.uk/programmes/heliospheric-physics
+src: https://www.ralspace.stfc.ac.uk/team/jackie-davies
+p: Jackie Davies | Heliospheric Physics Programme Lead
+p: Ian McCrea | Professor, Resilient Society theme lead
+p: Mario M. Bisi | Scientist
+

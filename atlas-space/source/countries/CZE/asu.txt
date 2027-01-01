@@ -1,0 +1,62 @@
+@inst Astronomical Institute of the Czech Academy of Sciences — Solar Physics Department
+city: ondrejov
+type: institute
+url: https://asu.cas.cz/en
+research: Solar flares & prominences, structure of the solar atmosphere, physics of the heliosphere, solar radio astronomy (Ondřejov radiospectrographs, ALMA ARC-CZ), EST.
+coverage: full
+structure: Solar Physics Department với 4 working groups tại Ondřejov.
+structureUrl: https://asu.cas.cz/en/departments/solar-department
+scope: Danh sách theo trang bộ môn.
+
+#unit Physics of solar flares and prominences
+parent: Solar Physics Department
+topics: Solar physics
+url: https://asu.cas.cz/en/departments/solar-department
+src: https://asu.cas.cz/en/departments/solar-department
+p: Jan Jurčák | Department head
+p: Jana Kašparová | Deputy head
+p: Jaroslav Dudík | Group head
+p: Arkadiusz Berlicki | Scientist
+p: Elena Dzifčáková | Scientist
+p: František Fárník | Scientist
+p: Vlastislav Feik | Scientist
+p: Stanislav Gunár | Scientist
+p: Petr Heinzel | Scientist
+p: Dieter Nickeler | Scientist
+p: Martina Pavelková | Scientist
+p: Maciej Zapiór | Scientist
+p: Alena Zemanová | Scientist
+
+#unit Structure and physics of the solar atmosphere
+parent: Solar Physics Department
+topics: Solar physics
+url: https://asu.cas.cz/en/departments/solar-department
+src: https://asu.cas.cz/en/departments/solar-department
+p: Jiří Štěpán | Group head
+p: Jose Iván Campos Rozo | Scientist
+p: Marta García Rivas | Scientist
+p: David Korda | Scientist
+p: Michal Sobotka | Scientist
+p: Michal Švanda | Scientist
+
+#unit Physics of the Heliosphere
+parent: Solar Physics Department
+topics: Heliosphere & solar wind, Space plasma & space weather
+url: https://asu.cas.cz/en/departments/solar-department
+src: https://asu.cas.cz/en/departments/solar-department
+p: Petr Hellinger | Group head
+p: Štěpán Štverák | Scientist
+p: Marek Vandas | Scientist
+p: Leoš Pohl | Scientist
+
+#unit Group of solar radioastronomy
+parent: Solar Physics Department
+topics: Solar physics
+url: https://asu.cas.cz/en/departments/solar-department
+src: https://asu.cas.cz/en/departments/solar-department
+p: Artem Koval | Group head
+p: Miroslav Bárta | Scientist
+p: Yi Chai | Scientist
+p: Marian Karlický | Scientist
+p: Wenjuan Liu | Scientist
+

@@ -1,0 +1,17 @@
+@inst University of Turku — Space Research Laboratory
+city: turku
+type: university
+url: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams
+research: Solar energetic particles, charged particle radiation detectors cho CubeSat và ERNE (SOHO); solar radio.
+coverage: leaders
+structure: Phòng thí nghiệm thuộc Department of Physics and Astronomy; Vice-Director của Finnish Centre of Excellence in Research of Sustainable Space.
+structureUrl: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams
+scope: Chỉ trưởng phòng thí nghiệm, theo trang People & Teams của Centre of Excellence.
+
+#unit Space Research Laboratory
+parent: University of Turku
+topics: Heliosphere & solar wind, Solar physics
+url: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams
+src: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams
+p: Rami Vainio | Professor, head of laboratory
+

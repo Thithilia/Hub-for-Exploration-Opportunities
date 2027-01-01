@@ -1,0 +1,1462 @@
+{
+ "cities": [
+  {
+   "id": "london",
+   "city": "London",
+   "coordinates": [
+    -0.17,
+    51.5
+   ],
+   "institutions": [
+    {
+     "name": "Imperial College London — Space and Atmospheric Physics (SPAT)",
+     "type": "university",
+     "research": "Space plasma physics, solar wind và turbulence, magnetospheres (Trái Đất và hành tinh), planetary upper atmospheres, cometary science; Magnetometer Laboratory chế tạo magnetometer cho Cassini, Solar Orbiter, JUICE, IMAP.",
+     "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/",
+     "coverage": "full",
+     "structure": "Space and Atmospheric Physics group, Department of Physics (Blackett/Huxley, South Kensington).",
+     "structureUrl": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/",
+     "scopeNote": "Chỉ giữ thành viên làm space physics trên trang People chính thức (bỏ nhóm atmospheric/climate physics và nhân viên hỗ trợ).",
+     "units": [
+      {
+       "name": "Space physics (SPAT)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Planetary space physics, Heliosphere & solar wind",
+       "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Dougherty",
+          "role": "Professor of Space Physics",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Jonathan Eastwood",
+          "role": "Professor of Space Physics",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Tim Horbury",
+          "role": "Professor in Space Physics",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Marina Galand",
+          "role": "Professor in Planetary Science",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Ingo Mueller-Wodarg",
+          "role": "Professor",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Bob Forsyth",
+          "role": "Reader",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Adam Masters",
+          "role": "Reader in Physics, Royal Society URF",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Lorenzo Matteini",
+          "role": "Senior Lecturer",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Chris Carr",
+          "role": "Senior Research Lecturer (space instrumentation)",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Martin Archer",
+          "role": "Advanced Research Fellow (Future Leader Fellow)",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Arnaud Beth",
+          "role": "Research Associate",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Patrick Brown",
+          "role": "Head of Magnetometer Laboratory",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Christian Clear",
+          "role": "Research Fellow",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Niklas Grimmich",
+          "role": "Research Associate",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Adrian LaMoury",
+          "role": "Research Associate",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Harry Lewis",
+          "role": "Research Associate",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Helen O'Brien",
+          "role": "Senior Instrument Manager",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Fiona Simpson",
+          "role": "NERC Independent Research Fellow",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Matthew Acevski",
+          "role": "PhD student",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Victor Steinwand",
+          "role": "PhD student",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Joseph Wang",
+          "role": "PhD student",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Luke Wivell",
+          "role": "PhD student",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Andre Balogh",
+          "role": "Distinguished Research Fellow",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Peter Cargill",
+          "role": "Distinguished Research Fellow",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "David Southwood",
+          "role": "Senior Research Investigator",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Steve Schwartz",
+          "role": "Distinguished Research Fellow (University of Colorado Boulder)",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         },
+         {
+          "name": "Matt Owens",
+          "role": "Honorary Lecturer (University of Reading)",
+          "url": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "holmbury",
+   "city": "Holmbury St Mary (MSSL)",
+   "coordinates": [
+    -0.42,
+    51.17
+   ],
+   "institutions": [
+    {
+     "name": "UCL Mullard Space Science Laboratory (MSSL)",
+     "type": "university",
+     "research": "Space plasma physics (solar wind, magnetosphere; SWA trên Solar Orbiter, PEACE trên Cluster, SMILE) và solar physics (flares, CMEs, EUV spectroscopy).",
+     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl",
+     "coverage": "partial",
+     "structure": "UCL Department of Space and Climate Physics tại Holmbury St Mary (Surrey); các science groups Space Plasma Physics và Solar Physics.",
+     "structureUrl": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people",
+     "scopeNote": "Academic và research staff của hai nhóm theo bảng nhân sự MSSL; chưa gồm nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Space Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MSSL",
+       "topics": "Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/space-plasma-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Verscharen",
+          "role": "Group Lead",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Andrew Fazakerley",
+          "role": "Professor",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Chris Owen",
+          "role": "Professor",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Colin Forsyth",
+          "role": "Lecturer",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Georgios Nicolaou",
+          "role": "Lecturer",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Andrei Samsonov",
+          "role": "Research staff",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Natalia Zambrana Prado",
+          "role": "Research staff (Space Plasma Physics / Solar Physics)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Solar Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MSSL",
+       "topics": "Solar physics",
+       "url": "https://www.ucl.ac.uk/mssl/research/solar-system/solar-physics/solar-physics-research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sarah Matthews",
+          "role": "Professor, Group Lead",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Lucie Green",
+          "role": "Professor",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Hamish Reid",
+          "role": "Lecturer",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Daniel Ryan",
+          "role": "Lecturer",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Lidia van Driel-Gesztelyi",
+          "role": "Professor Emeritus",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Deborah Baker",
+          "role": "Research staff",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         },
+         {
+          "name": "Alexander James",
+          "role": "Research staff",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leicester",
+   "city": "Leicester",
+   "coordinates": [
+    -1.12,
+    52.62
+   ],
+   "institutions": [
+    {
+     "name": "University of Leicester — Planetary Science Group",
+     "type": "university",
+     "research": "Planetary magnetospheres và ionospheres, ionospheric physics (SuperDARN), space plasma physics, planetary atmospheres; MIXS trên BepiColombo.",
+     "url": "https://le.ac.uk/physics/research/planetary-science",
+     "coverage": "full",
+     "structure": "Planetary Science Group (trước là Radio and Space Plasma Physics, RSPP), School of Physics and Astronomy; gắn với Space Park Leicester.",
+     "structureUrl": "https://le.ac.uk/physics/research/planetary-science/group-contacts",
+     "scopeNote": "Danh sách theo trang Group contacts; bỏ các thành viên thuần planetary surfaces / instrumentation và nhân viên kỹ thuật.",
+     "units": [
+      {
+       "name": "Planetary Science Group (space plasma & ionosphere)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Physics and Astronomy",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics, Space plasma & space weather",
+       "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tim Yeoman",
+          "role": "Professor, Head of Group (Magnetospheric Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Emma Bunce",
+          "role": "Professor (Planetary Plasma Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jenny Carter",
+          "role": "Lecturer (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Stan Cowley",
+          "role": "Professor Emeritus (Solar-Planetary Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Leigh Fletcher",
+          "role": "Professor (Planetary Atmospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Suzanne Imber",
+          "role": "Professor (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Tudor Jones",
+          "role": "Professor Emeritus (Ionospheric Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Mark Lester",
+          "role": "Professor (Ionospheric Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Steve Milan",
+          "role": "Professor (Space Plasma Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jon Nichols",
+          "role": "Professor (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Terry Robinson",
+          "role": "Professor Emeritus (Space Plasma Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Beatriz Sanchez-Cano",
+          "role": "Lecturer (Planetary Ionospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Darren Wright",
+          "role": "Lecturer (Ionospheric Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Gemma Bower",
+          "role": "Research staff (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Rosie Hodnett",
+          "role": "Research staff (Space Plasma Physics)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Simon Joyce",
+          "role": "Research staff (Planetary Ionospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Katie Knowles",
+          "role": "Research staff (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Dikshita Meggi",
+          "role": "Research staff (Planetary Ionospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Michaela Mooney",
+          "role": "Research staff (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jasmine Sandhu",
+          "role": "Research staff (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Yasir Soobiah",
+          "role": "Research staff (Planetary Magnetospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Katerina Stergiopoulou",
+          "role": "Research staff (Planetary Ionospheres)",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Lukas Adam",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Ullas Bhat",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Tom Buteux",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Rebecca Coulson",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Adam Fox",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Sam Frampton",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jack Fuller",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Caitlin Hanna",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jenni Jones",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Sidhi Karavadra",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Gregory Kennedy",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Dom Kubanek",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Joseph Mayes",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Alec McCrea",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Conan Murgatroyd",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Simona Nitti",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Abbie Robinson",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Mark Sharman",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Jack Strachan-Deol",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Simon Toogood",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Niamh Topping",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         },
+         {
+          "name": "Danielle Vosper",
+          "role": "PhD student",
+          "url": "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://le.ac.uk/physics/research/planetary-science/group-contacts"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lancaster",
+   "city": "Lancaster",
+   "coordinates": [
+    -2.79,
+    54.01
+   ],
+   "institutions": [
+    {
+     "name": "Lancaster University — Space and Planetary Physics (SPP)",
+     "type": "university",
+     "research": "Space plasmas từ Mặt Trời tới khí quyển Trái Đất và hành tinh; ionosphere radar, aurora (AuroraWatch UK), space weather, giant planet magnetospheres; thí nghiệm ở Bắc Cực và Nam Cực.",
+     "url": "https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/",
+     "coverage": "partial",
+     "structure": "Nhóm thuộc Department of Physics; liên kết với Lancaster Space Weather.",
+     "structureUrl": "https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/",
+     "scopeNote": "Ghép từ các trang chính thức của Lancaster (Department of Physics people, Space Weather people, AuroraWatch UK team) và trích dẫn từ portal nghiên cứu; portal đầy đủ bị chặn bởi kiểm tra bot (xem CAN_XU_LY).",
+     "units": [
+      {
+       "name": "Space and Planetary Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics, Planetary space physics, Space plasma & space weather",
+       "url": "https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jim Wild",
+          "role": "Professor of Space Physics, Head of SPP group",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Adrian Grocott",
+          "role": "Professor of Solar-Terrestrial Physics",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Michael Kosch",
+          "role": "Professor",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Sarah Badman",
+          "role": "Reader in Space Physics",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Chris Arridge",
+          "role": "Reader",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Licia Ray",
+          "role": "Senior Lecturer in Space and Planetary Physics",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Farideh Honary",
+          "role": "Research Professor, Emeritus",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Joe Kinrade",
+          "role": "Research Fellow",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Zoe Lewis",
+          "role": "Senior Research Associate",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Neil Rogers",
+          "role": "Senior Research Associate",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Cameron Patterson",
+          "role": "Senior Research Associate",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         },
+         {
+          "name": "Peter Chapman",
+          "role": "Experimental Officer",
+          "url": "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "southampton",
+   "city": "Southampton",
+   "coordinates": [
+    -1.4,
+    50.93
+   ],
+   "institutions": [
+    {
+     "name": "University of Southampton — Space Environment Physics Group",
+     "type": "university",
+     "research": "Natural space environment từ solar wind tới thượng tầng khí quyển Trái Đất và hành tinh: aurora, magnetosphere, shocks trong space plasma.",
+     "url": "https://www.phys.soton.ac.uk/news/6802",
+     "coverage": "leaders",
+     "structure": "Nhóm thuộc Astronomy group, School of Physics & Astronomy.",
+     "structureUrl": "https://www.southampton.ac.uk/~rcf2c13/",
+     "scopeNote": "Trang thành viên space.soton.ac.uk bị chặn (BotStopper) – chỉ ghi người nêu trên trang chính thức khác của trường.",
+     "units": [
+      {
+       "name": "Space Environment Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Physics & Astronomy",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.phys.soton.ac.uk/news/6802",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Fear",
+          "role": "Principal Research Fellow, Head of group",
+          "url": "https://www.southampton.ac.uk/~rcf2c13/"
+         },
+         {
+          "name": "Daniel Whiter",
+          "role": "Lecturer in Space Physics",
+          "url": "https://www.southampton.ac.uk/~rcf2c13/"
+         },
+         {
+          "name": "Imogen Gingell",
+          "role": "Royal Society University Research Fellow",
+          "url": "https://www.southampton.ac.uk/~rcf2c13/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.southampton.ac.uk/~rcf2c13/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "coventry",
+   "city": "Coventry (Warwick)",
+   "coordinates": [
+    -1.56,
+    52.38
+   ],
+   "institutions": [
+    {
+     "name": "University of Warwick — Centre for Fusion, Space and Astrophysics (CFSA)",
+     "type": "university",
+     "research": "Plasma physics cho fusion, space physics, solar physics (MHD waves, coronal seismology) và astrophysics; space weather extremes, turbulence.",
+     "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/",
+     "coverage": "full",
+     "structure": "Centre trong Department of Physics; danh sách gồm cả nhà nghiên cứu fusion plasma.",
+     "structureUrl": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/",
+     "scopeNote": "Danh sách thành viên CFSA (10/2026) theo trang People; trang không tách space/fusion.",
+     "units": [
+      {
+       "name": "CFSA members",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Space plasma & space weather, Solar physics, Magnetospheric physics",
+       "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tony Arber",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Keith Bennett",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Anne-Marie Broomhall",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Sandra Chapman",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Richard Dendy",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ravindra Desai",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Dirk Gericke",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Thomas Goffrey",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Bogdan Hnat",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Dmitrii Kolotkov",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ben McMillan",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Valery Nakariakov",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Erwin Verwichte",
+          "role": "Faculty",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Sergey Belov",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Martin Cafolla",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ben Gosling",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Amir Hasanzadeh",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Konstantinos Karampelas",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Rebecca Meadowcroft",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Stuart Morris",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Curtis Saxton",
+          "role": "Research Fellow",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Anhad Bagga",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Kristina Brocklebank",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Harvey Fraser",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Patrick Fuller",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Conan Liptrott",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ethan Luxton",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Noah Mair",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Helen Norman",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Thomas Parmenter",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ardra Ramachandran",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Marit Riedel",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Ajin Selvachandran",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Keziah Shaji",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Yihui Tong",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         },
+         {
+          "name": "Yu Zhong",
+          "role": "Research student",
+          "url": "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://warwick.ac.uk/fac/sci/physics/research/cfsa/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "st_andrews",
+   "city": "St Andrews",
+   "coordinates": [
+    -2.8,
+    56.34
+   ],
+   "institutions": [
+    {
+     "name": "University of St Andrews — Solar and Magnetospheric Theory Group (SMTG)",
+     "type": "university",
+     "research": "Lý thuyết và mô phỏng MHD: coronal heating, MHD waves, solar flares, magnetic reconnection, magnetospheric ULF waves.",
+     "url": "https://solar-mcs.wp.st-andrews.ac.uk/",
+     "coverage": "leaders",
+     "structure": "Nhóm thuộc School of Mathematics and Statistics.",
+     "structureUrl": "https://solar-mcs.wp.st-andrews.ac.uk/",
+     "scopeNote": "Chỉ những giảng viên/nghiên cứu viên nêu trong tin tức gần đây của nhóm (trang People chưa đọc được).",
+     "units": [
+      {
+       "name": "Solar and Magnetospheric Theory Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Mathematics and Statistics",
+       "topics": "Solar physics, Magnetospheric physics, Space plasma & space weather",
+       "url": "https://solar-mcs.wp.st-andrews.ac.uk/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ineke De Moortel",
+          "role": "Professor",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Alan Hood",
+          "role": "Professor",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Duncan Mackay",
+          "role": "Professor",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Clare Parnell",
+          "role": "Professor",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Thomas Neukirch",
+          "role": "Supervisor (chưa rõ chức danh)",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Andrew Wright",
+          "role": "Supervisor (chưa rõ chức danh)",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Alex Russell",
+          "role": "Senior Lecturer",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Tom Elsden",
+          "role": "Lecturer",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Simon Daley-Yeates",
+          "role": "Postdoc",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         },
+         {
+          "name": "Hemanthi Miriyala",
+          "role": "Postdoc",
+          "url": "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://solar-mcs.wp.st-andrews.ac.uk/all-posts/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "glasgow",
+   "city": "Glasgow",
+   "coordinates": [
+    -4.29,
+    55.87
+   ],
+   "institutions": [
+    {
+     "name": "University of Glasgow — Astronomy & Astrophysics Group (solar physics)",
+     "type": "university",
+     "research": "Solar flares, energetic particles, X-ray và radio diagnostics, spectroscopy, plasma physics.",
+     "url": "https://www.astro.gla.ac.uk/research/solar/",
+     "coverage": "leaders",
+     "structure": "Astronomy and Astrophysics Group, SUPA School of Physics & Astronomy.",
+     "structureUrl": "https://www.astro.gla.ac.uk/?p=865",
+     "scopeNote": "Các nhân viên có danh sách công bố trên trang Publications của nhóm (gồm cả radio/cosmology).",
+     "units": [
+      {
+       "name": "Solar Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Physics & Astronomy",
+       "topics": "Solar physics, Space plasma & space weather",
+       "url": "https://www.astro.gla.ac.uk/research/solar/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lyndsay Fletcher",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Eduard Kontar",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Iain Hannah",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Nicolas Labrosse",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Declan Diver",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Xingyao Chen",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         },
+         {
+          "name": "Sargam Mulay",
+          "role": "Chưa rõ chức danh (nguồn không phân loại)",
+          "url": "https://www.astro.gla.ac.uk/?p=865"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.gla.ac.uk/?p=865"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "newcastle",
+   "city": "Newcastle upon Tyne",
+   "coordinates": [
+    -1.61,
+    54.98
+   ],
+   "institutions": [
+    {
+     "name": "Northumbria University — Solar and Space Physics",
+     "type": "university",
+     "research": "Solar physics (waves, reconnection, flares), solar wind turbulence, magnetosphere và radiation belts, space weather (SWIMMR).",
+     "url": "https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/",
+     "coverage": "partial",
+     "structure": "Nhóm thuộc Department of Mathematics, Physics and Electrical Engineering.",
+     "structureUrl": "https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/",
+     "scopeNote": "Người nêu trên các trang chính thức của nhóm (fellows, hội đồng, liên hệ).",
+     "units": [
+      {
+       "name": "Solar and Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Mathematics, Physics and Electrical Engineering",
+       "topics": "Solar physics, Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind",
+       "url": "https://www.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James McLaughlin",
+          "role": "Professor, Group lead",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Jonathan Rae",
+          "role": "Professor",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Clare Watt",
+          "role": "Professor",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Shaun Bloomfield",
+          "role": "Lecturer",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Patrick Antolin",
+          "role": "Lecturer",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Charlotte Goetz",
+          "role": "Lecturer",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Robert Wicks",
+          "role": "Lecturer",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Richard Morton",
+          "role": "Future Leader Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Luca Franci",
+          "role": "Royal Society University Research Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Julia Stawarz",
+          "role": "Royal Society University Research Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Andy Smith",
+          "role": "NERC Independent Research Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "John Coxon",
+          "role": "STFC Ernest Rutherford Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         },
+         {
+          "name": "Stephanie Yardley",
+          "role": "STFC Ernest Rutherford Fellow",
+          "url": "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://corp.northumbria.ac.uk/about-us/academic-departments/mathematics-physics-and-electrical-engineering/research/solar-and-space-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sheffield",
+   "city": "Sheffield",
+   "coordinates": [
+    -1.49,
+    53.38
+   ],
+   "institutions": [
+    {
+     "name": "University of Sheffield — Solar Physics and Space Plasma Research Centre (SP2RC)",
+     "type": "university",
+     "research": "Solar physics, MHD waves và instabilities, space weather (PROGRESS), Space Systems Laboratory.",
+     "url": "https://sp2rc.sites.sheffield.ac.uk/people",
+     "coverage": "leaders",
+     "structure": "Trung tâm liên khoa: Solar Wave Theory Group (Mathematics and Statistics) và Space Systems Laboratory (ACSE).",
+     "structureUrl": "https://sp2rc.sites.sheffield.ac.uk/people",
+     "scopeNote": "Một phần danh sách People.",
+     "units": [
+      {
+       "name": "SP2RC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Sheffield",
+       "topics": "Solar physics, Space plasma & space weather",
+       "url": "https://sp2rc.sites.sheffield.ac.uk/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert von Fay-Siebenburgen",
+          "role": "Professor, Head of SP2RC",
+          "url": "https://sp2rc.sites.sheffield.ac.uk/people"
+         },
+         {
+          "name": "Hua-Liang Wei",
+          "role": "Deputy Head of SP2RC",
+          "url": "https://sp2rc.sites.sheffield.ac.uk/people"
+         },
+         {
+          "name": "Michael Ruderman",
+          "role": "Professor",
+          "url": "https://sp2rc.sites.sheffield.ac.uk/people"
+         },
+         {
+          "name": "Richard Boynton",
+          "role": "Research associate",
+          "url": "https://sp2rc.sites.sheffield.ac.uk/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sp2rc.sites.sheffield.ac.uk/people"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "city": "Reading",
+   "coordinates": [
+    -0.94,
+    51.44
+   ],
+   "institutions": [
+    {
+     "name": "University of Reading — Space and Atmospheric Electricity (SPATE)",
+     "type": "university",
+     "research": "Solar wind và space weather forecasting, solar-terrestrial physics, ionosphere, atmospheric electricity, space climate dài hạn.",
+     "url": "https://research.reading.ac.uk/met-spate/our-team/",
+     "coverage": "partial",
+     "structure": "Nhóm thuộc Department of Meteorology.",
+     "structureUrl": "https://research.reading.ac.uk/met-spate/our-team/",
+     "scopeNote": "Người nêu trên trang Our team.",
+     "units": [
+      {
+       "name": "SPATE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Meteorology",
+       "topics": "Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://research.reading.ac.uk/met-spate/our-team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mike Lockwood",
+          "role": "Professor",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "Chris Scott",
+          "role": "Professor",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "Mathew Owens",
+          "role": "Professor of Space Physics",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "Keri Nicoll",
+          "role": "Researcher",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "James O'Donoghue",
+          "role": "STFC Ernest Rutherford Fellow",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "Luke Barnard",
+          "role": "UKRI Future Leaders Fellow",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         },
+         {
+          "name": "Matthew Lang",
+          "role": "Postdoctoral researcher",
+          "url": "https://research.reading.ac.uk/met-spate/our-team/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.reading.ac.uk/met-spate/our-team/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cambridge",
+   "city": "Cambridge",
+   "coordinates": [
+    0.09,
+    52.21
+   ],
+   "institutions": [
+    {
+     "name": "British Antarctic Survey (BAS) — Space Weather and Atmosphere",
+     "type": "institute",
+     "research": "Space radiation environment, plasma waves, radiation belt forecasts (cho ESA, Met Office), atmospheric heating và satellite drag, SuperDARN, EISCAT, AARDDVARK.",
+     "url": "https://www.csap.cam.ac.uk/network/richard-horne",
+     "coverage": "leaders",
+     "structure": "Nhóm khoảng 17 người của BAS (NERC), Cambridge.",
+     "structureUrl": "https://eurosciencejobs.com/job_display/256227/Space_Weather_Scientist_BAS_British_Antarctic_Survey_Cambridge",
+     "scopeNote": "Chỉ vài nhà khoa học nêu ở nguồn công khai.",
+     "units": [
+      {
+       "name": "Space Weather and Atmosphere team",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "BAS",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.csap.cam.ac.uk/network/richard-horne",
+       "researchers": {
+        "people": [
+         {
+          "name": "Richard Horne",
+          "role": "Head of Space Weather",
+          "url": "https://www.csap.cam.ac.uk/network/richard-horne"
+         },
+         {
+          "name": "Ingrid Cnossen",
+          "role": "Scientist",
+          "url": "https://www.csap.cam.ac.uk/network/richard-horne"
+         },
+         {
+          "name": "Subir Mandal",
+          "role": "Researcher",
+          "url": "https://www.csap.cam.ac.uk/network/richard-horne"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.csap.cam.ac.uk/network/richard-horne"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "harwell",
+   "city": "Harwell (RAL Space)",
+   "coordinates": [
+    -1.32,
+    51.57
+   ],
+   "institutions": [
+    {
+     "name": "RAL Space (STFC Rutherford Appleton Laboratory)",
+     "type": "institute",
+     "research": "Heliospheric imaging (STEREO HI, PUNCH), solar physics và spectroscopy, space weather và ionospheric physics (EISCAT), RISER.",
+     "url": "https://www.ralspace.stfc.ac.uk/programmes/heliospheric-physics",
+     "coverage": "leaders",
+     "structure": "Phòng thí nghiệm quốc gia thuộc STFC/UKRI tại Harwell; các programme Heliospheric Physics, Space weather and heliophysics.",
+     "structureUrl": "https://www.ralspace.stfc.ac.uk/programmes/space-weather-and-heliophysics",
+     "scopeNote": "Chỉ trưởng programme / theme nêu trên trang chính thức.",
+     "units": [
+      {
+       "name": "Heliospheric Physics & Space weather",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RAL Space",
+       "topics": "Heliosphere & solar wind, Solar physics, Ionosphere, thermosphere & aurora",
+       "url": "https://www.ralspace.stfc.ac.uk/programmes/heliospheric-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jackie Davies",
+          "role": "Heliospheric Physics Programme Lead",
+          "url": "https://www.ralspace.stfc.ac.uk/team/jackie-davies"
+         },
+         {
+          "name": "Ian McCrea",
+          "role": "Professor, Resilient Society theme lead",
+          "url": "https://www.ralspace.stfc.ac.uk/team/jackie-davies"
+         },
+         {
+          "name": "Mario M. Bisi",
+          "role": "Scientist",
+          "url": "https://www.ralspace.stfc.ac.uk/team/jackie-davies"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ralspace.stfc.ac.uk/team/jackie-davies"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GBR",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.imperial.ac.uk/space-and-atmospheric-physics/people/"
+}

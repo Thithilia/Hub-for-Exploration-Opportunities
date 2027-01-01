@@ -1,0 +1,28 @@
+@inst Lancaster University — Space and Planetary Physics (SPP)
+city: lancaster
+type: university
+url: https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/
+research: Space plasmas từ Mặt Trời tới khí quyển Trái Đất và hành tinh; ionosphere radar, aurora (AuroraWatch UK), space weather, giant planet magnetospheres; thí nghiệm ở Bắc Cực và Nam Cực.
+coverage: partial
+structure: Nhóm thuộc Department of Physics; liên kết với Lancaster Space Weather.
+structureUrl: https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/
+scope: Ghép từ các trang chính thức của Lancaster (Department of Physics people, Space Weather people, AuroraWatch UK team) và trích dẫn từ portal nghiên cứu; portal đầy đủ bị chặn bởi kiểm tra bot (xem CAN_XU_LY).
+
+#unit Space and Planetary Physics
+parent: Department of Physics
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Planetary space physics, Space plasma & space weather
+url: https://www.lancaster.ac.uk/physics/research/astrophysics/space-and-planetary-physics/
+src: https://www.lancaster.ac.uk/sci-tech/research/space-weather/people/
+p: Jim Wild | Professor of Space Physics, Head of SPP group
+p: Adrian Grocott | Professor of Solar-Terrestrial Physics
+p: Michael Kosch | Professor
+p: Sarah Badman | Reader in Space Physics
+p: Chris Arridge | Reader
+p: Licia Ray | Senior Lecturer in Space and Planetary Physics
+p: Farideh Honary | Research Professor, Emeritus
+p: Joe Kinrade | Research Fellow
+p: Zoe Lewis | Senior Research Associate
+p: Neil Rogers | Senior Research Associate
+p: Cameron Patterson | Senior Research Associate
+p: Peter Chapman | Experimental Officer
+

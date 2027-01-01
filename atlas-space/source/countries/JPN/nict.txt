@@ -1,0 +1,26 @@
+@inst NICT — Space Environment Laboratory
+city: koganei
+type: institute
+url: https://rri.nict.go.jp/en/labo/spe.html
+research: Space weather forecasting 24/7 (ISES RWC, ICAO space weather center), ionosphere observation (SEALION, DRAWING-TEC), solar storm propagation (SUSANOO), radiation belt forecast, AI flare forecast.
+coverage: leaders
+structure: Space Environment Laboratory, Applied Electromagnetic Research Institute, NICT.
+structureUrl: https://swc.nict.go.jp/en/
+scope: Các nhà nghiên cứu nêu trong NICT News và báo cáo URSI.
+
+#unit Space Environment Laboratory
+parent: NICT
+topics: Space plasma & space weather, Ionosphere, thermosphere & aurora, Solar physics, Heliosphere & solar wind
+url: https://rri.nict.go.jp/en/labo/spe.html
+src: https://www.nict.go.jp/en/data/nict-news/NICT_NEWS_2020-479_E.pdf
+p: Takuya Tsugawa | Director
+p: Mamoru Ishii | Researcher
+p: Daikou Shiota | Researcher (solar storm prediction)
+p: Kaori Sakaguchi | Researcher (radiation belt forecast)
+p: Yûki Kubo | Researcher (space weather forecast)
+p: Naoto Nishizuka | Researcher (AI forecasting)
+p: Chihiro Tao | Researcher
+p: Kornyanat Hozumi | Researcher
+p: Yumi Bamba | Researcher
+p: Kaisei Enoki | Researcher (spacecraft charging)
+

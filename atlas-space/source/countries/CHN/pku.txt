@@ -1,0 +1,54 @@
+@inst Peking University — Institute of Space Physics and Applied Technology (ISPAT)
+city: beijing
+type: university
+url: https://space.pku.edu.cn/english/
+research: Solar wind turbulence & heliospheric physics, solar physics (Hui Tian), magnetospheric physics & radiation belts, ionospheric physics, space weather, experimental space physics (instruments).
+coverage: full
+structure: Viện thuộc School of Earth and Space Sciences (SESS); 12 faculty và 2 engineer.
+structureUrl: https://space.pku.edu.cn/english/aboutispat/overview/index.htm
+scope: Danh sách theo trang People của ISPAT.
+
+#unit Solar-heliospheric Physics
+parent: ISPAT
+topics: Heliosphere & solar wind, Solar physics
+url: https://space.pku.edu.cn/english/people/index.htm
+src: https://space.pku.edu.cn/english/people/index.htm
+p: Chuanyi Tu | Professor, Member of the Chinese Academy of Sciences
+p: Linghua Wang | Professor
+p: Jiansen He | Professor
+p: Hui Tian | Professor
+
+#unit Magnetospheric Physics
+parent: ISPAT
+topics: Magnetospheric physics
+url: https://space.pku.edu.cn/english/people/index.htm
+src: https://space.pku.edu.cn/english/people/index.htm
+p: Zuyin Pu | Professor
+p: Qiugang Zong | Professor
+p: Suiyan Fu | Professor
+p: Xu-Zhi Zhou | Tenured Associate Professor
+p: Chao Yue | Tenure-track Assistant Professor
+
+#unit Ionospheric Physics
+parent: ISPAT
+topics: Ionosphere, thermosphere & aurora
+url: https://space.pku.edu.cn/english/people/index.htm
+src: https://space.pku.edu.cn/english/people/index.htm
+p: Zuo Xiao | Professor
+p: Donghe Zhang | Professor
+p: Yongqiang Hao | Associate Professor
+
+#unit Space Weather & Experimental Space Physics
+parent: ISPAT
+topics: Space plasma & space weather
+url: https://space.pku.edu.cn/english/people/index.htm
+src: https://space.pku.edu.cn/english/people/index.htm
+p: Weixin Jiao | Professor (Space Weather)
+p: Lun Xie | Associate Professor (Space Weather)
+p: Hongfei Chen | Professor (Experimental)
+p: Hong Zou | Associate Professor (Experimental)
+p: Weihong Shi | Senior Engineer
+p: Weiying Zhong | Senior Engineer
+p: Jiqing Zou | Senior Engineer
+p: Xiangqian Yu | Engineer
+

@@ -1,0 +1,35 @@
+@inst University of Minnesota — Space Physics (School of Physics and Astronomy)
+city: minneapolis
+type: university
+url: https://cse.umn.edu/physics/research/spacephysics
+research: Kinetic Alfvén waves & auroral acceleration, magnetic reconnection theory, giant-planet magnetospheres & plasma waves (Cassini, Juno), solar flare X-ray instruments (FOXSI, CubeSats), electric-field instruments (Van Allen Probes, Parker Solar Probe FIELDS).
+coverage: full
+structure: Nhóm Space Physics trong School of Physics and Astronomy.
+structureUrl: https://cse.umn.edu/physics/spacephysics/faculty
+scope: Faculty, emeriti và research scientists theo hai trang của nhóm.
+
+#unit Space Physics Faculty
+parent: School of Physics and Astronomy
+topics: Solar physics, Magnetospheric physics, Space plasma & space weather, Planetary space physics
+url: https://cse.umn.edu/physics/spacephysics/faculty
+src: https://cse.umn.edu/physics/spacephysics/faculty
+p: Lindsay Glesener | Faculty (solar flares, X-ray instruments)
+p: Bob Lysak | Faculty (auroral plasma theory)
+p: Ali Sulaiman | Faculty (planetary magnetospheres)
+p: Cynthia Cattell | Emeritus
+p: John Wygant | Emeritus
+p: Yan Song | Senior Researcher
+
+#unit Space Physics Research Scientists
+parent: School of Physics and Astronomy
+topics: Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind
+url: https://cse.umn.edu/physics/space-physics-research-scientists
+src: https://cse.umn.edu/physics/space-physics-research-scientists
+p: Aaron Breneman | Senior Researcher
+p: Chris Colpitts | Senior Researcher
+p: John Dombeck | Senior Researcher
+p: Keith Goetz | Research Director
+p: Sheng Tian | Researcher
+p: Wondwossen Eshetu | Postdoctoral Associate
+p: Aaron Flavius West | Postdoctoral Associate
+

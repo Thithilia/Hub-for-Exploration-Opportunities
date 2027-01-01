@@ -1,0 +1,26 @@
+@inst University of St Andrews — Solar and Magnetospheric Theory Group (SMTG)
+city: st_andrews
+type: university
+url: https://solar-mcs.wp.st-andrews.ac.uk/
+research: Lý thuyết và mô phỏng MHD: coronal heating, MHD waves, solar flares, magnetic reconnection, magnetospheric ULF waves.
+coverage: leaders
+structure: Nhóm thuộc School of Mathematics and Statistics.
+structureUrl: https://solar-mcs.wp.st-andrews.ac.uk/
+scope: Chỉ những giảng viên/nghiên cứu viên nêu trong tin tức gần đây của nhóm (trang People chưa đọc được).
+
+#unit Solar and Magnetospheric Theory Group
+parent: School of Mathematics and Statistics
+topics: Solar physics, Magnetospheric physics, Space plasma & space weather
+url: https://solar-mcs.wp.st-andrews.ac.uk/
+src: https://solar-mcs.wp.st-andrews.ac.uk/all-posts/
+p: Ineke De Moortel | Professor
+p: Alan Hood | Professor
+p: Duncan Mackay | Professor
+p: Clare Parnell | Professor
+p: Thomas Neukirch | Supervisor (chưa rõ chức danh)
+p: Andrew Wright | Supervisor (chưa rõ chức danh)
+p: Alex Russell | Senior Lecturer
+p: Tom Elsden | Lecturer
+p: Simon Daley-Yeates | Postdoc
+p: Hemanthi Miriyala | Postdoc
+

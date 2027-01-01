@@ -1,0 +1,41 @@
+@inst University of Oulu — Space Physics and Astronomy Research Unit
+city: oulu
+type: university
+url: https://www.oulu.fi/en/research-groups/ionospheric-physics
+research: Ionosphere–thermosphere và space weather (EISCAT, Swarm), cosmic rays và space climate (neutron monitor Oulu), solar-terrestrial physics.
+coverage: partial
+structure: Research unit thuộc Faculty of Science; hợp tác chặt với Sodankylä Geophysical Observatory.
+structureUrl: https://www.oulu.fi/en/research-groups/ionospheric-physics
+scope: Nhóm Ionospheric physics: danh sách đầy đủ theo trang nhóm; nhóm Cosmic rays: chỉ trưởng nhóm (trang nhóm không liệt kê thành viên).
+
+#unit Ionospheric physics
+parent: Space Physics and Astronomy Research Unit
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.oulu.fi/en/research-groups/ionospheric-physics
+src: https://www.oulu.fi/en/research-groups/ionospheric-physics
+p: Anita Aikio | Professor, head of the research unit
+p: Heikki Vanhamäki | Researcher
+p: Ilkka Virtanen | Researcher
+p: Lauri Holappa | Researcher
+p: Lei Cai | Postdoctoral researcher
+p: Habtamu Tesfaw | Postdoctoral researcher
+p: Marcus Pedersen | Postdoctoral researcher
+p: Tikemani Bag | Postdoctoral researcher
+p: Gopika Prasannakumara | Postdoctoral researcher
+p: Jussi Laitinen | Postdoctoral researcher
+p: Nada Ellahouny | Doctoral researcher
+p: Meseret Mekuriaw | Doctoral researcher
+p: Jemina Yliriesto | Doctoral researcher
+p: Achuthan Nair | Doctoral researcher
+p: Ayanew Nigusie | Doctoral researcher
+p: Milla Myllymaa | Doctoral researcher
+p: Moheb Yacoub | Doctoral researcher
+p: Otso Suomalainen | Doctoral researcher
+
+#unit Cosmic rays group
+parent: Space Physics and Astronomy Research Unit / SGO
+topics: Heliosphere & solar wind, Solar physics
+url: https://cosmicrays.oulu.fi/rg/
+src: https://www.oulu.fi/en/keywords/space-science-astronomy?page=2
+p: Ilya Usoskin | Professor
+

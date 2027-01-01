@@ -1,0 +1,42 @@
+@inst University of Bergen — Space Physics Group
+city: bergen
+type: university
+url: https://www.uib.no/en/research/research-groups/space-physics
+research: Dynamics of the asymmetric geospace, energetic particle precipitation, hard radiation from thunderstorms (ASIM, TGF), space plasma physics và space weather; phần cứng cho SMILE, EISCAT 3D. Từng dẫn dắt Birkeland Centre for Space Science (2013–2023).
+coverage: full
+structure: Nhóm thuộc Department of Physics and Technology.
+structureUrl: https://www.uib.no/en/research/research-groups/space-physics
+scope: Danh sách theo mục People trên trang nhóm.
+
+#unit Space Physics Group
+parent: Department of Physics and Technology
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://www.uib.no/en/research/research-groups/space-physics
+src: https://www.uib.no/en/research/research-groups/space-physics
+p: Kjellmar Oksavik | Professor, Leader of Space Physics group
+p: Martino Marisaldi | Professor
+p: Hilde Nesse | Professor
+p: Kjartan Olafsson | Associate Professor (40%)
+p: Karl Magnus Laundal | Associate Professor (20%)
+p: Nikolai Østgaard | Emeritus
+p: Beatrice Annemone Popescu Braileanu | Researcher
+p: Margot Emilie Decotte | Researcher
+p: Spencer Mark Hatch | Researcher
+p: Nikolai Grigorievich Lehtinen | Researcher
+p: Fasil Tesema Kebede | Researcher
+p: Norah Kaggwa Kwagala | Researcher
+p: Andrey Mezentsev | Researcher
+p: David Alexandre Stephan Sarria | Researcher
+p: Andreas Sæther Skeidsvoll | Researcher
+p: Maja Elise Rostad | Senior Engineer
+p: Ingrid Bjørge-Engeland | Postdoctoral Fellow
+p: Øystein Håvard Færder | Postdoctoral Fellow
+p: Paolo Calabretto | PhD Candidate
+p: Anders Nødland Fuglestad | PhD Candidate
+p: Sivert Hagane | PhD Candidate
+p: Jens Christian Hessen | PhD Candidate
+p: Arnlaug Høgås Skjæveland | PhD Candidate
+p: Farangis Takdehghan | PhD Candidate
+p: Kristoffer Taule Vassdal | PhD Candidate
+p: Emma Dineke Siebons | Master student
+

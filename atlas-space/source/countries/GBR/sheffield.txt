@@ -1,0 +1,20 @@
+@inst University of Sheffield — Solar Physics and Space Plasma Research Centre (SP2RC)
+city: sheffield
+type: university
+url: https://sp2rc.sites.sheffield.ac.uk/people
+research: Solar physics, MHD waves và instabilities, space weather (PROGRESS), Space Systems Laboratory.
+coverage: leaders
+structure: Trung tâm liên khoa: Solar Wave Theory Group (Mathematics and Statistics) và Space Systems Laboratory (ACSE).
+structureUrl: https://sp2rc.sites.sheffield.ac.uk/people
+scope: Một phần danh sách People.
+
+#unit SP2RC
+parent: University of Sheffield
+topics: Solar physics, Space plasma & space weather
+url: https://sp2rc.sites.sheffield.ac.uk/people
+src: https://sp2rc.sites.sheffield.ac.uk/people
+p: Robert von Fay-Siebenburgen | Professor, Head of SP2RC
+p: Hua-Liang Wei | Deputy Head of SP2RC
+p: Michael Ruderman | Professor
+p: Richard Boynton | Research associate
+

@@ -1,0 +1,7 @@
+@country IND
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://iigm.res.in/gc-and-rac/research-advisory-committee
+@city ahmedabad | Ahmedabad | 72.54, 23.04
+@city navi_mumbai | Navi Mumbai | 73.11, 19.0

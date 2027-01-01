@@ -1,0 +1,19 @@
+@inst University of Iowa — Space Physics (Department of Physics & Astronomy)
+city: iowa_city
+type: university
+url: https://space.physics.uiowa.edu/
+research: Radiation belts & ring current, plasma waves (Juno Waves, Voyager), solar wind turbulence theory, charged particle instruments (MAVEN SWIA, PSP SPAN, TRACERS — PI institution).
+coverage: leaders
+structure: Department of Physics & Astronomy, Van Allen Hall.
+structureUrl: https://physics.uiowa.edu/research/space-physics
+scope: Chỉ các giáo sư có trang hồ sơ chính thức xuất hiện trong tìm kiếm.
+
+#unit Space Physics
+parent: Department of Physics & Astronomy
+topics: Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind, Planetary space physics
+url: https://physics.uiowa.edu/research/space-physics
+src: https://physics.uiowa.edu/research/space-physics
+p: Gregory G. Howes | Professor, Departmental Executive Officer
+p: Jasper S. Halekas | Professor
+p: Allison N. Jaynes | Associate Professor, Director of Graduate Studies
+

@@ -1,0 +1,29 @@
+@inst NASA Goddard Space Flight Center — Heliophysics Science Division (Code 670)
+city: greenbelt
+type: agency
+url: https://science.gsfc.nasa.gov/heliophysics/
+research: Solar physics, heliosphere & solar wind, geospace, ITM physics, space weather (CCMC/M2M); leads/operates many heliophysics missions and instruments.
+coverage: leaders
+structure: Division Code 670 với các branch 671 Mission Systems & Innovation, 672 Scientific Research & Analysis, 673 Space Weather Integration. Danh bạ chung có khoảng 350 người (lẫn kỹ sư, hợp đồng) nên chưa đưa vào.
+structureUrl: https://science.gsfc.nasa.gov/heliophysics/staff
+scope: Ban lãnh đạo division và branch 672 theo trang chính thức.
+
+#unit Division leadership
+parent: Heliophysics Science Division
+topics: Solar physics, Heliosphere & solar wind, Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://science.gsfc.nasa.gov/heliophysics/
+src: https://science.gsfc.nasa.gov/heliophysics/
+p: Marlo M. Maddox | Director
+p: Gina A. DiBraccio | Deputy Director
+p: David G. Sibeck | Chief Scientist
+p: Nikolaos P. Paschalidis | Chief Technologist
+p: C. Alex Young | Associate Director for Science Communication
+
+#unit Scientific Research & Analysis Branch (672)
+parent: Heliophysics Science Division
+topics: Heliosphere & solar wind, Solar physics, Magnetospheric physics
+url: https://science.gsfc.nasa.gov/heliophysics/heliospheric
+src: https://science.gsfc.nasa.gov/heliophysics/heliospheric
+p: Adam Szabo | Chief
+p: Eric R. Christian | Associate Chief
+

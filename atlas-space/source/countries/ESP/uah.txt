@@ -1,0 +1,18 @@
+@inst Universidad de Alcalá — Space Research Group (SRG-UAH)
+city: alcala
+type: university
+url: https://nueva.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Grupo-de-Investigacion-Espacial-Space-Research-Group.
+research: Cosmic rays và neutron monitor (CaLMa), solar energetic particles (Solar Orbiter EPD: chế tạo EPD/ICU), heliosphere physics; nhánh technology (flight software, onboard computers).
+coverage: leaders
+structure: Nhóm liên khoa (Physics & Mathematics, Computer Engineering); khoảng 34 người.
+structureUrl: https://mde-network.github.io/docs/events/mde-industry-day/SRG.pdf
+scope: Chỉ các nhà khoa học heliophysics nêu ở portal khoa học UAH.
+
+#unit Heliosphere Physics
+parent: SRG-UAH
+topics: Heliosphere & solar wind, Solar physics
+url: https://portalcientifico.uah.es/grupos/9616/proyectos?lang=fr
+src: https://raulgh.web.uah.es/institution-links.html
+p: Juan José Blanco Ávalos | PI, Global Observatory of Cosmic Rays and Magnetosphere
+p: Raúl Gómez Herrero | Researcher (Solar Orbiter EPD)
+

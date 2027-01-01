@@ -1,0 +1,60 @@
+@inst University of Alabama in Huntsville — Center for Space Plasma and Aeronomic Research (CSPAR)
+city: huntsville
+type: university
+url: https://www.uah.edu/cspar
+research: Heliosphere–interstellar medium interaction (IBEX, MS-FLUKSS), solar wind turbulence, energetic particles & cosmic ray transport, flux ropes, space weather modelling; một phần high-energy astrophysics (gamma-ray bursts).
+coverage: full
+structure: Trung tâm nghiên cứu gắn với Department of Space Science, UAH.
+structureUrl: https://www.uah.edu/cspar/people/faculty-and-staff
+scope: Faculty và Researchers theo trang chính thức (bỏ administration/EPSCoR); một số người làm gamma-ray astrophysics.
+
+#unit Faculty
+parent: Department of Space Science
+topics: Heliosphere & solar wind, Space plasma & space weather, Solar physics
+url: https://www.uah.edu/cspar/people/faculty-and-staff
+src: https://www.uah.edu/cspar/people/faculty-and-staff
+p: Gary Zank | Distinguished Professor, Director of CSPAR, Aerojet-Rocketdyne Chair in Space Science
+p: Vladimir Florinski | Professor, Department Chair (Space Science)
+p: Laxman Adhikari | Assistant Professor
+p: Xin An | Assistant Professor
+p: Subramania Athiray Panchapakesan | Assistant Professor
+p: Haihong Che | Associate Professor
+p: Qiang Hu | Professor
+p: Jakobus le Roux | Professor
+p: Nikolai Pogorelov | Distinguished Professor
+p: Robert Preece | Adjunct Professor
+p: Peter Veres | Assistant Professor
+p: Lingling Zhao | Associate Professor
+
+#unit Researchers
+parent: CSPAR
+topics: Heliosphere & solar wind, Space plasma & space weather, Solar physics
+url: https://www.uah.edu/cspar/people/faculty-and-staff
+src: https://www.uah.edu/cspar/people/faculty-and-staff
+p: Michael Briggs | Assistant Director CSPAR, Principal Research Scientist
+p: Mehmet Sarp Yalim | Research Scientist
+p: James H. Adams, Jr. | Principal Research Scientist (affiliate)
+p: Satyam Agarwal | Postdoctoral Research Assistant
+p: Narayana P. Bhat | Principal Research Scientist
+p: Massimiliano Bonamente | Professor
+p: Federico Fraternale | Research Scientist
+p: Gilmer Gary | Principal Research Scientist
+p: Dinesha V. Hegde | Research Associate
+p: Junxiang Hu | Research Scientist
+p: Yifan Huang | Postdoctoral Research Assistant
+p: Peter A Jenke | Principal Research Scientist
+p: Krishna Khanal | Research Scientist
+p: Tae Kim | Research Scientist
+p: Vladimir Kolobov | Principal Research Scientist
+p: Evgeny N. Kuznetsov | Research Engineer
+p: Biswajit Mondal | Research Scientist
+p: Ronald Moore | Principal Research Scientist
+p: Masaru Nakanotani | Research Scientist
+p: Lucius Schoenbaum | Postdoctoral Research Assistant
+p: Lorenzo Scotton | Research Scientist
+p: Bingbing Wang | Research Scientist
+p: Yihong Wu | Postdoctoral Research Assistant
+p: Xingyu Zhu | Postdoctoral Research Assistant
+p: Eric J. Zirnstein | Principal Research Scientist
+p: Sailee Sawant | Postdoctoral Researcher (remote)
+

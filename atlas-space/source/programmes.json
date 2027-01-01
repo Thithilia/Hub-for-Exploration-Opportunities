@@ -1,0 +1,1702 @@
+{
+ "checked": "2026-12-30",
+ "sheet": "",
+ "scope": "Phạm vi: chương trình thạc sĩ / PhD có space physics (solar, heliosphere, magnetosphere, ionosphere, space plasma, planetary space physics) là toàn bộ chương trình hoặc một chuyên ngành có tên. Tất cả là mục \"Bổ sung\" tìm trên trang chính thức ngày 30/12/2026; ô \"Chưa rõ\" là nơi trang chính thức không nêu, cần người kiểm tra lại.",
+ "excluded": [],
+ "programmes": [
+  {
+   "id": "spacemaster",
+   "origin": "added",
+   "name": "SpaceMaster – Joint Master Programme in Space Science and Technology",
+   "url": "https://spacemaster.eu/",
+   "degree": "MSc (double degree)",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "iono",
+    "magneto",
+    "planetary"
+   ],
+   "summary": "Chương trình liên kết 120 ECTS (khởi đầu là Erasmus Mundus từ 2004). Năm 1 học chung tại Kiruna Space Campus của LTU; năm 2 và luận văn ở một trường đối tác. Track khoa học ở Kiruna là Atmospheric and Space Science; Aalto có hạ tầng EISCAT, magnetometer, ionosonde để nghiên cứu ionosphere, geospace và space weather. Tốt nghiệp nhận bằng của LTU và của trường năm 2.",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Theo quy định từng trường: Aalto 17 000 €/năm với sinh viên ngoài EU/EEA (EU/EEA miễn phí); LTU khoảng 140 000 SEK/năm theo Mastersportal (cần kiểm tra trên trang LTU)",
+   "deadline": "Khoá 2027/2028: nộp online từ 16/10/2026 đến 15/01/2027",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Luleå University of Technology (Kiruna Space Campus)",
+     "city": "Kiruna",
+     "country": "SWE",
+     "role": "coordinator",
+     "cityId": "kiruna"
+    },
+    {
+     "institution": "Aalto University, School of Electrical Engineering",
+     "city": "Espoo",
+     "country": "FIN",
+     "role": "partner",
+     "cityId": "espoo"
+    },
+    {
+     "institution": "Czech Technical University in Prague",
+     "city": "Prague",
+     "country": "CZE",
+     "role": "partner",
+     "cityId": "prague"
+    },
+    {
+     "institution": "Université de Toulouse (Paul Sabatier)",
+     "city": "Toulouse",
+     "country": "FRA",
+     "role": "partner",
+     "cityId": "toulouse"
+    },
+    {
+     "institution": "Cranfield University",
+     "city": "Cranfield",
+     "country": "GBR",
+     "role": "partner",
+     "coordinates": [
+      -0.63,
+      52.07
+     ]
+    }
+   ],
+   "sources": [
+    "https://spacemaster.eu/",
+    "https://www.spacemaster.eu/spacemaster/programme",
+    "https://spacemaster.eu/Studies/PartnerUniversities",
+    "https://www.aalto.fi/en/study-options/space-science-and-technology-master-of-science-technology",
+    "https://www.mastersportal.com/studies/2689/space-science-and-technology.html"
+   ]
+  },
+  {
+   "id": "uit-physics-space-physics",
+   "origin": "added",
+   "name": "Master in Physics – Space Physics (UiT The Arctic University of Norway)",
+   "url": "https://en.uit.no/go/target/270600/",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "iono",
+    "plasma",
+    "magneto",
+    "solar"
+   ],
+   "summary": "Chuyên ngành Space Physics của Master in Physics tại Tromsø: space & plasma physics, quan sát ionosphere và space weather bằng EISCAT radars, thí nghiệm trong Aurolab plasma laboratory; nghiên cứu cả solar corona và Sun–Earth interaction. Có hợp tác với Andøya Space Center (rocket) và Svalbard.",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu; Na Uy thu học phí với sinh viên ngoài EU/EEA)",
+   "deadline": "Ngoài EU/EEA: 15/11; EU/EEA + Thuỵ Sĩ: 01/03; Bắc Âu: 15/04 hoặc 01/11",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "UiT The Arctic University of Norway, Department of Physics and Technology",
+     "city": "Tromsø",
+     "country": "NOR",
+     "role": "host",
+     "cityId": "tromso"
+    }
+   ],
+   "sources": [
+    "https://en.uit.no/go/target/270600/",
+    "https://sa.uit.no/go/target/270600",
+    "https://uit.no/go/target/270597"
+   ],
+   "track": "Space Physics"
+  },
+  {
+   "id": "uio-physics-space",
+   "origin": "added",
+   "name": "Master in Physics – Space Physics and Technology (University of Oslo)",
+   "url": "https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/why-choose",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "iono",
+    "plasma",
+    "magneto"
+   ],
+   "summary": "Hướng chuyên sâu space physics hoặc space technology trong Master in Physics của UiO; chủ đề gồm aurora, space plasma, rocket/satellite programmes của ESA và NASA, đo đạc EISCAT. Có thể học một hoặc nhiều học kỳ tại UNIS (Svalbard).",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Chưa rõ (trang chuyên ngành không nêu)",
+   "tuition": "Chưa rõ (trang chuyên ngành không nêu)",
+   "deadline": "Chưa rõ (trang chuyên ngành không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Oslo, Department of Physics",
+     "city": "Oslo",
+     "country": "NOR",
+     "role": "host",
+     "cityId": "oslo"
+    }
+   ],
+   "sources": [
+    "https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/why-choose",
+    "https://uio.no/english/studies/programmes/physics-master/programme-options/space/index.html",
+    "https://www.uio.no/english/studies/programmes/physics-master/programme-options/space-physics/admission/index.html"
+   ],
+   "track": "Space Physics and Technology"
+  },
+  {
+   "id": "uppsala-astronomy-space-physics",
+   "origin": "added",
+   "name": "Master's Programme in Physics – Astronomy and Space Physics (Uppsala University)",
+   "url": "https://www.uu.se/en/study/programme/masters-programme-physics-astronomy-and-space-physics",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "magneto",
+    "plasma",
+    "planetary"
+   ],
+   "summary": "Uppsala là nơi duy nhất ở Thuỵ Điển học được cả space physics lẫn astronomy. Môn gợi ý: Space Physics, Plasma Physics, Space Mission Design Project; luận văn làm ở Division of Astronomy and Space Physics hoặc Swedish Institute of Space Physics (IRF Uppsala), gắn với các sứ mệnh như Cluster.",
+   "duration": "2 năm (120 credits); có thể lấy bằng 60 credits sau 1 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Sinh viên ngoài EU: tổng 330 000 SEK (đợt đầu 82 500 SEK); có phí nộp hồ sơ",
+   "deadline": "Khoá Autumn 2027: 15/01/2027",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Uppsala University & IRF Uppsala",
+     "city": "Uppsala",
+     "country": "SWE",
+     "role": "host",
+     "cityId": "uppsala"
+    }
+   ],
+   "sources": [
+    "https://www.uu.se/en/study/programme/masters-programme-physics-astronomy-and-space-physics",
+    "https://www.uu.se/en/study/outline?query=3503"
+   ],
+   "track": "Astronomy and Space Physics"
+  },
+  {
+   "id": "turku-astronomy-space-physics",
+   "origin": "added",
+   "name": "Master's Degree Programme in Exact Sciences – Astronomy and Space Physics (University of Turku)",
+   "url": "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-exact-sciences-astronomy-and-space-physics",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "helio",
+    "plasma",
+    "solar"
+   ],
+   "summary": "Một trong sáu track của Exact Sciences. Nhóm space physics nghiên cứu thực nghiệm, lý thuyết và mô phỏng các hiện tượng năng lượng cao ở near-Earth space; chủ đề gồm plasma physics, solar physics, space instrumentation (ví dụ luận văn về energetic particle transport sau CME-driven shock, hiệu chuẩn SIXS-P).",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "EU/EEA/Thuỵ Sĩ miễn phí; ngoài EU/EEA 12 000 €/năm",
+   "deadline": "Đợt nộp hồ sơ tháng 01/2027, nhập học cuối 08/2027",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Turku, Department of Physics and Astronomy",
+     "city": "Turku",
+     "country": "FIN",
+     "role": "host",
+     "cityId": "turku"
+    }
+   ],
+   "sources": [
+    "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-exact-sciences-astronomy-and-space-physics"
+   ],
+   "track": "Astronomy and Space Physics"
+  },
+  {
+   "id": "graz-space-sciences",
+   "origin": "added",
+   "name": "Space Sciences and Earth from Space (NAWI Graz)",
+   "url": "https://nawigraz.at/en/teaching/earth-space-and-environmental-sciences/space-sciences",
+   "degree": "Dipl.-Ing.",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "plasma",
+    "magneto",
+    "planetary"
+   ],
+   "summary": "Chương trình chung của University of Graz và TU Graz cùng Space Research Institute (IWF), ba chuyên ngành: Solar System Physics, Satellite Systems, Earth System from Space. Có các môn đo đạc space physics & aeronomy, data processing in solar and space physics.",
+   "duration": "4 học kỳ (120 ECTS)",
+   "language": "Tiếng Đức (trang Uni Graz); TU Graz cho biết nhiều môn dạy bằng tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Graz & TU Graz (NAWI Graz)",
+     "city": "Graz",
+     "country": "AUT",
+     "role": "host",
+     "cityId": "graz"
+    }
+   ],
+   "sources": [
+    "https://nawigraz.at/en/teaching/earth-space-and-environmental-sciences/space-sciences",
+    "https://uni-graz.at/en/study/master-programmes/space-sciences-and-earth-from-space",
+    "https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/space-sciences-and-earth-from-space"
+   ]
+  },
+  {
+   "id": "graz-physics-space-aeronomy",
+   "origin": "added",
+   "name": "Master's Programme Physics – Space Physics and Aeronomy (NAWI Graz)",
+   "url": "https://www.uni-graz.at/en/studies/master-programmes/physics/",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "iono",
+    "plasma",
+    "solar"
+   ],
+   "summary": "Master Physics dạy bằng tiếng Anh của Uni Graz và TU Graz, có hướng chuyên sâu Space Physics and Aeronomy (Practical Training, Master’s Seminar, Selected Topics in Space Physics and Aeronomy); liên kết với Space Research Institute ở Graz.",
+   "duration": "4 học kỳ (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Graz & TU Graz (NAWI Graz)",
+     "city": "Graz",
+     "country": "AUT",
+     "role": "host",
+     "cityId": "graz"
+    }
+   ],
+   "sources": [
+    "https://www.uni-graz.at/en/studies/master-programmes/physics/",
+    "https://static.uni-graz.at/fileadmin/_files/_faculty_sites/_nawi/Pruefungsprotokolle/Master_Physics_Vertiefung_Space_Physics_and_Aeronomy__066682_23W.pdf"
+   ],
+   "track": "Space Physics and Aeronomy"
+  },
+  {
+   "id": "toulouse-suts-asep",
+   "origin": "added",
+   "name": "Master Sciences de l’Univers et Technologies Spatiales – parcours ASEP (Toulouse)",
+   "url": "https://www.univ-tlse3.fr/decouvrir-nos-diplomes/master-parcours-astrophysique-sciences-de-lespace-et-planetologie-asep",
+   "degree": "M1 + M2",
+   "scope": "track",
+   "fields": [
+    "planetary",
+    "plasma",
+    "solar"
+   ],
+   "summary": "Parcours Astrophysique, Sciences de l’Espace et Planétologie, gắn với IRAP; M2 đồng cấp bởi Université de Toulouse và ISAE-SUPAERO, hướng tới làm doctorat trong astrophysics, planetology hoặc instrumentation.",
+   "duration": "2 năm (M1 + M2)",
+   "language": "Tiếng Pháp (ONISEP ghi có tiếng Anh)",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Université de Toulouse / IRAP",
+     "city": "Toulouse",
+     "country": "FRA",
+     "role": "host",
+     "cityId": "toulouse"
+    },
+    {
+     "institution": "ISAE-SUPAERO",
+     "city": "Toulouse",
+     "country": "FRA",
+     "role": "partner",
+     "cityId": "toulouse"
+    }
+   ],
+   "sources": [
+    "https://www.univ-tlse3.fr/decouvrir-nos-diplomes/master-parcours-astrophysique-sciences-de-lespace-et-planetologie-asep",
+    "https://www.univ-tlse3.fr/master-parcours-astrophysique-sciences-de-lespace-et-planetologie-asep",
+    "https://www.univ-tlse3.fr/syllabus/SYL_M2_SUTS_ASEP.pdf"
+   ],
+   "track": "Astrophysique, Sciences de l’Espace et Planétologie (ASEP)"
+  },
+  {
+   "id": "ucl-space-science-msc",
+   "origin": "added",
+   "name": "Space Science and Engineering: Space Science MSc (UCL)",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-science-msc",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "solar",
+    "planetary",
+    "plasma"
+   ],
+   "summary": "Pathway Space Science của MSc Space Science and Engineering, do Mullard Space Science Laboratory (UCL Space & Climate Physics) dạy: space environment, spacecraft & instrumentation, cùng các môn tự chọn về solar system physics, astrophysics, planetary science.",
+   "duration": "1 năm (180 credits)",
+   "language": "Tiếng Anh",
+   "tuition": "2026/27: £16,800 (UK) / £46,700 (overseas)",
+   "deadline": "Khoá 2026: người cần visa nộp 20/10/2025 – 26/06/2026 (đã đóng); khoá 2027 chưa công bố",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "UCL Mullard Space Science Laboratory",
+     "city": "London",
+     "country": "GBR",
+     "role": "host",
+     "cityId": "london"
+    }
+   ],
+   "sources": [
+    "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-science-msc",
+    "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/space-science-and-engineering-space-science-msc-2026",
+    "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/space-science-and-engineering-space-science-msc-2026"
+   ],
+   "track": "Space Science"
+  },
+  {
+   "id": "leicester-space-science-engineering",
+   "origin": "added",
+   "name": "Space Science and Engineering MSc (University of Leicester)",
+   "url": "https://le.ac.uk/courses/space-science-and-engineering-msc/2027",
+   "degree": "MSc / PGDip",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "planetary"
+   ],
+   "summary": "MSc nối vật lý và kỹ thuật: space environment, instrumentation và systems engineering, cấu trúc nhiều đối tác quốc tế; do School of Physics and Astronomy dạy.",
+   "duration": "1 năm full-time",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (không lấy được con số trên trang)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Leicester, School of Physics and Astronomy",
+     "city": "Leicester",
+     "country": "GBR",
+     "role": "host",
+     "cityId": "leicester"
+    }
+   ],
+   "sources": [
+    "https://le.ac.uk/courses/space-science-and-engineering-msc/2027",
+    "https://le.ac.uk/course-doc-links/pg/s/27-28/space-science-and-engineering-msc-pg-dip"
+   ]
+  },
+  {
+   "id": "michigan-clasp-phd",
+   "origin": "added",
+   "name": "Climate and Space Sciences and Engineering PhD (University of Michigan)",
+   "url": "https://clasp.engin.umich.edu/academics/phd-program/",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "magneto",
+    "iono",
+    "helio",
+    "planetary"
+   ],
+   "summary": "PhD tích hợp của CLaSP: trước hết học rộng về atmospheric, space và planetary sciences, sau đó đi sâu. Khoa có nguồn gốc từ Space Physics Research Laboratory; mảng Space & Planetary Sciences gồm aeronomy, heliophysics, magnetosphere.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Michigan, CLaSP",
+     "city": "Ann Arbor",
+     "country": "USA",
+     "role": "host",
+     "cityId": "ann_arbor"
+    }
+   ],
+   "sources": [
+    "https://clasp.engin.umich.edu/academics/phd-program/",
+    "https://clasp.engin.umich.edu/wp-content/uploads/sites/6/2024/12/2024-25-CLaSP-Graduate-Student-Handbook.pdf"
+   ]
+  },
+  {
+   "id": "uaf-space-physics-phd",
+   "origin": "added",
+   "name": "Space Physics Ph.D. (University of Alaska Fairbanks)",
+   "url": "https://www.uaf.edu/academics/programs/doctorate/space-physics.php",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "iono",
+    "magneto",
+    "plasma",
+    "helio"
+   ],
+   "summary": "PhD về upper atmosphere, ionosphere, magnetosphere và interplanetary medium; làm việc với Geophysical Institute, dùng Poker Flat Research Range và HAARP. Có thể vào PhD sau bachelor hoặc master in physics.",
+   "duration": "4–6 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Alaska Fairbanks, Department of Physics & Geophysical Institute",
+     "city": "Fairbanks",
+     "country": "USA",
+     "role": "host",
+     "cityId": "fairbanks"
+    }
+   ],
+   "sources": [
+    "https://www.uaf.edu/academics/programs/doctorate/space-physics.php",
+    "https://www.uaf.edu/physics/graduate-programs/"
+   ]
+  },
+  {
+   "id": "bu-astronomy-phd-space",
+   "origin": "added",
+   "name": "PhD in Astronomy – space physics (Boston University)",
+   "url": "https://www.bu.edu/astronomy/graduate/phd-astronomy",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "iono",
+    "magneto",
+    "helio",
+    "plasma"
+   ],
+   "summary": "PhD Astronomy của BU, nghiên cứu space physics qua Center for Space Physics (ionosphere, magnetosphere, heliosphere – SHIELD NASA DRIVE Center). Khoa không có master độc lập; MA chỉ cấp trên đường làm PhD.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ; nghiên cứu sinh được hỗ trợ bằng University/Teaching/Research Fellowships",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Boston University, Department of Astronomy & Center for Space Physics",
+     "city": "Boston",
+     "country": "USA",
+     "role": "host",
+     "cityId": "boston"
+    }
+   ],
+   "sources": [
+    "https://www.bu.edu/astronomy/graduate/phd-astronomy",
+    "https://www.bu.edu/astronomy/graduate/admissions",
+    "https://www.bu.edu/astronomy/academics/graduate/phd-in-astronomy",
+    "https://bu.edu/csp/"
+   ]
+  },
+  {
+   "id": "nagoya-isee-graduate",
+   "origin": "added",
+   "name": "Graduate programmes at ISEE – space-earth physics group (Nagoya University)",
+   "url": "https://www.isee.nagoya-u.ac.jp/en/students.html",
+   "degree": "Master + Doctoral",
+   "scope": "track",
+   "fields": [
+    "helio",
+    "magneto",
+    "iono",
+    "solar"
+   ],
+   "summary": "ISEE nhận học viên Master và Doctoral qua Department of Physics (space-earth physics group) của Graduate School of Science, Electrical Engineering của Graduate School of Engineering, và Earth and Environmental Sciences của Graduate School of Environmental Studies. Có seminar Solar and Space Physics, Heliospheric Plasma Physics, Cosmic-ray Physics. Sinh viên quốc tế có thể vào qua chương trình G30 tiếng Anh (nhập học mùa thu).",
+   "duration": "Master 2 năm + Doctoral 3 năm (theo hệ Nhật)",
+   "language": "Tiếng Nhật / tiếng Anh (G30)",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Phải thi tuyển của từng graduate school; lịch chi tiết xem trang tuyển sinh",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Nagoya University, ISEE",
+     "city": "Nagoya",
+     "country": "JPN",
+     "role": "host",
+     "cityId": "nagoya"
+    }
+   ],
+   "sources": [
+    "https://www.isee.nagoya-u.ac.jp/en/students.html",
+    "https://www.isee.nagoya-u.ac.jp/en/wp-content/uploads/sites/2/2025/10/course-tree_en2.pdf",
+    "https://www.isee.nagoya-u.ac.jp/CR/en/admission/"
+   ],
+   "track": "Space-earth physics group (ISEE)"
+  },
+  {
+   "id": "mahidol-msc-physics",
+   "origin": "added",
+   "name": "Master of Science Program in Physics (International Program) – Mahidol University",
+   "url": "https://physics.sc.mahidol.ac.th/downloads/grad/2tqf_msc66.pdf",
+   "degree": "MSc / PhD",
+   "scope": "physics",
+   "fields": [
+    "helio",
+    "plasma"
+   ],
+   "summary": "Chương trình vật lý quốc tế (bản sửa 2023) của Department of Physics; học viên muốn làm space physics vào Space Physics and Energetic Particles Group (cosmic rays, solar energetic particles, Princess Sirindhorn Neutron Monitor, CubeSat payloads). Nhóm có 5 nghiên cứu sinh (3 Thái, 2 quốc tế) theo bài trình bày 2024.",
+   "duration": "Chưa rõ (tài liệu chương trình không tóm tắt)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [
+    {
+     "name": "2026 Mahidol Postgraduate Scholarships (sinh viên quốc tế)",
+     "url": "https://graduate.mahidol.ac.th/download/main/scholarships/pdf/MUGR_Scholarship2026.pdf"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "Mahidol University, Department of Physics",
+     "city": "Salaya",
+     "country": "THA",
+     "role": "host",
+     "cityId": "salaya"
+    }
+   ],
+   "sources": [
+    "https://physics.sc.mahidol.ac.th/downloads/grad/2tqf_msc66.pdf",
+    "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+   ]
+  },
+  {
+   "id": "imprs-solar-system-school",
+   "origin": "added",
+   "name": "IMPRS for Solar System Science (Solar System School)",
+   "url": "https://www.mps.mpg.de/solar-system-school",
+   "degree": "PhD (Dr. rer. nat.)",
+   "scope": "phd",
+   "fields": [
+    "solar",
+    "helio",
+    "planetary",
+    "plasma"
+   ],
+   "summary": "Trường nghiên cứu sinh quốc tế của Max Planck Institute for Solar System Research cùng University of Göttingen và TU Braunschweig; dự án thuộc Sun and Heliosphere, Solar and Stellar Interiors, Planetary Science. Bằng tiến sĩ do Göttingen hoặc TU Braunschweig cấp.",
+   "duration": "3 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Không thu học phí; nghiên cứu sinh được MPS tài trợ (xem trang Funding)",
+   "deadline": "Theo đợt tuyển (call) – hiện duyệt hồ sơ quanh năm theo dự án mở; xem trang For applicants",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Max Planck Institute for Solar System Research & University of Göttingen",
+     "city": "Göttingen",
+     "country": "DEU",
+     "role": "host",
+     "cityId": "goettingen"
+    },
+    {
+     "institution": "TU Braunschweig",
+     "city": "Braunschweig",
+     "country": "DEU",
+     "role": "partner",
+     "cityId": "braunschweig"
+    }
+   ],
+   "sources": [
+    "https://www.mps.mpg.de/solar-system-school",
+    "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4074/",
+    "https://www.mps.mpg.de/8581525/IMPRS-2025.pdf",
+    "https://mps.mpg.de/phd/applynow?c=6554838"
+   ]
+  },
+  {
+   "id": "tubs-solar-system-physics",
+   "origin": "added",
+   "name": "M.Sc. Solar System Physics (TU Braunschweig)",
+   "url": "https://www.tu-braunschweig.de/en/degree-programmes/solar-system-physics-master",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "planetary",
+    "magneto"
+   ],
+   "summary": "Chương trình tiếng Anh duy nhất ở Đức về solar system physics: space plasma physics & space sensor technology, physics of small bodies, planet formation, applied geophysics; MPS khuyên là bước chuẩn bị tốt cho IMPRS.",
+   "duration": "4 học kỳ (120 credits)",
+   "language": "Tiếng Anh (không cần tiếng Đức)",
+   "tuition": "Không thu học phí, chỉ đóng semester contribution",
+   "deadline": "Học kỳ hè: 01/12/2026 – 15/01/2027; học kỳ đông: 01/06 – 15/07/2027 (ngoài EU: 01/02 – 15/03)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "TU Braunschweig, Institute of Geophysics and Extraterrestrial Physics",
+     "city": "Braunschweig",
+     "country": "DEU",
+     "role": "host",
+     "cityId": "braunschweig"
+    }
+   ],
+   "sources": [
+    "https://www.tu-braunschweig.de/en/degree-programmes/solar-system-physics-master",
+    "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8965",
+    "https://www.study-in-germany.com/en/plan-your-studies/study-options/programme/higher-education-compass/detail/technical-university-braunschweig-solar-system-physics-w68126/?hec-id=w68126",
+    "https://www.mps.mpg.de/phd/faq?c=6554838"
+   ]
+  },
+  {
+   "id": "mass-emjm",
+   "origin": "added",
+   "name": "MASS – Erasmus Mundus Joint Master in Astrophysics and Space Science",
+   "url": "https://www.master-mass.eu/",
+   "degree": "EMJM (joint degree)",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "plasma",
+    "planetary"
+   ],
+   "summary": "Master liên kết 120 ECTS của Rome Tor Vergata, Belgrade, Bremen và Côte d’Azur; học kỳ 1 ở Tor Vergata, sau đó di chuyển giữa các trường; có hướng Space Science và thực tập 6 tháng.",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Học bổng EMJM toàn phần (học phí + khoảng 1 400 €/tháng); thêm học bổng tương đương của Italian Space Agency",
+   "deadline": "Thường giữa tháng 2 (khoá 2025: 14/02/2025); khoá 2027 xem trang call",
+   "scholarships": [
+    {
+     "name": "Erasmus Mundus Joint Master scholarship",
+     "url": "https://www.master-mass.eu/"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "University of Rome Tor Vergata",
+     "city": "Rome",
+     "country": "ITA",
+     "role": "coordinator",
+     "cityId": "rome"
+    },
+    {
+     "institution": "University of Bremen",
+     "city": "Bremen",
+     "country": "DEU",
+     "role": "partner",
+     "coordinates": [
+      8.85,
+      53.11
+     ]
+    },
+    {
+     "institution": "Université Côte d’Azur",
+     "city": "Nice",
+     "country": "FRA",
+     "role": "partner",
+     "coordinates": [
+      7.26,
+      43.7
+     ]
+    },
+    {
+     "institution": "University of Belgrade",
+     "city": "Belgrade",
+     "country": "SRB",
+     "role": "partner",
+     "coordinates": [
+      20.46,
+      44.8
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.master-mass.eu/",
+    "https://www.uni-bremen.de/en/faculty-1-physics-electrical-engineering/studies/degree-programs/astrophysics-and-space-science",
+    "https://univ-cotedazur.fr/formation/offre-de-formation/parcours-de-master/parcours-master-in-astrophysics-and-space-science-mass",
+    "https://heysuccess.com/opportunity/Erasmus-Mundus-Joint-Master-in-Astrophysics-and-Space-Science-(MASS)-53131"
+   ]
+  },
+  {
+   "id": "torvergata-astro-space-science",
+   "origin": "added",
+   "name": "Master in Physics – Astrophysics and Space Science (Tor Vergata)",
+   "url": "https://www-en.fisica.uniroma2.it/sezioni/teaching/master-degrees/astrophysics-and-space-science/",
+   "degree": "LM (MSc)",
+   "scope": "track",
+   "fields": [
+    "solar",
+    "plasma"
+   ],
+   "summary": "Curriculum Astrophysics and Space Science của Master in Physics, có study plan Space Weather bên cạnh Exoplanets, Hot & Energetic Universe, Cosmology, Dark Matter, Gravitational Waves.",
+   "duration": "2 năm (4 học kỳ)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Rome Tor Vergata, Department of Physics",
+     "city": "Rome",
+     "country": "ITA",
+     "role": "host",
+     "cityId": "rome"
+    }
+   ],
+   "sources": [
+    "https://www-en.fisica.uniroma2.it/sezioni/teaching/master-degrees/astrophysics-and-space-science/"
+   ],
+   "track": "Astrophysics and Space Science (study plan Space Weather)"
+  },
+  {
+   "id": "kuleuven-astronomy-astrophysics",
+   "origin": "added",
+   "name": "Master of Astronomy and Astrophysics (KU Leuven)",
+   "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/CQ_50655688.htm",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "plasma"
+   ],
+   "summary": "Master thiên văn duy nhất ở Flanders; có môn Introduction to Plasma Dynamics, Stellar Atmospheres and Winds; luận văn có thể làm ở Centre for mathematical Plasma Astrophysics (CmPA, space weather & solar plasma).",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Khoảng 9 493 €/năm (ngoài EEA) / 1 181 €/năm (EEA) theo Mastersportal – cần kiểm tra trang KU Leuven",
+   "deadline": "Khoảng 01/03 (ngoài EEA, theo educations.com) – cần kiểm tra trang KU Leuven",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "KU Leuven",
+     "city": "Leuven",
+     "country": "BEL",
+     "role": "host",
+     "cityId": "leuven"
+    }
+   ],
+   "sources": [
+    "https://onderwijsaanbod.kuleuven.be/opleidingen/e/CQ_50655688.htm",
+    "https://www.mastersportal.com/studies/765/astronomy-and-astrophysics.html",
+    "https://www.educations.com/institutions/ku-leuven/master-of-astronomy-and-astrophysics"
+   ]
+  },
+  {
+   "id": "uah-ciencia-tecnologia-espacio",
+   "origin": "added",
+   "name": "Máster Universitario en Ciencia y Tecnología desde el Espacio (Universidad de Alcalá)",
+   "url": "https://posgrado.uah.es/en/oferta/Science-and-Technology-from-Space",
+   "degree": "Máster (MSc)",
+   "scope": "programme",
+   "fields": [
+    "helio",
+    "solar",
+    "plasma"
+   ],
+   "summary": "Do Space Research Group (SRG-UAH) dạy: Interacción Sol-Tierra / meteorología espacial, astronomía espacial, instrumentación; dẫn thẳng vào Doctorado en Investigación Espacial y Astrobiología.",
+   "duration": "1 năm (60 ECTS)",
+   "language": "Tiếng Tây Ban Nha",
+   "tuition": "Ngoài EU khoảng 9 165 € (theo Mastermania – cần kiểm tra trang UAH)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Universidad de Alcalá, Space Research Group",
+     "city": "Alcalá de Henares",
+     "country": "ESP",
+     "role": "host",
+     "cityId": "alcala"
+    }
+   ],
+   "sources": [
+    "https://posgrado.uah.es/en/oferta/Science-and-Technology-from-Space",
+    "https://www.uah.es/shared/es/estudios/.galleries/Archivos-estudios/MU/Unico/AM039_3_1_1_E_CienciaTecnologia-Espacio-23-24.pdf",
+    "https://posgrado.uah.es/export/shared/es/estudios/.galleries/Archivos-estudios/MU/Unico/AM039_1_18_1_E_TripticoCCyTecEspacial_act2022Completo.pdf",
+    "https://mastermania.com/master-en-ciencia-y-tecnologia-desde-el-espacio-madrid-65141_q08.html"
+   ]
+  },
+  {
+   "id": "uop-noa-space-science",
+   "origin": "added",
+   "name": "MSc Space Science, Technologies and Applications (University of the Peloponnese & National Observatory of Athens)",
+   "url": "https://www.noa.gr/en/?p=6153",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "iono",
+    "solar"
+   ],
+   "summary": "Chương trình sau đại học về space science đầu tiên ở Hy Lạp, phối hợp với National Observatory of Athens (IAASARS), học tại Athens.",
+   "duration": "4 học kỳ (120 ECTS); bán thời gian 8 học kỳ",
+   "language": "Tiếng Anh",
+   "tuition": "2 600 € (tổng); có học bổng",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "National Observatory of Athens / University of the Peloponnese",
+     "city": "Athens",
+     "country": "GRC",
+     "role": "host",
+     "cityId": "athens"
+    }
+   ],
+   "sources": [
+    "https://www.noa.gr/en/?p=6153",
+    "https://masters.minedu.gov.gr/Masters/viewMaster/en/1462"
+   ]
+  },
+  {
+   "id": "dtu-earth-space-physics",
+   "origin": "added",
+   "name": "MSc Earth and Space Physics and Engineering (DTU)",
+   "url": "https://www.dtu.dk/english/education/graduate/msc-programmes/Earth-and-Space-Physics-and-Engineering",
+   "degree": "MSc Eng",
+   "scope": "programme",
+   "fields": [
+    "magneto",
+    "plasma",
+    "iono"
+   ],
+   "summary": "Chương trình của DTU Space về đo đạc vệ tinh, vũ trụ và mặt đất, mô hình hoá; 5 study lines (có space physics/space systems, geomagnetism).",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "EU/EEA miễn phí; ngoài EU/EEA 7 500 €/học kỳ (15 000 €/năm); phí hồ sơ 100 €",
+   "deadline": "Khoá mùa thu: ngoài EU 15/01, EU/EEA 01/03; khoá mùa xuân: ngoài EU 15/09, EU/EEA 15/10",
+   "scholarships": [
+    {
+     "name": "DTU tuition fee waivers (ngoài EU/EEA)",
+     "url": "https://dtu.dk/english/education/graduate/admission-and-deadlines/application_procedure/apply/important-dates-and-deadlines-autumn"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "DTU Space",
+     "city": "Kongens Lyngby",
+     "country": "DNK",
+     "role": "host",
+     "cityId": "lyngby"
+    }
+   ],
+   "sources": [
+    "https://www.dtu.dk/english/education/graduate/msc-programmes/Earth-and-Space-Physics-and-Engineering",
+    "https://studyindenmark.dk/portal/3/10/6845",
+    "https://dtu.dk/english/education/graduate/admission-and-deadlines/application_procedure/apply/important-dates-and-deadlines-autumn"
+   ]
+  },
+  {
+   "id": "ucd-space-science-technology",
+   "origin": "added",
+   "name": "MSc Space Science & Technology (University College Dublin)",
+   "url": "https://www.ucd.ie/physics/spacescience",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "helio"
+   ],
+   "summary": "Chương trình của UCD Centre for Space Research (C-Space): The Space Environment, ứng dụng khoa học không gian, thiết kế sứ mệnh; có internship; dẫn tới PhD về space physics hoặc traineeship ESA.",
+   "duration": "1 năm (90 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "Theo GradIreland: EU 8 750 €, ngoài EU 25 600 €/năm (Mastersportal ghi 10 460 € / 29 100 €) – cần kiểm tra trang UCD",
+   "deadline": "Xét tuyển cuốn chiếu (rolling) đến khi đủ chỗ",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University College Dublin, School of Physics",
+     "city": "Dublin",
+     "country": "IRL",
+     "role": "host",
+     "cityId": "dublin"
+    }
+   ],
+   "sources": [
+    "https://www.ucd.ie/physics/spacescience",
+    "https://gradireland.com/courses/space-science-technology-24014",
+    "https://www.mastersportal.com/studies/290153/space-science-and-technology.html"
+   ]
+  },
+  {
+   "id": "coimbra-astrophysics-space",
+   "origin": "added",
+   "name": "Master’s in Astrophysics and Instrumentation for Space (University of Coimbra)",
+   "url": "https://www.uc.pt/en/fctuc/df/teaching/other-teaching-offers/masters-degree-in-astrophysics-and-instrumentation-for-space",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "planetary"
+   ],
+   "summary": "Chương trình của Department of Physics & Mathematics (gắn với CITEUC): theoretical astrophysics, computational modelling, space instrumentation, navigation & geo-observation.",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Bồ Đào Nha / tiếng Anh (chưa rõ)",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "3 đợt tuyển mỗi năm (20 chỗ)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Coimbra",
+     "city": "Coimbra",
+     "country": "PRT",
+     "role": "host",
+     "cityId": "coimbra"
+    }
+   ],
+   "sources": [
+    "https://www.uc.pt/en/fctuc/df/teaching/other-teaching-offers/masters-degree-in-astrophysics-and-instrumentation-for-space",
+    "https://apps.uc.pt/courses/EN/course/581",
+    "https://ucpages.uc.pt/en/applications/masters-degree-courses/fctuc/df/courses"
+   ]
+  },
+  {
+   "id": "elte-astronomy-msc",
+   "origin": "added",
+   "name": "Astronomy MSc (Eötvös Loránd University)",
+   "url": "https://elte.hu/en/astronomy-msc",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "plasma",
+    "iono"
+   ],
+   "summary": "Master thiên văn tiếng Anh; đào tạo mở rộng sang space physics và planetology (ELTE có nhóm space physics – Lichtenberger, VLF/whistler). ELTE còn có chương trình ngắn Specialist in Space Sciences.",
+   "duration": "4 học kỳ (120 ECTS)",
+   "language": "Tiếng Anh",
+   "tuition": "4 190 €/học kỳ; phí hồ sơ 160 €; có thể xin Stipendium Hungaricum",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [
+    {
+     "name": "Stipendium Hungaricum",
+     "url": "https://apply.stipendiumhungaricum.hu/courses/course/465-msc-astronomy"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "Eötvös Loránd University",
+     "city": "Budapest",
+     "country": "HUN",
+     "role": "host",
+     "cityId": "budapest"
+    }
+   ],
+   "sources": [
+    "https://elte.hu/en/astronomy-msc",
+    "https://apply.elte.hu/enter/73",
+    "https://ttk.elte.hu/en/content/specialist-in-space-sciences-postgraduate-specialisation-programme.t.8058"
+   ]
+  },
+  {
+   "id": "wroclaw-astrophysics",
+   "origin": "added",
+   "name": "Master in Astrophysics (University of Wrocław)",
+   "url": "https://wfa.uwr.edu.pl/?p=50076",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "solar",
+    "helio"
+   ],
+   "summary": "Master tiếng Anh hai hướng; hướng astronomy có Advanced Solar Physics and Space Weather, Laboratory of Magnetic Activity of the Sun and Stars, thực hành ở đài quan sát Białków.",
+   "duration": "2 năm",
+   "language": "Tiếng Anh",
+   "tuition": "EU 1 950 €/năm; ngoài EU 3 000 €/năm (+150 € năm đầu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Wrocław, Astronomical Institute",
+     "city": "Wrocław",
+     "country": "POL",
+     "role": "host",
+     "cityId": "wroclaw"
+    }
+   ],
+   "sources": [
+    "https://wfa.uwr.edu.pl/?p=50076",
+    "https://international.uni.wroc.pl/sites/default/files/2023-05/ASTROPHYSICS_study_program.pdf"
+   ],
+   "track": "Astronomy-oriented track (solar physics & space weather)"
+  },
+  {
+   "id": "upjs-phd-physics",
+   "origin": "added",
+   "name": "PhD Physics – astrophysics orientation (P. J. Šafárik University, Košice)",
+   "url": "https://www.upjs.sk/prirodovedecka-fakulta/en/doctoral-studies-admission/",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "helio",
+    "plasma"
+   ],
+   "summary": "Chương trình tiến sĩ vật lý (theoretical physics, astrophysics, nuclear physics) ở Košice – nơi có Department of Space Physics của Institute of Experimental Physics SAS; đề tài cụ thể xem danh sách dissertation topics hằng năm.",
+   "duration": "4 năm (toàn thời gian)",
+   "language": "Tiếng Slovakia / tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "P. J. Šafárik University, Faculty of Science",
+     "city": "Košice",
+     "country": "SVK",
+     "role": "host",
+     "cityId": "kosice"
+    }
+   ],
+   "sources": [
+    "https://www.upjs.sk/prirodovedecka-fakulta/en/doctoral-studies-admission/",
+    "https://www.phdportal.com/studies/490336/physics.html"
+   ]
+  },
+  {
+   "id": "zagreb-phd-physics-hvar",
+   "origin": "added",
+   "name": "Doctoral study in Physics – solar & heliospheric physics (University of Zagreb / Hvar Observatory)",
+   "url": "https://www.pmf.unizg.hr/phy/en/teaching/doctoral",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "solar",
+    "helio"
+   ],
+   "summary": "Chương trình tiến sĩ vật lý của Faculty of Science (cùng Ruđer Bošković Institute, Institute of Physics); Hvar Observatory tuyển nghiên cứu sinh 6 năm về solar & heliosphere physics, space weather.",
+   "duration": "Chưa rõ (vị trí Hvar: 6 năm có lương)",
+   "language": "Tiếng Croatia / tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Theo public call hằng năm",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Zagreb (Faculty of Science; Hvar Observatory, Faculty of Geodesy)",
+     "city": "Zagreb",
+     "country": "HRV",
+     "role": "host",
+     "cityId": "zagreb"
+    }
+   ],
+   "sources": [
+    "https://www.pmf.unizg.hr/phy/en/teaching/doctoral",
+    "https://oh.geof.unizg.hr/index.php/en/component/content/article/281-phd-position"
+   ]
+  },
+  {
+   "id": "unibuc-astrophysics",
+   "origin": "added",
+   "name": "Master Physics – Astrophysics and Applications (University of Bucharest, Măgurele)",
+   "url": "https://unibuc.ro/studii/facultati/facultatea-de-fizica/?lang=en",
+   "degree": "MSc",
+   "scope": "track",
+   "fields": [
+    "plasma",
+    "helio"
+   ],
+   "summary": "Master của Faculty of Physics đặt tại Măgurele cạnh Institute of Space Science (space plasma physics); hướng Astrophysics and Applications.",
+   "duration": "2 năm",
+   "language": "Tiếng Romania (chưa rõ có tiếng Anh)",
+   "tuition": "Theo Mastersportal khoảng 3 050 €/năm (ngoài EU) / 1 089 €/năm – cần kiểm tra",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Bucharest, Faculty of Physics",
+     "city": "Măgurele",
+     "country": "ROU",
+     "role": "host",
+     "cityId": "magurele"
+    }
+   ],
+   "sources": [
+    "https://unibuc.ro/studii/facultati/facultatea-de-fizica/?lang=en",
+    "https://www.mastersportal.com/studies/369823/physics-of-atom-nucleus-and-elementary-particles-astrophysics-and-applications.html"
+   ],
+   "track": "Astrophysics and Applications"
+  },
+  {
+   "id": "sofia-asec",
+   "origin": "added",
+   "name": "MSc Aerospace Engineering and Communications – ASEC (Sofia University)",
+   "url": "https://asec.phys.uni-sofia.bg",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "iono"
+   ],
+   "summary": "Chương trình aerospace duy nhất ở Bulgaria (Faculty of Physics), có space physics, space weather và tác động lên hạ tầng; được ESA (PECS) hỗ trợ.",
+   "duration": "3 học kỳ (1,5 năm)",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Thi đầu vào (chi tiết xem trang Sofia University)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Sofia University, Faculty of Physics",
+     "city": "Sofia",
+     "country": "BGR",
+     "role": "host",
+     "cityId": "sofia"
+    }
+   ],
+   "sources": [
+    "https://asec.phys.uni-sofia.bg",
+    "https://phys.uni-sofia.bg/?p=6373",
+    "https://www.uni-sofia.bg/index.php/eng/content/view/full/224644"
+   ]
+  },
+  {
+   "id": "karazin-space-radiophysics",
+   "origin": "added",
+   "name": "Master Radiophysics & Electronics – Space Radiophysics (Karazin Kharkiv National University)",
+   "url": "https://start.karazin.ua/i/school/radiophysics",
+   "degree": "Master",
+   "scope": "track",
+   "fields": [
+    "iono"
+   ],
+   "summary": "School of Radiophysics có hướng space radiophysics; Radiophysical Observatory (từ 1964) phục vụ space weather monitoring, geospace control, radio wave propagation.",
+   "duration": "1,5 năm",
+   "language": "Tiếng Ukraina",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "V. N. Karazin Kharkiv National University",
+     "city": "Kharkiv",
+     "country": "UKR",
+     "role": "host",
+     "cityId": "kharkiv"
+    }
+   ],
+   "sources": [
+    "https://start.karazin.ua/i/school/radiophysics",
+    "https://old.karazin.ua/en/departments/radiophysics",
+    "https://karazin.ua/en/news/naukovi-obrii-karazinskoho-radiofizychna-observatoriia-pid/"
+   ],
+   "track": "Space radiophysics"
+  },
+  {
+   "id": "hse-iki-space-physics",
+   "origin": "added",
+   "name": "Базовая кафедра физики космоса ИКИ РАН (HSE Faculty of Physics)",
+   "url": "https://physics.hse.ru/iki",
+   "degree": "Bachelor/Master",
+   "scope": "track",
+   "fields": [
+    "plasma",
+    "solar",
+    "helio"
+   ],
+   "summary": "Bộ môn cơ sở của Space Research Institute (IKI RAN) tại Faculty of Physics, HSE (từ 2016), đào tạo ba hướng: high-energy astrophysics, space plasma physics, solar physics. IKI cũng có bộ môn cơ sở ở MIPT và MSU.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Nga",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "HSE University & IKI RAN",
+     "city": "Moscow",
+     "country": "RUS",
+     "role": "host",
+     "cityId": "moscow"
+    }
+   ],
+   "sources": [
+    "https://physics.hse.ru/iki",
+    "https://benran.ru/upload/2024/ИКИ_РАН.PDF"
+   ],
+   "track": "Space plasma physics / Solar physics"
+  },
+  {
+   "id": "akdeniz-space-sciences-msc",
+   "origin": "added",
+   "name": "M.Sc. Space Sciences and Technologies (Akdeniz University)",
+   "url": "https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "iono",
+    "solar"
+   ],
+   "summary": "Thạc sĩ của Department of Space Sciences and Technologies, Faculty of Science; tuyển qua Graduate School of Natural and Applied Sciences.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Chưa rõ",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Tuyển 2 lần/năm qua cổng obs.akdeniz.edu.tr",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Akdeniz University",
+     "city": "Antalya",
+     "country": "TUR",
+     "role": "host",
+     "cityId": "antalya"
+    }
+   ],
+   "sources": [
+    "https://uzaybilimleri.akdeniz.edu.tr/en/administration-10175",
+    "https://cse.akdeniz.edu.tr/tr/duyuru/graduate_student_application-2707"
+   ]
+  },
+  {
+   "id": "bern-space-sciences-astronomy",
+   "origin": "added",
+   "name": "MSc Space Sciences and Astronomy (University of Bern)",
+   "url": "https://www.csh.unibe.ch/studies/master_s_program/index_eng.html",
+   "degree": "MSc",
+   "scope": "programme",
+   "fields": [
+    "planetary",
+    "plasma"
+   ],
+   "summary": "Master chuyên sâu mới (từ mùa thu 2026) do Center for Space and Habitability, Space Research and Planetary Sciences division, Astronomical Institute và Institute of Applied Physics tổ chức: space instrumentation, planetary sciences, habitability, astronomy.",
+   "duration": "2 năm (120 ECTS)",
+   "language": "Tiếng Anh (C1)",
+   "tuition": "Theo Mastersportal (MSc Physics Bern) khoảng 1 900 CHF/năm (quốc tế) – cần kiểm tra",
+   "deadline": "Khoá mùa thu 2026: 30/04/2026 (muộn đến 31/08 với phí 100 CHF); khoá 2027 chưa công bố",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Bern",
+     "city": "Bern",
+     "country": "CHE",
+     "role": "host",
+     "cityId": "bern"
+    }
+   ],
+   "sources": [
+    "https://www.csh.unibe.ch/studies/master_s_program/index_eng.html",
+    "https://www.philnat.unibe.ch/studies/study_programs/master_s_in_space_sciences_and_astronomy/index_eng.html",
+    "https://www.mastersportal.com/studies/261970/physics.html"
+   ]
+  },
+  {
+   "id": "ualberta-physics-space-plasma",
+   "origin": "added",
+   "name": "MSc / PhD Physics – Space and Plasma Physics (University of Alberta)",
+   "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-physics",
+   "degree": "MSc / PhD",
+   "scope": "track",
+   "fields": [
+    "magneto",
+    "plasma",
+    "iono"
+   ],
+   "summary": "Hướng Space and Plasma Physics (auroral, magnetospheric, radiation belt physics) của Department of Physics; khoa cam kết tài trợ cho MSc 2 năm và PhD 4 năm.",
+   "duration": "MSc 2 năm; PhD thường 4 năm sau MSc",
+   "language": "Tiếng Anh",
+   "tuition": "Học viên được tài trợ (TA/RA, học bổng) trong thời gian chuẩn",
+   "deadline": "06/12 (để được xét TA) hoặc hạn cuối 31/03",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Alberta, Department of Physics",
+     "city": "Edmonton",
+     "country": "CAN",
+     "role": "host",
+     "cityId": "edmonton"
+    }
+   ],
+   "sources": [
+    "https://www.ualberta.ca/en/graduate-programs/master-of-science-physics",
+    "https://ualberta.ca/physics/graduate-studies/information-for-prospective-students-and-applicants/how-to-apply",
+    "https://www.ualberta.ca/en/physics/graduate-studies/information-for-prospective-students-and-applicants/programs.html"
+   ],
+   "track": "Space and Plasma Physics"
+  },
+  {
+   "id": "inpe-geofisica-espacial",
+   "origin": "added",
+   "name": "Pós-Graduação em Geofísica Espacial – Mestrado e Doutorado (INPE)",
+   "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges",
+   "degree": "Mestrado / Doutorado",
+   "scope": "programme",
+   "fields": [
+    "magneto",
+    "iono",
+    "solar",
+    "helio"
+   ],
+   "summary": "Chương trình của INPE (thành viên PROEX của CAPES): Ciência do Ambiente Solar-Terrestre, magnetosphere–heliosphere, airglow, middle & lower atmosphere; có học bổng CAPES/CNPq (xét riêng) và PDSE.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Bồ Đào Nha (có trang tiếng Anh)",
+   "tuition": "Không thu học phí (cơ quan công lập); học bổng CAPES/CNPq xét riêng",
+   "deadline": "Đợt 1: đăng ký 01/08 – 31/10; edital 2027 đã có",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "INPE",
+     "city": "São José dos Campos",
+     "country": "BRA",
+     "role": "host",
+     "cityId": "sjc"
+    }
+   ],
+   "sources": [
+    "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges",
+    "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/inscricoes",
+    "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ges/repositorio-de-arquivos/resultado-final-mestrado-01-2027.pdf"
+   ]
+  },
+  {
+   "id": "pku-space-physics",
+   "origin": "added",
+   "name": "Space Physics – Master & PhD (Peking University, School of Earth and Space Sciences)",
+   "url": "https://sess2.pku.edu.cn/english/graduate/doctoralprograms/15dqykjkxxy269731.htm",
+   "degree": "Master / PhD",
+   "scope": "programme",
+   "fields": [
+    "magneto",
+    "iono",
+    "helio",
+    "solar"
+   ],
+   "summary": "Chuyên ngành Space Physics (070802) dạy bằng tiếng Anh cho sinh viên quốc tế: magnetospheric physics & space plasma, ionospheric physics & radio propagation, solar & heliospheric energetic particles, solar atmosphere & solar wind.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Anh",
+   "tuition": "Có học bổng Chinese Government Scholarship / Beijing Government Scholarship",
+   "deadline": "Hồ sơ PhD quốc tế 2026: 31/05/2026; khoá 2027 xem thông báo ISD",
+   "scholarships": [
+    {
+     "name": "Chinese Government Scholarship (CSC)",
+     "url": "https://isd.pku.edu.cn/en/detail.php?id=819"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "Peking University, School of Earth and Space Sciences",
+     "city": "Beijing",
+     "country": "CHN",
+     "role": "host",
+     "cityId": "beijing"
+    }
+   ],
+   "sources": [
+    "https://sess2.pku.edu.cn/english/graduate/doctoralprograms/15dqykjkxxy269731.htm",
+    "https://isd.pku.edu.cn/en/detail.php?id=822",
+    "https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/2026/bs/zsml_bs_lxs_en_00012.pdf"
+   ]
+  },
+  {
+   "id": "khu-astronomy-space-science",
+   "origin": "added",
+   "name": "Graduate School – Department of Astronomy and Space Science (Kyung Hee University)",
+   "url": "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf",
+   "degree": "MS / PhD",
+   "scope": "programme",
+   "fields": [
+    "solar",
+    "magneto",
+    "plasma"
+   ],
+   "summary": "Khoa duy nhất ở Hàn Quốc dạy cân bằng astronomy và space science (Global Campus, Yongin); cùng School of Space Research; tuyển MS, PhD và MS+PhD qua General Graduate School.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Hàn / tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Tuyển quốc tế 2 kỳ/năm qua uwayapply (lịch Fall 2026 đã công bố)",
+   "scholarships": [
+    {
+     "name": "Global Korea Scholarship (GKS)",
+     "url": "https://www.studyinkorea.go.kr/"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "Kyung Hee University, Global Campus",
+     "city": "Yongin",
+     "country": "KOR",
+     "role": "host",
+     "cityId": "yongin"
+    }
+   ],
+   "sources": [
+    "https://news.khu.ac.kr/resources/eng/04_Astronomy_Space_Science.pdf",
+    "https://law.khu.ac.kr/data/file/07_01_03/2746507471_cpIKoyTe_97d8fd9c59e519928d1b4c4f1f78a7e78572c34a.pdf"
+   ]
+  },
+  {
+   "id": "prl-jrf-phd",
+   "origin": "added",
+   "name": "PRL Junior Research Fellowship (PhD) – Space and Atmospheric Sciences / Solar Physics",
+   "url": "https://www.prl.res.in/",
+   "degree": "PhD (JRF)",
+   "scope": "phd",
+   "fields": [
+    "iono",
+    "solar",
+    "planetary"
+   ],
+   "summary": "PRL (Department of Space) tuyển JRF làm PhD trong Space and Atmospheric Sciences, Solar Physics, Planetary Sciences, v.v.; ứng viên cần CSIR-UGC-NET, GATE hoặc JEST.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Anh",
+   "tuition": "Học bổng JRF khoảng ₹37 000/tháng",
+   "deadline": "Thông báo hằng năm (đợt 2026 công bố tháng 5/2026)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "Physical Research Laboratory",
+     "city": "Ahmedabad",
+     "country": "IND",
+     "role": "host",
+     "cityId": "ahmedabad"
+    }
+   ],
+   "sources": [
+    "https://www.myscheme.gov.in/hi/schemes/prljrf",
+    "https://inphd.com/?p=8292",
+    "https://www.isro.gov.in/Fellowships.html"
+   ]
+  },
+  {
+   "id": "usth-master-space",
+   "origin": "added",
+   "name": "Master in Space: Earth Observation – Astrophysics – Satellite Technology (USTH)",
+   "url": "https://admission.usth.edu.vn/master-in-space-remote-sensing-astrophysics-satellite-technology-367/",
+   "degree": "Master (đồng cấp Việt–Pháp)",
+   "scope": "programme",
+   "fields": [
+    "plasma",
+    "solar"
+   ],
+   "summary": "Thạc sĩ khoa học vũ trụ duy nhất ở Việt Nam, đồng cấp bằng với đại học Pháp (Université Paris Cité, Observatoire de Paris…); hướng Astrophysics và Science from Space, giảng viên Pháp, thực tập ở phòng thí nghiệm.",
+   "duration": "2 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Khoảng 4 000 USD/năm (theo masterstudies – cần kiểm tra trang USTH); phí hồ sơ 500 000 VND",
+   "deadline": "Chưa rõ (trang chương trình không nêu)",
+   "scholarships": [
+    {
+     "name": "USTH scholarship",
+     "url": "https://usth.edu.vn/en/student-affairs-usth/scholarships-and-tuition-fees/usths-scholarship/"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "University of Science and Technology of Hanoi (USTH)",
+     "city": "Hà Nội",
+     "country": "VNM",
+     "role": "host",
+     "cityId": "hanoi"
+    },
+    {
+     "institution": "Université Paris Cité / Observatoire de Paris",
+     "city": "Paris",
+     "country": "FRA",
+     "role": "partner",
+     "coordinates": [
+      2.35,
+      48.85
+     ]
+    }
+   ],
+   "sources": [
+    "https://admission.usth.edu.vn/master-in-space-remote-sensing-astrophysics-satellite-technology-367/",
+    "https://www.masterstudies.co.uk/Master-in-Space/Vietnam/University-of-Science-and-Technology-of-Hanoi-(USTH)/",
+    "https://admission.usth.edu.vn/?p=871"
+   ]
+  },
+  {
+   "id": "ncu-space-science-engineering",
+   "origin": "added",
+   "name": "Master & PhD – Department of Space Science and Engineering (National Central University)",
+   "url": "https://www.ss.ncu.edu.tw/p/412-1020-2090.php?Lang=en",
+   "degree": "MS / PhD",
+   "scope": "programme",
+   "fields": [
+    "iono",
+    "magneto",
+    "plasma"
+   ],
+   "summary": "Khoa duy nhất ở Đài Loan chuyên về space science & engineering (PhD space science đầu tiên ở Đài Loan, 1978): ionosphere, space weather, payloads, CubeSats, radar.",
+   "duration": "Chưa rõ (trang chương trình không nêu)",
+   "language": "Tiếng Trung / tiếng Anh",
+   "tuition": "Khoảng 857 USD/năm (theo TopUniversities – cần kiểm tra)",
+   "deadline": "Khoảng 15/03 (theo TopUniversities)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "National Central University",
+     "city": "Taoyuan",
+     "country": "TWN",
+     "role": "host",
+     "cityId": "taoyuan"
+    }
+   ],
+   "sources": [
+    "https://www.ss.ncu.edu.tw/p/412-1020-2090.php?Lang=en",
+    "https://www.ss.ncu.edu.tw/p/412-1020-2091.php?Lang=en",
+    "https://www.topuniversities.com/node/4145147"
+   ]
+  },
+  {
+   "id": "newcastle-phd-space",
+   "origin": "added",
+   "name": "PhD (Physics) – Centre for Space Physics (University of Newcastle)",
+   "url": "https://www.newcastle.edu.au/research/centre/csp",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "solar",
+    "magneto",
+    "helio"
+   ],
+   "summary": "Tiến sĩ ở Centre for Space Physics: solar physics, CME, space weather, ULF waves; có học bổng dự án theo đợt (ví dụ 2025: 37 440 AUD/năm + miễn học phí 3,5 năm).",
+   "duration": "3,5–4 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Quốc tế khoảng 48 890 AUD/năm nếu tự túc (theo Hotcourses); học bổng dự án có miễn học phí",
+   "deadline": "Theo từng học bổng dự án",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Newcastle, Centre for Space Physics",
+     "city": "Newcastle",
+     "country": "AUS",
+     "role": "host",
+     "cityId": "newcastle_au"
+    }
+   ],
+   "sources": [
+    "https://www.newcastle.edu.au/research/centre/csp",
+    "https://mailman.sydney.edu.au/pipermail/asa/Week-of-Mon-20250303/007215.html",
+    "https://www.hotcoursesabroad.com/study/course/australia/phd-doctor-of-philosophy-physics/58291466/program.html"
+   ]
+  },
+  {
+   "id": "otago-phd-physics-space",
+   "origin": "added",
+   "name": "PhD Physics – Space Physics Research Group (University of Otago)",
+   "url": "https://www.otago.ac.nz/physics/postgraduate/postgraduate-degrees/phd",
+   "degree": "PhD",
+   "scope": "phd",
+   "fields": [
+    "magneto",
+    "iono",
+    "plasma"
+   ],
+   "summary": "Tiến sĩ 3 năm trong Space Physics Research Group (radiation belts, space weather & lưới điện NZ, plasma turbulence); nhận hồ sơ quanh năm, có đợt tuyển chung của khoa.",
+   "duration": "3 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Học bổng University of Otago Doctoral Scholarship (stipend + miễn học phí; quốc tế có điều kiện riêng)",
+   "deadline": "Đợt chung 2026: 31/01/2026; nhận hồ sơ quanh năm",
+   "scholarships": [
+    {
+     "name": "University of Otago Doctoral Scholarship",
+     "url": "https://otago.ac.nz/physics/study/scholarships-and-prizes"
+    }
+   ],
+   "sites": [
+    {
+     "institution": "University of Otago, Department of Physics",
+     "city": "Dunedin",
+     "country": "NZL",
+     "role": "host",
+     "cityId": "dunedin"
+    }
+   ],
+   "sources": [
+    "https://www.otago.ac.nz/physics/postgraduate/postgraduate-degrees/phd",
+    "https://blogs.otago.ac.nz/physicsnews/?p=886",
+    "https://www.otago.ac.nz/postgraduate-study/research-opportunities/the-effect-of-solar-tsunamis-on-new-zealands-energy-grid"
+   ]
+  },
+  {
+   "id": "nassp-msc",
+   "origin": "added",
+   "name": "NASSP – National Astrophysics and Space Science Programme (Honours & MSc)",
+   "url": "https://science.uct.ac.za/nassp",
+   "degree": "Honours / MSc",
+   "scope": "programme",
+   "fields": [
+    "helio",
+    "plasma",
+    "iono"
+   ],
+   "summary": "Chương trình quốc gia do NRF tài trợ, 3 node UCT, UKZN và North-West University, với SANSA là đối tác; đào tạo MSc (2 năm) để tiếp tục PhD về astronomy, astrophysics và space science.",
+   "duration": "Honours 1 năm; MSc 2 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Bursary toàn phần cho công dân/thường trú Nam Phi",
+   "deadline": "Honours: khoảng cuối tháng 8 – giữa tháng 9; MSc: khoảng 30/06 (theo các đợt trước)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of Cape Town (NASSP coordinating node)",
+     "city": "Cape Town",
+     "country": "ZAF",
+     "role": "coordinator",
+     "coordinates": [
+      18.46,
+      -33.96
+     ]
+    },
+    {
+     "institution": "North-West University",
+     "city": "Potchefstroom",
+     "country": "ZAF",
+     "role": "partner",
+     "cityId": "potchefstroom"
+    },
+    {
+     "institution": "University of KwaZulu-Natal",
+     "city": "Durban",
+     "country": "ZAF",
+     "role": "partner",
+     "coordinates": [
+      30.95,
+      -29.82
+     ]
+    }
+   ],
+   "sources": [
+    "https://science.uct.ac.za/nassp",
+    "https://nassp.ukzn.ac.za/programmes/",
+    "https://www.saao.ac.za/opportunities/bursaries-scholarships-study-programmes/"
+   ]
+  },
+  {
+   "id": "ucla-geophysics-space-physics",
+   "origin": "added",
+   "name": "Geophysics & Space Physics – MS / PhD (UCLA EPSS)",
+   "url": "https://grad.ucla.edu/programs/physical-sciences/earth-planetary-and-space-sciences-department/geophysics-space-physics",
+   "degree": "MS / PhD",
+   "scope": "programme",
+   "fields": [
+    "magneto",
+    "plasma",
+    "helio",
+    "planetary"
+   ],
+   "summary": "Chương trình của Department of Earth, Planetary, and Space Sciences; học viên space physics được giảng viên EPSS hướng dẫn, tham gia nhiều sứ mệnh NASA (THEMIS, ELFIN…).",
+   "duration": "MS 2 năm; PhD khoảng 5 năm",
+   "language": "Tiếng Anh",
+   "tuition": "Chưa rõ (trang chương trình không nêu)",
+   "deadline": "Khoá Fall 2027: 01/01/2027 (không cần GRE)",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "UCLA, Earth, Planetary, and Space Sciences",
+     "city": "Los Angeles",
+     "country": "USA",
+     "role": "host",
+     "cityId": "los_angeles"
+    }
+   ],
+   "sources": [
+    "https://grad.ucla.edu/programs/physical-sciences/earth-planetary-and-space-sciences-department/geophysics-space-physics",
+    "https://old.epss.ucla.edu/graduate/admissions/",
+    "https://www.space.ucla.edu/esp-prospective-students"
+   ]
+  },
+  {
+   "id": "unh-physics-space",
+   "origin": "added",
+   "name": "Physics MS / PhD – space physics at the Space Science Center (UNH)",
+   "url": "https://www.unh.edu/program/doctor-philosophy/physics",
+   "degree": "MS / PhD",
+   "scope": "programme",
+   "fields": [
+    "helio",
+    "magneto",
+    "plasma"
+   ],
+   "summary": "Học viên space science đăng ký vào Department of Physics; giảng viên đồng thời thuộc Space Science Center (experimental space plasma, space plasma theory, CME, cosmic rays).",
+   "duration": "MS 1–2 năm; PhD tuỳ",
+   "language": "Tiếng Anh",
+   "tuition": "Học viên PhD thường được nhận teaching assistantship; phí hồ sơ 65 USD",
+   "deadline": "Tạm dừng tuyển Fall 2026; nhận hồ sơ cho Fall 2027",
+   "scholarships": [],
+   "sites": [
+    {
+     "institution": "University of New Hampshire",
+     "city": "Durham, NH",
+     "country": "USA",
+     "role": "host",
+     "cityId": "durham_nh"
+    }
+   ],
+   "sources": [
+    "https://www.unh.edu/program/doctor-philosophy/physics",
+    "https://www.unh.edu/ceps/physics-astronomy/graduate-program-information",
+    "https://ceps.unh.edu/physics-astronomy/graduate/graduate-program-faqs"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+@inst University of Alaska Fairbanks — Geophysical Institute, Space Physics & Aeronomy
+city: fairbanks
+type: university
+url: https://www.gi.alaska.edu/research/space-physics-and-aeronomy
+research: Auroral studies, experimental space plasma physics (Poker Flat Research Range, HAARP, PFISR), ionospheric physics & aeronomy, magnetospheric physics & simulation, space weather.
+coverage: full
+structure: Một trong bảy research groups của Geophysical Institute; liên kết với UAF Physics và Electrical Engineering.
+structureUrl: https://www.gi.alaska.edu/people/space-physics-and-aeronomy
+scope: Danh sách researchers và staff/affiliates theo trang People của nhóm.
+
+#unit Space Physics & Aeronomy
+parent: Geophysical Institute
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://www.gi.alaska.edu/people/space-physics-and-aeronomy
+src: https://www.gi.alaska.edu/people/space-physics-and-aeronomy
+p: Paul A. Bernhardt | Researcher
+p: Mark Conde | Researcher
+p: Peter Damiano | Researcher
+p: Peter Delamere | Researcher
+p: Vishnu Rajendra Kumar | Researcher
+p: David Newman | Researcher
+p: Chung-Sang Ng | Researcher
+p: Doğacan Ozturk | Researcher
+p: Amani Reddy | Researcher
+p: Mykhaylo Shumko | Researcher
+p: Denise Thorsen | Students, Staff and Affiliates
+p: Craig Heinselman | Students, Staff and Affiliates
+p: Rajan Itani | Students, Staff and Affiliates
+p: Jake Montgomery | Students, Staff and Affiliates
+p: Magdalina Moses | Students, Staff and Affiliates
+

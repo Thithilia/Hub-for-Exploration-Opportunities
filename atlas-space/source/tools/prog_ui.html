@@ -1,0 +1,79 @@
+<style>
+[data-mode=prog] .only-res,:root:not([data-mode=prog]) .only-prog{display:none!important}
+.mode-switch{display:inline-flex;gap:4px;padding:4px;margin:0 0 16px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.mode-switch button{min-height:38px;padding:0 16px;border:0;border-radius:7px;background:transparent;color:var(--muted);font:600 14px Arial,sans-serif;cursor:pointer}
+.mode-switch button:hover{color:var(--navy)}
+.mode-switch button[aria-pressed="true"]{background:var(--navy);color:var(--bg)}
+[data-mode=prog] #city-legend{display:none!important}
+.prog-card summary{font-weight:600}
+.prog-card .prog-where{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.prog-summary{margin:8px 0;font-size:15px;line-height:1.6}
+.prog-facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:12px 0;font-size:15px;line-height:1.6}
+.prog-facts dt{color:var(--muted);font-size:13px;padding-top:2px}
+.prog-facts dd{margin:0}
+.prog-facts ul{margin:0;padding:0;list-style:none}
+.prog-facts li{margin:2px 0}
+.prog-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.prog-tags span{padding:1px 9px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--muted)}
+.prog-tags .origin-added{border-color:var(--partial)}
+.link-button{padding:0;border:0;background:none;color:var(--navy);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cross-link{margin:10px 0}
+.prog-note{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+@media(max-width:600px){.mode-switch{display:flex}.mode-switch button{flex:1;padding:0 8px}.prog-facts{grid-template-columns:1fr;gap:0}.prog-facts dd{margin-bottom:8px}}
+</style>
+<script>
+const PROG=/* PROGRAMME DATA */;
+(()=>{
+const root=document.documentElement,RES=Object.assign({},countryData);
+const FIELD={solar:'Solar physics',helio:'Heliosphere & solar wind',magneto:'Magnetospheric physics',iono:'Ionosphere, thermosphere & aurora',plasma:'Space plasma & space weather',planetary:'Planetary space physics'};
+const SCOPE={programme:'Thạc sĩ chuyên ngành',track:'Parcours / chuyên ngành có tên',physics:'Thạc sĩ vật lý tổng quát (dẫn vào parcours hạt)',phd:'PhD vào thẳng từ cử nhân'};
+const ROLE={coordinator:'điều phối',partner:'đối tác'};
+const ns=PROG.programmes;const PC={};
+for(const [code,c] of Object.entries(PROG.countries)){const r=RES[code];PC[code]={country:code,pin:r?.pin||5,viewBox:r?.viewBox,networks:{},cities:c.cities.map(ci=>{const M=new Map();ci.programmes.forEach(x=>{const o=M.get(x.id);if(o){if(!o.institution.includes(x.institution))o.institution+=' / '+x.institution;if(x.role==='coordinator')o.role='coordinator'}else M.set(x.id,{...x})});const progs=[...M.values()];return {id:ci.id,city:ci.city,point:ci.point,offset:ci.offset,state:ci.state,coordinates:ci.coordinates,progs,institutions:progs.filter((x,i,a)=>a.findIndex(y=>y.institution===x.institution)===i).map(x=>({name:x.institution,units:[1],coverage:(ns[x.id]&&ns[x.id].scope==='phd')?'limited':'full',networks:[]}))}})}}
+const h1=document.querySelector('.masthead h1'),h1R=h1?h1.innerHTML:'',lead=document.querySelector('.masthead p'),leadR=lead?lead.textContent:'';
+const stats=document.querySelector('.stats'),statsR=stats?stats.innerHTML:'';
+const sw=document.createElement('div');sw.className='mode-switch';sw.setAttribute('role','group');sw.setAttribute('aria-label','Chế độ bản đồ');
+sw.innerHTML='<button type="button" data-m="res" aria-pressed="true">Nghiên cứu</button><button type="button" data-m="prog" aria-pressed="false">Thạc sĩ / PhD</button>';
+const mapBox=document.querySelector('#map').closest('section')||document.querySelector('#map').parentElement;mapBox.insertAdjacentElement('beforebegin',sw);
+const pl=document.createElement('p');pl.className='legend-row only-prog';pl.innerHTML='<span><i class="k-full"></i>Thạc sĩ</span><span><i class="k-insp"></i>PhD vào thẳng</span><span><i class="k-partial"></i>Cả hai</span>';const cl=document.querySelector('#city-legend');if(cl)cl.insertAdjacentElement('afterend',pl);
+const panel=document.querySelector('#city-panel');const note=document.createElement('p');note.className='prog-note only-prog';note.textContent='Học phí, hạn nộp và học bổng thay đổi theo từng năm — luôn kiểm tra lại trên trang chính thức của chương trình. "Chưa rõ" nghĩa là trang chính thức không nêu hoặc chưa tìm thấy. Mục gắn nhãn "Bổ sung" do tìm trên trang chính thức, cần người kiểm tra lại.';panel.insertAdjacentElement('afterend',note);
+const legendSpans=[...document.querySelectorAll('.map-legend span, .map-legend li')];
+const legR=legendSpans.map(s=>s.innerHTML);
+function setMode(m,keep){
+ root.dataset.mode=m;sw.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===m)));
+ for(const k of Object.keys(countryData))delete countryData[k];Object.assign(countryData,m==='prog'?PC:RES);
+ document.querySelectorAll('#map .country').forEach(p=>{const has=!!countryData[p.dataset.code]||p.dataset.code==='PRK';p.classList.toggle('has-data',has)});
+ if(h1)h1.innerHTML=m==='prog'?h1R.replace('nghiên cứu','chương trình thạc sĩ / PhD'):h1R;
+ if(lead)lead.textContent=m==='prog'?'Các nước tô xanh có chương trình thạc sĩ (hoặc PhD vào thẳng từ cử nhân) theo hướng vật lý không gian đã được liệt kê. Bấm vào một nước để xem thành phố, trường, chương trình, học phí / tài trợ, hạn nộp và học bổng.':leadR;
+ if(stats){if(m==='prog'){const P=Object.values(ns).filter(p=>p.sites.some(s=>PC[s.country])),schools=new Set(P.flatMap(p=>p.sites.filter(s=>s.country&&PC[s.country]).map(s=>s.institution)));stats.innerHTML=[[Object.keys(PC).length,'quốc gia'],[P.length,'chương trình'],[schools.size,'trường'],[P.filter(p=>p.scholarships&&p.scholarships.length).length,'có học bổng']].map(([n,l])=>`<li><b>${n.toLocaleString('vi')}</b><span>${l}</span></li>`).join('')}else stats.innerHTML=statsR}
+ legendSpans.forEach((s,i)=>{s.innerHTML=m==='prog'?legR[i].replace('Đã có dữ liệu','Có chương trình').replace('Chưa làm','Chưa có / chưa tìm'):legR[i]});
+ document.querySelectorAll('.region-nav a').forEach(a=>{const u=a.getAttribute('href').split('?')[0];a.setAttribute('href',m==='prog'?u+'?mode=prog':u)});
+ try{const u=new URL(location.href);if(m==='prog')u.searchParams.set('mode','prog');else u.searchParams.delete('mode');history.replaceState(null,'',u)}catch(e){}
+ const sel=document.querySelector('#map .country[aria-pressed="true"]');
+ if(sel&&!keep){sel.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+}
+sw.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m)});
+const _list=listCities;listCities=function(country){_list(country);if(root.dataset.mode!=='prog')return;const t=document.querySelector('#city-list .city-list-title');if(t){const n=country.cities.length,p=new Set(country.cities.flatMap(c=>c.progs.map(x=>x.id))).size;t.textContent=n+' thành phố, '+p+' chương trình — bấm vào một thành phố để xem chi tiết'}};
+const mk=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const link=(t,u)=>{const a=mk('a',t);a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a};
+const _sel=selectCity;selectCity=function(city,marker,country){
+ if(root.dataset.mode!=='prog')return _sel(city,marker,country);
+ const keep=city.institutions;city.institutions=[];_sel(city,marker,country);city.institutions=keep;
+ const list=document.querySelector('#institutions');list.replaceChildren();
+ city.progs.forEach(x=>{const p=ns[x.id];if(!p)return;const li=mk('li'),d=mk('details',null,'institution prog-card'),s=mk('summary');
+  s.append(document.createTextNode(p.name));s.append(mk('span',x.institution+(ROLE[x.role]?' · '+ROLE[x.role]:'')+' · '+p.degree,'prog-where'));d.append(s);
+  const body=mk('div',null,'institution-body');
+  const tags=mk('div',null,'prog-tags');tags.append(mk('span',SCOPE[p.scope]||p.scope));(p.fields||[]).forEach(f=>tags.append(mk('span',FIELD[f]||f)));tags.append(mk('span',p.origin==='added'?'Bổ sung':'Từ dữ liệu HEO',p.origin==='added'?'origin-added':''));body.append(tags);
+  body.append(mk('p',p.summary,'prog-summary'));
+  const dl=mk('dl',null,'prog-facts');const row=(k,v)=>{dl.append(mk('dt',k));const dd=mk('dd');if(typeof v==='string')dd.textContent=v;else dd.append(v);dl.append(dd)};
+  if(p.track)row('Parcours',p.track);row('Bằng',p.degree);row('Thời lượng',p.duration);row('Ngôn ngữ',p.language);if(p.gre)row('GRE',p.gre);if(p.english)row('Tiếng Anh',p.english);row(p.scope==='phd'?'Tài trợ / học phí':'Học phí',p.tuition);row('Hạn nộp',p.deadline);
+  if(p.scholarships&&p.scholarships.length){const ul=mk('ul');p.scholarships.forEach(sc=>{const li2=mk('li');li2.append(link(sc.name,sc.url));if(sc.amount)li2.append(document.createTextNode(' — '+sc.amount));ul.append(li2)});row('Học bổng',ul)}else row('Học bổng','Chưa tìm thấy học bổng riêng của chương trình');
+  {const ul=mk('ul');p.sites.forEach(st=>ul.append(mk('li',st.institution+' — '+st.city+(st.country!==country.country?' ('+st.country+')':'')+(ROLE[st.role]?' · '+ROLE[st.role]:''))));row('Nơi học',ul)}
+  {const sp=mk('span');sp.append(link('Trang chương trình',p.url));p.sources.filter(u=>u!==p.url).forEach((u,i)=>{sp.append(document.createTextNode(' · '));sp.append(link('Nguồn '+(i+2),u))});row('Nguồn',sp)}
+  if(p.scope==='phd'&&RES[country.country]&&RES[country.country].cities.some(c=>c.id===city.id)){const b=mk('button','Xem nhóm nghiên cứu vật lý không gian ở '+city.city+' →','link-button');b.type='button';b.addEventListener('click',()=>{setMode('res');setTimeout(()=>{const c=document.querySelector('.city-chip[data-city="'+city.id+'"]');if(c)c.click()},120)});body.append(mk('p',null,'cross-link'));body.lastChild.append(b)}
+  body.append(dl);d.append(body);li.append(d);list.append(li)});
+ const n=city.progs.length;document.querySelector('#city-name').textContent=city.city+' — '+n+' chương trình';
+};
+if(new URLSearchParams(location.search).get('mode')==='prog')setMode('prog',true);
+})();
+</script>

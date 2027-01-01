@@ -1,0 +1,45 @@
+@inst UCLA — Space physics (EPSS & AOS)
+city: los_angeles
+type: university
+url: https://space.ucla.edu/
+research: Magnetospheric physics (THEMIS/ARTEMIS, ELFIN), radiation belts & machine learning, solar physics (Marco Velli, Parker Solar Probe), planetary magnetism, ionosphere & geospace (AMISR).
+coverage: full
+structure: Space physics trải qua Department of Earth, Planetary, and Space Sciences (EPSS), Department of Atmospheric and Oceanic Sciences (AOS) và Physics & Astronomy; UCLA SPACE Institute.
+structureUrl: https://space.ucla.edu/leadership
+scope: Danh sách faculty Space Physics của EPSS và trang Space Physics của AOS (gồm researcher, postdoc, PhD).
+
+#unit EPSS — Faculty in Space Physics
+parent: EPSS
+topics: Magnetospheric physics, Solar physics, Planetary space physics
+url: https://epss.ucla.edu/space-physics/
+src: https://epss.ucla.edu/space-physics/
+p: Vassilis Angelopoulos | Professor
+p: Hao Cao | Assistant Professor
+p: Marco Velli | Professor
+p: Christopher Russell | Professor Emeritus & Distinguished Research Professor
+p: Margaret Kivelson | Professor Emerita
+p: Robert McPherron | Professor Emeritus
+p: Ray Walker | Professor Emeritus
+
+#unit AOS — Space Physics
+parent: AOS
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://atmos.ucla.edu/research/space-physics/
+src: https://atmos.ucla.edu/research/space-physics/
+p: Jacob Bortnik | Professor
+p: Roger Varney | Assistant Professor
+p: Larry Lyons | Emeritus Professor
+p: Adam Kellerman | Associate Researcher
+p: Chih-Ping Wang | Researcher
+p: Heejeong Kim | Associate Project Scientist
+p: Jinxing Li | Assistant Researcher
+p: Wen Li | Associate Researcher
+p: Yukitoshi Nishimura | Associate Researcher
+p: Ning Kang | Postdoctoral Scholar
+p: Souvik Roy | Postdoctoral Scholar
+p: Cameron Petrusevski | PhD Student
+p: Dominique Stumbaugh | PhD Student
+p: Jose Espinoza Acosta | PhD Student
+p: Ryoma Matsuura | PhD Student
+p: Yizhe Zhang | PhD Student
+

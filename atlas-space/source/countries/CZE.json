@@ -1,0 +1,441 @@
+{
+ "cities": [
+  {
+   "id": "prague",
+   "city": "Prague",
+   "coordinates": [
+    14.47,
+    50.04
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Atmospheric Physics CAS — Department of Space Physics",
+     "type": "institute",
+     "research": "Waves, instabilities, wave-particle interactions trong space plasma; ionosphere & magnetosphere của Trái Đất và hành tinh; solar wind turbulence; thiết bị Solar Orbiter RPW/TDS, JUICE RPWI/LFR, TARANIS IME-HF.",
+     "url": "https://okf.ufa.cas.cz/en",
+     "coverage": "full",
+     "structure": "Department of Space Physics, Ústav fyziky atmosféry AV ČR.",
+     "structureUrl": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/",
+     "scopeNote": "Danh sách 32 người theo trang Staff; chức danh trưởng/phó bộ môn lấy từ trang lưu trữ chính thức (webarchiv.lib.cas.cz) của ufa.cas.cz.",
+     "units": [
+      {
+       "name": "Department of Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAP CAS",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ondřej Santolík",
+          "role": "Head of the Department",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Jan Souček",
+          "role": "Deputy Head of the Department",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Radka Balková",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Kateřina Barotová",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Praveen Kumar Basuvaraj",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Adam Boudouma",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Tomáš Formánek",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Benjamin Grison",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Mychajlo Hajoš",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Miroslav Hanzelka",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Petr Hellinger",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "David Herčík",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Pavel Houfek",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Samia Ijaz",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Masafumi Imai",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Jiří Jánský",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Michaela Jírová (Arnoštová)",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Petr Kašpar",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Vavřinec Kavan",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Andrea Kolínská",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Ivana Kolmašová",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Radek Lán",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Ján Mičko",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Shunsuke Miyashita",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "David Píša",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Martin Popek",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Kateřina Rosická",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Štěpán Štverák",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Koki Tachi",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Ulrich Taubenschuss",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Luděk Uhlíř",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         },
+         {
+          "name": "Jaroslav Vojta",
+          "role": "Staff (trang không ghi chức danh)",
+          "url": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ondrejov",
+   "city": "Ondřejov",
+   "coordinates": [
+    14.78,
+    49.91
+   ],
+   "institutions": [
+    {
+     "name": "Astronomical Institute of the Czech Academy of Sciences — Solar Physics Department",
+     "type": "institute",
+     "research": "Solar flares & prominences, structure of the solar atmosphere, physics of the heliosphere, solar radio astronomy (Ondřejov radiospectrographs, ALMA ARC-CZ), EST.",
+     "url": "https://asu.cas.cz/en",
+     "coverage": "full",
+     "structure": "Solar Physics Department với 4 working groups tại Ondřejov.",
+     "structureUrl": "https://asu.cas.cz/en/departments/solar-department",
+     "scopeNote": "Danh sách theo trang bộ môn.",
+     "units": [
+      {
+       "name": "Physics of solar flares and prominences",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Solar Physics Department",
+       "topics": "Solar physics",
+       "url": "https://asu.cas.cz/en/departments/solar-department",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Jurčák",
+          "role": "Department head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Jana Kašparová",
+          "role": "Deputy head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Jaroslav Dudík",
+          "role": "Group head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Arkadiusz Berlicki",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Elena Dzifčáková",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "František Fárník",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Vlastislav Feik",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Stanislav Gunár",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Petr Heinzel",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Dieter Nickeler",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Martina Pavelková",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Maciej Zapiór",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Alena Zemanová",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://asu.cas.cz/en/departments/solar-department"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Structure and physics of the solar atmosphere",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Solar Physics Department",
+       "topics": "Solar physics",
+       "url": "https://asu.cas.cz/en/departments/solar-department",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jiří Štěpán",
+          "role": "Group head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Jose Iván Campos Rozo",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Marta García Rivas",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "David Korda",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Michal Sobotka",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Michal Švanda",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://asu.cas.cz/en/departments/solar-department"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Physics of the Heliosphere",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Solar Physics Department",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather",
+       "url": "https://asu.cas.cz/en/departments/solar-department",
+       "researchers": {
+        "people": [
+         {
+          "name": "Petr Hellinger",
+          "role": "Group head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Štěpán Štverák",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Marek Vandas",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Leoš Pohl",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://asu.cas.cz/en/departments/solar-department"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Group of solar radioastronomy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Solar Physics Department",
+       "topics": "Solar physics",
+       "url": "https://asu.cas.cz/en/departments/solar-department",
+       "researchers": {
+        "people": [
+         {
+          "name": "Artem Koval",
+          "role": "Group head",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Miroslav Bárta",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Yi Chai",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Marian Karlický",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         },
+         {
+          "name": "Wenjuan Liu",
+          "role": "Scientist",
+          "url": "https://asu.cas.cz/en/departments/solar-department"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://asu.cas.cz/en/departments/solar-department"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CZE",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.ufa.cas.cz/en/institute-structure/department-of-space-physics/space-physics-staff/"
+}

@@ -1,0 +1,19 @@
+@inst Bureau of Meteorology — Australian Space Weather Forecasting Centre (ASWFC)
+city: adelaide
+type: agency
+url: https://www.sws.bom.gov.au/Main.php?CatID=10
+research: Official Australian space weather alerts & forecasts; magnetometer, ionosonde and GNSS scintillation networks (Australia/NZ/Antarctica); GIC modelling for power networks; Culgoora solar observatory.
+coverage: leaders
+structure: Space Weather Capability section; văn phòng ASWFC ở Lot Fourteen, Adelaide (trước đây là IPS Radio and Space Services).
+structureUrl: https://www.sws.bom.gov.au/Main.php?CatID=10
+scope: Người nêu trên trang BoM và báo cáo Viện Hàn lâm Khoa học Úc.
+
+#unit Space Weather Capability
+parent: Bureau of Meteorology
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Solar physics
+url: https://sws.bom.gov.au/Research
+src: https://media.bom.gov.au/releases/1189/space-weather-and-beyond
+p: Kate Brand | ASWFC Manager
+p: Richard Marshall | Senior Space Weather Scientist
+p: Zahra Bouya | Scientist, Space Weather Service
+

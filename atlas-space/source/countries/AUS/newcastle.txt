@@ -1,0 +1,20 @@
+@inst University of Newcastle — Centre for Space Physics
+city: newcastle_au
+type: university
+url: https://www.newcastle.edu.au/research/centre/csp/people
+research: ULF waves & magnetosphere–ionosphere coupling, AMPERE field-aligned currents, geomagnetically induced currents in Australian power grids, solar coronal MHD; Antarctic magnetometers, riometers, TIGER SuperDARN partner.
+coverage: full
+structure: Centre for Space Physics trong School of Information and Physical Sciences.
+structureUrl: https://www.newcastle.edu.au/research/centre/csp/people
+scope: Toàn bộ thành viên trên trang People của trung tâm.
+
+#unit Centre for Space Physics
+parent: School of Information and Physical Sciences
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Solar physics
+url: https://www.newcastle.edu.au/research/centre/csp/people
+src: https://www.newcastle.edu.au/research/centre/csp/people
+p: Colin Waters | Professor, Director
+p: David Pontin | Professor
+p: Brian Fraser | Honorary Professor / Emeritus Professor
+p: Murray Sciffer | Associate Lecturer
+

@@ -1,0 +1,23 @@
+@inst University of Alberta — Space and Plasma Physics
+city: edmonton
+type: university
+url: https://ualberta.ca/physics/research/space-physics
+research: Solar–terrestrial coupling, ULF waves và Van Allen radiation belts (CARISMA magnetometers), wave-particle interactions, kinetic plasma simulation, ML cho space physics.
+coverage: full
+structure: Department of Physics; nhóm Space and Plasma Physics.
+structureUrl: https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf
+scope: Danh sách theo brochure Space and Plasma Physics 2026 (gồm cả theoretical plasma).
+
+#unit Space and Plasma Physics
+parent: Department of Physics
+topics: Magnetospheric physics, Space plasma & space weather, Planetary space physics
+url: https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf
+src: https://www.ualberta.ca/en/physics/media-library/research-brochures/space_web_2026.pdf
+p: Ian Mann | Professor (Experimental & Theoretical Space Physics)
+p: Abigail Azari | Assistant Professor (Space Physics, Planetary Science, Machine Learning)
+p: Yangyang Shen | Assistant Professor (Space Plasma Physics & Space Weather)
+p: Richard Sydora | Professor (reconnection, particle acceleration, kinetic simulation)
+p: Wojciech Rozmus | Professor (Theoretical & Computational Plasma Physics)
+p: Darcy Cordell | Adjunct Professor
+p: Andy Kale | Faculty Service Officer
+

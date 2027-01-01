@@ -1,0 +1,17 @@
+@inst Physical Research Laboratory (PRL)
+city: ahmedabad
+type: institute
+url: https://www.prl.res.in/
+research: Space & Atmospheric Sciences, Solar Physics (Udaipur Solar Observatory), planetary science (PLANEX), Sun–Earth connection.
+coverage: limited
+structure: Đơn vị tự trị của Department of Space; các division Solar physics, Planetary sciences, Space & Atmospheric sciences.
+structureUrl: https://www.isro.gov.in/ISRO_EN/PRL.html
+scope: Chỉ giám đốc; chưa có danh sách division (xem CAN_XU_LY).
+
+#unit PRL leadership
+parent: Department of Space
+topics: Solar physics, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.isro.gov.in/ISRO_EN/PRL.html
+src: https://www.isro.gov.in/ISRO_EN/PRL.html
+p: Anil Bhardwaj | Director
+

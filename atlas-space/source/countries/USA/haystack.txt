@@ -1,0 +1,18 @@
+@inst MIT Haystack Observatory — Atmospheric and Geospace Sciences
+city: westford
+type: institute
+url: https://www.haystack.mit.edu/geospace/geospace-and-atmospheric-science
+research: Millstone Hill incoherent scatter radar (Millstone Hill Geospace Facility), GNSS TEC & Madrigal database, plasmasphere–ionosphere coupling, AERO smallsat mission.
+coverage: leaders
+structure: Nhóm Atmospheric and Geospace Sciences của MIT Haystack.
+structureUrl: https://www.haystack.mit.edu/haystack-directory
+scope: Người có trang researcher chính thức.
+
+#unit Atmospheric and Geospace Sciences
+parent: MIT Haystack Observatory
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.haystack.mit.edu/geospace/geospace-and-atmospheric-science
+src: https://www.haystack.mit.edu/researcher/philip-j-erickson
+p: Philip J. Erickson | Director; Principal Research Scientist (group lead)
+p: Anthea J. Coster | Assistant Director; Principal Research Scientist
+

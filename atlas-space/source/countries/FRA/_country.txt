@@ -1,0 +1,10 @@
+@country FRA
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://lpp.ip-paris.fr/en/node/112
+@city palaiseau | Palaiseau | 2.21, 48.71
+@city orleans | Orléans | 1.9, 47.84
+@city toulouse | Toulouse | 1.48, 43.56
+@city guyancourt | Guyancourt | 2.07, 48.77
+@city meudon | Meudon | 2.23, 48.8 | -8, 4

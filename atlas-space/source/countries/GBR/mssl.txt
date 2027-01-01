@@ -1,0 +1,36 @@
+@inst UCL Mullard Space Science Laboratory (MSSL)
+city: holmbury
+type: university
+url: https://www.ucl.ac.uk/mathematical-physical-sciences/mssl
+research: Space plasma physics (solar wind, magnetosphere; SWA trên Solar Orbiter, PEACE trên Cluster, SMILE) và solar physics (flares, CMEs, EUV spectroscopy).
+coverage: partial
+structure: UCL Department of Space and Climate Physics tại Holmbury St Mary (Surrey); các science groups Space Plasma Physics và Solar Physics.
+structureUrl: https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people
+scope: Academic và research staff của hai nhóm theo bảng nhân sự MSSL; chưa gồm nghiên cứu sinh.
+
+#unit Space Plasma Physics
+parent: MSSL
+topics: Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics
+url: https://www.ucl.ac.uk/mathematical-physical-sciences/space-plasma-physics
+src: https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff
+p: Daniel Verscharen | Group Lead
+p: Andrew Fazakerley | Professor
+p: Chris Owen | Professor
+p: Colin Forsyth | Lecturer
+p: Georgios Nicolaou | Lecturer
+p: Andrei Samsonov | Research staff
+p: Natalia Zambrana Prado | Research staff (Space Plasma Physics / Solar Physics)
+
+#unit Solar Physics
+parent: MSSL
+topics: Solar physics
+url: https://www.ucl.ac.uk/mssl/research/solar-system/solar-physics/solar-physics-research
+src: https://www.ucl.ac.uk/mathematical-physical-sciences/mssl/about-mssl/people/academic-and-teaching-staff
+p: Sarah Matthews | Professor, Group Lead
+p: Lucie Green | Professor
+p: Hamish Reid | Lecturer
+p: Daniel Ryan | Lecturer
+p: Lidia van Driel-Gesztelyi | Professor Emeritus
+p: Deborah Baker | Research staff
+p: Alexander James | Research staff
+

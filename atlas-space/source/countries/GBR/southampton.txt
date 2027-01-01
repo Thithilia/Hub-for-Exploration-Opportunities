@@ -1,0 +1,19 @@
+@inst University of Southampton — Space Environment Physics Group
+city: southampton
+type: university
+url: https://www.phys.soton.ac.uk/news/6802
+research: Natural space environment từ solar wind tới thượng tầng khí quyển Trái Đất và hành tinh: aurora, magnetosphere, shocks trong space plasma.
+coverage: leaders
+structure: Nhóm thuộc Astronomy group, School of Physics & Astronomy.
+structureUrl: https://www.southampton.ac.uk/~rcf2c13/
+scope: Trang thành viên space.soton.ac.uk bị chặn (BotStopper) – chỉ ghi người nêu trên trang chính thức khác của trường.
+
+#unit Space Environment Physics
+parent: School of Physics & Astronomy
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.phys.soton.ac.uk/news/6802
+src: https://www.southampton.ac.uk/~rcf2c13/
+p: Robert Fear | Principal Research Fellow, Head of group
+p: Daniel Whiter | Lecturer in Space Physics
+p: Imogen Gingell | Royal Society University Research Fellow
+

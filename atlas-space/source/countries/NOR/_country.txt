@@ -1,0 +1,8 @@
+@country NOR
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.uib.no/en/research/research-groups/space-physics
+@city oslo | Oslo | 10.72, 59.94
+@city bergen | Bergen | 5.32, 60.38
+@city tromso | Tromsø | 18.96, 69.65

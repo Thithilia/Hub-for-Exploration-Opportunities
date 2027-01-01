@@ -1,0 +1,6 @@
+@country THA
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf
+@city salaya | Salaya (Nakhon Pathom) | 100.32, 13.79

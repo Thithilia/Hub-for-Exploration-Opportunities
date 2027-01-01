@@ -1,0 +1,20 @@
+@inst University of Saskatchewan — Institute of Space and Atmospheric Studies (ISAS)
+city: saskatoon
+type: university
+url: https://artsandscience.usask.ca/physics/research/groups/isas.php
+research: SuperDARN Canada (HF radar), ionosphere–magnetosphere electrodynamics, plasma measurements từ vệ tinh và mặt đất, space weather & aurora; ngoài ra atmospheric remote sensing (OSIRIS).
+coverage: partial
+structure: Viện STP & atmospheric science lớn nhất Canada, Department of Physics and Engineering Physics; ~40 người.
+structureUrl: https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php
+scope: Chỉ các giáo sư ISAS làm space physics (bỏ nhóm atmospheric).
+
+#unit Space physics (SuperDARN & ionosphere)
+parent: Department of Physics and Engineering Physics
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php
+src: https://artsandscience.usask.ca/physics/research/atmospheric-and-space-physics.php
+p: Kathryn McWilliams | Professor (SuperDARN)
+p: Glenn Hussey | Professor (near-Earth space environment)
+p: Sasha Koustov | Professor (ionospheric electrodynamics)
+p: Daniel Billett | Assistant Professor
+

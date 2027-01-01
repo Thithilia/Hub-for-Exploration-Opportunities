@@ -1,0 +1,18 @@
+@inst KTH Royal Institute of Technology — Space and Plasma Physics
+city: stockholm
+type: university
+url: https://www.kth.se/ee/spp
+research: Ionospheres và magnetospheres của Trái Đất và các hành tinh, solar wind, môi trường quanh sao chổi và vệ tinh hành tinh; phần cứng cho MMS, JUICE, tên lửa đo đạc.
+coverage: leaders
+structure: Division of Space and Plasma Physics, nay thuộc Department of Electromagnetics and Plasma Physics (School of EECS); danh bạ chung lẫn với nhóm fusion nên chỉ ghi lãnh đạo.
+structureUrl: https://www.kth.se/ee/spp/about/contact-1.740984
+scope: Chỉ trưởng / phó division theo trang Contact và giảng viên nêu trong tin của division.
+
+#unit Space and Plasma Physics
+parent: KTH
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.kth.se/ee/spp
+src: https://www.kth.se/ee/spp/about/contact-1.740984
+p: Anita Kullen | Associate Professor, Head of Division
+p: Tomas Karlsson | Professor, Deputy Head of Division
+p: Lorenz Roth | Associate Professor

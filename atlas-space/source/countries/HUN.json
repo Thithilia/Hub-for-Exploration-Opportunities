@@ -1,0 +1,165 @@
+{
+ "cities": [
+  {
+   "id": "budapest",
+   "city": "Budapest",
+   "coordinates": [
+    19.04,
+    47.5
+   ],
+   "institutions": [
+    {
+     "name": "HUN-REN Wigner Research Centre for Physics — RMI Space Physics Department",
+     "type": "institute",
+     "research": "Interplanetary space, solar wind, cometary & planetary plasma (Rosetta, Cassini, BepiColombo, Comet Interceptor), magnetosphere simulation.",
+     "url": "https://wigner.hu/en/deppages/uo",
+     "coverage": "full",
+     "structure": "Space Physics Department của Institute for Particle and Nuclear Physics (RMI), Wigner RCP.",
+     "structureUrl": "https://wigner.hu/en/deppages/uo",
+     "scopeNote": "Space Physics Research Group theo trang phòng; chưa gồm nhóm Space Technology.",
+     "units": [
+      {
+       "name": "Space Physics Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RMI",
+       "topics": "Heliosphere & solar wind, Planetary space physics, Space plasma & space weather, Magnetospheric physics",
+       "url": "https://wigner.hu/en/deppages/uo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zoltán Németh",
+          "role": "Department leader, senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Gábor Facskó",
+          "role": "Senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Antal Juhász",
+          "role": "Senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Péter Gábor Kovács",
+          "role": "Senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Zsófia Bebesi",
+          "role": "Senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Andrea Opitz",
+          "role": "Senior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Ákos Madár",
+          "role": "Research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Teodóra Heim",
+          "role": "PhD student, junior research fellow",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Géza Erdős",
+          "role": "Scientific advisor (retired)",
+          "url": "https://wigner.hu/en/deppages/uo"
+         },
+         {
+          "name": "Sándor Szalai",
+          "role": "Professor emeritus",
+          "url": "https://wigner.hu/en/deppages/uo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wigner.hu/en/deppages/uo"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sopron",
+   "city": "Sopron",
+   "coordinates": [
+    16.59,
+    47.68
+   ],
+   "institutions": [
+    {
+     "name": "HUN-REN Institute of Earth Physics and Space Science (EPSS)",
+     "type": "institute",
+     "research": "Space plasma và near-Earth processes: plasmasphere (whistlers), ionosphere, geomagnetic observatory (Nagycenk), Swarm DISC space weather products cho ESA.",
+     "url": "https://epss.hun-ren.hu/en/research/research-themes/space-plasma-and-near-earth-processes/",
+     "coverage": "leaders",
+     "structure": "Viện HUN-REN tại Sopron; hợp tác với ELTE Space Research Group (Budapest).",
+     "structureUrl": "https://real-j.mtak.hu/28618/1/GOR2024.pdf",
+     "scopeNote": "Chỉ tác giả báo cáo quan trắc và nhà nghiên cứu nêu trong tin chính thức.",
+     "units": [
+      {
+       "name": "Space plasma & near-Earth processes",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EPSS",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://epss.hun-ren.hu/en/research/research-themes/space-plasma-and-near-earth-processes/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Balázs Heilig",
+          "role": "Researcher (geomagnetic observatory)",
+          "url": "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+         },
+         {
+          "name": "Árpád Kis",
+          "role": "Researcher",
+          "url": "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+         },
+         {
+          "name": "István Lemperger",
+          "role": "Researcher",
+          "url": "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+         },
+         {
+          "name": "János Lichtenberger",
+          "role": "Researcher (HUN-REN–ELTE Space Research Group)",
+          "url": "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+         },
+         {
+          "name": "Tamás Bozóki",
+          "role": "Research fellow (Swarm space weather products)",
+          "url": "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://real-j.mtak.hu/28618/1/GOR2024.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "HUN",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://wigner.hu/en/deppages/uo"
+}

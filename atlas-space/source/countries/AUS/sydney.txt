@@ -1,0 +1,19 @@
+@inst University of Sydney — Space and Solar Physics (School of Physics)
+city: sydney
+type: university
+url: https://www.sydney.edu.au/science/schools/school-of-physics/research/space-and-solar-physics.html
+research: Plasma waves & radio emissions (solar type II/III bursts, foreshocks, outer heliosphere), solar flares & magnetic fields, space weather; co-investigator on PUNCH and TRACERS; CUAVA CubeSat centre.
+coverage: leaders
+structure: Nhóm Space and Solar Physics thuộc School of Physics.
+structureUrl: https://www.sydney.edu.au/science/schools/school-of-physics/research.html
+scope: Key researchers theo trang School of Physics.
+
+#unit Space and solar physics
+parent: School of Physics
+topics: Space plasma & space weather, Solar physics, Heliosphere & solar wind
+url: https://www.sydney.edu.au/science/schools/school-of-physics/research/space-and-solar-physics.html
+src: https://www.sydney.edu.au/science/schools/school-of-physics/research/space-and-solar-physics.html
+p: Iver Cairns | Professor of Space Physics, Director CUAVA
+p: Michael Wheatland | Professor (solar physics)
+p: Don Melrose | Professor (plasma astrophysics)
+

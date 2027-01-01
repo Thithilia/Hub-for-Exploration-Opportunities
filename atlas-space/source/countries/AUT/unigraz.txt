@@ -1,0 +1,28 @@
+@inst University of Graz — Heliospheric Physics Research Group (HPRG)
+city: graz
+type: university
+url: https://swe.uni-graz.at/index.php/team-contact
+research: Coronal mass ejections, CME propagation, high-speed solar wind streams, solar modulation of galactic cosmic rays, preconditioning và LEO satellite drag; ESA space safety services.
+coverage: full
+structure: Institute of Physics, University of Graz.
+structureUrl: https://swe.uni-graz.at/index.php/team-contact
+scope: Danh sách theo trang Team & Contact.
+
+#unit Heliospheric Physics Research Group
+parent: Institute of Physics
+topics: Heliosphere & solar wind, Solar physics
+url: https://swe.uni-graz.at/index.php/team-contact
+src: https://swe.uni-graz.at/index.php/team-contact
+p: Manuela Temmer | Principal Investigator
+p: Yara De Leo | Post-Doc
+p: Barbara Süsser-Rechberger | Post-Doc
+p: Lukas Höfig | PhD student
+p: Daniel Milosic | PhD student
+p: Georg Blüthner | PhD student
+p: Xiao Zhang | PhD Student (external)
+p: Thomas Fandl | Master student
+p: Felix Matauschek | Master student
+p: Alexander Scheicher | Master student
+p: Roland Maderbacher | Technical support
+p: Klaus Huber | Technical support
+

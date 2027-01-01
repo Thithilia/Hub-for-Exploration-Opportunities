@@ -1,0 +1,18 @@
+@inst York University — Centre for Research in Earth and Space Science (CRESS)
+city: toronto
+type: university
+url: https://lassonde.yorku.ca/cress/
+research: Upper-atmosphere airglow & aurora, space instrumentation (WINDII on UARS, Spatial Heterodyne Spectroscopy CubeSat), upper atmosphere modeling, planetary science.
+coverage: leaders
+structure: CRESS thuộc Lassonde School of Engineering (Department of Earth and Space Science and Engineering).
+structureUrl: https://lassonde.yorku.ca/cress/?p=13
+scope: Người có trang chính thức liên quan đến upper atmosphere.
+
+#unit Upper atmosphere & space instrumentation
+parent: Lassonde School of Engineering
+topics: Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://lassonde.yorku.ca/users/gordon
+src: https://lassonde.yorku.ca/users/gordon
+p: Gordon Shepherd | Distinguished Research Professor Emeritus (airglow, aurora, WINDII PI)
+p: John Moores | Associate Professor, Associate Dean Research & Graduate Studies (planetary atmospheres)
+

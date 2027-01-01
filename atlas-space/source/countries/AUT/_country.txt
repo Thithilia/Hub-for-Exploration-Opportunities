@@ -1,0 +1,6 @@
+@country AUT
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics
+@city graz | Graz | 15.44, 47.07

@@ -1,0 +1,25 @@
+@inst University of Arizona — Lunar and Planetary Laboratory, Solar and Heliospheric Research Group
+city: tucson
+type: university
+url: https://www.lpl.arizona.edu/giacalone/people
+research: Cosmic-ray & solar energetic particle acceleration/transport theory, solar wind turbulence & kinetic physics, Parker Solar Probe, IMAP, Voyager.
+coverage: partial
+structure: Nhóm Solar and Heliospheric Research trong Lunar and Planetary Laboratory / Department of Planetary Sciences.
+structureUrl: https://www.lpl.arizona.edu/research/heliophysics
+scope: Nhân sự khoa học trên trang nhóm (không tính học viên).
+
+#unit Solar and Heliospheric Research Group
+parent: LPL
+topics: Heliosphere & solar wind, Space plasma & space weather, Solar physics
+url: https://www.lpl.arizona.edu/giacalone/people
+src: https://www.lpl.arizona.edu/research/heliophysics
+p: Joe Giacalone | Professor
+p: Kristopher Klein | Associate Professor
+p: Walter Harris | Professor
+p: Jozsef Kota | Senior Research Scientist
+p: Federico Fraschetti | Research Scientist/Associate Staff Scientist
+p: Jason Corliss | Research Scientist/Senior Staff Scientist
+p: Ashraf Moradi | Postdoctoral Researcher
+p: Marcia Neugebauer | DCC Visiting Research Scientist
+p: J. R. (Randy) Jokipii | Regents Professor Emeritus
+

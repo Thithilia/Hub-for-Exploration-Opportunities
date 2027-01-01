@@ -1,0 +1,70 @@
+{
+ "cities": [
+  {
+   "id": "lyngby",
+   "city": "Kongens Lyngby",
+   "coordinates": [
+    12.52,
+    55.79
+   ],
+   "institutions": [
+    {
+     "name": "DTU Space — Geomagnetism and Geospace",
+     "type": "university",
+     "research": "Geomagnetic field từ vệ tinh (Swarm — DTU dẫn dắt hợp tác quốc tế), magnetometer Greenland, space weather (ESA Space Weather Service Network, SWADO), solar wind structures và cảnh báo geomagnetic storms (AWARE).",
+     "url": "https://space.dtu.dk/english/research-divisions/geomagnetism-and-geospace",
+     "coverage": "leaders",
+     "structure": "Division Geomagnetism and Geospace (~30 người) của DTU Space; nhóm Solar Wind and Planetary Interactions.",
+     "structureUrl": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees",
+     "scopeNote": "Danh sách nhân viên phân trang và phần lớn làm geomagnetism lõi Trái Đất; chỉ ghi lãnh đạo và nhà nghiên cứu space weather.",
+     "units": [
+      {
+       "name": "Geomagnetism and Geospace",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind",
+       "url": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nils Olsen",
+          "role": "Professor and Head of Geomagnetism and Geospace",
+          "url": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+         },
+         {
+          "name": "Chris Finlay",
+          "role": "Professor",
+          "url": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+         },
+         {
+          "name": "Susanne Vennerstrøm",
+          "role": "Senior Researcher Emerita (Solar Wind and Planetary Interactions)",
+          "url": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+         },
+         {
+          "name": "Clemens Kloss",
+          "role": "Postdoc",
+          "url": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "DNK",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees"
+}

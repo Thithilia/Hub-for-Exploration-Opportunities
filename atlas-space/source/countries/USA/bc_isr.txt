@@ -1,0 +1,20 @@
+@inst Boston College — Institute for Scientific Research (ISR)
+city: newton_ma
+type: institute
+url: https://www.bc.edu/bc-web/research/sites/institute-for-scientific-research.html
+research: Ionospheric scintillation & GNSS space weather (SPARTA NASA Space Weather Center of Excellence), ionospheric studies, SCOSTEP secretariat.
+coverage: leaders
+structure: Viện nghiên cứu có tài trợ lớn nhất của Boston College (văn phòng Newton, MA).
+structureUrl: https://www.bc.edu/bc-web/research/sites/institute-for-scientific-research/people/profiles.html
+scope: Người nêu trong tin chính thức BC/ISR; trang Profiles không trích được danh sách.
+
+#unit ISR space weather
+parent: Boston College
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html
+src: https://www.bc.edu/content/bc-web/sites/bc-news/articles/2023/fall/nasa-taps-bc-researchers-to-lead-space-weather-center.html
+p: Keith Groves | Associate Director (Interim Director 2023), SPARTA PI
+p: Rezy Pradipta | Researcher
+p: Dima Paznukhov | Researcher
+p: Charles (Chuck) Rino | Researcher
+

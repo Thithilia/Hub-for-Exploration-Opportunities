@@ -1,0 +1,665 @@
+{
+ "cities": [
+  {
+   "id": "goettingen",
+   "city": "Göttingen",
+   "coordinates": [
+    9.93,
+    51.53
+   ],
+   "institutions": [
+    {
+     "name": "Max Planck Institute for Solar System Research (MPS)",
+     "type": "institute",
+     "research": "Department Sun and Heliosphere: solar lower atmosphere & magnetism, solar & stellar coronae, MHD; Solar Orbiter (SO/PHI, EUI, SPICE), Sunrise III, solar irradiance.",
+     "url": "https://www.mps.mpg.de/",
+     "coverage": "full",
+     "structure": "Ba department: Sun and Heliosphere (Dir. Sami K. Solanki), Solar and Stellar Interiors, Planetary Science; IMPRS for Solar System Science (Göttingen/TU Braunschweig).",
+     "structureUrl": "https://www.mps.mpg.de/solar-physics/staff",
+     "scopeNote": "Toàn bộ thành viên Department Sun and Heliosphere theo staff directory (bỏ trợ lý hành chính); chưa gồm Solar and Stellar Interiors.",
+     "units": [
+      {
+       "name": "Department Sun and Heliosphere",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "MPS",
+       "topics": "Solar physics, Heliosphere & solar wind",
+       "url": "https://www.mps.mpg.de/solar-physics/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Regina Aznar Cuadrado",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Melani Bergmann",
+          "role": "Technician",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Tanayveer Bhatia",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Kamlesh Bora",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Dennis Busse",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Daniele Calchetti",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Robert Cameron",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Juan Sebastian Castellanos Duran",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Sanghita Chandra",
+          "role": "PhD graduate (wrap-up phase)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Theodosios Chatzistergos",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Yajie Chen",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Lakshmi Pradeep Chitta",
+          "role": "Research Group Leader",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Antoine Dolliou",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Rainer Enge",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Alex Feller",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Achim Gandorfer",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Dietmar Germerott",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Frank Giessmann",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Bianca Grauf",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Lucas Guerrero",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Edvarda Harnes",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Klaus Heerlein",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Johann Hirzberger",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Emre Isik",
+          "role": "Guest Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "David Ivens",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Michael Johnson",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Arjun Kannan",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Rosa Keers",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Martin Kolleck",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Aron Kramer",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Aswathi Krishnan Kutty",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Natalie Krivova",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Andreas Lagg",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Xiang Li",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Xiaohong Li",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Philipp Löschl",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Maria Madjarska",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Sabrina Meyer",
+          "role": "Technician",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Maria Mühlhaus",
+          "role": "Staff (chức danh không ghi)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Marc Ferenc Müller",
+          "role": "Technician",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Vasantharaju Naganna",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Smitha Narayanamurthy",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Nawin Ngampoopun",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Jonathan Nölke",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Michiel van Noort",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Patrick Alexander Ondratschek",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Maria Belen Pedreros",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Hardi Peter",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Abhas Pradhan",
+          "role": "PhD graduate (wrap-up phase)",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Bhinva Ram",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Tino Riethmüller",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Mario Roco Moraleda",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Markus Rombold",
+          "role": "Engineer",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Wenzhi Ruan",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Sonja Schuh",
+          "role": "Scientist, IMPRS Scientific Coordinator",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Udo Schühle",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Alexander Shapiro",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Kunal Hardeep Singh",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Sami Solanki",
+          "role": "Director",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Johannes Stecker",
+          "role": "Research Coordinator",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Duresa Temaj",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Luca Teriaca",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Artem Ulyanov",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Gherardo Valori",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Johannes Weßling",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Joachim Woch",
+          "role": "Scientist",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Ajay Kumar Yadav",
+          "role": "PhD student",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         },
+         {
+          "name": "Lisa-Marie Zeßner-Ondratschek",
+          "role": "Postdoc",
+          "url": "https://www.mps.mpg.de/solar-physics/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mps.mpg.de/solar-physics/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "potsdam",
+   "city": "Potsdam",
+   "coordinates": [
+    13.06,
+    52.39
+   ],
+   "institutions": [
+    {
+     "name": "GFZ Helmholtz Centre for Geosciences — Space Physics and Space Weather",
+     "type": "institute",
+     "research": "Radiation belts (VERB code), ring current, data assimilation, plasmasphere forecast, Kp/Hp indices và space weather forecasts.",
+     "url": "https://www.gfz.de/en/section/space-physics-and-space-weather",
+     "coverage": "full",
+     "structure": "Section 1.5 Space Physics and Space Weather (trước là 2.7); phối hợp với Section Geomagnetism (Niemegk).",
+     "structureUrl": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff",
+     "scopeNote": "Danh sách nhân sự section theo trang Staff.",
+     "units": [
+      {
+       "name": "Section 1.5 Space Physics and Space Weather",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "GFZ",
+       "topics": "Magnetospheric physics, Space plasma & space weather, Ionosphere, thermosphere & aurora",
+       "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yuri Shprits",
+          "role": "Head of Section, Professor (University of Potsdam)",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Artem Smirnov",
+          "role": "Junior Professor",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Nicole Burdanowitz",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Huiting Feng",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Haobo Fu",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Bernhard Haas",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Xingzhi Lyu",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Danielle Kaori Nakashima",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Sadaf Shahsavani",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Dedong Wang",
+          "role": "Scientist",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Sahil Jhawar",
+          "role": "Researcher (M.Sc.)",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Kuan-Yu Ke",
+          "role": "Researcher (M.Sc.)",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Katja Stoll",
+          "role": "Researcher (M.Sc.)",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Daniel Collin",
+          "role": "PhD student",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Yijuan Liu",
+          "role": "PhD student",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Alwin Roy",
+          "role": "PhD student",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         },
+         {
+          "name": "Parvathy Santhini",
+          "role": "PhD student",
+          "url": "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gfz.de/en/section/space-physics-and-space-weather/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "braunschweig",
+   "city": "Braunschweig",
+   "coordinates": [
+    10.52,
+    52.27
+   ],
+   "institutions": [
+    {
+     "name": "TU Braunschweig — Institute of Geophysics and Extraterrestrial Physics (IGEP)",
+     "type": "university",
+     "research": "Space Physics & Space Sensorics: space plasma, magnetometers cho BepiColombo, JUICE, THEMIS; planetary magnetospheres; cometary physics.",
+     "url": "https://www.tu-braunschweig.de/en/igep",
+     "coverage": "leaders",
+     "structure": "IGEP thuộc Faculty of Electrical Engineering, Information Technology, Physics; nhóm Space Physics & Space Sensorics.",
+     "structureUrl": "https://tu-braunschweig.de/igep/institut",
+     "scopeNote": "Chỉ các giáo sư liệt kê trên trang institute; nhóm space physics do Ferdinand Plaschke đứng đầu.",
+     "units": [
+      {
+       "name": "Space Physics & Space Sensorics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IGEP",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Planetary space physics",
+       "url": "https://www.tu-braunschweig.de/en/igep/research/space-physics-space-sensorics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ferdinand Plaschke",
+          "role": "Univ.-Prof.",
+          "url": "https://tu-braunschweig.de/igep/institut"
+         },
+         {
+          "name": "Joachim Block",
+          "role": "Hon.-Prof.",
+          "url": "https://tu-braunschweig.de/igep/institut"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tu-braunschweig.de/igep/institut"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kiel",
+   "city": "Kiel",
+   "coordinates": [
+    10.12,
+    54.32
+   ],
+   "institutions": [
+    {
+     "name": "Kiel University — Extraterrestrial Physics (IEAP)",
+     "type": "university",
+     "research": "Energetic particle instruments (SOHO/EPHIN, STEREO/SEPT, Solar Orbiter EPD, MSL/RAD, Chang’e 4 LND), solar energetic particles, cosmic rays, neutron monitor database (NMDB).",
+     "url": "https://www.ieap.uni-kiel.de/et/",
+     "coverage": "leaders",
+     "structure": "Abteilung Extraterrestrische Physik, Institut für Experimentelle und Angewandte Physik.",
+     "structureUrl": "https://www.nmdb.eu/impressum/",
+     "scopeNote": "Danh sách Mitarbeiter trên trang nhóm đã cũ (chỉ viết tắt tên) nên chỉ ghi giáo sư nêu ở nguồn chính thức.",
+     "units": [
+      {
+       "name": "Extraterrestrial Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEAP",
+       "topics": "Heliosphere & solar wind, Solar physics, Planetary space physics",
+       "url": "https://www.ieap.uni-kiel.de/et/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Wimmer-Schweingruber",
+          "role": "Professor, Head",
+          "url": "https://www.nmdb.eu/impressum/"
+         },
+         {
+          "name": "Bernd Heber",
+          "role": "Professor",
+          "url": "https://www.nmdb.eu/impressum/"
+         },
+         {
+          "name": "Christian T. Steigies",
+          "role": "Scientist (NMDB)",
+          "url": "https://www.nmdb.eu/impressum/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nmdb.eu/impressum/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "neustrelitz",
+   "city": "Neustrelitz",
+   "coordinates": [
+    13.07,
+    53.36
+   ],
+   "institutions": [
+    {
+     "name": "DLR Institute for Solar-Terrestrial Physics",
+     "type": "institute",
+     "research": "Ionosphere–thermosphere–magnetosphere (ITM) system, space weather: ionospheric irregularities & scintillations, GIC, solar wind forecasting, helium lidar (HELIX), sounding rockets.",
+     "url": "https://www.dlr.de/en/so",
+     "coverage": "leaders",
+     "structure": "Viện DLR tại Neustrelitz; departments Space Weather Impacts, Space Weather Observations, Solar-Terrestrial Coupling Processes.",
+     "structureUrl": "https://www.dlr.de/en/so/about-us/the-institute",
+     "scopeNote": "Chỉ giám đốc viện.",
+     "units": [
+      {
+       "name": "Institute leadership",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather, Heliosphere & solar wind",
+       "url": "https://www.dlr.de/en/so",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jens Berdermann",
+          "role": "Professor, Director",
+          "url": "https://www.dlr.de/de/aktuelles/nachrichten/2026/dlr-beim-partnertag-des-digitalen-mv-in-neustrelitz/das-dlr-institut-fuer-solar-terrestrische-physik-betreibt-forschung-zum-weltraumwetter"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/de/aktuelles/nachrichten/2026/dlr-beim-partnertag-des-digitalen-mv-in-neustrelitz/das-dlr-institut-fuer-solar-terrestrische-physik-betreibt-forschung-zum-weltraumwetter"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "DEU",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.mps.mpg.de/solar-physics/staff"
+}

@@ -1,0 +1,6 @@
+@country BRA
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www2.inpe.br/climaespacial/portal/en/staff/
+@city sjc | São José dos Campos | -45.86, -23.21

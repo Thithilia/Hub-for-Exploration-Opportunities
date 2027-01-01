@@ -1,0 +1,23 @@
+@inst University of New Brunswick — Radio and Space Physics Laboratory (RSPL)
+city: fredericton
+type: university
+url: https://www.unb.ca/faculty-staff/directory/science-fr-physics/jayachandran-pt.html
+research: Canadian High Arctic Ionospheric Network (CHAIN: GNSS scintillation receivers, ionosondes), polar ionosphere & solar wind–magnetosphere–ionosphere coupling, E-CHAIM empirical ionosphere model, GNSS geodesy.
+coverage: partial
+structure: Radio and Space Physics Laboratory trong Department of Physics.
+structureUrl: https://cpaess.ucar.edu/print/pdf/node/26987
+scope: Thành viên RSPL theo danh sách tác giả poster 2026 (CPAESS) và trang UNB.
+
+#unit Radio and Space Physics Laboratory
+parent: Department of Physics
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://www.unb.ca/faculty-staff/directory/science-fr-physics/jayachandran-pt.html
+src: https://cpaess.ucar.edu/print/pdf/node/26987
+p: P. T. Jayachandran | Professor, CHAIN Principal Investigator
+p: Chris Watson | Research Scientist
+p: Richard B. Langley | Researcher (GNSS)
+p: Karim Meziane | Researcher
+p: Anton Kashcheyev | Researcher
+p: Alexander Koloskov | Researcher
+p: David Themens | Adjunct Professor (University of Birmingham)
+

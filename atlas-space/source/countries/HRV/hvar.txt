@@ -1,0 +1,28 @@
+@inst University of Zagreb — Hvar Observatory (Faculty of Geodesy)
+city: zagreb
+type: university
+url: https://oh.geof.unizg.hr/
+research: Solar và heliospheric physics: CMEs/ICMEs (drag-based model), solar rotation & activity, solar radio astronomy, space weather.
+coverage: full
+structure: Đơn vị của Faculty of Geodesy; văn phòng tại Zagreb, đài quan sát trên đảo Hvar.
+structureUrl: https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff
+scope: Danh sách Staff đầy đủ.
+
+#unit Hvar Observatory
+parent: Faculty of Geodesy
+topics: Solar physics, Heliosphere & solar wind
+url: https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff
+src: https://oh.geof.unizg.hr/index.php/en/about-hvar-observatory/staff
+p: Domagoj Ruždjak | Head, research associate
+p: Mateja Dumbović | Vice-head, senior research associate
+p: Roman Brajša | Scientific adviser
+p: Bojan Vršnak | Scientific adviser
+p: Davor Sudar | Scientific adviser
+p: Jaša Čalogović | Research associate
+p: Filip Matković | PostDoc
+p: Jose Ivan Campos Rozo | PostDoc
+p: Akshay Kumar Remeshan | PhD student
+p: Melike Tirnakci | PhD student
+p: Toni Visković | Technician
+p: Hrvoje Božić | Scientific adviser (retired)
+

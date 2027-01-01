@@ -1,0 +1,84 @@
+@inst Max Planck Institute for Solar System Research (MPS)
+city: goettingen
+type: institute
+url: https://www.mps.mpg.de/
+research: Department Sun and Heliosphere: solar lower atmosphere & magnetism, solar & stellar coronae, MHD; Solar Orbiter (SO/PHI, EUI, SPICE), Sunrise III, solar irradiance.
+coverage: full
+structure: Ba department: Sun and Heliosphere (Dir. Sami K. Solanki), Solar and Stellar Interiors, Planetary Science; IMPRS for Solar System Science (Göttingen/TU Braunschweig).
+structureUrl: https://www.mps.mpg.de/solar-physics/staff
+scope: Toàn bộ thành viên Department Sun and Heliosphere theo staff directory (bỏ trợ lý hành chính); chưa gồm Solar and Stellar Interiors.
+
+#unit Department Sun and Heliosphere
+parent: MPS
+topics: Solar physics, Heliosphere & solar wind
+url: https://www.mps.mpg.de/solar-physics/staff
+src: https://www.mps.mpg.de/solar-physics/staff
+p: Regina Aznar Cuadrado | Scientist
+p: Melani Bergmann | Technician
+p: Tanayveer Bhatia | Postdoc
+p: Kamlesh Bora | Postdoc
+p: Dennis Busse | Engineer
+p: Daniele Calchetti | Postdoc
+p: Robert Cameron | Scientist
+p: Juan Sebastian Castellanos Duran | Postdoc
+p: Sanghita Chandra | PhD graduate (wrap-up phase)
+p: Theodosios Chatzistergos | Scientist
+p: Yajie Chen | Staff (chức danh không ghi)
+p: Lakshmi Pradeep Chitta | Research Group Leader
+p: Antoine Dolliou | Postdoc
+p: Rainer Enge | Engineer
+p: Alex Feller | Scientist
+p: Achim Gandorfer | Scientist
+p: Dietmar Germerott | Staff (chức danh không ghi)
+p: Frank Giessmann | Staff (chức danh không ghi)
+p: Bianca Grauf | Engineer
+p: Lucas Guerrero | Engineer
+p: Edvarda Harnes | PhD student
+p: Klaus Heerlein | Engineer
+p: Johann Hirzberger | Scientist
+p: Emre Isik | Guest Scientist
+p: David Ivens | PhD student
+p: Michael Johnson | Engineer
+p: Arjun Kannan | PhD student
+p: Rosa Keers | PhD student
+p: Martin Kolleck | Staff (chức danh không ghi)
+p: Aron Kramer | Staff (chức danh không ghi)
+p: Aswathi Krishnan Kutty | PhD student
+p: Natalie Krivova | Scientist
+p: Andreas Lagg | Scientist
+p: Xiang Li | PhD student
+p: Xiaohong Li | Postdoc
+p: Philipp Löschl | Postdoc
+p: Maria Madjarska | Scientist
+p: Sabrina Meyer | Technician
+p: Maria Mühlhaus | Staff (chức danh không ghi)
+p: Marc Ferenc Müller | Technician
+p: Vasantharaju Naganna | Postdoc
+p: Smitha Narayanamurthy | Scientist
+p: Nawin Ngampoopun | Postdoc
+p: Jonathan Nölke | Postdoc
+p: Michiel van Noort | Scientist
+p: Patrick Alexander Ondratschek | Postdoc
+p: Maria Belen Pedreros | Engineer
+p: Hardi Peter | Scientist
+p: Abhas Pradhan | PhD graduate (wrap-up phase)
+p: Bhinva Ram | PhD student
+p: Tino Riethmüller | Scientist
+p: Mario Roco Moraleda | PhD student
+p: Markus Rombold | Engineer
+p: Wenzhi Ruan | Postdoc
+p: Sonja Schuh | Scientist, IMPRS Scientific Coordinator
+p: Udo Schühle | Scientist
+p: Alexander Shapiro | Scientist
+p: Kunal Hardeep Singh | PhD student
+p: Sami Solanki | Director
+p: Johannes Stecker | Research Coordinator
+p: Duresa Temaj | PhD student
+p: Luca Teriaca | Scientist
+p: Artem Ulyanov | Postdoc
+p: Gherardo Valori | Scientist
+p: Johannes Weßling | Postdoc
+p: Joachim Woch | Scientist
+p: Ajay Kumar Yadav | PhD student
+p: Lisa-Marie Zeßner-Ondratschek | Postdoc
+

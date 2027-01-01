@@ -1,0 +1,21 @@
+@inst Mahidol University — Space Physics and Energetic Particles Group
+city: salaya
+type: university
+url: https://physics.sc.mahidol.ac.th/
+research: Cosmic rays & solar energetic particles, space plasma turbulence, Princess Sirindhorn Neutron Monitor (Doi Inthanon), CubeSat payloads (SMILE, POISE trên TSC-1), Thai space weather.
+coverage: full
+structure: Department of Physics, Faculty of Science; thêm 1 postdoc, 1 kỹ sư điện tử, 5 nghiên cứu sinh.
+structureUrl: https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf
+scope: Faculty members theo bài trình bày của nhóm (2024).
+
+#unit Space Physics and Energetic Particles Group
+parent: Department of Physics
+topics: Heliosphere & solar wind, Space plasma & space weather
+url: https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf
+src: https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf
+p: David Ruffolo | Professor
+p: Alejandro Sáiz | Faculty member
+p: Warit Mitthumsiri | Faculty member
+p: Petchara Pattarakijwanich | Faculty member
+p: Kullapha Chaiwongkhot | Faculty member
+

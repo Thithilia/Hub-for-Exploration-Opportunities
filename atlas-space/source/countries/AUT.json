@@ -1,0 +1,309 @@
+{
+ "cities": [
+  {
+   "id": "graz",
+   "city": "Graz",
+   "coordinates": [
+    15.44,
+    47.07
+   ],
+   "institutions": [
+    {
+     "name": "Space Research Institute (IWF), Austrian Academy of Sciences",
+     "type": "institute",
+     "research": "Space plasma physics (MMS, Cluster, THEMIS, BepiColombo, JUICE, SMILE), magnetic reconnection, turbulence, ULF waves; planetary exospheres, atmospheric escape; space magnetometers.",
+     "url": "https://www.oeaw.ac.at/en/iwf",
+     "coverage": "full",
+     "structure": "Viện ÖAW với 8 research groups; liên quan space physics: Space Plasma Physics, Solar System Planetary Physics, Space Magnetometers.",
+     "structureUrl": "https://www.oeaw.ac.at/en/iwf/research/research-groups",
+     "scopeNote": "Toàn bộ team của hai nhóm Space Plasma Physics và Solar System Planetary Physics; nhóm Space Magnetometers chỉ có trưởng nhóm.",
+     "units": [
+      {
+       "name": "Space Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IWF",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind",
+       "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rumi Nakamura",
+          "role": "Group Leader",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Wolfgang Baumjohann",
+          "role": "Former Director, retired",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Hans Ulrich Eichelberger",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Aneesah Kamran",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Hyangpyo Kim",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Evgeny Panov",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Sohom Roy",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Daniel Schmid",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Adriana Settino",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Martin Volwerk",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Zoltan Vörös",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Seiji Zenitani",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Tielong Zhang",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Ruoxian Zhou",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Georg Blüthner",
+          "role": "PhD Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Agapitos Dovles",
+          "role": "Master Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         },
+         {
+          "name": "Yannis Marx",
+          "role": "Master Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Solar System Planetary Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IWF",
+       "topics": "Planetary space physics",
+       "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Helmut Lammer",
+          "role": "Group Leader",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Mohammed Y. Boudjada",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Günter Kargl",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Maxim Khodachenko",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Wolfgang Macher",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Ali Varsani",
+          "role": "Scientist",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Fabian Weichbold",
+          "role": "PhD Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Stephan Zivithal",
+          "role": "PhD Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         },
+         {
+          "name": "Melissa Eberhard",
+          "role": "Master Student",
+          "url": "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/institute/the-team/solar-system-planetary-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Space Magnetometers",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IWF",
+       "topics": "Space plasma & space weather",
+       "url": "https://www.oeaw.ac.at/en/iwf/research/research-groups",
+       "researchers": {
+        "people": [
+         {
+          "name": "Werner Magnes",
+          "role": "Group Leader",
+          "url": "https://www.oeaw.ac.at/en/iwf/research/research-groups"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/research/research-groups"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Graz — Heliospheric Physics Research Group (HPRG)",
+     "type": "university",
+     "research": "Coronal mass ejections, CME propagation, high-speed solar wind streams, solar modulation of galactic cosmic rays, preconditioning và LEO satellite drag; ESA space safety services.",
+     "url": "https://swe.uni-graz.at/index.php/team-contact",
+     "coverage": "full",
+     "structure": "Institute of Physics, University of Graz.",
+     "structureUrl": "https://swe.uni-graz.at/index.php/team-contact",
+     "scopeNote": "Danh sách theo trang Team & Contact.",
+     "units": [
+      {
+       "name": "Heliospheric Physics Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Physics",
+       "topics": "Heliosphere & solar wind, Solar physics",
+       "url": "https://swe.uni-graz.at/index.php/team-contact",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuela Temmer",
+          "role": "Principal Investigator",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Yara De Leo",
+          "role": "Post-Doc",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Barbara Süsser-Rechberger",
+          "role": "Post-Doc",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Lukas Höfig",
+          "role": "PhD student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Daniel Milosic",
+          "role": "PhD student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Georg Blüthner",
+          "role": "PhD student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Xiao Zhang",
+          "role": "PhD Student (external)",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Thomas Fandl",
+          "role": "Master student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Felix Matauschek",
+          "role": "Master student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Alexander Scheicher",
+          "role": "Master student",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Roland Maderbacher",
+          "role": "Technical support",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         },
+         {
+          "name": "Klaus Huber",
+          "role": "Technical support",
+          "url": "https://swe.uni-graz.at/index.php/team-contact"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://swe.uni-graz.at/index.php/team-contact"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUT",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://www.oeaw.ac.at/en/iwf/institute/the-team/space-plasma-physics"
+}

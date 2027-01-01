@@ -1,0 +1,17 @@
+@inst Shandong University (Weihai) — Institute of Space Science and Physics
+city: weihai
+type: university
+url: https://www.wh.sdu.edu.cn/
+research: Polar ionosphere & aurora, magnetosphere–ionosphere coupling, polar cap patches.
+coverage: leaders
+structure: Institute of Space Science and Physics, Shandong University Weihai.
+structureUrl: https://loop.frontiersin.org/people/592021
+scope: Chỉ một nhà nghiên cứu nêu ở nguồn công khai.
+
+#unit Space Science and Physics
+parent: Shandong University
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://loop.frontiersin.org/people/592021
+src: https://loop.frontiersin.org/people/592021
+p: Qing-He Zhang | Professor
+

@@ -1,0 +1,18 @@
+@country GBR
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://www.imperial.ac.uk/space-and-atmospheric-physics/people/
+@city london | London | -0.17, 51.5
+@city holmbury | Holmbury St Mary (MSSL) | -0.42, 51.17
+@city leicester | Leicester | -1.12, 52.62
+@city lancaster | Lancaster | -2.79, 54.01
+@city southampton | Southampton | -1.4, 50.93
+@city coventry | Coventry (Warwick) | -1.56, 52.38
+@city st_andrews | St Andrews | -2.8, 56.34
+@city glasgow | Glasgow | -4.29, 55.87
+@city newcastle | Newcastle upon Tyne | -1.61, 54.98
+@city sheffield | Sheffield | -1.49, 53.38
+@city reading | Reading | -0.94, 51.44
+@city cambridge | Cambridge | 0.09, 52.21
+@city harwell | Harwell (RAL Space) | -1.32, 51.57

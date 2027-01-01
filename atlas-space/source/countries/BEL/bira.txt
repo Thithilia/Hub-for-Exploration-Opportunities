@@ -1,0 +1,22 @@
+@inst Royal Belgian Institute for Space Aeronomy (BIRA-IASB) — Space Physics division
+city: uccle
+type: institute
+url: https://bira-iasb.be/en/researchdomains/space-physics
+research: Magnetosphere modelling, magnetosphere–ionosphere coupling và aurora, plasmasphere model, space radiation (ESA SSA Expert Service Centre), comet 67P (ROSINA), BRAMS meteor network.
+coverage: partial
+structure: Division Space Physics (head Johan De Keyser); nhóm D11-Magnetosphere 6 người.
+structureUrl: https://magnetosphere.aeronomie.be/team
+scope: Chỉ nhóm D11-Magnetosphere có danh sách; các nhóm khác của division chưa có.
+
+#unit D11-Magnetosphere
+parent: Space Physics division
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://magnetosphere.aeronomie.be/team
+src: https://magnetosphere.aeronomie.be/team
+p: Johan De Keyser | Head of the Space Physics Division
+p: Luisa Alonso Tagle | Team member
+p: Gaël Cessateur | Team member
+p: Fabien Darrouzet | Team member
+p: Frederik Dhooghe | Team member
+p: Romain Maggiolo | Team member
+

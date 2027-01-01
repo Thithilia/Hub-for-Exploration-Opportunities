@@ -1,0 +1,21 @@
+@inst University of Calgary — Space Physics / Auroral Imaging Group (AIG)
+city: calgary
+type: university
+url: https://ucalgary.ca/aurora
+research: Auroral imaging (THEMIS ASI, TREx, RISR-C), riometers, STEVE, spacecraft electrodynamics instruments (Swarm EFI), geospace dynamics.
+coverage: leaders
+structure: Department of Physics and Astronomy, Faculty of Science; AIG 16–25 người.
+structureUrl: https://cumming.ucalgary.ca/news/summer-job-launched-award-winning-career-space-physics
+scope: Chỉ lãnh đạo nhóm nêu trong tin tức chính thức của UCalgary.
+
+#unit Auroral Imaging Group / Space Physics Group
+parent: Department of Physics and Astronomy
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://ucalgary.ca/aurora
+src: https://live-explore.ucalgary.ca/hows-weather-there-space-weather-and-how-it-impacts-earth
+p: Eric Donovan | Professor, Director of the Auroral Imaging Group
+p: Emma Spanswick | Co-director AIG, Canada Research Chair in Geospace Dynamics and Space Plasma Physics
+p: David Knudsen | Professor, Head of Department of Physics and Astronomy (spacecraft instruments, auroral electrodynamics)
+p: Darren Chaddock | Senior Software Architect (AIG)
+p: Susan Skone | Professor, Geomatics Engineering (GDC-G partner)
+

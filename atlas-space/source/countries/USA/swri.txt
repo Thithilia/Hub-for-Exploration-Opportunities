@@ -1,0 +1,19 @@
+@inst Southwest Research Institute (SwRI) — Space Science Division & Solar System Science Division
+city: san_antonio
+type: institute
+url: https://www.swri.org/industries/space-science
+research: Heliophysics instruments & missions (MMS – PI institution, IMAP, Juno JADE, PUNCH, CATE), magnetospheric physics, solar & heliospheric physics (Boulder).
+coverage: leaders
+structure: Space Sector: Space Science Division (San Antonio), Solar System Science Division (Boulder, có Department of Solar & Heliospheric Physics), Space Systems Division.
+structureUrl: https://www.swri.org/press-release/swri-creates-space-sector-two-new-divisions-support-space-research-development
+scope: Ban lãnh đạo theo thông cáo SwRI; trang Boulder không gắn nhân sự với bộ môn.
+
+#unit Space Sector leadership
+parent: SwRI
+topics: Magnetospheric physics, Heliosphere & solar wind, Solar physics
+url: https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division
+src: https://www.swri.org/newsroom/press-releases/swri-appoints-fuselier-vice-president-of-space-science-division
+p: James L. Burch | Senior Vice President, Space Sector
+p: Stephen Fuselier | Vice President, Space Science Division (từ 02/2026)
+p: Robin Canup | Lead, Solar System Science Division (Boulder, từ 2022)
+

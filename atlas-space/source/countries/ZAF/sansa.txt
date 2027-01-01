@@ -1,0 +1,19 @@
+@inst South African National Space Agency (SANSA) — Space Science Programme, Hermanus
+city: hermanus
+type: agency
+url: https://www.sansa.org.za/programmes/space-science/
+research: Africa’s only 24/7 Space Weather Centre, geomagnetism (former Hermanus Magnetic Observatory), ionosonde network, auroral & polar upper-atmosphere physics, solar physics; instruments on Marion/Gough islands and Antarctica.
+coverage: leaders
+structure: Space Science Programme (~100 nhân sự; 11 nhà nghiên cứu trình độ PhD và 11 space weather forecasters).
+structureUrl: https://www.sansa.org.za/programmes/space-science/
+scope: Người nêu trên trang SANSA và báo chí.
+
+#unit Space Research and Applications
+parent: SANSA Space Science
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Solar physics
+url: https://www.sansa.org.za/author/mkosh/
+src: https://www.sansa.org.za/author/mkosh/
+p: Michael Kosch | Professor, Chief Scientist (Space Research and Applications, Space Weather Unit)
+p: Martin Snow | SARChI Research Chair (solar physics, từ 2021)
+p: Rendani Nndanganeni | Space Physics Researcher
+

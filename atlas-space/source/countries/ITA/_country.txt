@@ -1,0 +1,9 @@
+@country ITA
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf
+@city rome | Rome | 12.62, 41.84
+@city rende | Rende (Cosenza) | 16.22, 39.36
+@city turin | Turin (Pino Torinese) | 7.76, 45.04
+@city pisa | Pisa | 10.4, 43.72

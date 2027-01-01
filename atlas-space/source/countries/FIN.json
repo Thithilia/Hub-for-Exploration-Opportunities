@@ -1,0 +1,637 @@
+{
+ "cities": [
+  {
+   "id": "helsinki",
+   "city": "Helsinki",
+   "coordinates": [
+    24.96,
+    60.2
+   ],
+   "institutions": [
+    {
+     "name": "Finnish Meteorological Institute (FMI) — Space Research and Observation Technologies",
+     "type": "institute",
+     "research": "Space weather research và dịch vụ (aurora forecasts, magnetometer network), planetary research và space technology (thiết bị cho tàu thăm dò hành tinh), electric sail propulsion.",
+     "url": "https://en.ilmatieteenlaitos.fi/space-research-and-observation-technologies",
+     "coverage": "leaders",
+     "structure": "Đơn vị thuộc Space and Earth Observation Centre của FMI; các nhóm Planetary research and space technology, Space weather research.",
+     "structureUrl": "https://space.fmi.fi/?p=230",
+     "scopeNote": "Chỉ trưởng đơn vị / trưởng nhóm theo trang Organization của FMI-SPACE, cộng một số người nêu trên trang nhóm.",
+     "units": [
+      {
+       "name": "Space Research and Observation Technologies",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMI",
+       "topics": "Space plasma & space weather, Planetary space physics, Ionosphere, thermosphere & aurora",
+       "url": "https://space.fmi.fi/?p=230",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ari-Matti Harri",
+          "role": "Head of Unit",
+          "url": "https://space.fmi.fi/?p=230"
+         },
+         {
+          "name": "Maria Genzer",
+          "role": "Head of Planetary research and space technology group",
+          "url": "https://space.fmi.fi/?p=230"
+         },
+         {
+          "name": "Tiera Laitinen",
+          "role": "Head of Space weather research group",
+          "url": "https://space.fmi.fi/?p=230"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.fmi.fi/?p=230"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Planetary Space Weather team",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FMI — Space weather research",
+       "topics": "Planetary space physics, Space plasma & space weather",
+       "url": "https://planets.fmi.fi/team.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Samuel Grant",
+          "role": "Post-doctoral researcher",
+          "url": "https://planets.fmi.fi/team.html"
+         },
+         {
+          "name": "Pekka Janhunen",
+          "role": "Research manager (advising collaborator)",
+          "url": "https://planets.fmi.fi/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://planets.fmi.fi/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Helsinki — Space Physics Research",
+     "type": "university",
+     "research": "Sun–Earth physics và space weather: coronal và heliospheric modelling (EUHFORIA), CMEs, radiation belts, global hybrid-Vlasov simulation Vlasiator; dữ liệu từ ESA/NASA spacecraft.",
+     "url": "https://www.helsinki.fi/en/faculty-science/faculty/department-physics/research-physics/space-physics",
+     "coverage": "full",
+     "structure": "Nhóm thuộc Department of Physics (Kumpula); host Finnish Centre of Excellence in Research of Sustainable Space; chung giáo sư với FMI.",
+     "structureUrl": "https://blogs.helsinki.fi/spacephysics/personnel/",
+     "scopeNote": "Danh sách theo trang Personnel chính thức của nhóm (không gồm cựu thành viên).",
+     "units": [
+      {
+       "name": "Space Physics Research Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Helsinki",
+       "topics": "Magnetospheric physics, Heliosphere & solar wind, Solar physics, Space plasma & space weather",
+       "url": "https://blogs.helsinki.fi/spacephysics/personnel/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Minna Palmroth",
+          "role": "Professor in computational space physics (joint with FMI)",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Emilia Kilpua",
+          "role": "Professor",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Adnane Osmane",
+          "role": "Associate Professor",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Lucile Turc",
+          "role": "Associate Professor",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Hannu Koskinen",
+          "role": "Emeritus",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Matti Ala-Lahti",
+          "role": "Academy Research Fellow",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Eleanna Asvestari",
+          "role": "Academy Research Fellow",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Stephan Heinemann",
+          "role": "Academy Research Fellow",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Ranadeep Sarkar",
+          "role": "Academy Research Fellow",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Urs Ganse",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Simon Good",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Sanni Hoilijoki",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Patrick Kilian",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Jens Pomoell",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Daniel Price",
+          "role": "University researcher",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Markku Alho",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Farhad Daei",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Souhail Dahani",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Liam Edwards",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "George Greenyer",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Milla Kalliokoski",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Jonah Klowss",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Luke Majury",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Joshua Pettit",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Dovile Rasinskaite",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Mattia Sangalli",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Jonas Suni",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Andreas Wagner",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Abiyot Workayehu",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Ivan Zaitsev",
+          "role": "Post-doc",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Dani Adham",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Ezgi Gulay",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Veeti Haaja",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Emil Hotti",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Anjana Ramiya Jegadeeshbabu",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Venla Koikkalainen",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Leo Kotipalo",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Veera Lipsanen",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Mirja Ojuva",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Christopher O’Sullivan",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Lauri Pänkäläinen",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Julia Ruohotie",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Kasper Siilin",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Juska Soljento",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Saara Takala",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         },
+         {
+          "name": "Tao Shi",
+          "role": "PhD student",
+          "url": "https://blogs.helsinki.fi/spacephysics/personnel/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://blogs.helsinki.fi/spacephysics/personnel/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "espoo",
+   "city": "Espoo",
+   "coordinates": [
+    24.83,
+    60.19
+   ],
+   "institutions": [
+    {
+     "name": "Aalto University — Space plasma physics (Esa Kallio group)",
+     "type": "university",
+     "research": "Planetary space plasma physics, space plasma instruments, numerical (hybrid) space plasma simulations; BepiColombo, Mars Express, Rosetta.",
+     "url": "https://space.aalto.fi/people.html",
+     "coverage": "leaders",
+     "structure": "Nhóm thuộc School of Electrical Engineering (ELEC).",
+     "structureUrl": "https://space.aalto.fi/people.html",
+     "scopeNote": "Chỉ trưởng nhóm theo trang People.",
+     "units": [
+      {
+       "name": "Space plasma physics group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aalto ELEC",
+       "topics": "Planetary space physics, Space plasma & space weather",
+       "url": "https://space.aalto.fi/people.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Esa Kallio",
+          "role": "Professor",
+          "url": "https://space.aalto.fi/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.aalto.fi/people.html"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    0.0,
+    6.0
+   ]
+  },
+  {
+   "id": "oulu",
+   "city": "Oulu",
+   "coordinates": [
+    25.47,
+    65.06
+   ],
+   "institutions": [
+    {
+     "name": "University of Oulu — Space Physics and Astronomy Research Unit",
+     "type": "university",
+     "research": "Ionosphere–thermosphere và space weather (EISCAT, Swarm), cosmic rays và space climate (neutron monitor Oulu), solar-terrestrial physics.",
+     "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics",
+     "coverage": "partial",
+     "structure": "Research unit thuộc Faculty of Science; hợp tác chặt với Sodankylä Geophysical Observatory.",
+     "structureUrl": "https://www.oulu.fi/en/research-groups/ionospheric-physics",
+     "scopeNote": "Nhóm Ionospheric physics: danh sách đầy đủ theo trang nhóm; nhóm Cosmic rays: chỉ trưởng nhóm (trang nhóm không liệt kê thành viên).",
+     "units": [
+      {
+       "name": "Ionospheric physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Physics and Astronomy Research Unit",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anita Aikio",
+          "role": "Professor, head of the research unit",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Heikki Vanhamäki",
+          "role": "Researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Ilkka Virtanen",
+          "role": "Researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Lauri Holappa",
+          "role": "Researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Lei Cai",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Habtamu Tesfaw",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Marcus Pedersen",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Tikemani Bag",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Gopika Prasannakumara",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Jussi Laitinen",
+          "role": "Postdoctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Nada Ellahouny",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Meseret Mekuriaw",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Jemina Yliriesto",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Achuthan Nair",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Ayanew Nigusie",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Milla Myllymaa",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Moheb Yacoub",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         },
+         {
+          "name": "Otso Suomalainen",
+          "role": "Doctoral researcher",
+          "url": "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oulu.fi/en/research-groups/ionospheric-physics"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      },
+      {
+       "name": "Cosmic rays group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Physics and Astronomy Research Unit / SGO",
+       "topics": "Heliosphere & solar wind, Solar physics",
+       "url": "https://cosmicrays.oulu.fi/rg/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilya Usoskin",
+          "role": "Professor",
+          "url": "https://www.oulu.fi/en/keywords/space-science-astronomy?page=2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oulu.fi/en/keywords/space-science-astronomy?page=2"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sodankyla",
+   "city": "Sodankylä",
+   "coordinates": [
+    26.63,
+    67.37
+   ],
+   "institutions": [
+    {
+     "name": "Sodankylä Geophysical Observatory (SGO), University of Oulu",
+     "type": "institute",
+     "research": "Đo đạc liên tục từ trường Trái Đất, cosmic radio noise (riometer), cosmic rays; auroral imaging, EISCAT/EISCAT_3D, KAIRA.",
+     "url": "https://sgo.fi/",
+     "coverage": "limited",
+     "structure": "Khoa độc lập của University of Oulu từ 1997, đặt tại Tähtelä (Sodankylä).",
+     "structureUrl": "https://www.oulu.fi/en/university/sodankyla-geophysical-observatory",
+     "scopeNote": "Chưa có danh sách nhân sự (trang staff list của SGO chưa kiểm tra được).",
+     "units": [
+      {
+       "name": "Sodankylä Geophysical Observatory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Oulu",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://sgo.fi/",
+       "researchers": {
+        "people": [],
+        "external": [],
+        "sources": [
+         "https://sgo.fi/"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "turku",
+   "city": "Turku",
+   "coordinates": [
+    22.27,
+    60.45
+   ],
+   "institutions": [
+    {
+     "name": "University of Turku — Space Research Laboratory",
+     "type": "university",
+     "research": "Solar energetic particles, charged particle radiation detectors cho CubeSat và ERNE (SOHO); solar radio.",
+     "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams",
+     "coverage": "leaders",
+     "structure": "Phòng thí nghiệm thuộc Department of Physics and Astronomy; Vice-Director của Finnish Centre of Excellence in Research of Sustainable Space.",
+     "structureUrl": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams",
+     "scopeNote": "Chỉ trưởng phòng thí nghiệm, theo trang People & Teams của Centre of Excellence.",
+     "units": [
+      {
+       "name": "Space Research Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Turku",
+       "topics": "Heliosphere & solar wind, Solar physics",
+       "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rami Vainio",
+          "role": "Professor, head of laboratory",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "FIN",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://blogs.helsinki.fi/spacephysics/personnel/"
+}

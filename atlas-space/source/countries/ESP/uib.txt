@@ -1,0 +1,21 @@
+@inst Universitat de les Illes Balears — Solar Physics Group
+city: palma
+type: university
+url: https://iac3.uib.es/category/astrophysics
+research: MHD waves & coronal seismology, solar prominences (oscillations, partially ionized plasma), mô phỏng MHD; tổ chức Reunión Española de Física Solar y Heliosférica.
+coverage: leaders
+structure: Solar Physics Group, Department of Physics UIB, liên kết với Institute of Computational Applications of Community Code (IAC3).
+structureUrl: https://www.sea-astronomia.es/node/25031
+scope: Thành viên chủ chốt nêu trong thông báo tuyển dụng và danh sách công bố của nhóm.
+
+#unit Solar Physics Group
+parent: Department of Physics
+topics: Solar physics, Space plasma & space weather
+url: https://iac3.uib.es/category/astrophysics
+src: https://www.sea-astronomia.es/node/25031
+p: Jose Luis Ballester | Professor
+p: Ramón Oliver | Professor
+p: Jaume Terradas | Researcher
+p: Roberto Soler | Researcher
+p: Manuel Luna | Researcher
+

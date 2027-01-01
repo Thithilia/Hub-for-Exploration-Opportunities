@@ -1,0 +1,75 @@
+{
+ "cities": [
+  {
+   "id": "salaya",
+   "city": "Salaya (Nakhon Pathom)",
+   "coordinates": [
+    100.32,
+    13.79
+   ],
+   "institutions": [
+    {
+     "name": "Mahidol University — Space Physics and Energetic Particles Group",
+     "type": "university",
+     "research": "Cosmic rays & solar energetic particles, space plasma turbulence, Princess Sirindhorn Neutron Monitor (Doi Inthanon), CubeSat payloads (SMILE, POISE trên TSC-1), Thai space weather.",
+     "url": "https://physics.sc.mahidol.ac.th/",
+     "coverage": "full",
+     "structure": "Department of Physics, Faculty of Science; thêm 1 postdoc, 1 kỹ sư điện tử, 5 nghiên cứu sinh.",
+     "structureUrl": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf",
+     "scopeNote": "Faculty members theo bài trình bày của nhóm (2024).",
+     "units": [
+      {
+       "name": "Space Physics and Energetic Particles Group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather",
+       "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Ruffolo",
+          "role": "Professor",
+          "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+         },
+         {
+          "name": "Alejandro Sáiz",
+          "role": "Faculty member",
+          "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+         },
+         {
+          "name": "Warit Mitthumsiri",
+          "role": "Faculty member",
+          "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+         },
+         {
+          "name": "Petchara Pattarakijwanich",
+          "role": "Faculty member",
+          "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+         },
+         {
+          "name": "Kullapha Chaiwongkhot",
+          "role": "Faculty member",
+          "url": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "THA",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://nectec.or.th/ace2024/wp-content/uploads/2024/09/ss3-David-Ruffolo.pdf"
+}

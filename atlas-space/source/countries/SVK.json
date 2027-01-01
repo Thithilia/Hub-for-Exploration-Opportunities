@@ -1,0 +1,100 @@
+{
+ "cities": [
+  {
+   "id": "kosice",
+   "city": "Košice",
+   "coordinates": [
+    21.26,
+    48.72
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Experimental Physics SAS — Department of Space Physics",
+     "type": "institute",
+     "research": "Cosmic rays và neutron monitor (Lomnický štít), space radiation, energetic particles, space weather.",
+     "url": "https://websrv.saske.sk/uef/en/",
+     "coverage": "full",
+     "structure": "Department of Space Physics and detached Observatory at Lomnický štít, Viện Vật lý Thực nghiệm, Viện Hàn lâm Slovakia.",
+     "structureUrl": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/",
+     "scopeNote": "Danh sách Staff của bộ môn.",
+     "units": [
+      {
+       "name": "Department of Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEP SAS",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather",
+       "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pavol Bobík",
+          "role": "Head of the department",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Ronald Langer",
+          "role": "Researcher, responsible for the Observatory at Lomnický štít",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Ján Baláž",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Marek Kollarik",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Šimon Mackovjak",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Blahoslav Pastirčák",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Marián Putiš",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Igor Strhárský",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Samuel Štefánik",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         },
+         {
+          "name": "Jana Štetiarová",
+          "role": "Researcher",
+          "url": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SVK",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/"
+}

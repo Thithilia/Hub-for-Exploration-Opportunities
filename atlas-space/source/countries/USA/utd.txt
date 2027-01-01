@@ -1,0 +1,22 @@
+@inst UT Dallas — William B. Hanson Center for Space Sciences
+city: richardson
+type: university
+url: https://physics.utdallas.edu/welcome/space-sciences/
+research: Space plasma sensors for spacecraft (ion drift meters, ICON/IVM heritage), ionospheric irregularities & scintillation, radiation belt wave–particle interactions, radio remote sensing of the upper atmosphere.
+coverage: full
+structure: Trung tâm thuộc Department of Physics.
+structureUrl: https://physics.utdallas.edu/welcome/space-sciences/
+scope: Toàn bộ faculty liệt kê trên trang Space Sciences.
+
+#unit Center for Space Sciences
+parent: Department of Physics
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics, Space plasma & space weather
+url: https://physics.utdallas.edu/welcome/space-sciences/
+src: https://physics.utdallas.edu/welcome/space-sciences/
+p: Phillip Anderson | Professor
+p: Lunjin Chen | Professor
+p: Roderick Heelis | Research Scientist – Faculty
+p: David J. Lary | Professor
+p: Fabiano Rodrigues | Professor (Upper Atmosphere Remote Sensing Lab)
+p: Xiaojia Zhang | Associate Professor
+

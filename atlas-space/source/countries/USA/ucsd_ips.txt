@@ -1,0 +1,21 @@
+@inst UC San Diego — Center for Astrophysics and Space Sciences, IPS heliospheric tomography group
+city: la_jolla
+type: university
+url: https://ips.ucsd.edu/
+research: 3D heliospheric tomography from interplanetary scintillation (IPS) and Thomson scattering (SMEI); solar wind & CME forecasting.
+coverage: leaders
+structure: Nhóm thuộc Center for Astrophysics and Space Sciences (CASS).
+structureUrl: https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf
+scope: Thành viên nhóm theo ISEE Award 2019 (có thể đã thay đổi).
+
+#unit UCSD IPS group
+parent: CASS
+topics: Heliosphere & solar wind
+url: https://ips.ucsd.edu/
+src: https://www.isee.nagoya-u.ac.jp/en/2019/12/2019ISEEAward_en.pdf
+p: Bernard V. Jackson | Group lead
+p: Hsiu-Shan Yu | Researcher
+p: P. Paul Hick | Researcher
+p: Andrew Buffington | Researcher
+p: Dusan Odstrcil | Researcher
+

@@ -1,0 +1,36 @@
+@inst NSF National Solar Observatory (NSO)
+city: boulder
+type: institute
+url: https://nso.edu/about/nso-scientific-staff/
+research: Daniel K. Inouye Solar Telescope (DKIST, Maui), NSO Integrated Synoptic Program (GONG), helioseismology, solar magnetism & chromosphere.
+coverage: full
+structure: Trụ sở Boulder; nhân sự ở Maui (DKIST) và Tucson. Các chương trình DKIST, NISP, NCSP.
+structureUrl: https://nso.edu/about/nso-scientific-staff/
+scope: Toàn bộ danh sách NSO Scientific Staff (gắn vào Boulder).
+
+#unit NSO Scientific Staff
+parent: NSO
+topics: Solar physics
+url: https://nso.edu/about/nso-scientific-staff/
+src: https://nso.edu/about/nso-scientific-staff/
+p: Christoph Keller | NSO Director
+p: Alexei Pevtsov | Associate Director – NISP
+p: Alexandra Tritschler | Senior Scientist – DKIST Program Scientist for Operations
+p: Friedrich Wöger | Senior Scientist – DKIST Program Scientist for Instrumentation
+p: Luca Bertello | Scientist – Head, Solar Atmosphere Science group
+p: Kiran Jain | Scientist – Farside Project Lead Scientist
+p: Sushanta Tripathy | Scientist – NISP Interior Program Lead Scientist
+p: Christian Beck | Scientist – DKIST (Maui)
+p: Tetsu Anan | Associate Scientist – DKIST (Maui)
+p: Sarah Jaeggli | Associate Astronomer – DL-NIRSP Instrument Scientist (Maui)
+p: Thomas Schad | Associate Astronomer – DKIST Scientist (Maui)
+p: Sanjay Gosain | Observatory Scientist
+p: David Kuridze | Assistant Astronomer
+p: Lucas Tarr | Assistant Astronomer (Maui)
+p: Maria Kazachenko | Assistant Professor at CU Boulder, LASP and NSO
+p: Joao da Silva Santos | Postdoc
+p: Mark Giampapa | Astronomer Emeritus (Tucson)
+p: John (Jack) Harvey | Astronomer Emeritus (Tucson)
+p: Frank Hill | Senior Scientist Emeritus
+p: John Leibacher | Astronomer Emeritus (Tucson)
+

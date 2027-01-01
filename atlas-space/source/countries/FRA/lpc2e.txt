@@ -1,0 +1,39 @@
+@inst Laboratoire de Physique et Chimie de l’Environnement et de l’Espace (LPC2E)
+city: orleans
+type: institute
+url: https://www.lpc2e.cnrs.fr/en/
+research: Sun–Earth relations, atmosphere–ionosphere–magnetosphere coupling, planetary plasmas; electric và magnetic sensors cho Solar Orbiter, Parker Solar Probe, CLUSTER, JUICE, BepiColombo, Comet Interceptor.
+coverage: full
+structure: UMR 7328 (CNRS, Université d’Orléans, CNES); 3 équipes: SAMPLE, ESPACE (plasmas spatiaux), ASTRO.
+structureUrl: https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2
+scope: Danh sách thành viên équipe ESPACE theo trang chính thức.
+
+#unit ESPACE — Plasmas spatiaux
+parent: LPC2E
+topics: Space plasma & space weather, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2
+src: https://www.lpc2e.cnrs.fr/en/plasmas-spatiaux-2
+p: Sébastien Célestin | Teacher-researcher
+p: Thierry Dudok de Wit | Teacher-researcher
+p: Youssef Kebbati | Teacher-researcher
+p: Matthieu Kretzschmar | Teacher-researcher
+p: Clara Froment | CNRS researcher
+p: Pierre Henri | CNRS researcher
+p: Chirelle Aziz | PhD student
+p: Bellana Carme | PhD student
+p: Mehul Chakraborty | PhD student
+p: Dillon Elliot | PhD student
+p: Hannah Kirkwood | PhD student
+p: Nicolas Le Nestour | PhD student
+p: Sambatra Randriamampionona | PhD student
+p: Avital Sievers | PhD student
+p: Panisara Thepthong | PhD student
+p: Alexandros Chasapis | PostDoc
+p: Giulia Cozzani | PostDoc
+p: Anthony Jeseněk | PostDoc
+p: Nicolas Poirier | PostDoc
+p: Luis Preisser | PostDoc
+p: Gabriel Suen | PostDoc
+p: Mélody Pallu | ATER
+p: Vladimir Krasnoselskikh | Senior researcher (active retired)
+

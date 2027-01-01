@@ -1,0 +1,59 @@
+@inst Johns Hopkins University Applied Physics Laboratory (APL) — Space Exploration Sector
+city: laurel
+type: institute
+url: https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
+research: Solar & Space Physics Group: magnetospheres (Earth, Jupiter, Saturn), radiation belts & ring current, geospace modeling (MAGE), heliophysics (Parker Solar Probe, IMAP spacecraft), ionospheric physics; nhiều instrument hạt năng lượng.
+coverage: partial
+structure: Space Exploration Sector → Space Science and Instrumentation Branch → Solar and Space Physics Group (~50 nhân sự) và Atmospheres and Ionospheres Group.
+structureUrl: https://mailman.ucar.edu/pipermail/cedar_email/2025-February/004413.html
+scope: Chỉ những người có trang hồ sơ trên APL với chức danh thuộc space physics / heliophysics / ionospheric physics.
+
+#unit Sector leadership
+parent: Space Exploration Sector
+topics: Heliosphere & solar wind, Planetary space physics
+url: https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
+src: https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
+p: Robert (Bobby) Braun | Sector Head, Space Exploration
+p: Nancy Chabot | Chief Scientist, Space Exploration
+
+#unit Solar and Space Physics (profiles)
+parent: Space Science and Instrumentation Branch
+topics: Magnetospheric physics, Heliosphere & solar wind, Solar physics, Space plasma & space weather, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
+src: https://www.jhuapl.edu/work/impact/space-science-and-engineering/people
+p: Ian Cohen | Supervisor, Solar and Space Physics Group
+p: Harry Arnold | Space Plasma Physics Modeler
+p: Grant D. Berland | Space Physicist
+p: Pietro Bernasconi | Solar Physicist
+p: Paul Burke | Space Physicist
+p: Alex Chartier | Senior Staff Scientist in Ionospheric Physics
+p: George Clark | Space Physicist
+p: Emmanouil (Manolis) Georgoulis | Heliophysicist
+p: Matina Gkioulidou | Heliophysicist
+p: Vamsee Krishna Jagarlamudi | Scientist, Solar and Space Physics
+p: Christina Kay | Heliophysicist
+p: Hyosub Kil | Ionospheric Physicist
+p: Peter Kollmann | Space Physicist
+p: Haje Korth | Space Physicist
+p: Athanasios Kouloumvakos | Senior Solar Physicist
+p: Kan Liou | Space Physicist
+p: Barry Mauk | Space Physicist
+p: Viacheslav Merkin | Space Physicist
+p: Donald Mitchell | Planetary Magnetospheres / Heliospheric Physicist
+p: Parisa Mostafavi | Senior Space Physicist
+p: Sophie Musset | Solar Physicist
+p: Shin-ichi Ohtani | Space Physicist
+p: Evangelos Paouris | Heliophysicist
+p: Elena Provornikova | Space Physicist
+p: Savvas Raptis | Space Plasma Physicist
+p: Abigail Rymer | Space Physicist
+p: Mikhail Sitnov | Space Physicist
+p: Howard Smith | Space Physicist
+p: Kareem Sorathia | Geospace Scientist
+p: Kazue Takahashi | Magnetospheric Physicist
+p: Drew L. Turner | Heliophysicist/Astrophysicist
+p: Sasha Ukhorskiy | Space Plasma Physicist
+p: Jon Vandegriff | Space Physics Data Scientist
+p: Yongliang Zhang | Space Physicist
+p: Ying Zou | Space Physicist
+

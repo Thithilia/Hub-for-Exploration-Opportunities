@@ -1,0 +1,19 @@
+@inst Institut de Recherche en Astrophysique et Planétologie (IRAP)
+city: toulouse
+type: institute
+url: https://www.irap.omp.eu/
+research: Groupe PEPS: plasmas planétaires và terrestres, space weather, Sun–heliosphere, Mercury (BepiColombo), Mars, Venus, Jupiter (JUICE/JENI), CDPP (Centre de Données de la Physique des Plasmas).
+coverage: leaders
+structure: UMR (CNRS, Université Toulouse III, CNES); groupe thématique Planètes, Environnements, Plasmas Spatiaux (PEPS).
+structureUrl: https://www.irap.omp.eu/?p=12748
+scope: Chỉ trưởng và phó nhóm PEPS theo trang nhóm; annuaire chưa trích.
+
+#unit Planets, Environments and Space Plasmas (PEPS)
+parent: IRAP
+topics: Planetary space physics, Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics
+url: https://www.irap.omp.eu/?p=12748
+src: https://www.irap.omp.eu/?p=12748
+p: Vincent Génot | Leader
+p: Philippe Garnier | Deputy
+p: Jérémie Lasue | Deputy
+

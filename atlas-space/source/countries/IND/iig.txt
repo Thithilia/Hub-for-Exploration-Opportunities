@@ -1,0 +1,19 @@
+@inst Indian Institute of Geomagnetism (IIG)
+city: navi_mumbai
+type: institute
+url: https://iigm.res.in/
+research: Geomagnetism, upper atmosphere & ionosphere, space plasma physics, space weather; 12 magnetic observatories, World Data Centre for Geomagnetism (Mumbai).
+coverage: leaders
+structure: Viện tự trị của DST; chương trình Integrated MS(R)-PhD in Space Physics.
+structureUrl: https://indiascienceandtechnology.gov.in/organisations/ministry-and-departments/department-science-technology-dst/indian-institute
+scope: Chỉ người nêu ở trang chính thức của IIG.
+
+#unit Space physics
+parent: IIG
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://iigm.res.in/
+src: https://iigm.res.in/gc-and-rac/research-advisory-committee
+p: A. P. Dimri | Professor, Director
+p: Gurbax Singh Lakhina | NASI-Senior Scientist (founder of Space Plasma Physics group)
+p: S. Tulasiram | Researcher (RAC convener)
+

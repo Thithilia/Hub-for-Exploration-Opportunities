@@ -1,0 +1,19 @@
+@inst British Antarctic Survey (BAS) — Space Weather and Atmosphere
+city: cambridge
+type: institute
+url: https://www.csap.cam.ac.uk/network/richard-horne
+research: Space radiation environment, plasma waves, radiation belt forecasts (cho ESA, Met Office), atmospheric heating và satellite drag, SuperDARN, EISCAT, AARDDVARK.
+coverage: leaders
+structure: Nhóm khoảng 17 người của BAS (NERC), Cambridge.
+structureUrl: https://eurosciencejobs.com/job_display/256227/Space_Weather_Scientist_BAS_British_Antarctic_Survey_Cambridge
+scope: Chỉ vài nhà khoa học nêu ở nguồn công khai.
+
+#unit Space Weather and Atmosphere team
+parent: BAS
+topics: Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://www.csap.cam.ac.uk/network/richard-horne
+src: https://www.csap.cam.ac.uk/network/richard-horne
+p: Richard Horne | Head of Space Weather
+p: Ingrid Cnossen | Scientist
+p: Subir Mandal | Researcher
+

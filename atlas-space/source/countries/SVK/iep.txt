@@ -1,0 +1,26 @@
+@inst Institute of Experimental Physics SAS — Department of Space Physics
+city: kosice
+type: institute
+url: https://websrv.saske.sk/uef/en/
+research: Cosmic rays và neutron monitor (Lomnický štít), space radiation, energetic particles, space weather.
+coverage: full
+structure: Department of Space Physics and detached Observatory at Lomnický štít, Viện Vật lý Thực nghiệm, Viện Hàn lâm Slovakia.
+structureUrl: https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/
+scope: Danh sách Staff của bộ môn.
+
+#unit Department of Space Physics
+parent: IEP SAS
+topics: Heliosphere & solar wind, Space plasma & space weather
+url: https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/
+src: https://websrv.saske.sk/uef/en/departments/department-of-space-physics-and-detached-observatory-at-lomnicky-stit/staff/
+p: Pavol Bobík | Head of the department
+p: Ronald Langer | Researcher, responsible for the Observatory at Lomnický štít
+p: Ján Baláž | Researcher
+p: Marek Kollarik | Researcher
+p: Šimon Mackovjak | Researcher
+p: Blahoslav Pastirčák | Researcher
+p: Marián Putiš | Researcher
+p: Igor Strhárský | Researcher
+p: Samuel Štefánik | Researcher
+p: Jana Štetiarová | Researcher
+

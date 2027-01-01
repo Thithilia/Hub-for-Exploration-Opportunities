@@ -1,0 +1,19 @@
+@inst Observatori de l'Ebre (CSIC – Universitat Ramon Llull) — Geomagnetism and Aeronomy
+city: roquetes
+type: institute
+url: https://obsebre.es/en/research
+research: Ionosphere & geomagnetism variability, travelling ionospheric disturbances (T-FORS, ENIGMATID), GIC trong lưới điện Tây Ban Nha, sản phẩm space weather; ionosonde từ 1955.
+coverage: leaders
+structure: Nhóm Geomagnetism and Aeronomy; viện liên kết CSIC và URL.
+structureUrl: https://merit.url.edu/en/organisations/iu-observatori-de-lebre/
+scope: Chỉ PI/nhà nghiên cứu của các dự án hiện hành.
+
+#unit Geomagnetism and Aeronomy
+parent: Observatori de l'Ebre
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://obsebre.es/en/research
+src: https://merit.url.edu/en/organisations/iu-observatori-de-lebre/
+p: David Altadill | PI (ENIGMATID)
+p: Antoni Segarra | PI (ENIGMATID)
+p: Juan José Curto | Researcher
+

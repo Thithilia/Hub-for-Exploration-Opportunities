@@ -1,0 +1,16 @@
+@inst Sodankylä Geophysical Observatory (SGO), University of Oulu
+city: sodankyla
+type: institute
+url: https://sgo.fi/
+research: Đo đạc liên tục từ trường Trái Đất, cosmic radio noise (riometer), cosmic rays; auroral imaging, EISCAT/EISCAT_3D, KAIRA.
+coverage: limited
+structure: Khoa độc lập của University of Oulu từ 1997, đặt tại Tähtelä (Sodankylä).
+structureUrl: https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+scope: Chưa có danh sách nhân sự (trang staff list của SGO chưa kiểm tra được).
+
+#unit Sodankylä Geophysical Observatory
+parent: University of Oulu
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://sgo.fi/
+src: https://sgo.fi/
+

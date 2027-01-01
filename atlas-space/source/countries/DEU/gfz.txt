@@ -1,0 +1,33 @@
+@inst GFZ Helmholtz Centre for Geosciences — Space Physics and Space Weather
+city: potsdam
+type: institute
+url: https://www.gfz.de/en/section/space-physics-and-space-weather
+research: Radiation belts (VERB code), ring current, data assimilation, plasmasphere forecast, Kp/Hp indices và space weather forecasts.
+coverage: full
+structure: Section 1.5 Space Physics and Space Weather (trước là 2.7); phối hợp với Section Geomagnetism (Niemegk).
+structureUrl: https://www.gfz.de/en/section/space-physics-and-space-weather/staff
+scope: Danh sách nhân sự section theo trang Staff.
+
+#unit Section 1.5 Space Physics and Space Weather
+parent: GFZ
+topics: Magnetospheric physics, Space plasma & space weather, Ionosphere, thermosphere & aurora
+url: https://www.gfz.de/en/section/space-physics-and-space-weather/staff
+src: https://www.gfz.de/en/section/space-physics-and-space-weather/staff
+p: Yuri Shprits | Head of Section, Professor (University of Potsdam)
+p: Artem Smirnov | Junior Professor
+p: Nicole Burdanowitz | Scientist
+p: Huiting Feng | Scientist
+p: Haobo Fu | Scientist
+p: Bernhard Haas | Scientist
+p: Xingzhi Lyu | Scientist
+p: Danielle Kaori Nakashima | Scientist
+p: Sadaf Shahsavani | Scientist
+p: Dedong Wang | Scientist
+p: Sahil Jhawar | Researcher (M.Sc.)
+p: Kuan-Yu Ke | Researcher (M.Sc.)
+p: Katja Stoll | Researcher (M.Sc.)
+p: Daniel Collin | PhD student
+p: Yijuan Liu | PhD student
+p: Alwin Roy | PhD student
+p: Parvathy Santhini | PhD student
+

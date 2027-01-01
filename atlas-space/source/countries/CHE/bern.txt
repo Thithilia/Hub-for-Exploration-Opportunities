@@ -1,0 +1,22 @@
+@inst University of Bern — Space Research & Planetary Sciences (WP)
+city: bern
+type: university
+url: https://www.space.unibe.ch/
+research: Space plasma mass spectrometry và neutral atom imaging (IMAP, JUICE/PEP-NIM, Rosetta/ROSINA), planetary exospheres, comets; ngoài ra planetary science và exoplanets.
+coverage: leaders
+structure: Division thuộc Physics Institute; gắn với Center for Space and Habitability (CSH) và NCCR PlanetS.
+structureUrl: https://www.space.unibe.ch/about_us/team/senior_staff/index_eng.html
+scope: Chỉ senior staff / group leaders; lọc những người có hướng gần space physics (exospheres, plasma, comets) cùng trưởng division.
+
+#unit Senior Staff (space plasma & exospheres)
+parent: Physics Institute
+topics: Planetary space physics, Space plasma & space weather, Heliosphere & solar wind
+url: https://www.space.unibe.ch/about_us/team/senior_staff/index_eng.html
+src: https://www.space.unibe.ch/about_us/team/senior_staff/index_eng.html
+p: Christoph Mordasini | Head of Division
+p: Peter Wurz | Professor, Director Physics Institute
+p: Martin Rubin | PD Dr.
+p: Audrey Vorburger | Assistant Professor
+p: Raphael Marschall | Professor
+p: Nora Hänni | Assistant Professor
+

@@ -1,0 +1,24 @@
+@inst Dublin Institute for Advanced Studies (DIAS) — Solar Physics and Space Weather
+city: dublin
+type: institute
+url: https://dias.ie/?p=17774
+research: Solar radio physics (I-LOFAR, Rosse Solar-Terrestrial Observatory tại Birr Castle, cùng TCD), solar flares, CMEs và space weather; phần mềm onboard cho Solar Orbiter (STIX).
+coverage: full
+structure: Astronomy & Astrophysics Section, School of Cosmic Physics, DIAS; hợp tác với Trinity College Dublin.
+structureUrl: https://dias.ie/?p=17774
+scope: Danh sách nhóm theo trang Solar Physics and Space Weather của DIAS.
+
+#unit Solar Physics and Space Weather
+parent: Astronomy & Astrophysics Section
+topics: Solar physics, Heliosphere & solar wind
+url: https://dias.ie/?p=17774
+src: https://dias.ie/?p=17774
+p: Peter Gallagher | Senior Professor, Head of Astronomy & Astrophysics, Group Head
+p: Shane Maloney | Senior Research Fellow
+p: Mohamed Nedal | Research Fellow
+p: Paul Wright | Research Fellow
+p: Luis Alberto Cañizares | Research Student
+p: Catherine Cuddy | Research Student
+p: Jeremy Rigney | Research Student
+p: Shilpi Bhunia | Research Student
+

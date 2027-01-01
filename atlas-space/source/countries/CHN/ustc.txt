@@ -1,0 +1,20 @@
+@inst University of Science and Technology of China — Space Physics (CAS Key Laboratory of Geospace Environment)
+city: hefei
+type: university
+url: https://en.ess.ustc.edu.cn/SpacePhysics/list.htm
+research: Solar eruptions & CME geoeffectiveness, interplanetary physics, magnetospheric physics, ionosphere–thermosphere coupling, planetary space environments (Tianwen-1), laboratory space plasma.
+coverage: leaders
+structure: Space physics division (từ 1958) thuộc School of Earth and Space Sciences; 2 viện sĩ CAS và 16 giáo sư.
+structureUrl: https://en.ess.ustc.edu.cn/SpacePhysics/list.htm
+scope: Chỉ giáo sư có trang hồ sơ chính thức xuất hiện trong tìm kiếm.
+
+#unit Space Physics
+parent: School of Earth and Space Sciences
+topics: Solar physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Planetary space physics
+url: https://en.ess.ustc.edu.cn/SpacePhysics/list.htm
+src: https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm
+p: Yuming Wang | Chair Professor, Vice-President USTC
+p: Jiuhou Lei | Professor (ionosphere–thermosphere)
+p: Xing Meng | Professor (ionospheric physics)
+p: Tong Dang | Researcher (ionosphere–thermosphere–magnetosphere coupling)
+

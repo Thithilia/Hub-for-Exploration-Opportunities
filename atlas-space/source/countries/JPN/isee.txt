@@ -1,0 +1,50 @@
+@inst Nagoya University — Institute for Space–Earth Environmental Research (ISEE)
+city: nagoya
+type: university
+url: https://www.isee.nagoya-u.ac.jp/en/
+research: Ionosphere–magnetosphere coupling, aurora, EISCAT, ground networks (OMTIs, SuperDARN Hokkaido), Arase (ERG) science center, heliospheric research (interplanetary scintillation), cosmic rays.
+coverage: partial
+structure: Viện thuộc Nagoya University (thành lập 2015 từ STEL); các Division for Integrated Studies, Cosmic-Ray, Heliospheric, Ionospheric and Magnetospheric Research; Director Kazuo Shiokawa.
+structureUrl: https://www.isee.nagoya-u.ac.jp/pub/en/pamphlet/pamphlet_2025_en.pdf
+scope: Danh sách đầy đủ cho Ground Network Observation Group; các nhóm khác chỉ có giáo sư nêu trong annual report/OPTN.
+
+#unit Division for Ionospheric and Magnetospheric Research — Ground Network Observation
+parent: ISEE
+topics: Ionosphere, thermosphere & aurora, Magnetospheric physics
+url: https://stdb2.isee.nagoya-u.ac.jp/members_e.html
+src: https://stdb2.isee.nagoya-u.ac.jp/members_e.html
+p: Kazuo Shiokawa | Professor, ISEE Director
+p: Nozomu Nishitani | Associate Professor
+p: Yuichi Otsuka | Associate Professor
+p: Taku Nakajima | Assistant Professor
+p: Atsuki Shinbori | Researcher
+p: Claudia Martinez-Calderon | Researcher
+p: Sivakandan Mani | Researcher
+p: Priyanka Ghosh | Researcher
+p: Sneha Yadav | Researcher
+p: Yuka Yamamoto | Engineer
+p: Yoshiyuki Hamaguti | Engineer
+p: Takumi Adachi | Engineer
+p: Takuya Sori | Master student
+p: Shouki Iriyama | Master student
+p: Takahiko Kosegaki | Master student
+p: Yuhei Takeshita | Master student
+p: Yudai Inaba | Master student
+p: Kento Oya | Master student
+p: Hideto Naito | Master student
+p: Hiroshi Nomura | Master student
+p: Gemma Mizoguchi | Master student
+p: Li Wei Chen | Research student
+p: Jie Liu | Research student
+p: Shi Xun Fan | Research student
+
+#unit Space exploration & heliospheric research (faculty)
+parent: ISEE
+topics: Magnetospheric physics, Heliosphere & solar wind
+url: https://transeha.isee.nagoya-u.ac.jp/en/organization/optn
+src: https://www.isee.nagoya-u.ac.jp/pub/en/annual_report/2022/isee_AR_2022_12-34.pdf
+p: Yoshizumi Miyoshi | Professor (Ionospheric and Magnetospheric Research)
+p: Masafumi Hirahara | Professor (Ionospheric and Magnetospheric Research)
+p: Kazumasa Iwai | Associate Professor (Heliospheric Research)
+p: Ken-ichi Fujiki | Assistant Professor (Heliospheric Research)
+

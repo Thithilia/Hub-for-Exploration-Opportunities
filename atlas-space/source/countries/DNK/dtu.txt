@@ -1,0 +1,20 @@
+@inst DTU Space — Geomagnetism and Geospace
+city: lyngby
+type: university
+url: https://space.dtu.dk/english/research-divisions/geomagnetism-and-geospace
+research: Geomagnetic field từ vệ tinh (Swarm — DTU dẫn dắt hợp tác quốc tế), magnetometer Greenland, space weather (ESA Space Weather Service Network, SWADO), solar wind structures và cảnh báo geomagnetic storms (AWARE).
+coverage: leaders
+structure: Division Geomagnetism and Geospace (~30 người) của DTU Space; nhóm Solar Wind and Planetary Interactions.
+structureUrl: https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees
+scope: Danh sách nhân viên phân trang và phần lớn làm geomagnetism lõi Trái Đất; chỉ ghi lãnh đạo và nhà nghiên cứu space weather.
+
+#unit Geomagnetism and Geospace
+parent: DTU Space
+topics: Magnetospheric physics, Space plasma & space weather, Heliosphere & solar wind
+url: https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees
+src: https://www.space.dtu.dk/english/research-divisions/geomagnetism-and-geospace/employees
+p: Nils Olsen | Professor and Head of Geomagnetism and Geospace
+p: Chris Finlay | Professor
+p: Susanne Vennerstrøm | Senior Researcher Emerita (Solar Wind and Planetary Interactions)
+p: Clemens Kloss | Postdoc
+

@@ -1,0 +1,17 @@
+@inst University of Rome Tor Vergata — Solar Physics (Physics Department)
+city: rome
+type: university
+url: https://www.fisica.uniroma2.it/
+research: Solar physics (photosphere dynamics, solar activity), space weather; điều phối cộng đồng Space Weather Italian Community (SWICo).
+coverage: leaders
+structure: Physics Department, University of Rome Tor Vergata.
+structureUrl: https://art.torvergata.it/retrieve/88d7cf48-cf85-4cfc-9886-db036bf94855/unpaywall-bitstream--430018210.pdf
+scope: Chỉ giáo sư nêu trong báo cáo IAGA Italia của CNR.
+
+#unit Solar Physics
+parent: Physics Department
+topics: Solar physics
+url: https://www.fisica.uniroma2.it/
+src: https://www.cnr.it/en/international-scientific-organizations/report/76/relazione-iaga-2011-2014.pdf
+p: Francesco Berrilli | Professor
+

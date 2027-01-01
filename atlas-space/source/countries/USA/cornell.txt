@@ -1,0 +1,19 @@
+@inst Cornell University — Space plasma physics & aeronomy
+city: ithaca
+type: university
+url: https://landau.geo.cornell.edu/
+research: Ionospheric plasma instabilities & irregularities, radar remote sensing (PI institution of Jicamarca cooperative agreement), auroral plasma theory and simulation.
+coverage: leaders
+structure: Earth and Atmospheric Sciences, Electrical and Computer Engineering, Laboratory of Plasma Studies.
+structureUrl: https://sites.coecis.cornell.edu/ecelps/?p=396
+scope: Người có trang chính thức.
+
+#unit Space plasma & aeronomy
+parent: Cornell Engineering
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather
+url: https://landau.geo.cornell.edu/
+src: https://www.duffield.cornell.edu/people/david-lee-hysell/
+p: David Hysell | Thomas R. Briggs Professor in Engineering (EAS), Jicamarca PI
+p: Charles E. Seyler | Emeritus Professor (ECE), auroral plasma theory
+p: Steven Powell | Research Support Specialist (ECE), GNSS ionospheric receivers
+

@@ -1,0 +1,18 @@
+@inst TU Braunschweig — Institute of Geophysics and Extraterrestrial Physics (IGEP)
+city: braunschweig
+type: university
+url: https://www.tu-braunschweig.de/en/igep
+research: Space Physics & Space Sensorics: space plasma, magnetometers cho BepiColombo, JUICE, THEMIS; planetary magnetospheres; cometary physics.
+coverage: leaders
+structure: IGEP thuộc Faculty of Electrical Engineering, Information Technology, Physics; nhóm Space Physics & Space Sensorics.
+structureUrl: https://tu-braunschweig.de/igep/institut
+scope: Chỉ các giáo sư liệt kê trên trang institute; nhóm space physics do Ferdinand Plaschke đứng đầu.
+
+#unit Space Physics & Space Sensorics
+parent: IGEP
+topics: Space plasma & space weather, Magnetospheric physics, Planetary space physics
+url: https://www.tu-braunschweig.de/en/igep/research/space-physics-space-sensorics
+src: https://tu-braunschweig.de/igep/institut
+p: Ferdinand Plaschke | Univ.-Prof.
+p: Joachim Block | Hon.-Prof.
+

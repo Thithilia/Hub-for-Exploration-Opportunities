@@ -1,0 +1,17 @@
+@inst Aalto University — Space plasma physics (Esa Kallio group)
+city: espoo
+type: university
+url: https://space.aalto.fi/people.html
+research: Planetary space plasma physics, space plasma instruments, numerical (hybrid) space plasma simulations; BepiColombo, Mars Express, Rosetta.
+coverage: leaders
+structure: Nhóm thuộc School of Electrical Engineering (ELEC).
+structureUrl: https://space.aalto.fi/people.html
+scope: Chỉ trưởng nhóm theo trang People.
+
+#unit Space plasma physics group
+parent: Aalto ELEC
+topics: Planetary space physics, Space plasma & space weather
+url: https://space.aalto.fi/people.html
+src: https://space.aalto.fi/people.html
+p: Esa Kallio | Professor
+

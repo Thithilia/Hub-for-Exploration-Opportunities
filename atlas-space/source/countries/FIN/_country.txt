@@ -1,0 +1,10 @@
+@country FIN
+checked: 2026-12-28
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://blogs.helsinki.fi/spacephysics/personnel/
+@city helsinki | Helsinki | 24.96, 60.2
+@city espoo | Espoo | 24.83, 60.19 | 0, 6
+@city oulu | Oulu | 25.47, 65.06
+@city sodankyla | Sodankylä | 26.63, 67.37
+@city turku | Turku | 22.27, 60.45

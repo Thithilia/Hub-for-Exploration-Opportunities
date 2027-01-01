@@ -1,0 +1,340 @@
+{
+ "cities": [
+  {
+   "id": "rome",
+   "city": "Rome",
+   "coordinates": [
+    12.62,
+    41.84
+   ],
+   "institutions": [
+    {
+     "name": "INAF — Istituto di Astrofisica e Planetologia Spaziali (IAPS)",
+     "type": "institute",
+     "research": "Heliospheric plasma physics (Solar Orbiter SWA – DPU), solar wind turbulence & Alfvénic slow wind, magnetosphere–ionosphere coupling, planetary space weather (BepiColombo SERENA), cosmic rays; dẫn dắt ESA Plasma Observatory.",
+     "url": "https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather",
+     "coverage": "leaders",
+     "structure": "Viện INAF tại Tor Vergata (Roma); research line Plasma physics and space weather (FSSW).",
+     "structureUrl": "https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather",
+     "scopeNote": "Chỉ các điều phối viên dự án/nhóm nêu trong tài liệu INAF (audizione 2021) – có thể đã thay đổi.",
+     "units": [
+      {
+       "name": "Plasma physics and space weather (FSSW)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF-IAPS",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics, Planetary space physics",
+       "url": "https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roberto Bruno",
+          "role": "Coordinator, Solar Orbiter SWA (Helios-1)",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Raffaella D'Amicis",
+          "role": "Coordinator, kinetic processes in space plasmas (Helios-2)",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Giuseppe Consolini",
+          "role": "INAF lead, CEI6 & SPIRiT",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Anna Milillo",
+          "role": "Lead, ASPIS & SP4GATEWAY",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Monica Laurenza",
+          "role": "Lead, SVIRCO",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Elisabetta De Angelis",
+          "role": "Lead, SWEATER",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Maria Federica Marcucci",
+          "role": "Co-lead, CoSD",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Stefano Massetti",
+          "role": "Co-lead, CoSD",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         },
+         {
+          "name": "Alessandro Mura",
+          "role": "Lead, solar wind–planet interaction",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "INGV — Upper Atmosphere Physics (Sezione Roma2)",
+     "type": "institute",
+     "research": "Ionosphere morphology & dynamics, GNSS scintillations, travelling ionospheric disturbances, space weather (eSWua platform), ionospheric observatories ở Bắc Cực/Nam Cực, lithosphere–ionosphere coupling.",
+     "url": "https://www.ingv.it/en/Research/research-topics/environment-research/upper-atmosphere",
+     "coverage": "partial",
+     "structure": "Unit “Upper Atmosphere and Radiopropagation”, INGV Sezione Roma2.",
+     "structureUrl": "https://www.earth-prints.org/entities/publication/48f60314-dec4-4342-8d35-15f721fcf9e6",
+     "scopeNote": "Trưởng đơn vị và các tác giả INGV Roma2 của một bài Space Weather 2024.",
+     "units": [
+      {
+       "name": "Upper Atmosphere and Radiopropagation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INGV Roma2",
+       "topics": "Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://www.ingv.it/en/Research/research-topics/environment-research/upper-atmosphere",
+       "researchers": {
+        "people": [
+         {
+          "name": "Claudio Cesaroni",
+          "role": "Head of the Upper Atmosphere and Radiopropagation unit",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         },
+         {
+          "name": "Michael Pezzopane",
+          "role": "Researcher, IAGA Division II coordinator",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         },
+         {
+          "name": "Luca Spogli",
+          "role": "Researcher",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         },
+         {
+          "name": "Marco Pietrella",
+          "role": "Researcher",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         },
+         {
+          "name": "Carlo Marcocci",
+          "role": "Researcher",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         },
+         {
+          "name": "Emanuele Pica",
+          "role": "Researcher",
+          "url": "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://phd.uniroma1.it/web/CLAUDIO-CESARONI_nC4257_.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Rome Tor Vergata — Solar Physics (Physics Department)",
+     "type": "university",
+     "research": "Solar physics (photosphere dynamics, solar activity), space weather; điều phối cộng đồng Space Weather Italian Community (SWICo).",
+     "url": "https://www.fisica.uniroma2.it/",
+     "coverage": "leaders",
+     "structure": "Physics Department, University of Rome Tor Vergata.",
+     "structureUrl": "https://art.torvergata.it/retrieve/88d7cf48-cf85-4cfc-9886-db036bf94855/unpaywall-bitstream--430018210.pdf",
+     "scopeNote": "Chỉ giáo sư nêu trong báo cáo IAGA Italia của CNR.",
+     "units": [
+      {
+       "name": "Solar Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Physics Department",
+       "topics": "Solar physics",
+       "url": "https://www.fisica.uniroma2.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Berrilli",
+          "role": "Professor",
+          "url": "https://www.cnr.it/en/international-scientific-organizations/report/76/relazione-iaga-2011-2014.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cnr.it/en/international-scientific-organizations/report/76/relazione-iaga-2011-2014.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rende",
+   "city": "Rende (Cosenza)",
+   "coordinates": [
+    16.22,
+    39.36
+   ],
+   "institutions": [
+    {
+     "name": "Università della Calabria — Space plasma physics",
+     "type": "university",
+     "research": "Turbulence trong solar wind và magnetosphere, mô phỏng kinetic/Vlasov, anomalous transport, energetic particles, space weather.",
+     "url": "https://www.unical.it/",
+     "coverage": "leaders",
+     "structure": "Dipartimento di Fisica; hợp tác với CNR-ISTP.",
+     "structureUrl": "https://agenda.enea.it/event/1078/contributions/3733/attachments/1067/2996/SERVIDIO_CIP.pdf",
+     "scopeNote": "Chỉ giáo sư nêu ở nguồn chính thức (trang giảng viên Unical, hội thảo ENEA, seminar UniTN).",
+     "units": [
+      {
+       "name": "Space plasma physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Dipartimento di Fisica",
+       "topics": "Space plasma & space weather, Heliosphere & solar wind, Magnetospheric physics",
+       "url": "https://www.unical.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gaetano Zimbardo",
+          "role": "Full Professor of Space Physics",
+          "url": "https://unical.it/storage/teachers/gAAAAABkFES6u94V8-ZjtazJHW6nnDE4SixpmzXCzatyw58BCVvYvt-vFrOlRgz_Tk0KkUTowIBZvQ_1I8TRYeXHC288Tp2dzQ==?lang=en"
+         },
+         {
+          "name": "Vincenzo Carbone",
+          "role": "Professor",
+          "url": "https://unical.it/storage/teachers/gAAAAABkFES6u94V8-ZjtazJHW6nnDE4SixpmzXCzatyw58BCVvYvt-vFrOlRgz_Tk0KkUTowIBZvQ_1I8TRYeXHC288Tp2dzQ==?lang=en"
+         },
+         {
+          "name": "Sergio Servidio",
+          "role": "Professor",
+          "url": "https://unical.it/storage/teachers/gAAAAABkFES6u94V8-ZjtazJHW6nnDE4SixpmzXCzatyw58BCVvYvt-vFrOlRgz_Tk0KkUTowIBZvQ_1I8TRYeXHC288Tp2dzQ==?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://unical.it/storage/teachers/gAAAAABkFES6u94V8-ZjtazJHW6nnDE4SixpmzXCzatyw58BCVvYvt-vFrOlRgz_Tk0KkUTowIBZvQ_1I8TRYeXHC288Tp2dzQ==?lang=en"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "turin",
+   "city": "Turin (Pino Torinese)",
+   "coordinates": [
+    7.76,
+    45.04
+   ],
+   "institutions": [
+    {
+     "name": "INAF — Osservatorio Astrofisico di Torino (solar wind & corona)",
+     "type": "institute",
+     "research": "Solar corona và solar wind (Solar Orbiter Metis), CMEs, space weather (SWELTO).",
+     "url": "https://www.oato.inaf.it/",
+     "coverage": "leaders",
+     "structure": "Osservatorio INAF tại Pino Torinese.",
+     "structureUrl": "https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf",
+     "scopeNote": "Chỉ điều phối viên nêu trong tài liệu INAF.",
+     "units": [
+      {
+       "name": "Solar wind & corona",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF-OATo",
+       "topics": "Solar physics, Heliosphere & solar wind",
+       "url": "https://www.oato.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniele Telloni",
+          "role": "Coordinator, solar wind (Helios-3)",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf"
+         },
+         {
+          "name": "Alessandro Bemporad",
+          "role": "Lead, SWELTO",
+          "url": "https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.ict.inaf.it/event/1515/contributions/9003/attachments/4435/9151/Audizione_Helios-0.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pisa",
+   "city": "Pisa",
+   "coordinates": [
+    10.4,
+    43.72
+   ],
+   "institutions": [
+    {
+     "name": "University of Pisa — Plasma Physics (Dipartimento di Fisica)",
+     "type": "university",
+     "research": "Lý thuyết và mô phỏng (Vlasov, hybrid) plasma không va chạm: turbulence, magnetic reconnection, tương tác solar wind–magnetosphere; co-I BepiColombo PWI; Dual Master với Sorbonne.",
+     "url": "https://www.df.unipi.it/en/people/califano-francesco",
+     "coverage": "leaders",
+     "structure": "Nhóm Plasma Physics, Department of Physics.",
+     "structureUrl": "https://www.df.unipi.it/en/?p=1569",
+     "scopeNote": "Chỉ trưởng nhóm có hồ sơ chính thức.",
+     "units": [
+      {
+       "name": "Plasma Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Dipartimento di Fisica",
+       "topics": "Space plasma & space weather, Magnetospheric physics, Heliosphere & solar wind",
+       "url": "https://www.df.unipi.it/en/people/califano-francesco",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Califano",
+          "role": "Professore Ordinario",
+          "url": "https://www.df.unipi.it/en/people/califano-francesco"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.df.unipi.it/en/people/califano-francesco"
+        ],
+        "note": "",
+        "checked": "2026-12-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ITA",
+ "checked": "2026-12-28",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf"
+}

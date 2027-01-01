@@ -1,0 +1,17 @@
+@inst DLR Institute for Solar-Terrestrial Physics
+city: neustrelitz
+type: institute
+url: https://www.dlr.de/en/so
+research: Ionosphere–thermosphere–magnetosphere (ITM) system, space weather: ionospheric irregularities & scintillations, GIC, solar wind forecasting, helium lidar (HELIX), sounding rockets.
+coverage: leaders
+structure: Viện DLR tại Neustrelitz; departments Space Weather Impacts, Space Weather Observations, Solar-Terrestrial Coupling Processes.
+structureUrl: https://www.dlr.de/en/so/about-us/the-institute
+scope: Chỉ giám đốc viện.
+
+#unit Institute leadership
+parent: DLR
+topics: Ionosphere, thermosphere & aurora, Space plasma & space weather, Heliosphere & solar wind
+url: https://www.dlr.de/en/so
+src: https://www.dlr.de/de/aktuelles/nachrichten/2026/dlr-beim-partnertag-des-digitalen-mv-in-neustrelitz/das-dlr-institut-fuer-solar-terrestrische-physik-betreibt-forschung-zum-weltraumwetter
+p: Jens Berdermann | Professor, Director
+

@@ -1,0 +1,27 @@
+@inst University of Wrocław — Division of Heliophysics and Space Physics
+city: wroclaw
+type: university
+url: https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/
+research: Solar flares (energy release, hot flare plasma, X-ray — RHESSI, STIX), coronal heating & oscillations, prominences (53-cm Large Coronagraph tại Białków, MSDP spectrograph).
+coverage: full
+structure: Division thuộc Astronomical Institute, Faculty of Physics and Astronomy (IA UWr).
+structureUrl: https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/
+scope: Danh sách theo trang division (nguồn chỉ ghi chữ cái đầu của tên riêng).
+
+#unit Division of Heliophysics and Space Physics
+parent: Astronomical Institute
+topics: Solar physics
+url: https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/
+src: https://wfa.uwr.edu.pl/en/institute-of-astronomy/department-of-heliophysics-and-space-physics/
+p: U. Bąk-Stęślicka | Scientist
+p: A. Berlicki | Scientist
+p: R. Falewicz | Scientist
+p: R. Getko | Scientist
+p: J. Jakimiec | Scientist
+p: T. Mrozek | Scientist
+p: P. Preś | Scientist
+p: K. Radziszewski | Scientist
+p: P. Rudawy | Scientist
+p: M. Tomczak | Scientist
+p: B. Rompolt | Professor (retired)
+

@@ -1,0 +1,43 @@
+@inst Imperial College London — Space and Atmospheric Physics (SPAT)
+city: london
+type: university
+url: https://www.imperial.ac.uk/space-and-atmospheric-physics/people/
+research: Space plasma physics, solar wind và turbulence, magnetospheres (Trái Đất và hành tinh), planetary upper atmospheres, cometary science; Magnetometer Laboratory chế tạo magnetometer cho Cassini, Solar Orbiter, JUICE, IMAP.
+coverage: full
+structure: Space and Atmospheric Physics group, Department of Physics (Blackett/Huxley, South Kensington).
+structureUrl: https://www.imperial.ac.uk/space-and-atmospheric-physics/people/
+scope: Chỉ giữ thành viên làm space physics trên trang People chính thức (bỏ nhóm atmospheric/climate physics và nhân viên hỗ trợ).
+
+#unit Space physics (SPAT)
+parent: Department of Physics
+topics: Space plasma & space weather, Magnetospheric physics, Planetary space physics, Heliosphere & solar wind
+url: https://www.imperial.ac.uk/space-and-atmospheric-physics/people/
+src: https://www.imperial.ac.uk/space-and-atmospheric-physics/people/
+p: Michele Dougherty | Professor of Space Physics
+p: Jonathan Eastwood | Professor of Space Physics
+p: Tim Horbury | Professor in Space Physics
+p: Marina Galand | Professor in Planetary Science
+p: Ingo Mueller-Wodarg | Professor
+p: Bob Forsyth | Reader
+p: Adam Masters | Reader in Physics, Royal Society URF
+p: Lorenzo Matteini | Senior Lecturer
+p: Chris Carr | Senior Research Lecturer (space instrumentation)
+p: Martin Archer | Advanced Research Fellow (Future Leader Fellow)
+p: Arnaud Beth | Research Associate
+p: Patrick Brown | Head of Magnetometer Laboratory
+p: Christian Clear | Research Fellow
+p: Niklas Grimmich | Research Associate
+p: Adrian LaMoury | Research Associate
+p: Harry Lewis | Research Associate
+p: Helen O'Brien | Senior Instrument Manager
+p: Fiona Simpson | NERC Independent Research Fellow
+p: Matthew Acevski | PhD student
+p: Victor Steinwand | PhD student
+p: Joseph Wang | PhD student
+p: Luke Wivell | PhD student
+p: Andre Balogh | Distinguished Research Fellow
+p: Peter Cargill | Distinguished Research Fellow
+p: David Southwood | Senior Research Investigator
+p: Steve Schwartz | Distinguished Research Fellow (University of Colorado Boulder)
+p: Matt Owens | Honorary Lecturer (University of Reading)
+

@@ -1,0 +1,110 @@
+{
+ "cities": [
+  {
+   "id": "ahmedabad",
+   "city": "Ahmedabad",
+   "coordinates": [
+    72.54,
+    23.04
+   ],
+   "institutions": [
+    {
+     "name": "Physical Research Laboratory (PRL)",
+     "type": "institute",
+     "research": "Space & Atmospheric Sciences, Solar Physics (Udaipur Solar Observatory), planetary science (PLANEX), Sun–Earth connection.",
+     "url": "https://www.prl.res.in/",
+     "coverage": "limited",
+     "structure": "Đơn vị tự trị của Department of Space; các division Solar physics, Planetary sciences, Space & Atmospheric sciences.",
+     "structureUrl": "https://www.isro.gov.in/ISRO_EN/PRL.html",
+     "scopeNote": "Chỉ giám đốc; chưa có danh sách division (xem CAN_XU_LY).",
+     "units": [
+      {
+       "name": "PRL leadership",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Space",
+       "topics": "Solar physics, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://www.isro.gov.in/ISRO_EN/PRL.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anil Bhardwaj",
+          "role": "Director",
+          "url": "https://www.isro.gov.in/ISRO_EN/PRL.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isro.gov.in/ISRO_EN/PRL.html"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "navi_mumbai",
+   "city": "Navi Mumbai",
+   "coordinates": [
+    73.11,
+    19.0
+   ],
+   "institutions": [
+    {
+     "name": "Indian Institute of Geomagnetism (IIG)",
+     "type": "institute",
+     "research": "Geomagnetism, upper atmosphere & ionosphere, space plasma physics, space weather; 12 magnetic observatories, World Data Centre for Geomagnetism (Mumbai).",
+     "url": "https://iigm.res.in/",
+     "coverage": "leaders",
+     "structure": "Viện tự trị của DST; chương trình Integrated MS(R)-PhD in Space Physics.",
+     "structureUrl": "https://indiascienceandtechnology.gov.in/organisations/ministry-and-departments/department-science-technology-dst/indian-institute",
+     "scopeNote": "Chỉ người nêu ở trang chính thức của IIG.",
+     "units": [
+      {
+       "name": "Space physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IIG",
+       "topics": "Magnetospheric physics, Ionosphere, thermosphere & aurora, Space plasma & space weather",
+       "url": "https://iigm.res.in/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. P. Dimri",
+          "role": "Professor, Director",
+          "url": "https://iigm.res.in/gc-and-rac/research-advisory-committee"
+         },
+         {
+          "name": "Gurbax Singh Lakhina",
+          "role": "NASI-Senior Scientist (founder of Space Plasma Physics group)",
+          "url": "https://iigm.res.in/gc-and-rac/research-advisory-committee"
+         },
+         {
+          "name": "S. Tulasiram",
+          "role": "Researcher (RAC convener)",
+          "url": "https://iigm.res.in/gc-and-rac/research-advisory-committee"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iigm.res.in/gc-and-rac/research-advisory-committee"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IND",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://iigm.res.in/gc-and-rac/research-advisory-committee"
+}

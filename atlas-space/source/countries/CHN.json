@@ -1,0 +1,406 @@
+{
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "Beijing",
+   "coordinates": [
+    116.31,
+    39.99
+   ],
+   "institutions": [
+    {
+     "name": "National Space Science Center, CAS — State Key Laboratory of Solar Activity and Space Weather",
+     "type": "institute",
+     "research": "Space weather numerical modelling (corona–interplanetary), magnetosphere–ionosphere, space weather forecast; Meridian Project; Double Star, SMILE; China-Brazil Joint Laboratory for Space Weather.",
+     "url": "https://english.nssc.ac.cn/research/202407/t20240701_671768.html",
+     "coverage": "leaders",
+     "structure": "NSSC (~810 người); State Key Laboratory thành lập 1993 (nay State Key Laboratory of Solar Activity and Space Weather).",
+     "structureUrl": "https://english.nssc.cas.cn/about/structure/",
+     "scopeNote": "Chỉ người có hồ sơ chính thức trên spaceweather.ac.cn.",
+     "units": [
+      {
+       "name": "State Key Laboratory of Solar Activity and Space Weather",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NSSC",
+       "topics": "Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics",
+       "url": "https://english.nssc.ac.cn/research/202407/t20240701_671768.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fang Shen",
+          "role": "Professor, Vice-Director of the State Key Laboratory",
+          "url": "https://www.spaceweather.ac.cn/fshen"
+         },
+         {
+          "name": "Hui Li",
+          "role": "Professor",
+          "url": "https://www.spaceweather.ac.cn/fshen"
+         },
+         {
+          "name": "Yongcun Zhang",
+          "role": "Associate Professor",
+          "url": "https://www.spaceweather.ac.cn/fshen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.spaceweather.ac.cn/fshen"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Peking University — Institute of Space Physics and Applied Technology (ISPAT)",
+     "type": "university",
+     "research": "Solar wind turbulence & heliospheric physics, solar physics (Hui Tian), magnetospheric physics & radiation belts, ionospheric physics, space weather, experimental space physics (instruments).",
+     "url": "https://space.pku.edu.cn/english/",
+     "coverage": "full",
+     "structure": "Viện thuộc School of Earth and Space Sciences (SESS); 12 faculty và 2 engineer.",
+     "structureUrl": "https://space.pku.edu.cn/english/aboutispat/overview/index.htm",
+     "scopeNote": "Danh sách theo trang People của ISPAT.",
+     "units": [
+      {
+       "name": "Solar-heliospheric Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISPAT",
+       "topics": "Heliosphere & solar wind, Solar physics",
+       "url": "https://space.pku.edu.cn/english/people/index.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chuanyi Tu",
+          "role": "Professor, Member of the Chinese Academy of Sciences",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Linghua Wang",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Jiansen He",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Hui Tian",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.pku.edu.cn/english/people/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Magnetospheric Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISPAT",
+       "topics": "Magnetospheric physics",
+       "url": "https://space.pku.edu.cn/english/people/index.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zuyin Pu",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Qiugang Zong",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Suiyan Fu",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Xu-Zhi Zhou",
+          "role": "Tenured Associate Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Chao Yue",
+          "role": "Tenure-track Assistant Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.pku.edu.cn/english/people/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Ionospheric Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISPAT",
+       "topics": "Ionosphere, thermosphere & aurora",
+       "url": "https://space.pku.edu.cn/english/people/index.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zuo Xiao",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Donghe Zhang",
+          "role": "Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Yongqiang Hao",
+          "role": "Associate Professor",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.pku.edu.cn/english/people/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      },
+      {
+       "name": "Space Weather & Experimental Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISPAT",
+       "topics": "Space plasma & space weather",
+       "url": "https://space.pku.edu.cn/english/people/index.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Weixin Jiao",
+          "role": "Professor (Space Weather)",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Lun Xie",
+          "role": "Associate Professor (Space Weather)",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Hongfei Chen",
+          "role": "Professor (Experimental)",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Hong Zou",
+          "role": "Associate Professor (Experimental)",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Weihong Shi",
+          "role": "Senior Engineer",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Weiying Zhong",
+          "role": "Senior Engineer",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Jiqing Zou",
+          "role": "Senior Engineer",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         },
+         {
+          "name": "Xiangqian Yu",
+          "role": "Engineer",
+          "url": "https://space.pku.edu.cn/english/people/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.pku.edu.cn/english/people/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hefei",
+   "city": "Hefei",
+   "coordinates": [
+    117.27,
+    31.84
+   ],
+   "institutions": [
+    {
+     "name": "University of Science and Technology of China — Space Physics (CAS Key Laboratory of Geospace Environment)",
+     "type": "university",
+     "research": "Solar eruptions & CME geoeffectiveness, interplanetary physics, magnetospheric physics, ionosphere–thermosphere coupling, planetary space environments (Tianwen-1), laboratory space plasma.",
+     "url": "https://en.ess.ustc.edu.cn/SpacePhysics/list.htm",
+     "coverage": "leaders",
+     "structure": "Space physics division (từ 1958) thuộc School of Earth and Space Sciences; 2 viện sĩ CAS và 16 giáo sư.",
+     "structureUrl": "https://en.ess.ustc.edu.cn/SpacePhysics/list.htm",
+     "scopeNote": "Chỉ giáo sư có trang hồ sơ chính thức xuất hiện trong tìm kiếm.",
+     "units": [
+      {
+       "name": "Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Earth and Space Sciences",
+       "topics": "Solar physics, Heliosphere & solar wind, Ionosphere, thermosphere & aurora, Planetary space physics",
+       "url": "https://en.ess.ustc.edu.cn/SpacePhysics/list.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Yuming Wang",
+          "role": "Chair Professor, Vice-President USTC",
+          "url": "https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm"
+         },
+         {
+          "name": "Jiuhou Lei",
+          "role": "Professor (ionosphere–thermosphere)",
+          "url": "https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm"
+         },
+         {
+          "name": "Xing Meng",
+          "role": "Professor (ionospheric physics)",
+          "url": "https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm"
+         },
+         {
+          "name": "Tong Dang",
+          "role": "Researcher (ionosphere–thermosphere–magnetosphere coupling)",
+          "url": "https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://faculty.ustc.edu.cn/wangyuming/en/index/996611/list/index.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "weihai",
+   "city": "Weihai",
+   "coordinates": [
+    122.06,
+    37.53
+   ],
+   "institutions": [
+    {
+     "name": "Shandong University (Weihai) — Institute of Space Science and Physics",
+     "type": "university",
+     "research": "Polar ionosphere & aurora, magnetosphere–ionosphere coupling, polar cap patches.",
+     "url": "https://www.wh.sdu.edu.cn/",
+     "coverage": "leaders",
+     "structure": "Institute of Space Science and Physics, Shandong University Weihai.",
+     "structureUrl": "https://loop.frontiersin.org/people/592021",
+     "scopeNote": "Chỉ một nhà nghiên cứu nêu ở nguồn công khai.",
+     "units": [
+      {
+       "name": "Space Science and Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Shandong University",
+       "topics": "Ionosphere, thermosphere & aurora, Magnetospheric physics",
+       "url": "https://loop.frontiersin.org/people/592021",
+       "researchers": {
+        "people": [
+         {
+          "name": "Qing-He Zhang",
+          "role": "Professor",
+          "url": "https://loop.frontiersin.org/people/592021"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://loop.frontiersin.org/people/592021"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wuhan",
+   "city": "Wuhan",
+   "coordinates": [
+    114.36,
+    30.54
+   ],
+   "institutions": [
+    {
+     "name": "Wuhan University — Department of Space Physics, School of Electronic Information",
+     "type": "university",
+     "research": "Ionospheric radio sounding (ionosondes, HF radar), ionospheric irregularities & scintillation, lightning electromagnetic pulses in the Earth–ionosphere waveguide, Wuhan MST radar.",
+     "url": "https://eis.whu.edu.cn/",
+     "coverage": "leaders",
+     "structure": "Department of Space Physics thuộc School of Electronic Information.",
+     "structureUrl": "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e",
+     "scopeNote": "Chỉ nhà nghiên cứu ghi affiliation Department of Space Physics trong cơ sở dữ liệu công bố.",
+     "units": [
+      {
+       "name": "Department of Space Physics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "School of Electronic Information",
+       "topics": "Ionosphere, thermosphere & aurora",
+       "url": "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chen Zhou",
+          "role": "Researcher",
+          "url": "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e"
+         },
+         {
+          "name": "Zhengyu Zhao",
+          "role": "Researcher",
+          "url": "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e"
+         },
+         {
+          "name": "Moran Liu",
+          "role": "Researcher",
+          "url": "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.scilit.com/scholars/019f26a08aeb70baa027368dfbfad08e"
+        ],
+        "note": "",
+        "checked": "2026-12-30"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CHN",
+ "checked": "2026-12-30",
+ "pin": 4,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.",
+ "listSource": "https://space.pku.edu.cn/english/people/index.htm"
+}

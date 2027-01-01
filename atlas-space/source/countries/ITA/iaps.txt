@@ -1,0 +1,25 @@
+@inst INAF — Istituto di Astrofisica e Planetologia Spaziali (IAPS)
+city: rome
+type: institute
+url: https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather
+research: Heliospheric plasma physics (Solar Orbiter SWA – DPU), solar wind turbulence & Alfvénic slow wind, magnetosphere–ionosphere coupling, planetary space weather (BepiColombo SERENA), cosmic rays; dẫn dắt ESA Plasma Observatory.
+coverage: leaders
+structure: Viện INAF tại Tor Vergata (Roma); research line Plasma physics and space weather (FSSW).
+structureUrl: https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather
+scope: Chỉ các điều phối viên dự án/nhóm nêu trong tài liệu INAF (audizione 2021) – có thể đã thay đổi.
+
+#unit Plasma physics and space weather (FSSW)
+parent: INAF-IAPS
+topics: Heliosphere & solar wind, Space plasma & space weather, Magnetospheric physics, Planetary space physics
+url: https://www.iaps.inaf.it/en/research-lines/plasma-physics-and-space-weather
+src: https://indico.ict.inaf.it/event/1515/contributions/9014/attachments/4418/9129/SWS20210527.pdf
+p: Roberto Bruno | Coordinator, Solar Orbiter SWA (Helios-1)
+p: Raffaella D'Amicis | Coordinator, kinetic processes in space plasmas (Helios-2)
+p: Giuseppe Consolini | INAF lead, CEI6 & SPIRiT
+p: Anna Milillo | Lead, ASPIS & SP4GATEWAY
+p: Monica Laurenza | Lead, SVIRCO
+p: Elisabetta De Angelis | Lead, SWEATER
+p: Maria Federica Marcucci | Co-lead, CoSD
+p: Stefano Massetti | Co-lead, CoSD
+p: Alessandro Mura | Lead, solar wind–planet interaction
+

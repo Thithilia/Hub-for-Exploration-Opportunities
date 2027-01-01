@@ -1,0 +1,55 @@
+@inst Swedish Institute of Space Physics (IRF) — Uppsala
+city: uppsala
+type: institute
+url: https://www.irf.se/en/
+research: Space plasma physics: magnetic reconnection và turbulence (MMS, Cluster), Langmuir probes cho Cassini, Rosetta, JUICE, Solar Orbiter (RPW), Swarm.
+coverage: full
+structure: Space Plasma Physics Research Programme của IRF đặt tại Uppsala (Ångström Laboratory), hợp tác với Uppsala University.
+structureUrl: https://irf.se/en/about-irf/organisation/
+scope: Danh sách người theo trang Contact chính thức của IRF.
+
+#unit Space Plasma Physics
+parent: IRF
+topics: Space plasma & space weather, Magnetospheric physics, Planetary space physics
+url: https://www.irf.se/en/kontakt/
+src: https://www.irf.se/en/kontakt/
+note: Vài người đặt ở Kiruna.
+p: David Andrews | Associate Professor
+p: Martin Berglund | Research Engineer
+p: Jan Bergman | Scientist
+p: Stephan Buchert | Scientist
+p: Vicki Cripps | Quality Engineer
+p: Andrew Dimmock | Scientist
+p: Niklas Edberg | Scientist
+p: Stefan Eriksson | Scientist
+p: Anders Eriksson | Scientist
+p: Jesper Fredriksson | Research Engineer
+p: Harriet George | Post Doc
+p: Reine Gill | System programmer
+p: Daniel Graham | Scientist
+p: Niklas Hällback | Research Engineer
+p: Mrunali Jathar | System Engineer
+p: Erik Johansson | Research Engineer
+p: Jan Karlsson | Programmer
+p: Yuri Khotyaintsev | Professor, Head of Programme
+p: Konstantin Kim | PhD Student
+p: Apostolos Kolokotronis | PhD Student
+p: Jinghuan Li | Post Doc
+p: Björn Mårtensson | Research Engineer
+p: Michiko Morooka | Scientist
+p: Jesus Nieto Rojo | Research Engineer
+p: Thomas Nilsson | Research Engineer
+p: Cecilia Norgren | Scientist
+p: Dan Ohlsson | Research Engineer
+p: Moa Persson | Post Doc
+p: Walter Puccio | Research Engineer
+p: Farid Shiva | Engineer
+p: Atlas Silverhult | PhD Student
+p: Satbir Singh Sohal | PhD Student
+p: Inaki Vidal | PhD Student
+p: Erik Vigren | Associate Professor
+p: Jan-Erik Wahlund | Associate Professor
+p: Alice Wallner | PhD Student
+p: Mengmeng Wang | Post Doc
+p: Jack White | PhD Student
+p: Emiliya Yordanova | Scientist

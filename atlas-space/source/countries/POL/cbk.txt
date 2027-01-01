@@ -1,0 +1,17 @@
+@inst Space Research Centre of the Polish Academy of Sciences (CBK PAN)
+city: warsaw
+type: institute
+url: https://www.cbk.waw.pl/
+research: Sun physics, interplanetary space physics, plasma physics (solar wind turbulence, multifractals), heliosphere (IBEX), instruments cho BepiColombo, TARANIS; Solar Physics Division tại Wrocław.
+coverage: leaders
+structure: Viện liên ngành PAN; Solar Physics Division (Wrocław), Plasma Physics Laboratory, Laboratory for Solar System Physics and Astrophysics.
+structureUrl: https://navisp.esa.int/actors-involved/details/164/show
+scope: Chỉ người được nêu là supervisor về space plasma trên trang PASIFIC.
+
+#unit Plasma Physics
+parent: CBK PAN
+topics: Space plasma & space weather, Heliosphere & solar wind
+url: https://www.cbk.waw.pl/
+src: https://pasific.pan.pl/supervisors-of-space-research-centre-pas/
+p: Anna Wawrzaszek | Associate Professor
+

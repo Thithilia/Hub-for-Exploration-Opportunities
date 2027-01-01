@@ -1,0 +1,9 @@
+@country CHN
+checked: 2026-12-30
+pin: 4
+coordinateNote: Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà.
+listSource: https://space.pku.edu.cn/english/people/index.htm
+@city beijing | Beijing | 116.31, 39.99
+@city hefei | Hefei | 117.27, 31.84
+@city weihai | Weihai | 122.06, 37.53
+@city wuhan | Wuhan | 114.36, 30.54
