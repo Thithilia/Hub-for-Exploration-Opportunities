@@ -2336,3 +2336,9 @@ main.field-page--quanta .field-more__excerpt {
     font-size: 0.72rem;
   }
 }
+
+/* Keep attribution readable in the banner, article rail and map preview. */
+.field-hero-banner__credit a, .heo-credit a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.heo-credit { display: block; font: italic .82rem/1.5 var(--font-body); text-align: center; padding: .4rem .5rem; }
+.home-heosphere__media .heo-credit, .field-article-rail__media .heo-credit { color: #40556a; }
+main.field-page--quanta .field-hero-banner__credit { background-color: rgba(6,16,30,.8); }

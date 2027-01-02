@@ -4,15 +4,17 @@
   if (!["en", "vi"].includes(locale)) return;
 
   const english = {
-    "Liêm chính Học thuật và Khoa học": "Academic and Scientific Integrity",
+    "Viết và truyền thông khoa học": "Scientific writing and communication",
+    "Hướng dẫn phần mềm": "Software Guides",
+    "Liêm chính học thuật": "Academic Integrity",
     "Nguyên tắc liêm chính, trích dẫn, chống đạo văn, sử dụng AI có trách nhiệm và đạo đức khoa học.": "Principles of integrity, citation, anti-plagiarism, responsible use of AI and scientific ethics.",
     "Nguồn hướng dẫn viết học thuật, truyền đạt khoa học và phát triển kỹ năng học tập.": "Resources for academic writing, science communication, and study skills development.",
-    "Xây dựng hồ sơ": "Build profile",
-    "Hướng dẫn chuẩn bị CV, motivation letter, cover letter và email liên hệ giáo sư.": "Instructions for preparing CV, motivational letter, cover letter and email to contact professors.",
+    "Xây dựng hồ sơ": "Building an academic profile",
+    "Hướng dẫn chuẩn bị CV, motivation letter, cover letter và email liên hệ giáo sư.": "How to prepare a CV, write motivation and cover letters, and email prospective supervisors.",
     "Lập trình khoa học": "Scientific programming",
     "Tổng quan ngôn ngữ và tài nguyên cho lập trình khoa học: Python, C/C++, Fortran, R, Julia, Rust và công cụ tính toán.": "Overview of languages and resources for scientific programming: Python, C/C++, Fortran, R, Julia, Rust, and computational tools.",
-    "Toán nền tảng": "Foundational math",
-    "Các môn toán cần thiết để theo học vật lý, thiên văn và kỹ thuật không gian.": "Math courses are required to study physics, astronomy, and space engineering.",
+    "Toán nền tảng": "Foundational mathematics",
+    "Các môn toán cần thiết để theo học vật lý, thiên văn và kỹ thuật không gian.": "Mathematics for physics, astronomy and space engineering.",
     "Cơ học cổ điển và thuyết tương đối hẹp": "Classical mechanics and special relativity",
     "Nhập môn động lực học, Lagrangian, Hamiltonian và nền tảng của thuyết tương đối hẹp.": "Introduction to dynamics, Lagrangian, Hamiltonian and the foundations of special relativity.",
     "Nhiệt động lực học và cơ học thống kê": "Thermodynamics and statistical mechanics",
@@ -43,9 +45,9 @@
     "Mô hình chuẩn, detector và mối liên hệ với vật lý thiên văn năng lượng cao.": "Standard model, detector and relationship to high energy astrophysics.",
     "Thuyết tương đối rộng": "General relativity",
     "Không-thời gian cong, hình học vi phân và ứng dụng trong thiên văn, vũ trụ học.": "Curved space-time, differential geometry and applications in astronomy and cosmology.",
-    "Phần mềm chung": "Generic software",
+    "Phần mềm chung": "General Tools",
     "Google Colab, Jupyter, VS Code, Zotero, Overleaf, Git/GitHub và các công cụ nghiên cứu dùng chung.": "Google Colab, Jupyter, VS Code, Zotero, Overleaf, Git/GitHub and shared research tools.",
-    "Vật lý thiên văn & Vũ trụ học": "Astrophysics & Cosmology",
+    "Vật lý thiên văn và vũ trụ học": "Astrophysics and Cosmology",
     "DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA và công cụ mô phỏng thiên văn.": "DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA and astronomical simulation tools.",
     "QGIS, ArcGIS Pro, ESA SNAP, Google Earth Engine, CloudCompare và công cụ ảnh vệ tinh.": "QGIS, ArcGIS Pro, ESA SNAP, Google Earth Engine, CloudCompare and satellite imaging tools.",
     "WRF, CESM, ObsPy, GMT, Panoply và cổng dữ liệu khí hậu.": "WRF, CESM, ObsPy, GMT, Panoply and climate data portal.",
@@ -99,8 +101,8 @@
   const translate = (text) => locale === "en" ? english[text] ?? text : text;
 
   const catalog = [
-    { slug: "skills", href: "resources/skills.html", title: translate("Liêm chính Học thuật và Khoa học"), level: "foundation", tags: ["liem-chinh", "hoc-thuat", "khoa-hoc"], summary: translate("Nguyên tắc liêm chính, trích dẫn, chống đạo văn, sử dụng AI có trách nhiệm và đạo đức khoa học.") },
-    { slug: "scientific-writing-communication", href: "resources/scientific-writing-communication.html", title: "Scientific writing and communication", level: "foundation", tags: ["viet-khoa-hoc", "giao-tiep", "hoc-thuat"], summary: translate("Nguồn hướng dẫn viết học thuật, truyền đạt khoa học và phát triển kỹ năng học tập.") },
+    { slug: "skills", href: "resources/skills.html", title: translate("Liêm chính học thuật"), level: "foundation", tags: ["liem-chinh", "hoc-thuat", "khoa-hoc"], summary: translate("Nguyên tắc liêm chính, trích dẫn, chống đạo văn, sử dụng AI có trách nhiệm và đạo đức khoa học.") },
+    { slug: "scientific-writing-communication", href: "resources/scientific-writing-communication.html", title: translate("Viết và truyền thông khoa học"), level: "foundation", tags: ["viet-khoa-hoc", "giao-tiep", "hoc-thuat"], summary: translate("Nguồn hướng dẫn viết học thuật, truyền đạt khoa học và phát triển kỹ năng học tập.") },
     { slug: "profile-building", href: "resources/profile-building.html", title: translate("Xây dựng hồ sơ"), level: "foundation", tags: ["ho-so", "cv", "thu", "email"], summary: translate("Hướng dẫn chuẩn bị CV, motivation letter, cover letter và email liên hệ giáo sư.") },
     { slug: "scientific-programming", href: "resources/scientific-programming.html", title: translate("Lập trình khoa học"), level: "foundation", tags: ["lap-trinh", "python", "cpp", "fortran", "du-lieu"], summary: translate("Tổng quan ngôn ngữ và tài nguyên cho lập trình khoa học: Python, C/C++, Fortran, R, Julia, Rust và công cụ tính toán.") },
     { slug: "maths", href: "resources/maths.html", title: translate("Toán nền tảng"), level: "foundation", tags: ["toan", "phan-tich", "dai-so"], summary: translate("Các môn toán cần thiết để theo học vật lý, thiên văn và kỹ thuật không gian.") },
@@ -123,7 +125,7 @@
 
   const softwareCatalog = [
     { slug: "software-general", href: "resources/software-general.html", title: translate("Phần mềm chung"), level: "software", tags: ["phan-mem", "cong-cu-chung"], summary: translate("Google Colab, Jupyter, VS Code, Zotero, Overleaf, Git/GitHub và các công cụ nghiên cứu dùng chung.") },
-    { slug: "software-astrophysics", href: "resources/software-astrophysics.html", title: translate("Vật lý thiên văn & Vũ trụ học"), level: "software", tags: ["phan-mem", "thien-van"], summary: translate("DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA và công cụ mô phỏng thiên văn.") },
+    { slug: "software-astrophysics", href: "resources/software-astrophysics.html", title: translate("Vật lý thiên văn và vũ trụ học"), level: "software", tags: ["phan-mem", "thien-van"], summary: translate("DS9, Aladin, TOPCAT, SIMBAD, VizieR, MESA và công cụ mô phỏng thiên văn.") },
     { slug: "software-remote-sensing", href: "resources/software-remote-sensing.html", title: translate("Viễn thám"), level: "software", tags: ["phan-mem", "vien-tham", "gis"], summary: translate("QGIS, ArcGIS Pro, ESA SNAP, Google Earth Engine, CloudCompare và công cụ ảnh vệ tinh.") },
     { slug: "software-earth-sciences", href: "resources/software-earth-sciences.html", title: translate("Khoa học Trái Đất"), level: "software", tags: ["phan-mem", "trai-dat"], summary: translate("WRF, CESM, ObsPy, GMT, Panoply và cổng dữ liệu khí hậu.") },
     { slug: "software-satellite-technology", href: "resources/software-satellite-technology.html", title: translate("Công nghệ vệ tinh"), level: "software", tags: ["phan-mem", "ve-tinh"], summary: translate("GMAT, STK, Orekit, KiCad, FreeCAD, CelesTrak và SPENVIS.") },
@@ -191,13 +193,13 @@
       ? `
         <details class="resource-sidebar__disclosure"${compactNavigation.matches ? "" : " open"}>
           <summary class="resource-sidebar__heading">
-            <h2>Guide to Software</h2>
+            <h2>${translate("Hướng dẫn phần mềm")}</h2>
             <span class="resource-sidebar__mobile-label">
               <span class="resource-sidebar__prompt">${translate("Phần mềm")}</span>
               <span class="resource-sidebar__current">${currentItem ? currentItem.title : translate("Tất cả lĩnh vực")}</span>
             </span>
           </summary>
-          <nav class="resource-list" aria-label="Guide to software">
+          <nav class="resource-list" aria-label="${translate("Hướng dẫn phần mềm")}">
             <div class="resource-list__group">${softwareLinks}</div>
           </nav>
         </details>

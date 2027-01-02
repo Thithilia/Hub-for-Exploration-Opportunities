@@ -1,4 +1,4 @@
-import paths from './paths.json';
+import paths from './paths.json' with { type: 'json' };
 
 const allowedPaths = new Set(paths);
 const escape = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

@@ -22,5 +22,5 @@ Mở URL Worker, đăng nhập tên `admin` với mật khẩu vừa đặt. Có
 - Không lưu cookie, IP, mã người dùng, query string hoặc referrer vào D1. Nhà cung cấp mạng vẫn xử lý thông tin kết nối theo chính sách của họ.
 - Tôn trọng Do Not Track và Global Privacy Control. Bỏ qua bot có User-Agent phổ biến, nhưng không bảo đảm lọc hết bot hoặc lượt giả. CORS không phải biện pháp chống giả mạo.
 - D1 chỉ lưu tổng theo ngày/trang; không có dữ liệu lịch sử trước khi triển khai. Hạn mức Free hết thì việc ghi có thể thất bại; không làm gián đoạn website.
-- paths.json là danh sách trang cho phép. Thêm đường dẫn vào đây khi tạo trang mới.
+- paths.json là danh sách trang cho phép. Wrangler tự tạo lại tệp này trước khi triển khai. Khi thêm hoặc đổi đường dẫn, chạy node analytics/build-paths.mjs và node analytics/test-worker.mjs từ thư mục gốc. Sau đó chạy npx wrangler@4 deploy trong thư mục analytics. GitHub Pages không tự triển khai Worker.
 - Chưa có kiểm thử tự động trong thay đổi này. Trước khi công bố hoạt động, cần kiểm tra truy cập không mật khẩu bị từ chối, mở một trang làm tăng đúng một lượt và tải được dashboard.

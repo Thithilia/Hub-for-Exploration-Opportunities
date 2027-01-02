@@ -49,12 +49,12 @@ const pages = [
   },
   {
     path: "/vi/resources/scientific-writing-communication.html",
-    title: /Scientific writing and communication/,
+    title: /Viết và truyền thông khoa học/,
     checks: [[".resource-sidebar", 1], [".resource-link", 19], [".resource-detail", 1], [".resource-detail li", 5]]
   },
   {
     path: "/vi/resources/software-general.html",
-    title: /Guide to Software — Phần mềm chung \| Tài liệu tự học$/,
+    title: /Hướng dẫn phần mềm — Phần mềm chung \| Tài liệu tự học$/,
     checks: [[".resource-sidebar", 1], ["#resource-sidebar .resource-link", 7], [".resource-detail", 1], [".resource-detail li", 10]]
   },
   { path: "/vi/opportunities/bachelor-programs.html", title: /\| (HEO|Tài liệu tự học|Hub for Exploration Opportunities)$/, checks: [[".resource-sidebar", 1], ["#opportunity-sidebar.article-toc-sidebar", 1], ["#opportunity-sidebar .resource-link", 9], ["#opportunity-sidebar .resource-link--sub", 4], [".resource-detail", 1]] },
@@ -248,7 +248,7 @@ test.describe("site smoke checks", () => {
 
     for (const path of paths) {
       await page.goto(path, { waitUntil: "domcontentloaded" });
-      await expect(page.locator('nav[aria-label="Breadcrumb"]')).toBeHidden();
+      await expect(page.locator('nav:is([aria-label="Breadcrumb"], [aria-label="Đường dẫn điều hướng"])')).toBeHidden();
     }
   });
 

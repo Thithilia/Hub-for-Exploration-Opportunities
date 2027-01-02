@@ -94,7 +94,7 @@ nav {
   min-width: 0;
 }
 
-nav[aria-label="Breadcrumb"] {
+nav:is([aria-label="Breadcrumb"], [aria-label="Đường dẫn điều hướng"]) {
   display: none;
 }
 

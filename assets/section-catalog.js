@@ -27,21 +27,21 @@
     "Chọn nhóm cơ hội": "Select opportunity group",
     "Chưa có nhóm cơ hội nào trong danh mục này.": "There are no opportunity groups in this category yet.",
     "Chọn một nhóm cơ hội trong danh mục để xem thông tin định hướng, các điểm cần chuẩn bị và lưu ý khi theo dõi nguồn chính thức.": "Select an opportunity group in the category to see guidance, points to prepare, and things to keep in mind when following the official source.",
-    "Chương trình Cử nhân": "Bachelor’s Programmes",
-    "Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ.": "Bachelor's degree programs in Vietnam and university study abroad pathways for students interested in space science and technology.",
-    "Chương trình học thạc sĩ / tiến sĩ": "Master’s and PhD Programmes",
+    "Chương trình cử nhân": "Bachelor’s Programmes",
+    "Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ.": "Bachelor’s degree programmes in Vietnam and university study abroad pathways for students interested in space science and technology.",
+    "Chương trình thạc sĩ và tiến sĩ": "Master’s and PhD Programmes",
     "Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian.": "Postgraduate study tracks involve space science, physics, remote sensing and space technology.",
-    "Cơ hội internship": "Internships",
+    "Cơ hội thực tập": "Internships",
     "Thực tập, dự án hè và nghiên cứu ngắn hạn để làm quen với môi trường nghiên cứu.": "Internships, summer projects and short-term research to familiarize yourself with the research environment.",
     "Các chương trình học bổng": "Scholarships",
     "Nguồn hỗ trợ học phí, sinh hoạt phí, nghiên cứu và trao đổi học thuật.": "Sources of support for tuition, living expenses, research and academic exchange.",
-    "Trường hè/Hội thảo/Hội nghị": "Summer Schools, Workshops and Conferences",
+    "Trường hè, hội thảo và hội nghị": "Summer Schools, Workshops and Conferences",
     "Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian.": "Summer schools, seminars and conferences on space science and space technology.",
     "Các cuộc thi": "Competitions",
     "Thiên văn, Vật lý, Khoa học Trái đất, Khoa học và công nghệ không gian và Toán.": "Astronomy, Physics, Earth Science, Space Science and Technology and Math.",
     "Cơ hội nghề nghiệp": "Career Opportunities",
     "Các hướng đi nghề nghiệp thực tế cho người tốt nghiệp Cử nhân, Thạc sĩ và Tiến sĩ trong học thuật, viện nghiên cứu và công nghiệp.": "Realistic career pathways for Bachelor’s, Master’s and PhD graduates across academia, research labs and industry.",
-    "Lĩnh vực trước": "Front field",
+    "Lĩnh vực trước": "Previous field",
     "Lĩnh vực tiếp theo": "Next field",
     "Mục lục bài viết": "Contents",
     "Xem thêm": "Explore more",
@@ -116,12 +116,12 @@
       items: [
         {
           href: "opportunities/bachelor-programs.html",
-          title: translate("Chương trình Cử nhân"),
+          title: translate("Chương trình cử nhân"),
           summary: translate("Các chương trình cử nhân tại Việt Nam và những lộ trình du học đại học cho người học quan tâm đến khoa học và công nghệ vũ trụ.")
         },
         {
           href: "opportunities/graduate-programs.html",
-          title: translate("Chương trình học thạc sĩ / tiến sĩ"),
+          title: translate("Chương trình thạc sĩ và tiến sĩ"),
           summary: translate("Các hướng học sau đại học liên quan đến khoa học vũ trụ, vật lý, viễn thám và công nghệ không gian.")
         },
         {
@@ -131,7 +131,7 @@
         },
         {
           href: "opportunities/internships.html",
-          title: translate("Cơ hội internship"),
+          title: translate("Cơ hội thực tập"),
           summary: translate("Thực tập, dự án hè và nghiên cứu ngắn hạn để làm quen với môi trường nghiên cứu.")
         },
         {
@@ -141,7 +141,7 @@
         },
         {
           href: "opportunities/summer-schools-workshops-conferences.html",
-          title: translate("Trường hè/Hội thảo/Hội nghị"),
+          title: translate("Trường hè, hội thảo và hội nghị"),
           summary: translate("Các trường hè, hội thảo và hội nghị về khoa học vũ trụ và công nghệ không gian.")
         },
         {

@@ -127,12 +127,12 @@
           label: "Cơ hội",
           href: "opportunities/graduate-programs.html",
           items: [
-            { label: "Chương trình Cử nhân", href: "opportunities/bachelor-programs.html" },
-            { label: "Chương trình học thạc sĩ / tiến sĩ", href: "opportunities/graduate-programs.html" },
+            { label: "Chương trình cử nhân", href: "opportunities/bachelor-programs.html" },
+            { label: "Chương trình thạc sĩ và tiến sĩ", href: "opportunities/graduate-programs.html" },
             { label: "Cơ hội nghề nghiệp", href: "opportunities/careers.html" },
-            { label: "Cơ hội internship", href: "opportunities/internships.html" },
+            { label: "Cơ hội thực tập", href: "opportunities/internships.html" },
             { label: "Các chương trình học bổng", href: "opportunities/scholarships.html" },
-            { label: "Trường hè/Hội thảo/Hội nghị", href: "opportunities/summer-schools-workshops-conferences.html" },
+            { label: "Trường hè, hội thảo và hội nghị", href: "opportunities/summer-schools-workshops-conferences.html" },
             { label: "Các cuộc thi", href: "opportunities/competitions.html" }
           ]
         },
@@ -285,21 +285,21 @@
     headerRoot.innerHTML = `
       <header class="site-header">
         <div class="site-header__bar">
-          <a class="brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
+          <a class="brand" href="${localeHref(locale, "index.html")}" aria-label="${locale === "vi" ? "Trang chủ Hub for Exploration Opportunities" : "Hub for Exploration Opportunities home"}">
             <span class="brand__mark" aria-hidden="true">
               <img src="${root}assets/space-verse-logo-256.webp" alt="" width="256" height="256">
             </span>
             <span class="brand__name">Hub for Exploration Opportunities</span>
           </a>
-          <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-label="${locale === "vi" ? "Mở trình đơn" : "Open navigation"}">
             <span></span>
             <span></span>
           </button>
         </div>
         <div class="site-menu-panel">
-          <nav class="main-nav" aria-label="Main navigation">${menu}</nav>
+          <nav class="main-nav" aria-label="${locale === "vi" ? "Điều hướng chính" : "Main navigation"}">${menu}</nav>
           <div class="lang-switcher">
-            <button class="lang-trigger" type="button" aria-label="${languageLabel}: ${languageNames[locale]}" aria-controls="language-options" aria-expanded="false">
+            <button class="lang-trigger" type="button" aria-label="${config.code} · ${languageLabel}: ${languageNames[locale]}" aria-controls="language-options" aria-expanded="false">
               ${globeIcon}
               <span class="lang-trigger__code">${config.code}</span>
               ${chevronIcon}
@@ -322,7 +322,7 @@
       vi: {
         mascotAlt: "HEO đeo kính râm",
         contact: "Liên hệ",
-        aboutHeading: "About HEO",
+        aboutHeading: "Về HEO",
         aboutItems: [
           { label: "Về chúng tôi", href: localeHref("vi", "about.html") },
           { label: "Tuyên bố miễn trừ trách nhiệm", href: localeHref("vi", "disclaimer.html") },
@@ -340,12 +340,12 @@
         ],
         opportunitiesHeading: "Cơ hội",
         opportunitiesItems: [
-          { label: "Chương trình Cử nhân", href: localeHref("vi", "opportunities/bachelor-programs.html") },
-          { label: "Chương trình Thạc sĩ / Tiến sĩ", href: localeHref("vi", "opportunities/graduate-programs.html") },
+          { label: "Chương trình cử nhân", href: localeHref("vi", "opportunities/bachelor-programs.html") },
+          { label: "Chương trình thạc sĩ và tiến sĩ", href: localeHref("vi", "opportunities/graduate-programs.html") },
           { label: "Cơ hội nghề nghiệp", href: localeHref("vi", "opportunities/careers.html") },
-          { label: "Cơ hội internship", href: localeHref("vi", "opportunities/internships.html") },
+          { label: "Cơ hội thực tập", href: localeHref("vi", "opportunities/internships.html") },
           { label: "Các chương trình học bổng", href: localeHref("vi", "opportunities/scholarships.html") },
-          { label: "Trường hè / Hội thảo / Hội nghị", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
+          { label: "Trường hè, hội thảo và hội nghị", href: localeHref("vi", "opportunities/summer-schools-workshops-conferences.html") },
           { label: "Các cuộc thi", href: localeHref("vi", "opportunities/competitions.html") }
         ],
         resourcesHeading: "Tài nguyên",
@@ -421,7 +421,7 @@
       resourcesHeading: "Resources",
       resourcesItems: [
         { label: "Study Resources", href: localeHref("vi", "resources.html") },
-        { label: "Guide to Software", href: localeHref("vi", "resources/software-general.html") }
+        { label: "Software Guides", href: localeHref("vi", "resources/software-general.html") }
       ]
     };
 
@@ -434,20 +434,20 @@
       <footer class="site-footer">
         <div class="site-footer__inner">
           <div class="site-footer__identity">
-            <a class="site-footer__brand" href="${localeHref(locale, "index.html")}" aria-label="Hub for Exploration Opportunities home">
+            <a class="site-footer__brand" href="${localeHref(locale, "index.html")}" aria-label="${locale === "vi" ? "Trang chủ Hub for Exploration Opportunities" : "Hub for Exploration Opportunities home"}">
               <span class="site-footer__mark" aria-hidden="true">
                 <img src="${root}assets/space-verse-logo-256.webp" alt="" width="256" height="256">
               </span>
               <span>Hub for Exploration Opportunities</span>
             </a>
             <img class="site-footer__mascot" src="${root}image/coolheo-footer.webp" alt="${footerContent.mascotAlt}" width="320" height="320" loading="lazy">
-            <div class="site-footer__utility" aria-label="GitHub repository and copyright">
+            <div class="site-footer__utility" aria-label="${locale === "vi" ? "Kho mã nguồn và bản quyền" : "GitHub repository and copyright"}">
               <a class="site-footer__utility-link" href="${githubHref}" target="_blank" rel="noopener noreferrer">${githubIcon}<span>GitHub</span></a>
               <div class="site-footer__copyright">© <span id="footer-year"></span> Hub for Exploration Opportunities.</div>
             </div>
           </div>
 
-          <nav class="site-footer__sitemap" aria-label="Footer navigation">
+          <nav class="site-footer__sitemap" aria-label="${locale === "vi" ? "Điều hướng cuối trang" : "Footer navigation"}">
             <div class="site-footer__col">
               <h2 class="site-footer__col-heading">${footerContent.aboutHeading}</h2>
               <ul class="site-footer__list">${renderList(footerContent.aboutItems)}</ul>
@@ -520,14 +520,14 @@
       const isOpen = header.dataset.menuOpen === "true";
       header.dataset.menuOpen = isOpen ? "false" : "true";
       menuToggle.setAttribute("aria-expanded", String(!isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
+      menuToggle.setAttribute("aria-label", locale === "vi" ? (isOpen ? "Mở trình đơn" : "Đóng trình đơn") : (isOpen ? "Open navigation" : "Close navigation"));
     });
 
     document.addEventListener("click", function (event) {
       if (header.contains(event.target)) return;
       header.dataset.menuOpen = "false";
       menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.setAttribute("aria-label", locale === "vi" ? "Mở trình đơn" : "Open navigation");
     });
 
     submenuParents.forEach(function (item) {
